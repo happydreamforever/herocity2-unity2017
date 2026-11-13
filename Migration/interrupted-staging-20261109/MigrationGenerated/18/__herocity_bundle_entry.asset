@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7d4e5f59b0e94572a60a06e8b478c48, type: 3}
+  m_Name: __herocity_bundle_entry
+  m_EditorClassIdentifier: 
+  mainAsset: {fileID: 0}
+  contentAssets:
+  - {fileID: 4900000, guid: 113b6bf9b6f6b425c986229983bcab36, type: 3}
+  - {fileID: 4900000, guid: bf0a075d3edda4e85883e92d2374331f, type: 3}
+  - {fileID: 4900000, guid: 17c43eef07b2241e7a99bc8eff33856d, type: 3}
+  - {fileID: 4900000, guid: 8a12d0f1d89a4415aa5aff0a3f434e78, type: 3}
+  legacyPath: Config/655F56B0F033E9D7C6C5FCAECDF4365.assetbundle
+  legacyEmpty: 0

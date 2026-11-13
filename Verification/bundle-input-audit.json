@@ -1,0 +1,4224 @@
+{
+    "rows": [
+        {
+            "output": "CallOfArmy/effect_call.assetBundle",
+            "expectedName": "effect_call",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_call"
+            ]
+        },
+        {
+            "output": "City/5B39EF7C8C7BCDA5A164FF4FB467861E.assetBundle",
+            "expectedName": "HumanGameObject",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:HumanGameObject"
+            ]
+        },
+        {
+            "output": "City/67412FFCE2E84EEAC7DE26F94F753.assetBundle",
+            "expectedName": "EidolonGameObject",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:EidolonGameObject"
+            ]
+        },
+        {
+            "output": "City/807E36C4A332841A08CAD51AFCABFEE.assetBundle",
+            "expectedName": "DeathGameObject",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:DeathGameObject"
+            ]
+        },
+        {
+            "output": "City/8279C90186D9EA1D1781A716AEFC4E5.assetBundle",
+            "expectedName": "BrutehoodGameObject",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:BrutehoodGameObject"
+            ]
+        },
+        {
+            "output": "City/humangameobject.assetBundle",
+            "expectedName": "humangameobject",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:HumanGameObject"
+            ]
+        },
+        {
+            "output": "CityWall/27EF56F97EFAB71E39DBAE6B774686.assetBundle",
+            "expectedName": "wall_hell11",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:wall_hell11"
+            ]
+        },
+        {
+            "output": "CityWall/2B424B5BEAD91E60B3ABBE52BEF04950.assetBundle",
+            "expectedName": "wall_hell",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:wall_hell"
+            ]
+        },
+        {
+            "output": "CityWall/6486ABAAB94C134B80EEE912CCDAB917.assetBundle",
+            "expectedName": "wall_orc",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:wall_orc"
+            ]
+        },
+        {
+            "output": "CityWall/75E42DA2F3E08C51C4E657E87E56B2D7.assetBundle",
+            "expectedName": "wall_numen",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:wall_numen"
+            ]
+        },
+        {
+            "output": "CityWall/7FB9F04B736DB396B507A70DBE7BBD.assetBundle",
+            "expectedName": "wall_human",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:wall_human"
+            ]
+        },
+        {
+            "output": "CityWall/84EAE05FA6281FC97CC8447A988B27E.assetBundle",
+            "expectedName": "attack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:attack"
+            ]
+        },
+        {
+            "output": "CityWall/A9A164302753B65BAF013847B47793.assetBundle",
+            "expectedName": "effect_broken",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_broken"
+            ]
+        },
+        {
+            "output": "CityWall/AAC8C7F35DFE3B15C6DD0B256383D9.assetBundle",
+            "expectedName": "wall_undead",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:wall_undead"
+            ]
+        },
+        {
+            "output": "CityWall/C3FD45E4539E797F50F154DF95D3C06D.assetBundle",
+            "expectedName": "tsceffect",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:tsceffect"
+            ]
+        },
+        {
+            "output": "CityWall/C6B95CD9D524C5BE21AF16A6EBCC02E.assetBundle",
+            "expectedName": "jiantou",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:jiantou"
+            ]
+        },
+        {
+            "output": "CityWall/E153584B334B1AC68D7AD2FEC12496.assetBundle",
+            "expectedName": "jlchengqiang",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:jlchengqiang"
+            ]
+        },
+        {
+            "output": "Config/196A46A5C744A57C787556FB7F78412.assetbundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "TextAsset:Audio",
+                "TextAsset:function-config",
+                "TextAsset:game-error",
+                "TextAsset:text"
+            ]
+        },
+        {
+            "output": "Config/655F56B0F033E9D7C6C5FCAECDF4365.assetbundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "TextAsset:AtlasConfig",
+                "TextAsset:UIConfig",
+                "TextAsset:UIDependenceConfig",
+                "TextAsset:UILabelText"
+            ]
+        },
+        {
+            "output": "Config/915F47FE9E64839CCF49C5D716EEC7.assetbundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "TextAsset:AppStore",
+                "TextAsset:AreaMaps",
+                "TextAsset:ArenaAward",
+                "TextAsset:army",
+                "TextAsset:ArmyCompose",
+                "TextAsset:ArmySkill",
+                "TextAsset:Base",
+                "TextAsset:Chat",
+                "TextAsset:Chip",
+                "TextAsset:CityBoxColliderSize",
+                "TextAsset:CompaignMap",
+                "TextAsset:ContractShop",
+                "TextAsset:CreateHero",
+                "TextAsset:Drop",
+                "TextAsset:Enhance",
+                "TextAsset:Enhanceconsume",
+                "TextAsset:Enhancequality",
+                "TextAsset:equip",
+                "TextAsset:equipsuit",
+                "TextAsset:EventPoint",
+                "TextAsset:Exp",
+                "TextAsset:Fightinfo",
+                "TextAsset:FightOverText",
+                "TextAsset:GiveArmy",
+                "TextAsset:Guide",
+                "TextAsset:Hero",
+                "TextAsset:HeroMagic",
+                "TextAsset:Information",
+                "TextAsset:item",
+                "TextAsset:Loading",
+                "TextAsset:MissionConditions",
+                "TextAsset:MissionMap",
+                "TextAsset:Monster",
+                "TextAsset:MonsterHero",
+                "TextAsset:MonsterInvasion",
+                "TextAsset:MonsterTalk",
+                "TextAsset:NewArenaAward",
+                "TextAsset:Ore",
+                "TextAsset:OreMap",
+                "TextAsset:PlaceArea",
+                "TextAsset:Platform",
+                "TextAsset:Property",
+                "TextAsset:PveTalk",
+                "TextAsset:RandomName",
+                "TextAsset:RandText",
+                "TextAsset:RecruitBuild",
+                "TextAsset:ResourcesBuild",
+                "TextAsset:sceneAsset",
+                "TextAsset:Shop",
+                "TextAsset:Skill",
+                "TextAsset:Spree",
+                "TextAsset:Talet",
+                "TextAsset:Task",
+                "TextAsset:TitleGift",
+                "TextAsset:Titles",
+                "TextAsset:Transmit",
+                "TextAsset:TrialTower",
+                "TextAsset:VipCard",
+                "TextAsset:Wall",
+                "TextAsset:WallPoint",
+                "TextAsset:WarCollege",
+                "TextAsset:WebAddress"
+            ]
+        },
+        {
+            "output": "Config/B218E722E711270E3A5806949A5928F.assetbundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "TextAsset:map_180001",
+                "TextAsset:map_180002",
+                "TextAsset:map_180003",
+                "TextAsset:map_180004",
+                "TextAsset:map_180005",
+                "TextAsset:map_180006",
+                "TextAsset:map_180007",
+                "TextAsset:map_180008",
+                "TextAsset:map_180009",
+                "TextAsset:map_180010",
+                "TextAsset:map_180011",
+                "TextAsset:map_180012",
+                "TextAsset:map_180013",
+                "TextAsset:map_180014",
+                "TextAsset:map_180015",
+                "TextAsset:map_180016",
+                "TextAsset:map_180017",
+                "TextAsset:map_180018",
+                "TextAsset:map_180019",
+                "TextAsset:map_180020",
+                "TextAsset:map_180021",
+                "TextAsset:map_180022",
+                "TextAsset:map_180023",
+                "TextAsset:map_180024",
+                "TextAsset:map_180025",
+                "TextAsset:map_180026",
+                "TextAsset:map_180027",
+                "TextAsset:map_180028",
+                "TextAsset:map_180029",
+                "TextAsset:map_180030",
+                "TextAsset:map_180031",
+                "TextAsset:map_180032",
+                "TextAsset:map_180033",
+                "TextAsset:map_180034",
+                "TextAsset:map_180035",
+                "TextAsset:map_180036",
+                "TextAsset:map_180037",
+                "TextAsset:map_180038",
+                "TextAsset:map_180039",
+                "TextAsset:map_180040",
+                "TextAsset:map_180041",
+                "TextAsset:map_180042",
+                "TextAsset:map_180043",
+                "TextAsset:map_180044",
+                "TextAsset:map_180045",
+                "TextAsset:map_180046",
+                "TextAsset:map_180047",
+                "TextAsset:map_180048",
+                "TextAsset:map_180049",
+                "TextAsset:map_180050",
+                "TextAsset:map_181001",
+                "TextAsset:map_181002",
+                "TextAsset:map_181003",
+                "TextAsset:map_185001",
+                "TextAsset:map_185017",
+                "TextAsset:map_185018",
+                "TextAsset:map_185019",
+                "TextAsset:map_185020",
+                "TextAsset:map_185021",
+                "TextAsset:map_185022",
+                "TextAsset:map_185023",
+                "TextAsset:map_185024",
+                "TextAsset:map_185025",
+                "TextAsset:map_185026",
+                "TextAsset:map_185027",
+                "TextAsset:map_185028",
+                "TextAsset:map_185029",
+                "TextAsset:map_185030",
+                "TextAsset:map_185031",
+                "TextAsset:map_185032",
+                "TextAsset:map_185033",
+                "TextAsset:map_185034",
+                "TextAsset:map_185035",
+                "TextAsset:map_185036",
+                "TextAsset:map_185037",
+                "TextAsset:map_185038",
+                "TextAsset:map_185039",
+                "TextAsset:map_185040",
+                "TextAsset:map_185041",
+                "TextAsset:map_185042",
+                "TextAsset:map_185043",
+                "TextAsset:map_185044",
+                "TextAsset:map_185045",
+                "TextAsset:map_185046",
+                "TextAsset:map_185047",
+                "TextAsset:map_185048",
+                "TextAsset:map_185049",
+                "TextAsset:map_185050"
+            ]
+        },
+        {
+            "output": "Effects/14898F1DAA30B97416CC391C8AF884A.assetBundle",
+            "expectedName": "effects_action",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_Action"
+            ]
+        },
+        {
+            "output": "Effects/19B52CF3676BFC22A479B78938996DE4.assetBundle",
+            "expectedName": "effect_cisha",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_cisha"
+            ]
+        },
+        {
+            "output": "Effects/1C87A3D9EBC5FB452CFC6CEDF06A5D69.assetBundle",
+            "expectedName": "effect_zhenci",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zhenci"
+            ]
+        },
+        {
+            "output": "Effects/22676B235D4CD74D29CE5CE52DE83C3E.assetBundle",
+            "expectedName": "effect_zhaihuanfenghuang",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zhaihuanfenghuang"
+            ]
+        },
+        {
+            "output": "Effects/22B28ABBBFF22C723DA57AD68B4252FD.assetBundle",
+            "expectedName": "effects_entanglingroots",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_entanglingroots"
+            ]
+        },
+        {
+            "output": "Effects/25A49EFE56174AB6BAE631D73ADBD5.assetBundle",
+            "expectedName": "effect_zdks",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zdks"
+            ]
+        },
+        {
+            "output": "Effects/285563534BF3FBB8F7F7E372AB5B7DA.assetBundle",
+            "expectedName": "effect_yandongbinghuan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_yandongbinghuan"
+            ]
+        },
+        {
+            "output": "Effects/2DC65D10EBFC11CFC4BF1EE513537315.assetBundle",
+            "expectedName": "effect_weapon",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_weapon"
+            ]
+        },
+        {
+            "output": "Effects/30FD7E750981F4EE94360C08453C43F.assetBundle",
+            "expectedName": "effects_attacked",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_Attacked"
+            ]
+        },
+        {
+            "output": "Effects/3343EE76D93B8BAC48199AEEE777726.assetBundle",
+            "expectedName": "effect_xieefuhuo",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_xieefuhuo"
+            ]
+        },
+        {
+            "output": "Effects/34C4DF6484274F1A1FC3387E449E1AEA.assetBundle",
+            "expectedName": "effects_auradefense",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_auradefense"
+            ]
+        },
+        {
+            "output": "Effects/374BB07B584FA7572DBF7DEA2D3CA47.assetBundle",
+            "expectedName": "effect_TiSheng",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_TiSheng"
+            ]
+        },
+        {
+            "output": "Effects/39897D1D3A53AD2E61DCE185A224D.assetBundle",
+            "expectedName": "effect_pohuaimianyi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_pohuaimianyi"
+            ]
+        },
+        {
+            "output": "Effects/3A96FB28B2E4E4351B73C3532D1FE0AC.assetBundle",
+            "expectedName": "earthquake",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:earthquake"
+            ]
+        },
+        {
+            "output": "Effects/3F5AB8C63ADA49FCF8D749A1C2926B41.assetBundle",
+            "expectedName": "effect_toxinattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_toxinattack"
+            ]
+        },
+        {
+            "output": "Effects/489980D4445B135E865DB9C0787664.assetBundle",
+            "expectedName": "effects_magicattacked_2",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattacked_2"
+            ]
+        },
+        {
+            "output": "Effects/4B6BB9AF5142BA831558DBDAEBE8614.assetBundle",
+            "expectedName": "frozen_ice",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:frozen_ice"
+            ]
+        },
+        {
+            "output": "Effects/4CADAF9991B3A2FCF79D39C1E177943.assetBundle",
+            "expectedName": "effect_JingLingLong",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_JingLingLong"
+            ]
+        },
+        {
+            "output": "Effects/4D896697E4498B1194361C4614B7CF.assetBundle",
+            "expectedName": "effects_reducedefense",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_reducedefense"
+            ]
+        },
+        {
+            "output": "Effects/4FEA108CC8936A102EAF6F43B1CABDDA.assetBundle",
+            "expectedName": "effects_reduceattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_reduceattack"
+            ]
+        },
+        {
+            "output": "Effects/50F9A246F66B6B845011619B77A3B534.assetBundle",
+            "expectedName": "effect_zuzhoumianyi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zuzhoumianyi"
+            ]
+        },
+        {
+            "output": "Effects/54F76228777C2B469C68D9AE68EF8A.assetBundle",
+            "expectedName": "effects_rolehalo_blue",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_RoleHalo_blue"
+            ]
+        },
+        {
+            "output": "Effects/57BF8BEB02A427AFF5A69E7DE6D343D.assetBundle",
+            "expectedName": "effects_magicattack2",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattack2"
+            ]
+        },
+        {
+            "output": "Effects/595728FC93876A1A5ADDE46270778C68.assetBundle",
+            "expectedName": "effect_constraint",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_constraint"
+            ]
+        },
+        {
+            "output": "Effects/615C808EA360479E35B155C53902935.assetBundle",
+            "expectedName": "effects_purge",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_purge"
+            ]
+        },
+        {
+            "output": "Effects/64E35F1730BD52602C1266A361EE3E.assetBundle",
+            "expectedName": "effect_magicshield",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effect_MagicShield"
+            ]
+        },
+        {
+            "output": "Effects/67B6562DFDA6BB7F8B52675E82C37D2.assetBundle",
+            "expectedName": "effect_binqiang",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_binqiang"
+            ]
+        },
+        {
+            "output": "Effects/6A39D026ACD3C563DE7931323ED9D03A.assetBundle",
+            "expectedName": "effect_duyanjuren",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_DuYanJuRen"
+            ]
+        },
+        {
+            "output": "Effects/7451BFCF32DAD617FA6829C4BAA8A7.assetBundle",
+            "expectedName": "effect_luanzhan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_luanzhan"
+            ]
+        },
+        {
+            "output": "Effects/7455F91763B48127BF0225566EA29AB.assetBundle",
+            "expectedName": "effect_kanji",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_kanji"
+            ]
+        },
+        {
+            "output": "Effects/75B76E29734E05D6EBD153CF89498B.assetBundle",
+            "expectedName": "effect_luanshidici",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_LuanShiDiCi"
+            ]
+        },
+        {
+            "output": "Effects/76308BC3ECB3BF8DBA456C6293168C.assetBundle",
+            "expectedName": "effects_auraattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_auraattack"
+            ]
+        },
+        {
+            "output": "Effects/77815F10839FC3B4B3A70C562C7BC59.assetBundle",
+            "expectedName": "effect_mofashenjian",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_mofashenjian"
+            ]
+        },
+        {
+            "output": "Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+            "expectedName": "effects_magicbow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicbow"
+            ]
+        },
+        {
+            "output": "Effects/834778FB13132E98BF8920C77C15D3BF.assetBundle",
+            "expectedName": "effect_SacredTreat",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_SacredTreat"
+            ]
+        },
+        {
+            "output": "Effects/850F6467B9DF260C93487364DB2B72.assetBundle",
+            "expectedName": "effect_neixiangbaopo",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_neixiangbaopo"
+            ]
+        },
+        {
+            "output": "Effects/876BB76BEB7512F1B16C52297235E91A.assetBundle",
+            "expectedName": "effect_angel",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_Angel"
+            ]
+        },
+        {
+            "output": "Effects/8C127B5646C89ECED1FD995AE4BA7BD.assetBundle",
+            "expectedName": "effect_liuxinghuoyu",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_LiuXingHuoYu"
+            ]
+        },
+        {
+            "output": "Effects/8E4DCB85E6BC9C4C7C68338B7B99CC.assetBundle",
+            "expectedName": "effect_chihuan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_chihuan"
+            ]
+        },
+        {
+            "output": "Effects/912C7B1663A39A736BA497D45E52DE2.assetBundle",
+            "expectedName": "effect_yunwu",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_yunwu"
+            ]
+        },
+        {
+            "output": "Effects/92C598B11F4BA7243AAFD7347E2C63.assetBundle",
+            "expectedName": "effects_torpor",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_torpor"
+            ]
+        },
+        {
+            "output": "Effects/9330A89F6A735623D9C88B3D1CCA46F.assetBundle",
+            "expectedName": "effects_magicattacked_1",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattacked_1"
+            ]
+        },
+        {
+            "output": "Effects/9C5E4F10F974935BD2CC5574EDDE2213.assetBundle",
+            "expectedName": "effect_miaozhun",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_miaozhun"
+            ]
+        },
+        {
+            "output": "Effects/9FE75CD34189B9DE5BC4B6D4567C281.assetBundle",
+            "expectedName": "effect_zhanji",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zhanji"
+            ]
+        },
+        {
+            "output": "Effects/A1B09D931B767EEC40C92EADD696A17.assetBundle",
+            "expectedName": "effects_blindingattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_blindingattack"
+            ]
+        },
+        {
+            "output": "Effects/A27AA96BF6CF20BC6EB91A965FF282DE.assetBundle",
+            "expectedName": "effect_attackyc",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_attackyc"
+            ]
+        },
+        {
+            "output": "Effects/A8984F425B722D8FDFD85BC199876D9.assetBundle",
+            "expectedName": "effects_magicattack1",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattack1"
+            ]
+        },
+        {
+            "output": "Effects/AFBD9DAF1515ECB9FBD813C62B99B5C.assetBundle",
+            "expectedName": "effect_jisu",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_jisu"
+            ]
+        },
+        {
+            "output": "Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+            "expectedName": "effect_zhaohuanhuoyuansu",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zhaohuanhuoyuansu"
+            ]
+        },
+        {
+            "output": "Effects/B313F5C630F0D2418E7393C5279B368C.assetBundle",
+            "expectedName": "effects_purifylight",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_purifylight"
+            ]
+        },
+        {
+            "output": "Effects/C488A9FFA747C34C27E6550979BA451.assetBundle",
+            "expectedName": "effect_minglong",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_MingLong"
+            ]
+        },
+        {
+            "output": "Effects/C722CFAE9E16CBDBC3559E759432CF60.assetBundle",
+            "expectedName": "effect_gulong",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_gulong"
+            ]
+        },
+        {
+            "output": "Effects/CED3F48538BBE8F17173A31EFFAD6D.assetBundle",
+            "expectedName": "effect_huiyan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_huiyan"
+            ]
+        },
+        {
+            "output": "Effects/CEFDF6934D869FFC66E1A8DF2C7A4CBC.assetBundle",
+            "expectedName": "effect_nuandong",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_nuandong"
+            ]
+        },
+        {
+            "output": "Effects/D288926FF4622DB6FB519C55E7CE989.assetBundle",
+            "expectedName": "effect_yuansuwuxiao",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_yuansuwuxiao"
+            ]
+        },
+        {
+            "output": "Effects/D7CBD44CE364528BB4A4C08B838B17C2.assetBundle",
+            "expectedName": "effect_daji",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_daji"
+            ]
+        },
+        {
+            "output": "Effects/E55B45DDD26CF7CE3A249A343594717.assetBundle",
+            "expectedName": "effect_youlingqishi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_YouLingQiShi"
+            ]
+        },
+        {
+            "output": "Effects/E5D62E1C9AE12A1BACB33FBCB8544F21.assetBundle",
+            "expectedName": "effect_liansuoshandian",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_liansuoshandian"
+            ]
+        },
+        {
+            "output": "Effects/E6FAF013ADE686E6687532373D84778.assetBundle",
+            "expectedName": "effect_bimeng",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_bimeng"
+            ]
+        },
+        {
+            "output": "Effects/E8213BE5DA69F6CCEC3FAED798C22CE0.assetBundle",
+            "expectedName": "effects_recoverlife",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_recoverlife"
+            ]
+        },
+        {
+            "output": "Effects/EA8A4D77BDD2B672B5A3F6A469CAC79.assetBundle",
+            "expectedName": "effect_paincurse",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_PainCurse"
+            ]
+        },
+        {
+            "output": "Effects/F12961C2EEE180978898BE8C6E7583C.assetBundle",
+            "expectedName": "effect_blizzard",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_blizzard"
+            ]
+        },
+        {
+            "output": "Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+            "expectedName": "effects_stabbow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_stabbow"
+            ]
+        },
+        {
+            "output": "Effects/F4196C5323A4C1B8B7A4E4D67A2E8AD0.assetBundle",
+            "expectedName": "frozen_ice",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:frozen_ice"
+            ]
+        },
+        {
+            "output": "Effects/F85F5669819AA863B14A6613E668B4FE.assetBundle",
+            "expectedName": "effects_rolehalo_red",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_RoleHalo_red"
+            ]
+        },
+        {
+            "output": "Effects/FD59F67E026D0D478A2DB91C6C944A.assetBundle",
+            "expectedName": "effect_morishenpan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_morishenpan"
+            ]
+        },
+        {
+            "output": "Effects/FFDBB181926C8A713FC71B7292A3D89.assetBundle",
+            "expectedName": "effect_feidan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_feidan"
+            ]
+        },
+        {
+            "output": "Effects/earthquake.assetBundle",
+            "expectedName": "earthquake",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:earthquake"
+            ]
+        },
+        {
+            "output": "Effects/effect_angel.assetBundle",
+            "expectedName": "effect_angel",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_Angel"
+            ]
+        },
+        {
+            "output": "Effects/effect_attackyc.assetBundle",
+            "expectedName": "effect_attackyc",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_attackyc"
+            ]
+        },
+        {
+            "output": "Effects/effect_blizzard.assetBundle",
+            "expectedName": "effect_blizzard",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_blizzard"
+            ]
+        },
+        {
+            "output": "Effects/effect_cisha.assetBundle",
+            "expectedName": "effect_cisha",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_cisha"
+            ]
+        },
+        {
+            "output": "Effects/effect_constraint.assetBundle",
+            "expectedName": "effect_constraint",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_constraint"
+            ]
+        },
+        {
+            "output": "Effects/effect_daji.assetBundle",
+            "expectedName": "effect_daji",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_daji"
+            ]
+        },
+        {
+            "output": "Effects/effect_duyanjuren.assetBundle",
+            "expectedName": "effect_duyanjuren",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_DuYanJuRen"
+            ]
+        },
+        {
+            "output": "Effects/effect_frozen_ice.assetBundle",
+            "expectedName": "frozen_ice",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:frozen_ice"
+            ]
+        },
+        {
+            "output": "Effects/effect_kanji.assetBundle",
+            "expectedName": "effect_kanji",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_kanji"
+            ]
+        },
+        {
+            "output": "Effects/effect_luanzhan.assetBundle",
+            "expectedName": "effect_luanzhan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_luanzhan"
+            ]
+        },
+        {
+            "output": "Effects/effect_magicshield.assetBundle",
+            "expectedName": "effect_magicshield",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effect_MagicShield"
+            ]
+        },
+        {
+            "output": "Effects/effect_minglong.assetBundle",
+            "expectedName": "effect_minglong",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_MingLong"
+            ]
+        },
+        {
+            "output": "Effects/effect_paincurse.assetBundle",
+            "expectedName": "effect_paincurse",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_PainCurse"
+            ]
+        },
+        {
+            "output": "Effects/effect_sacredtreat.assetBundle",
+            "expectedName": "effect_sacredtreat",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_SacredTreat"
+            ]
+        },
+        {
+            "output": "Effects/effect_toxinattack.assetBundle",
+            "expectedName": "effect_toxinattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_toxinattack"
+            ]
+        },
+        {
+            "output": "Effects/effect_weapon.assetBundle",
+            "expectedName": "effect_weapon",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_weapon"
+            ]
+        },
+        {
+            "output": "Effects/effect_youlingqishi.assetBundle",
+            "expectedName": "effect_youlingqishi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_YouLingQiShi"
+            ]
+        },
+        {
+            "output": "Effects/effect_zdks.assetBundle",
+            "expectedName": "effect_zdks",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zdks"
+            ]
+        },
+        {
+            "output": "Effects/effect_zhanji.assetBundle",
+            "expectedName": "effect_zhanji",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zhanji"
+            ]
+        },
+        {
+            "output": "Effects/effect_zhenci.assetBundle",
+            "expectedName": "effect_zhenci",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effect_zhenci"
+            ]
+        },
+        {
+            "output": "Effects/effects_action.assetBundle",
+            "expectedName": "effects_action",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_Action"
+            ]
+        },
+        {
+            "output": "Effects/effects_attacked.assetBundle",
+            "expectedName": "effects_attacked",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_Attacked"
+            ]
+        },
+        {
+            "output": "Effects/effects_auraattack.assetBundle",
+            "expectedName": "effects_auraattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_auraattack"
+            ]
+        },
+        {
+            "output": "Effects/effects_auradefense.assetBundle",
+            "expectedName": "effects_auradefense",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_auradefense"
+            ]
+        },
+        {
+            "output": "Effects/effects_blindingattack.assetBundle",
+            "expectedName": "effects_blindingattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_blindingattack"
+            ]
+        },
+        {
+            "output": "Effects/effects_entanglingroots.assetBundle",
+            "expectedName": "effects_entanglingroots",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_entanglingroots"
+            ]
+        },
+        {
+            "output": "Effects/effects_magicattack1.assetBundle",
+            "expectedName": "effects_magicattack1",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattack1"
+            ]
+        },
+        {
+            "output": "Effects/effects_magicattack2.assetBundle",
+            "expectedName": "effects_magicattack2",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattack2"
+            ]
+        },
+        {
+            "output": "Effects/effects_magicattacked_1.assetBundle",
+            "expectedName": "effects_magicattacked_1",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattacked_1"
+            ]
+        },
+        {
+            "output": "Effects/effects_magicattacked_2.assetBundle",
+            "expectedName": "effects_magicattacked_2",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicattacked_2"
+            ]
+        },
+        {
+            "output": "Effects/effects_magicbow.assetBundle",
+            "expectedName": "effects_magicbow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_magicbow"
+            ]
+        },
+        {
+            "output": "Effects/effects_purge.assetBundle",
+            "expectedName": "effects_purge",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_purge"
+            ]
+        },
+        {
+            "output": "Effects/effects_purifylight.assetBundle",
+            "expectedName": "effects_purifylight",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_purifylight"
+            ]
+        },
+        {
+            "output": "Effects/effects_recoverlife.assetBundle",
+            "expectedName": "effects_recoverlife",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_recoverlife"
+            ]
+        },
+        {
+            "output": "Effects/effects_reduceattack.assetBundle",
+            "expectedName": "effects_reduceattack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_reduceattack"
+            ]
+        },
+        {
+            "output": "Effects/effects_reducedefense.assetBundle",
+            "expectedName": "effects_reducedefense",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_reducedefense"
+            ]
+        },
+        {
+            "output": "Effects/effects_rolehalo_blue.assetBundle",
+            "expectedName": "effects_rolehalo_blue",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_RoleHalo_blue"
+            ]
+        },
+        {
+            "output": "Effects/effects_rolehalo_red.assetBundle",
+            "expectedName": "effects_rolehalo_red",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Effects_RoleHalo_red"
+            ]
+        },
+        {
+            "output": "Effects/effects_stabbow.assetBundle",
+            "expectedName": "effects_stabbow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_stabbow"
+            ]
+        },
+        {
+            "output": "Effects/effects_torpor.assetBundle",
+            "expectedName": "effects_torpor",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:effects_torpor"
+            ]
+        },
+        {
+            "output": "Effects/frozen_ice.assetBundle",
+            "expectedName": "frozen_ice",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:frozen_ice"
+            ]
+        },
+        {
+            "output": "GuiObjects/A5C2595CE79CD319339048E6DC21B5.assetBundle",
+            "expectedName": "fightscene_snow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:fightscene_snow"
+            ]
+        },
+        {
+            "output": "GuiObjects/map001.assetBundle",
+            "expectedName": "fightscene_snow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:fightscene_snow"
+            ]
+        },
+        {
+            "output": "GuiObjects/msyh.ab",
+            "expectedName": "msyh",
+            "expectedType": "Font",
+            "actual": [
+                "Font:msyh"
+            ]
+        },
+        {
+            "output": "GuiObjects/simpleMsyh.ab",
+            "expectedName": "simpleMsyh",
+            "expectedType": "Font",
+            "actual": [
+                "Font:simpleMsyh"
+            ]
+        },
+        {
+            "output": "Lightmap/23C733E24C99D9D3C288AD394D72F5.assetBundle",
+            "expectedName": "LightmapFar-0shamo",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0shamo"
+            ]
+        },
+        {
+            "output": "Lightmap/2CFF3A78FC513E9F1155258FD187C2.assetBundle",
+            "expectedName": "LightmapFar-0JJC",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0JJC"
+            ]
+        },
+        {
+            "output": "Lightmap/6FBCFA3DBAE09C70B2B17FAEEDB963E0.assetBundle",
+            "expectedName": "LightProbes",
+            "expectedType": "LightProbes",
+            "actual": [
+                "LightProbes:LightProbes"
+            ]
+        },
+        {
+            "output": "Lightmap/7C89DF592492E7E9EB17BB5C702B58.assetBundle",
+            "expectedName": "LightmapFar-0DiXue",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0DiXue"
+            ]
+        },
+        {
+            "output": "Lightmap/95D776505B2917CE45B6416329BC65C.assetBundle",
+            "expectedName": "LightmapFar-0WangLin",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0WangLin"
+            ]
+        },
+        {
+            "output": "Lightmap/E6BA1BB7664CAD958B67542A96607E.assetBundle",
+            "expectedName": "LightmapFar-0",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0"
+            ]
+        },
+        {
+            "output": "Lightmap/E94156158591EA8B17D03BAE83215CC6.assetBundle",
+            "expectedName": "LightmapFar-0CaoDi",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0CaoDi"
+            ]
+        },
+        {
+            "output": "Lightmap/F62F8E4B51E7F6FF540DBD07A4D7CF3.assetBundle",
+            "expectedName": "LightmapFar-0snow",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0snow"
+            ]
+        },
+        {
+            "output": "Lightmap/F64EA3147975D38E585822627FD98998.assetBundle",
+            "expectedName": "LightmapFar-0magma",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:LightmapFar-0magma"
+            ]
+        },
+        {
+            "output": "MagicBook/1E6BAC15F01E2D6C21CA93E6C1EBB7.assetBundle",
+            "expectedName": "magicbook",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:magicbook"
+            ]
+        },
+        {
+            "output": "MapOfFight/116C127EEBFB96E69D92EA52BD7E2AF.assetBundle",
+            "expectedName": "herocity2_fightscene_wangling",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_wangling"
+            ]
+        },
+        {
+            "output": "MapOfFight/3B3AC814F56D6A4A8CB5B2B13344A.assetBundle",
+            "expectedName": "HeroCity2_DiXue",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:HeroCity2_DiXue"
+            ]
+        },
+        {
+            "output": "MapOfFight/5387112A63EF52CCE61C41E556AF9.assetBundle",
+            "expectedName": "herocity2_fightscene_rongyan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_rongyan"
+            ]
+        },
+        {
+            "output": "MapOfFight/797FEA95C49323EAB7E3FE653CDB9B63.assetBundle",
+            "expectedName": "herocity2_fightscene_shamo",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_shamo"
+            ]
+        },
+        {
+            "output": "MapOfFight/8E74143E29BDC5FC749773FE668EA0.assetBundle",
+            "expectedName": "herocity2_fightscene_xuedi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_xuedi"
+            ]
+        },
+        {
+            "output": "MapOfFight/8F1957779B11DBCF268229E132771D.assetBundle",
+            "expectedName": "herocity2_fightscene_jingjichang",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_jingjichang"
+            ]
+        },
+        {
+            "output": "MapOfFight/EFD2C31B9859AC813BF5EDE3A1B4F640.assetBundle",
+            "expectedName": "herocity2_fightscene_caodi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_caodi"
+            ]
+        },
+        {
+            "output": "MapOfFight/herocity2_dixue.assetBundle",
+            "expectedName": "herocity2_dixue",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:HeroCity2_DiXue"
+            ]
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_caodi.assetBundle",
+            "expectedName": "herocity2_fightscene_caodi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_caodi"
+            ]
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_jingjichang.assetBundle",
+            "expectedName": "herocity2_fightscene_jingjichang",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_jingjichang"
+            ]
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_rongyan.assetBundle",
+            "expectedName": "herocity2_fightscene_rongyan",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_rongyan"
+            ]
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_shamo.assetBundle",
+            "expectedName": "herocity2_fightscene_shamo",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_shamo"
+            ]
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_wangling.assetBundle",
+            "expectedName": "herocity2_fightscene_wangling",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_wangling"
+            ]
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_xuedi.assetBundle",
+            "expectedName": "herocity2_fightscene_xuedi",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:herocity2_fightscene_xuedi"
+            ]
+        },
+        {
+            "output": "Music/0381291199B6957E381D965B89A3A39.assetBundle",
+            "expectedName": "Yinyue_feixing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_feixing"
+            ]
+        },
+        {
+            "output": "Music/1132519894C3DA80897AE0D5FD2DF6BF.assetBundle",
+            "expectedName": "yinyue_gongji02",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_gongji02"
+            ]
+        },
+        {
+            "output": "Music/1143C6EA383CDFECD3A14D9BC1C81C5.assetBundle",
+            "expectedName": "Yinyue_zhongxing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhongxing"
+            ]
+        },
+        {
+            "output": "Music/116A8846FD4192DD6D83B9C83DDCCE.assetBundle",
+            "expectedName": "Yinyue_anniu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_anniu"
+            ]
+        },
+        {
+            "output": "Music/129424CEA4BF6AA88F3D3768F06BA54.assetBundle",
+            "expectedName": "Yinyue_jiemian",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jiemian"
+            ]
+        },
+        {
+            "output": "Music/143E42B34B43AE6A415CB7694C4EDD2B.assetBundle",
+            "expectedName": "Yinyue_shangcheng",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_shangcheng"
+            ]
+        },
+        {
+            "output": "Music/1621CBE3D09393FF61A3D83A1E2A94DE.assetBundle",
+            "expectedName": "AudioManager",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:AudioManager"
+            ]
+        },
+        {
+            "output": "Music/19D9F6E21D50D2413C937D747BCA71A5.assetBundle",
+            "expectedName": "Yinyue_zuzhoumianyi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zuzhoumianyi"
+            ]
+        },
+        {
+            "output": "Music/1A2B84767EA7A157C534369823540DE.assetBundle",
+            "expectedName": "Yinyue_mofagongji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_mofagongji"
+            ]
+        },
+        {
+            "output": "Music/1CECBF1D2756F8BBFF91EFD1ED88B2.assetBundle",
+            "expectedName": "Yinyue_paihang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_paihang"
+            ]
+        },
+        {
+            "output": "Music/1D446E7F349CFC05491E777A1215F6.assetBundle",
+            "expectedName": "yinyue_shou",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_shou"
+            ]
+        },
+        {
+            "output": "Music/1EFE82F6C18DEDC0B91754FE89BCB47.assetBundle",
+            "expectedName": "Peiyin_humannv",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_humannv"
+            ]
+        },
+        {
+            "output": "Music/1FF2602D4E4AD4AA50AFA6B31EDD1193.assetBundle",
+            "expectedName": "yinyue_kanji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_kanji"
+            ]
+        },
+        {
+            "output": "Music/21A82013DE24B11D5AE5EFE98DF8BB2.assetBundle",
+            "expectedName": "Yinyue_mofajisu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_mofajisu"
+            ]
+        },
+        {
+            "output": "Music/21B8ADFB5EADD35C5B4A5A368A729E2B.assetBundle",
+            "expectedName": "Yinyue_dileixianjing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_dileixianjing"
+            ]
+        },
+        {
+            "output": "Music/22C6702C19938E4912C7974BABC6D492.assetBundle",
+            "expectedName": "Yinyue_zengyi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zengyi"
+            ]
+        },
+        {
+            "output": "Music/22FBE675BE89356E18B2DEB262C38A4D.assetBundle",
+            "expectedName": "Peiyin_numannv",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_numannv"
+            ]
+        },
+        {
+            "output": "Music/264484EC356DAE3642C562EC8D26AF3.assetBundle",
+            "expectedName": "Yinyue_zhanqianjiemian",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhanqianjiemian"
+            ]
+        },
+        {
+            "output": "Music/267956DA89B5636C9C2ADD7D37283F.assetBundle",
+            "expectedName": "Yinyue_xingzou03",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_xingzou03"
+            ]
+        },
+        {
+            "output": "Music/267F886A90370F9351FAEC4E534E35.assetBundle",
+            "expectedName": "Yinyue_liansuoshandian",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_liansuoshandian"
+            ]
+        },
+        {
+            "output": "Music/294ACB116FF8A06D7D79ADDE1351CA70.assetBundle",
+            "expectedName": "Yinyue_Daoju",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_Daoju"
+            ]
+        },
+        {
+            "output": "Music/2B36A6CD14DBC0568B456EC3552324E2.assetBundle",
+            "expectedName": "Yinyue_guankaxuanze",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_guankaxuanze"
+            ]
+        },
+        {
+            "output": "Music/2E9E9E661674B91DF5775C74DD7F9F6.assetBundle",
+            "expectedName": "Yinyue_fayoujian",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_fayoujian"
+            ]
+        },
+        {
+            "output": "Music/2EF88D9FDF58B39C6D4BF06E6A7FCA2.assetBundle",
+            "expectedName": "Yinyue_yandongbinghuan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_yandongbinghuan"
+            ]
+        },
+        {
+            "output": "Music/2F0E3595AA8FAB7C370DCBFD74B2131.assetBundle",
+            "expectedName": "yinyue_youlingqishi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_youlingqishi"
+            ]
+        },
+        {
+            "output": "Music/3015D59384BC40B8CECEBD52A533248.assetBundle",
+            "expectedName": "Peiyin_undeadnv",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_undeadnv"
+            ]
+        },
+        {
+            "output": "Music/31F419764CEBEA7F8E649709668F8F.assetBundle",
+            "expectedName": "Yinyue_mofajian",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_mofajian"
+            ]
+        },
+        {
+            "output": "Music/33C75EDE3ABAF0445A38B7E6DC6E481.assetBundle",
+            "expectedName": "Yinyue_yeshou",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_yeshou"
+            ]
+        },
+        {
+            "output": "Music/351E7EC5EA454ED3D9259836E4F25E0.assetBundle",
+            "expectedName": "Yinyue_zhuangbeibudui",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhuangbeibudui"
+            ]
+        },
+        {
+            "output": "Music/37853E7D498ECD4B461F8AA46E5933.assetBundle",
+            "expectedName": "Yinyue_denglu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_denglu"
+            ]
+        },
+        {
+            "output": "Music/3BAF23FDA1F82523994EC2BF812D50E1.assetBundle",
+            "expectedName": "yinyue_changqiangbing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_changqiangbing"
+            ]
+        },
+        {
+            "output": "Music/3F4BD8F9AD9B4E4E8F737AEE2BA54CCF.assetBundle",
+            "expectedName": "Yinyue_shengxing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_shengxing"
+            ]
+        },
+        {
+            "output": "Music/461ECAC751AD94396C957CDF5ED6760.assetBundle",
+            "expectedName": "Peiyin_numannan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_numannan"
+            ]
+        },
+        {
+            "output": "Music/462C96D84C41C5DDD9BF4D2A1C4C7FE.assetBundle",
+            "expectedName": "yinyue_huihe",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_huihe"
+            ]
+        },
+        {
+            "output": "Music/47AD44BB41D572199F4626455BF4A7.assetBundle",
+            "expectedName": "Yinyue_pohuaimianyi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_pohuaimianyi"
+            ]
+        },
+        {
+            "output": "Music/4CF5BAC78A76B55E4F48F113FA46374.assetBundle",
+            "expectedName": "Yinyue_zhucheng04",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhucheng04"
+            ]
+        },
+        {
+            "output": "Music/4DB62529729449A94FF81F9ADE38B651.assetBundle",
+            "expectedName": "yinyue_minglong",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_minglong"
+            ]
+        },
+        {
+            "output": "Music/5113ABA545816B31582238482C70F28E.assetBundle",
+            "expectedName": "Yinyue_bingqiang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_bingqiang"
+            ]
+        },
+        {
+            "output": "Music/52C44CE02756FB8347E021C3B2FB4BAA.assetBundle",
+            "expectedName": "Yinyue_zhuangbei",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhuangbei"
+            ]
+        },
+        {
+            "output": "Music/55AF44253FA276F8F8B4171B6B3167D3.assetBundle",
+            "expectedName": "Yinyue_wanglingsiwang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_wanglingsiwang"
+            ]
+        },
+        {
+            "output": "Music/576DAD35F86F27D984913F16D9F716.assetBundle",
+            "expectedName": "Yinyue_fangyu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_fangyu"
+            ]
+        },
+        {
+            "output": "Music/57CEA9F3FDFF2973D4E578A216FF7471.assetBundle",
+            "expectedName": "Yinyue_tongyong",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_tongyong"
+            ]
+        },
+        {
+            "output": "Music/593FB2131A76A6E8D077E12FDA3C763.assetBundle",
+            "expectedName": "Yinyue_jineng04",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jineng04"
+            ]
+        },
+        {
+            "output": "Music/596D8490A1DA48A53EAAEADFE048D4C3.assetBundle",
+            "expectedName": "Yinyue_chuansong",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_chuansong"
+            ]
+        },
+        {
+            "output": "Music/5C73E16AC2FFABBB1326241F1E35BB.assetBundle",
+            "expectedName": "Yinyue_tishen",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_tishen"
+            ]
+        },
+        {
+            "output": "Music/5CF6345EBE5BCB505CD21FD94E6EECF.assetBundle",
+            "expectedName": "Yinyue_beibaozhengli",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_beibaozhengli"
+            ]
+        },
+        {
+            "output": "Music/5DD4D330ECA6CD8A1DE8D99170A019B.assetBundle",
+            "expectedName": "Yinyue_BOSSsiwang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_BOSSsiwang"
+            ]
+        },
+        {
+            "output": "Music/5FF4D0C0C026192859096FC5DF4DD33.assetBundle",
+            "expectedName": "Yinyue_morishenpan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_morishenpan"
+            ]
+        },
+        {
+            "output": "Music/63154DF42D8CC215CB61A5DC0E668FE.assetBundle",
+            "expectedName": "Yinyue_zhaohuanhuoyuansu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhaohuanhuoyuansu"
+            ]
+        },
+        {
+            "output": "Music/65AB6C82C5CFC8A1E587B467A9DB888.assetBundle",
+            "expectedName": "Yinyue_longhou",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_longhou"
+            ]
+        },
+        {
+            "output": "Music/6640E5F07BEEC0F89BFB84F54539E27F.assetBundle",
+            "expectedName": "Yinyue_yemansiwang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_yemansiwang"
+            ]
+        },
+        {
+            "output": "Music/665A74602540E33148AB23CC67A6B12.assetBundle",
+            "expectedName": "Yinyue_shouyoujian",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_shouyoujian"
+            ]
+        },
+        {
+            "output": "Music/67449AFA9DB6635C60EBB48D327EE1D.assetBundle",
+            "expectedName": "yinyue_dadao",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_dadao"
+            ]
+        },
+        {
+            "output": "Music/68AA3674A6319E68FA15F248DB48F8D.assetBundle",
+            "expectedName": "Yinyue_shuijing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_shuijing"
+            ]
+        },
+        {
+            "output": "Music/68B287CCA1481AF51A51CC6FF684C3D3.assetBundle",
+            "expectedName": "Yinyue_liuxinghuoyu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_liuxinghuoyu"
+            ]
+        },
+        {
+            "output": "Music/692DA6AD5A938C637DB931826E987932.assetBundle",
+            "expectedName": "Yinyue_zhaohuanfenghuang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhaohuanfenghuang"
+            ]
+        },
+        {
+            "output": "Music/695FBB9A1CAC3CAC6121743B021EB8A.assetBundle",
+            "expectedName": "Yinyue_jinruguanka",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jinruguanka"
+            ]
+        },
+        {
+            "output": "Music/6DAEF136DFF52ED3F93421452CDA571.assetBundle",
+            "expectedName": "Yinyue_jinruyouxi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jinruyouxi"
+            ]
+        },
+        {
+            "output": "Music/6F161B2B2479A15FF19C39C885D23ED2.assetBundle",
+            "expectedName": "yinyue_lvlong",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_lvlong"
+            ]
+        },
+        {
+            "output": "Music/70B8A2586B1CAEB034EC144FFBE2D3F4.assetBundle",
+            "expectedName": "Yinyue_zhucheng01",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhucheng01"
+            ]
+        },
+        {
+            "output": "Music/72885C4C3984684BB94A461BBCE6BE2.assetBundle",
+            "expectedName": "Peiyin_undeadnan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_undeadnan"
+            ]
+        },
+        {
+            "output": "Music/745DF34F528F551ACBC7647D29984B70.assetBundle",
+            "expectedName": "Yinyue_yingxiongxuanze",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_yingxiongxuanze"
+            ]
+        },
+        {
+            "output": "Music/753E2774C4AA56E59D1AF5C04318B64D.assetBundle",
+            "expectedName": "yinyue_gongji01",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_gongji01"
+            ]
+        },
+        {
+            "output": "Music/798F6227119B48ABDEA48258CB71573.assetBundle",
+            "expectedName": "yinyue_mubang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_mubang"
+            ]
+        },
+        {
+            "output": "Music/7E23633158972E3859B7306AB3B28D.assetBundle",
+            "expectedName": "yinyue_jinglinglong",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_jinglinglong"
+            ]
+        },
+        {
+            "output": "Music/7ED8FACB276F310E1541952BC7ED1A1.assetBundle",
+            "expectedName": "Yinyue_shougongji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_shougongji"
+            ]
+        },
+        {
+            "output": "Music/812BE7087EE232B665A33782A7184F9.assetBundle",
+            "expectedName": "Yinyue_renwuwancheng",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_renwuwancheng"
+            ]
+        },
+        {
+            "output": "Music/8688A0A363B8F571EEC65B14AC940D.assetBundle",
+            "expectedName": "yinyue_tongyongshouji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_tongyongshouji"
+            ]
+        },
+        {
+            "output": "Music/893A663717631BCB2722BBF8E0B08A97.assetBundle",
+            "expectedName": "Yinyue_jineng03",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jineng03"
+            ]
+        },
+        {
+            "output": "Music/8A2503086802A868F49F6ABDB44E47.assetBundle",
+            "expectedName": "Yinyue_zhanlingjianzhu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhanlingjianzhu"
+            ]
+        },
+        {
+            "output": "Music/8A764CE01DB24739EFE79705C723B96.assetBundle",
+            "expectedName": "yinyue_luanzhan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_luanzhan"
+            ]
+        },
+        {
+            "output": "Music/8F1EC8CE3323CD6A29CEB5B5EE5B83F.assetBundle",
+            "expectedName": "Yinyue_shengji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_shengji"
+            ]
+        },
+        {
+            "output": "Music/8FDFE24C4E71AAC8848D1A47E3C5E070.assetBundle",
+            "expectedName": "Yinyue_zhongji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhongji"
+            ]
+        },
+        {
+            "output": "Music/8FFC9C8CB5E314F859E9E1ABBEBC2A5.assetBundle",
+            "expectedName": "Yinyue_zhandou01",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhandou01"
+            ]
+        },
+        {
+            "output": "Music/9115D46832DDDBD416BA15199EA4ED6.assetBundle",
+            "expectedName": "Yinyue_herowalk",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_herowalk"
+            ]
+        },
+        {
+            "output": "Music/91D07034F6A1AF7BE8EA9C7C4DE8FA7.assetBundle",
+            "expectedName": "Yinyue_jinruzhandou",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jinruzhandou"
+            ]
+        },
+        {
+            "output": "Music/92EB5ADD7FFE2FBA65E5FF73ED6EB.assetBundle",
+            "expectedName": "Yinyue_jianyi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jianyi"
+            ]
+        },
+        {
+            "output": "Music/9327F53F1F15D3702199ABE14483C314.assetBundle",
+            "expectedName": "Yinyue_ziyuan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_ziyuan"
+            ]
+        },
+        {
+            "output": "Music/9383D00BD87352B7991DE4C7CCEE1A6.assetBundle",
+            "expectedName": "yinyue_liaotiankuang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_liaotiankuang"
+            ]
+        },
+        {
+            "output": "Music/97CA44B0D6489C91FFF596AFCB2F13.assetBundle",
+            "expectedName": "Yinyue_zhandoukaishi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhandoukaishi"
+            ]
+        },
+        {
+            "output": "Music/99D20F274CB4775F8F67D55E89F094.assetBundle",
+            "expectedName": "Yinyue_hengsao",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_hengsao"
+            ]
+        },
+        {
+            "output": "Music/9DE2CB9AAF7DA1D350A054C8CAE9495.assetBundle",
+            "expectedName": "Yinyue_zhandoushibai",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhandoushibai"
+            ]
+        },
+        {
+            "output": "Music/9EEABF7A134F08432777090105345E0.assetBundle",
+            "expectedName": "Yinyue_zhuchengshengji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhuchengshengji"
+            ]
+        },
+        {
+            "output": "Music/9F23601CF3158616EC595BD160D7C6FC.assetBundle",
+            "expectedName": "Yinyue_jinzhan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jinzhan"
+            ]
+        },
+        {
+            "output": "Music/9F3CC121434A11EB46ADA3C32858D46.assetBundle",
+            "expectedName": "yinyue_xiaodao",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_xiaodao"
+            ]
+        },
+        {
+            "output": "Music/A2C8C973BE63651D82EAC4BF4A4D8364.assetBundle",
+            "expectedName": "Yinyue_zhucheng03",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhucheng03"
+            ]
+        },
+        {
+            "output": "Music/A3EDC931C3EBA56DB4A8DB57DC5906A.assetBundle",
+            "expectedName": "Yinyue_mucai",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_mucai"
+            ]
+        },
+        {
+            "output": "Music/A44BB54AFBBCCE1BAAFDC99BB38D179B.assetBundle",
+            "expectedName": "Yinyue_zhaohuan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhaohuan"
+            ]
+        },
+        {
+            "output": "Music/A4B8430A2D858F3E743B86A470C6FC.assetBundle",
+            "expectedName": "Yinyue_chucheng",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_chucheng"
+            ]
+        },
+        {
+            "output": "Music/A4C8EDDDBCFF6A4E958CC26E4449BCB2.assetBundle",
+            "expectedName": "Yinyue_daxingjineng",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_daxingjineng"
+            ]
+        },
+        {
+            "output": "Music/A508B4D7B799786E968318C6BBF94.assetBundle",
+            "expectedName": "Yinyue_nuanguang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_nuanguang"
+            ]
+        },
+        {
+            "output": "Music/A73981398BD49B585FDF8285AA2F47E.assetBundle",
+            "expectedName": "Yinyue_emosiwang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_emosiwang"
+            ]
+        },
+        {
+            "output": "Music/A77763E2CA8BFA1F4C9B32B5A7DFF88.assetBundle",
+            "expectedName": "Yinyue_baozha",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_baozha"
+            ]
+        },
+        {
+            "output": "Music/A88DB2FBE1373388CCBF6B9AB42FDC69.assetBundle",
+            "expectedName": "Yinyue_renleisiwang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_renleisiwang"
+            ]
+        },
+        {
+            "output": "Music/A92C1213C956B7272471FDE433C4A6E3.assetBundle",
+            "expectedName": "Yinyue_chaidanzhuanjia",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_chaidanzhuanjia"
+            ]
+        },
+        {
+            "output": "Music/AC18F0A46E92753124A2C325B1BB456F.assetBundle",
+            "expectedName": "yinyue_duyanjuren",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_duyanjuren"
+            ]
+        },
+        {
+            "output": "Music/AE5168EE66062FFF470DCFD962EBC88.assetBundle",
+            "expectedName": "yinyue_bimeng",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_bimeng"
+            ]
+        },
+        {
+            "output": "Music/B13CBA59491C1951982F42ECAA99A80.assetBundle",
+            "expectedName": "Yinyue_zhucheng02",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhucheng02"
+            ]
+        },
+        {
+            "output": "Music/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+            "expectedName": "effect_zhaohuanhuoyuansu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:effect_zhaohuanhuoyuansu"
+            ]
+        },
+        {
+            "output": "Music/B2159DAB1524887AB58B245B8019B9CB.assetBundle",
+            "expectedName": "Yinyue_guanbi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_guanbi"
+            ]
+        },
+        {
+            "output": "Music/B21AAA7FD36C5FD9C839FD5EBB644.assetBundle",
+            "expectedName": "Yinyue_bubing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_bubing"
+            ]
+        },
+        {
+            "output": "Music/B3EF6F51A1BD7FADC269755B74679E2E.assetBundle",
+            "expectedName": "yinyue_gulong",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_gulong"
+            ]
+        },
+        {
+            "output": "Music/B4044DBB9C3DC12FC4D626A07E3CD1.assetBundle",
+            "expectedName": "Yinyue_jinzhangongji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jinzhangongji"
+            ]
+        },
+        {
+            "output": "Music/B42E147A169D40F068332B18C1DFFCC4.assetBundle",
+            "expectedName": "Yinyue_mofashenjian",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_mofashenjian"
+            ]
+        },
+        {
+            "output": "Music/B5F9CBD1ECE8E787193BD395610EF21.assetBundle",
+            "expectedName": "Yinyue_zluanshilici",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zluanshilici"
+            ]
+        },
+        {
+            "output": "Music/B73615A2F2FD1CB885F83EA2A02F4.assetBundle",
+            "expectedName": "Yinyue_baopo",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_baopo"
+            ]
+        },
+        {
+            "output": "Music/B8FDEEF7BD248372E8315C699B9E7C.assetBundle",
+            "expectedName": "yinyue_cisha",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_cisha"
+            ]
+        },
+        {
+            "output": "Music/B927989DCEF1CCABD03297724B92361.assetBundle",
+            "expectedName": "Yinyue_zhandoushengli",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhandoushengli"
+            ]
+        },
+        {
+            "output": "Music/C44C7E69AAD4F833F43D43E29E8CA1C.assetBundle",
+            "expectedName": "Yinyue_baoxiang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_baoxiang"
+            ]
+        },
+        {
+            "output": "Music/C860A1A08596E86354652B2E2C603E47.assetBundle",
+            "expectedName": "Yinyue_xingzou04",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_xingzou04"
+            ]
+        },
+        {
+            "output": "Music/C8D4936BA5F0EC9FFAD54FCE922E3C8.assetBundle",
+            "expectedName": "Yinyue_xuanzebudui",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_xuanzebudui"
+            ]
+        },
+        {
+            "output": "Music/CAF4CC839254D49759AB9329E34E71B2.assetBundle",
+            "expectedName": "Peiyin_orcnv",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_orcnv"
+            ]
+        },
+        {
+            "output": "Music/CB8B3555323E65BC84A894A3ED113330.assetBundle",
+            "expectedName": "yinyue_pizhan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_pizhan"
+            ]
+        },
+        {
+            "output": "Music/CD5FA79178FD9F477D8D92B366C39927.assetBundle",
+            "expectedName": "Peiyin_orcnan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_orcnan"
+            ]
+        },
+        {
+            "output": "Music/D2DAEBEF6663FAE48F88F51A4867394.assetBundle",
+            "expectedName": "Yinyue_jinbi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jinbi"
+            ]
+        },
+        {
+            "output": "Music/D5B4179D95FD7657CBBB9CB8C897B1D.assetBundle",
+            "expectedName": "yinyue_guangquan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_guangquan"
+            ]
+        },
+        {
+            "output": "Music/D6AA7D806792427BAA99F691F3276C5.assetBundle",
+            "expectedName": "Yinyue_yuanchenggongji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_yuanchenggongji"
+            ]
+        },
+        {
+            "output": "Music/D6E6941CD71BEE4AEA9DB4DED38CA92.assetBundle",
+            "expectedName": "Yinyue_huicheng",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_huicheng"
+            ]
+        },
+        {
+            "output": "Music/D7AAB7E172DCB6233188E8BC268FE51.assetBundle",
+            "expectedName": "Yinyue_qibing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_qibing"
+            ]
+        },
+        {
+            "output": "Music/D8CD67E6251ADCE9FC72469C1397AB.assetBundle",
+            "expectedName": "Yinyue_xixueguiMove",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_xixueguiMove"
+            ]
+        },
+        {
+            "output": "Music/D94B43A4A43EF36F65E2AABA874D5.assetBundle",
+            "expectedName": "Yinyue_xingzou02",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_xingzou02"
+            ]
+        },
+        {
+            "output": "Music/DB70E7C3762B8926F4D7D31FC7314355.assetBundle",
+            "expectedName": "Yinyue_jinglingsiwang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jinglingsiwang"
+            ]
+        },
+        {
+            "output": "Music/DC531DFDA783A46169ADA4FF862ACFC2.assetBundle",
+            "expectedName": "yinyue_yingxiongshengji",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_yingxiongshengji"
+            ]
+        },
+        {
+            "output": "Music/DD7915FD3932B36A79CC943B988C8AA8.assetBundle",
+            "expectedName": "Yinyue_caidan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_caidan"
+            ]
+        },
+        {
+            "output": "Music/E1FBBA069128274EE15766D748C093.assetBundle",
+            "expectedName": "yinyue_huodejiangli",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_huodejiangli"
+            ]
+        },
+        {
+            "output": "Music/E2FE84196FCBB273FDFB44631C7C36FC.assetBundle",
+            "expectedName": "yinyue_banrenma",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_banrenma"
+            ]
+        },
+        {
+            "output": "Music/E3D3CD3DF87429D33A6D9BD08603E.assetBundle",
+            "expectedName": "yinyue_youling",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_youling"
+            ]
+        },
+        {
+            "output": "Music/E5C01D5A12EADEC1F31F66CF8481FB2.assetBundle",
+            "expectedName": "Yinyue_xingzou01",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_xingzou01"
+            ]
+        },
+        {
+            "output": "Music/EA7A776BF95AE0929A9B34A4DB924327.assetBundle",
+            "expectedName": "Yinyue_chenggong",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_chenggong"
+            ]
+        },
+        {
+            "output": "Music/ECE5DBF2A6213FE292E5E117A33F158.assetBundle",
+            "expectedName": "yinyue_mofadun",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_mofadun"
+            ]
+        },
+        {
+            "output": "Music/F11BB7CD8BC760E2E76443B33896.assetBundle",
+            "expectedName": "Peiyin_humannan",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Peiyin_humannan"
+            ]
+        },
+        {
+            "output": "Music/F1D259B07C7DA028B7C05675CAA918F.assetBundle",
+            "expectedName": "yinyue_changqiang",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_changqiang"
+            ]
+        },
+        {
+            "output": "Music/F269AFB991786DB54588B78CBB4FA47.assetBundle",
+            "expectedName": "Yinyue_qiehuanzhongzu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_qiehuanzhongzu"
+            ]
+        },
+        {
+            "output": "Music/F4326BA882F98C4EC61733F47B63F30.assetBundle",
+            "expectedName": "yinyue_wanchengrenwu",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_wanchengrenwu"
+            ]
+        },
+        {
+            "output": "Music/F4C1E7F5648FC33413E611B52DE6CEB.assetBundle",
+            "expectedName": "yinyue_zhenchabing",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_zhenchabing"
+            ]
+        },
+        {
+            "output": "Music/F6B0F132C8C85140F0D2A2877BF559.assetBundle",
+            "expectedName": "Yinyue_yuansuwuxiao",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_yuansuwuxiao"
+            ]
+        },
+        {
+            "output": "Music/F74DE86362D33D8643DCD93F47BC58CC.assetBundle",
+            "expectedName": "Yinyue_jineng01",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jineng01"
+            ]
+        },
+        {
+            "output": "Music/FAA265D731455EB43F6770DD4E1392C.assetBundle",
+            "expectedName": "yinyue_datianshi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:yinyue_datianshi"
+            ]
+        },
+        {
+            "output": "Music/FB1F5665347236ACEC83C4891F95EB.assetBundle",
+            "expectedName": "Yinyue_zhengshou",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_zhengshou"
+            ]
+        },
+        {
+            "output": "Music/FCBF469DDA6A4538F9A6FF54E2F54A1.assetBundle",
+            "expectedName": "Yinyue_yewai01",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_yewai01"
+            ]
+        },
+        {
+            "output": "Music/FD11AC4878BC5C6176BE863661591B.assetBundle",
+            "expectedName": "Yinyue_kuangshi",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_kuangshi"
+            ]
+        },
+        {
+            "output": "Music/FDD6D5A258808DAD66141B96631FDBC5.assetBundle",
+            "expectedName": "Yinyue_jineng02",
+            "expectedType": "AudioClip",
+            "actual": [
+                "AudioClip:Yinyue_jineng02"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/066B6AA41179BE9D839A963F0A93337.assetBundle",
+            "expectedName": "210012",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210012"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/33FAC8C2D1F55F14BED55168D2BC3.assetBundle",
+            "expectedName": "210017",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210017"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/463BFEF357BC91A7599542799F86E94.assetBundle",
+            "expectedName": "210010",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210010"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/4BAB171344EB8DE585C23493851E8F0.assetBundle",
+            "expectedName": "210014",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210014"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/5DE9C4D08AA5FD52A7E2F9E76E2D47C.assetBundle",
+            "expectedName": "210011",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210011"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/60E426CE162D2FE80977834C11E5FC6.assetBundle",
+            "expectedName": "210018",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210018"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/74BBCFFBECB62471F7C41B7D7AB25DE.assetBundle",
+            "expectedName": "210013",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210013"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/9283A0478395E63B4459DB42C0D207D.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": []
+        },
+        {
+            "output": "PVE/HeroMove/D35AA3CB27557A62FA9C8A880C3F3B.assetBundle",
+            "expectedName": "210009",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210009"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/D431B6BE7E87707AA39D8C512B8A8.assetBundle",
+            "expectedName": "210015",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210015"
+            ]
+        },
+        {
+            "output": "PVE/HeroMove/FDD377DA1BE83AD2171F3BFD3381994.assetBundle",
+            "expectedName": "210016",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210016"
+            ]
+        },
+        {
+            "output": "PVE/Other/5118F41F3A8BA375C63AEE495A2148B.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "GameObject:banyuan",
+                "GameObject:danpian",
+                "GameObject:effect_chuansongdian 1",
+                "GameObject:effect_GuangHuan",
+                "GameObject:effect_yanchen",
+                "GameObject:HeroEffect",
+                "GameObject:MonsterEffect",
+                "GameObject:ResourceEffect",
+                "GameObject:SourceEffect",
+                "GameObject:xcq_mianpian02",
+                "GameObject:effect_yunwu",
+                "GameObject:xcq_shizimianpian"
+            ]
+        },
+        {
+            "output": "PVE/Other/8816EF91F9A892D9FBD23048EDF59B34.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "GameObject:build_chuansongmen",
+                "GameObject:building",
+                "GameObject:building_occupy",
+                "GameObject:FangSontTi",
+                "GameObject:MapPath",
+                "GameObject:MonsterTalkPanel",
+                "GameObject:NameLabel",
+                "GameObject:PickUpPanel",
+                "GameObject:plan",
+                "GameObject:qizi",
+                "GameObject:qizi2"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/122B306C43E876A3449678D568A11AB8.assetBundle",
+            "expectedName": "Scene_260002",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260002"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/1B94FFD2B79C48A749B34CD517E4666.assetBundle",
+            "expectedName": "Scene_260028",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260028"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/1EEAF2D4E7968B8A9B6C44F89D08BF7.assetBundle",
+            "expectedName": "Scene_260029",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260029"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/25FD3083C33382CA3F9D89F30BAE61C.assetBundle",
+            "expectedName": "Scene_260006",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260006"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/2A151E6D6E76D63CCFE19B9A897F76ED.assetBundle",
+            "expectedName": "Scene_260026",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260026"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/3148823550997BD75FE5A0D477A9AFF.assetBundle",
+            "expectedName": "Scene_260012",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260012"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/3769EDC7763B46CD9365D7C4F770FEDF.assetBundle",
+            "expectedName": "Scene_260022",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260022"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/3A8624C9FD5A106E76C54E8B7C7CC4A9.assetBundle",
+            "expectedName": "Scene_260017",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260017"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/4B6EB30C4C7B26FBDCD9CB1B632EFC.assetBundle",
+            "expectedName": "Scene_260001",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260001"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/5528E614DCE18108451C0B44C8024BF.assetBundle",
+            "expectedName": "Scene_260019",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260019"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/5638A8BD73E2B54783202D7733F196.assetBundle",
+            "expectedName": "Scene_260011",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260011"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/5FCB6B23A645435CC7D669453B32E1.assetBundle",
+            "expectedName": "Scene_260021",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260021"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/6831E16EBCE43F291F52667A9C1BE9AF.assetBundle",
+            "expectedName": "Scene_260004",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260004"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/6EF29268537A405BC43EA02ECE3BC10.assetBundle",
+            "expectedName": "Scene_260008",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260008"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/8654CF6E7D61D8F2FFA35CC1A654044.assetBundle",
+            "expectedName": "Scene_260020",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260020"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/93A7D16F52288F5ED1473AC3B7C08DD3.assetBundle",
+            "expectedName": "Scene_260030",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260030"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/A4FB7DE781E5A8882076288F6FF5C01B.assetBundle",
+            "expectedName": "Scene_260010",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260010"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/A8753F132A64261C8E5EDE3527DB4717.assetBundle",
+            "expectedName": "Scene_260005",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260005"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/C738537D769A2C48DED9A358F53388.assetBundle",
+            "expectedName": "Scene_260013",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260013"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/C7CAE6AF4C3F46DAEFC156126DC2E760.assetBundle",
+            "expectedName": "Scene_260003",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260003"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/CE542E6DBFF2C3E076691D96BF183.assetBundle",
+            "expectedName": "Scene_260016",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260016"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/D0CAFBF656846BF90DC2877FBC6D2F.assetBundle",
+            "expectedName": "Scene_260014",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260014"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/E29CF27FFC36363F68A976AC2F4BAB7.assetBundle",
+            "expectedName": "Scene_260015",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260015"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/E2A5EC63263BBF8EFDCAB515579E98F.assetBundle",
+            "expectedName": "Scene_260023",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260023"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/E75AC6CF9B89D91A5F8DAFEA818A52C.assetBundle",
+            "expectedName": "Scene_260018",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260018"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/E99A612DEBA3FA16E6B72E811AD6BED.assetBundle",
+            "expectedName": "Scene_260007",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260007"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/EBB8F47D4AE8B793EC48B2C31EC5CDB4.assetBundle",
+            "expectedName": "Scene_260024",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260024"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/ECBE6AA57569552BB26FCD67D584FF.assetBundle",
+            "expectedName": "Scene_260025",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260025"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/ECF38080EC2ED538FDD1314B9E764675.assetBundle",
+            "expectedName": "Scene_260009",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260009"
+            ]
+        },
+        {
+            "output": "PVE/Tiles/F23E61DEAB234574AB7015132F1DA7.assetBundle",
+            "expectedName": "Scene_260027",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:Scene_260027"
+            ]
+        },
+        {
+            "output": "Role/066B6AA41179BE9D839A963F0A93337.assetBundle",
+            "expectedName": "210012",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210012"
+            ]
+        },
+        {
+            "output": "Role/132EF5509B2729D591B0CAB7EA29112.assetBundle",
+            "expectedName": "230036",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230036"
+            ]
+        },
+        {
+            "output": "Role/1C3A776EE53F38123E14DF89341D252B.assetBundle",
+            "expectedName": "229012",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229012"
+            ]
+        },
+        {
+            "output": "Role/222CE142A21383C2EE109D05E7DF7D.assetBundle",
+            "expectedName": "230023",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230023"
+            ]
+        },
+        {
+            "output": "Role/25F563B5B14BB843470A6911BFA6B.assetBundle",
+            "expectedName": "230007",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230007"
+            ]
+        },
+        {
+            "output": "Role/26EC41B62392E66A8E737A55FF5634A1.assetBundle",
+            "expectedName": "230018",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230018"
+            ]
+        },
+        {
+            "output": "Role/3BA0A3FCB9D31B35FDACA542BE21879.assetBundle",
+            "expectedName": "230026",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230026"
+            ]
+        },
+        {
+            "output": "Role/4183D7DA7FF2013EEBA18A578A23D75.assetBundle",
+            "expectedName": "240003",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:240003"
+            ]
+        },
+        {
+            "output": "Role/463BFEF357BC91A7599542799F86E94.assetBundle",
+            "expectedName": "210010",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210010"
+            ]
+        },
+        {
+            "output": "Role/465F17A657E9B82016F7219028DA7E67.assetBundle",
+            "expectedName": "230041",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230041"
+            ]
+        },
+        {
+            "output": "Role/476A381CA6C82CB61779DE5283EFE861.assetBundle",
+            "expectedName": "230003",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230003"
+            ]
+        },
+        {
+            "output": "Role/4797C14C938EE39F8F125EDBD8C6D90.assetBundle",
+            "expectedName": "230011",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230011"
+            ]
+        },
+        {
+            "output": "Role/4AD9A026A8DC285FC0BE77E995F8896.assetBundle",
+            "expectedName": "230020",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230020"
+            ]
+        },
+        {
+            "output": "Role/4BAB171344EB8DE585C23493851E8F0.assetBundle",
+            "expectedName": "210014",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210014"
+            ]
+        },
+        {
+            "output": "Role/4C175182040C96CE6FEBAC8C4AE985D.assetBundle",
+            "expectedName": "230029",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230029"
+            ]
+        },
+        {
+            "output": "Role/4D6985964413EC49125315370B7D464.assetBundle",
+            "expectedName": "229004",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229004"
+            ]
+        },
+        {
+            "output": "Role/4E1ED4A647EDDC9F2EE8E8CD5861C4.assetBundle",
+            "expectedName": "230027",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230027"
+            ]
+        },
+        {
+            "output": "Role/51BC0257141D613A3FB30C8C898279F.assetBundle",
+            "expectedName": "229005",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229005"
+            ]
+        },
+        {
+            "output": "Role/5DE9C4D08AA5FD52A7E2F9E76E2D47C.assetBundle",
+            "expectedName": "210011",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210011"
+            ]
+        },
+        {
+            "output": "Role/5E25DE2FBABB5094D57741F3B5594AA.assetBundle",
+            "expectedName": "230001",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230001"
+            ]
+        },
+        {
+            "output": "Role/5E5F25ED8334E3BA8B495C5B83D486B.assetBundle",
+            "expectedName": "230019",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230019"
+            ]
+        },
+        {
+            "output": "Role/5F1B48F9EB64C72FCA46375B5B836B6F.assetBundle",
+            "expectedName": "240001",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:240001"
+            ]
+        },
+        {
+            "output": "Role/6167732F7D14D94DAA97F0B0DE3851B0.assetBundle",
+            "expectedName": "230006",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230006"
+            ]
+        },
+        {
+            "output": "Role/65AC32F9BA37A9FE1F671BE453FDD54.assetBundle",
+            "expectedName": "240004",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:240004"
+            ]
+        },
+        {
+            "output": "Role/6BA532F9D3C7B14DD9D2498516E95083.assetBundle",
+            "expectedName": "230032",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230032"
+            ]
+        },
+        {
+            "output": "Role/6D2E4EB37D7622CE923179DA47367376.assetBundle",
+            "expectedName": "230031",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230031"
+            ]
+        },
+        {
+            "output": "Role/7366D09ADFD52BBADE35F2C4403FFC0.assetBundle",
+            "expectedName": "230004",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230004"
+            ]
+        },
+        {
+            "output": "Role/7424D779DE0EBDC9D7490FCD787B726.assetBundle",
+            "expectedName": "230002",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230002"
+            ]
+        },
+        {
+            "output": "Role/74BBCFFBECB62471F7C41B7D7AB25DE.assetBundle",
+            "expectedName": "210013",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210013"
+            ]
+        },
+        {
+            "output": "Role/7637F1CFB62331B17EA1F6618EB31B2.assetBundle",
+            "expectedName": "230039",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230039"
+            ]
+        },
+        {
+            "output": "Role/7678AFEC72D1373A2915C762959194D.assetBundle",
+            "expectedName": "230035",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230035"
+            ]
+        },
+        {
+            "output": "Role/779A8D75AE34A13C0BA24827B969D20.assetBundle",
+            "expectedName": "230012",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230012"
+            ]
+        },
+        {
+            "output": "Role/80993C31ED7C1A969573C767569FF48A.assetBundle",
+            "expectedName": "230014",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230014"
+            ]
+        },
+        {
+            "output": "Role/815D67F561F13C96C27EF66A213EE.assetBundle",
+            "expectedName": "229008",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229008"
+            ]
+        },
+        {
+            "output": "Role/8172135EAC04E64AD2E9D1A457E3E2.assetBundle",
+            "expectedName": "229009",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229009"
+            ]
+        },
+        {
+            "output": "Role/843867F1CDF3A203B9D25AE3E5BBBB2.assetBundle",
+            "expectedName": "230010",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230010"
+            ]
+        },
+        {
+            "output": "Role/843E5D0719B7EB73E3656DEABCA89.assetBundle",
+            "expectedName": "230034",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230034"
+            ]
+        },
+        {
+            "output": "Role/8B6B49515EBD8A693DCBF11DFB78F9B2.assetBundle",
+            "expectedName": "230021",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230021"
+            ]
+        },
+        {
+            "output": "Role/8EF4D1C66F698234B2BDC0F63058BAC1.assetBundle",
+            "expectedName": "230008",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230008"
+            ]
+        },
+        {
+            "output": "Role/8F9179912F3656E749E673356B768E24.assetBundle",
+            "expectedName": "229006",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229006"
+            ]
+        },
+        {
+            "output": "Role/966EC841A4CFCE848072E2C24D80C0CA.assetBundle",
+            "expectedName": "229013",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229013"
+            ]
+        },
+        {
+            "output": "Role/96E7C3EA444B946435B912DB861D8899.assetBundle",
+            "expectedName": "230015",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230015"
+            ]
+        },
+        {
+            "output": "Role/AAD8935EC8AE84B8BE8B41BB4B5A2F1.assetBundle",
+            "expectedName": "230038",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230038"
+            ]
+        },
+        {
+            "output": "Role/ADCB91CF69B53FDE55CD3952E3BE2A.assetBundle",
+            "expectedName": "229007",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229007"
+            ]
+        },
+        {
+            "output": "Role/BA17D377F68507130890BE94559DD1.assetBundle",
+            "expectedName": "230017",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230017"
+            ]
+        },
+        {
+            "output": "Role/BB7D8CEAF8D1A1D6C8ED5EA1947887A8.assetBundle",
+            "expectedName": "230037",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230037"
+            ]
+        },
+        {
+            "output": "Role/C53889658C7461449442ADF3717FC.assetBundle",
+            "expectedName": "230040",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230040"
+            ]
+        },
+        {
+            "output": "Role/CC0DBA446FF177DFFECF3883EFFB08F.assetBundle",
+            "expectedName": "229001",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229001"
+            ]
+        },
+        {
+            "output": "Role/CC2E406FF9D443FDEE722C434507AB1.assetBundle",
+            "expectedName": "230042",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230042"
+            ]
+        },
+        {
+            "output": "Role/CF2695673D653F291AE96AF8FEE3269.assetBundle",
+            "expectedName": "240002",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:240002"
+            ]
+        },
+        {
+            "output": "Role/D06878932D2895B88FC76E04338CE.assetBundle",
+            "expectedName": "230024",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230024"
+            ]
+        },
+        {
+            "output": "Role/D35AA3CB27557A62FA9C8A880C3F3B.assetBundle",
+            "expectedName": "210009",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210009"
+            ]
+        },
+        {
+            "output": "Role/D3B171BD6C3BFDD6B6CCAD5A49C6C86.assetBundle",
+            "expectedName": "230009",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230009"
+            ]
+        },
+        {
+            "output": "Role/D431B6BE7E87707AA39D8C512B8A8.assetBundle",
+            "expectedName": "210015",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210015"
+            ]
+        },
+        {
+            "output": "Role/D655DBCE4224A1254EFC61C47342FA8C.assetBundle",
+            "expectedName": "229011",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229011"
+            ]
+        },
+        {
+            "output": "Role/D7E32D93AC25313197139D7D4256AB1.assetBundle",
+            "expectedName": "230022",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230022"
+            ]
+        },
+        {
+            "output": "Role/D8CF9EF85F9129ADD8D8728A78836FF.assetBundle",
+            "expectedName": "230005",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230005"
+            ]
+        },
+        {
+            "output": "Role/DBA1EFC6527C4A16EA8D9F643449A1CB.assetBundle",
+            "expectedName": "230016",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230016"
+            ]
+        },
+        {
+            "output": "Role/DF9022664DE63DE32C3C5CBE98DC019.assetBundle",
+            "expectedName": "230025",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230025"
+            ]
+        },
+        {
+            "output": "Role/E021465B28501DFB973532425462F839.assetBundle",
+            "expectedName": "230028",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230028"
+            ]
+        },
+        {
+            "output": "Role/E21E17DB877D35EFF124B88F2094984.assetBundle",
+            "expectedName": "230030",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230030"
+            ]
+        },
+        {
+            "output": "Role/E4409CF2322EF6BEF9DE7CEC4AEE0F2.assetBundle",
+            "expectedName": "230033",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230033"
+            ]
+        },
+        {
+            "output": "Role/E628E17E4844CDC53B68CC819B54A547.assetBundle",
+            "expectedName": "230013",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:230013"
+            ]
+        },
+        {
+            "output": "Role/EA92E396A5FD58E12D66E9D3F8941B7.assetBundle",
+            "expectedName": "229010",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:229010"
+            ]
+        },
+        {
+            "output": "Role/FDD377DA1BE83AD2171F3BFD3381994.assetBundle",
+            "expectedName": "210016",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:210016"
+            ]
+        },
+        {
+            "output": "SingleObj/CB6CFE31FA2C17BE60F76B3086A2423.assetBundle",
+            "expectedName": "shadow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Shadow"
+            ]
+        },
+        {
+            "output": "SingleObj/shadow.assetBundle",
+            "expectedName": "shadow",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Shadow"
+            ]
+        },
+        {
+            "output": "Texture/108CFDBC2F4D84F39AFC4BE7AC2A8993.assetBundle",
+            "expectedName": "hero_zhuchengshengji_renlei_03",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_zhuchengshengji_renlei_03"
+            ]
+        },
+        {
+            "output": "Texture/1F14D1CA842480E9794E13755A293F.assetBundle",
+            "expectedName": "hero_wanglingnv_34",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_wanglingnv_34"
+            ]
+        },
+        {
+            "output": "Texture/255E3547C6EC1512233947F6586E54.assetBundle",
+            "expectedName": "jingjichangkaiqi",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:jingjichangkaiqi"
+            ]
+        },
+        {
+            "output": "Texture/2F5FDB8B8D9AF682A8229A0CE9E9B53.assetBundle",
+            "expectedName": "hero_zhuchengshengji_diguang_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_zhuchengshengji_diguang_00"
+            ]
+        },
+        {
+            "output": "Texture/3693D75ED26DA5FB3C43523D624CB0CF.assetBundle",
+            "expectedName": "hero_shouren_13",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_shouren_13"
+            ]
+        },
+        {
+            "output": "Texture/3D62312A480F33DB937C5C3F744F63.assetBundle",
+            "expectedName": "hero_xinshouyindao_07",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_xinshouyindao_07"
+            ]
+        },
+        {
+            "output": "Texture/45567ADA21A017791CD771BB4BE925.assetBundle",
+            "expectedName": "half_orcnv_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_orcnv_00"
+            ]
+        },
+        {
+            "output": "Texture/485FF9F138AC77D4DFDF4C949766032.assetBundle",
+            "expectedName": "hero_zhuchengshengji_jingling_02",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_zhuchengshengji_jingling_02"
+            ]
+        },
+        {
+            "output": "Texture/4B626F8E717B59D58AE769A243712EB.assetBundle",
+            "expectedName": "yemanbeijing",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:yemanbeijing"
+            ]
+        },
+        {
+            "output": "Texture/4B9A2E5FA39354A96B98670C327D12.assetBundle",
+            "expectedName": "hero_renwu_nan_16",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_renwu_nan_16"
+            ]
+        },
+        {
+            "output": "Texture/4D15CFA7D06131144A2A4E854143A5A.assetBundle",
+            "expectedName": "hero_zhuchengshengji_yaman_05",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_zhuchengshengji_yaman_05"
+            ]
+        },
+        {
+            "output": "Texture/4D6853AADB8A262BCD5DA17149A757.assetBundle",
+            "expectedName": "hero_wangling_14",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_wangling_14"
+            ]
+        },
+        {
+            "output": "Texture/591F668F64AEAE135898F9ED9FCDF89F.assetBundle",
+            "expectedName": "shiliantakaiqi",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:shiliantakaiqi"
+            ]
+        },
+        {
+            "output": "Texture/5CA8BC5E1C9E8EC42A20C1CDE7CB8CF0.assetBundle",
+            "expectedName": "hero_renwu_nv_17",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_renwu_nv_17"
+            ]
+        },
+        {
+            "output": "Texture/687DB52CF5F0DC5AE22622ECEDB298.assetBundle",
+            "expectedName": "half_orcnan_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_orcnan_00"
+            ]
+        },
+        {
+            "output": "Texture/68D4F9366A6459EE44C94127E548D6E3.assetBundle",
+            "expectedName": "hero_jingling_11",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_jingling_11"
+            ]
+        },
+        {
+            "output": "Texture/6BC682D57BE51F3F5E4E0376527A170.assetBundle",
+            "expectedName": "half_numennan_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_numennan_00"
+            ]
+        },
+        {
+            "output": "Texture/7A2345A623653F4FBC399F665BBA540.assetBundle",
+            "expectedName": "half_numennv_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_numennv_00"
+            ]
+        },
+        {
+            "output": "Texture/7C6E4D1A4BC7D241434CECF1ADEDB1D.assetBundle",
+            "expectedName": "half_undeadnan_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_undeadnan_00"
+            ]
+        },
+        {
+            "output": "Texture/7ECCFFF4870C82BC37DFFE69ACBC60.assetBundle",
+            "expectedName": "hero_xinshouyindao_10",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_xinshouyindao_10"
+            ]
+        },
+        {
+            "output": "Texture/812DC596289FDFA66723FEB48F4B0.assetBundle",
+            "expectedName": "hero_zhuchengshengji_wangling_04",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_zhuchengshengji_wangling_04"
+            ]
+        },
+        {
+            "output": "Texture/8A4399993FE2C3BAF05DEB477EB7DA6.assetBundle",
+            "expectedName": "hero_wanglingnan_33",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_wanglingnan_33"
+            ]
+        },
+        {
+            "output": "Texture/93FFF33B8D27E0A3CD5DD3EF31B1383C.assetBundle",
+            "expectedName": "heroCityBG",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:heroCityBG"
+            ]
+        },
+        {
+            "output": "Texture/995E06111AFDF39393EF8B36646662.assetBundle",
+            "expectedName": "half_humannv_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_humannv_00"
+            ]
+        },
+        {
+            "output": "Texture/A78E314D5CFD8F382C6C329DFCA1A54.assetBundle",
+            "expectedName": "hero_xinshouyindao_11",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_xinshouyindao_11"
+            ]
+        },
+        {
+            "output": "Texture/A977654EA4F9E4CBBF09C143050CC3.assetBundle",
+            "expectedName": "hero_shourennan_31",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_shourennan_31"
+            ]
+        },
+        {
+            "output": "Texture/AA13B71E5BA5E489AE936AFF5946F9AC.assetBundle",
+            "expectedName": "hero_xinshouyindao_08",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_xinshouyindao_08"
+            ]
+        },
+        {
+            "output": "Texture/AA44FC49E3F15DF0D35FABD93FC3A655.assetBundle",
+            "expectedName": "wanglingbeijing",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:wanglingbeijing"
+            ]
+        },
+        {
+            "output": "Texture/AEAB5A8164022C27ED0F3A4333E09B.assetBundle",
+            "expectedName": "hero_xinshouyindao_09",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_xinshouyindao_09"
+            ]
+        },
+        {
+            "output": "Texture/B88A8252556241E87F5BE1247C1AEA69.assetBundle",
+            "expectedName": "half_numennv_01",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_numennv_01"
+            ]
+        },
+        {
+            "output": "Texture/C15C2BD46C6959E3E9560415C8EBC93.assetBundle",
+            "expectedName": "half_undeadnv_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_undeadnv_00"
+            ]
+        },
+        {
+            "output": "Texture/C7655F33F032AF9DFD602E702C9A7819.assetBundle",
+            "expectedName": "eidolonCityBG",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:eidolonCityBG"
+            ]
+        },
+        {
+            "output": "Texture/D4476372D19871C2926FC5822D21C5B.assetBundle",
+            "expectedName": "showPic",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:showPic"
+            ]
+        },
+        {
+            "output": "Texture/D7A3752B9C5FDD4DD310B4AD7563F5F.assetBundle",
+            "expectedName": "half_humannan_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_humannan_00"
+            ]
+        },
+        {
+            "output": "Texture/DCF9319BDBD2219F1B3CE96399DD4AE.assetBundle",
+            "expectedName": "hero_jinglingnv_29",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_jinglingnv_29"
+            ]
+        },
+        {
+            "output": "Texture/E185628D4BFE364018FAE0631C349558.assetBundle",
+            "expectedName": "half_demonnan_00",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:half_demonnan_00"
+            ]
+        },
+        {
+            "output": "Texture/E446A6FBBDF2BD6A7E85F5E7685EBC75.assetBundle",
+            "expectedName": "hero_renlei_12",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_renlei_12"
+            ]
+        },
+        {
+            "output": "Texture/ED77E4AE9FA67E6C7832521322BA64E0.assetBundle",
+            "expectedName": "hero_shourennv_32",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_shourennv_32"
+            ]
+        },
+        {
+            "output": "Texture/F95EA22EC95488D245F7816094A5C.assetBundle",
+            "expectedName": "hero_jinglinnan_30",
+            "expectedType": "Texture2D",
+            "actual": [
+                "Texture2D:hero_jinglinnan_30"
+            ]
+        },
+        {
+            "output": "UIAsset/B6D4D8677D75B6CB7479C7E47A5121D.assetBundle",
+            "expectedName": "SpriteAtlasInfo",
+            "expectedType": "MonoBehaviour",
+            "actual": [
+                "SysUIData:SpriteAtlasInfo"
+            ]
+        },
+        {
+            "output": "UIAsset/UI/289F93F0D2388346D79FECDBCEF176DC.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "GameObject:AddicitionPrevention",
+                "GameObject:ChatSystemPanel",
+                "GameObject:CursorIconPanel",
+                "GameObject:DialogBox",
+                "GameObject:GMCCPanel",
+                "GameObject:Guide",
+                "GameObject:Loading",
+                "GameObject:MouseIconPanel",
+                "GameObject:NotificationPanel",
+                "GameObject:registerPanel"
+            ]
+        },
+        {
+            "output": "UIAsset/UI/2BD911137C341572848C96B7304D75B2.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "GameObject:creactRolePanel"
+            ]
+        },
+        {
+            "output": "UIAsset/UI/46696E696F9A5F3A72BFEA5A845491.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "GameObject:ActiveUseNamePanel",
+                "GameObject:loginPanel",
+                "GameObject:ServerOptionPanel",
+                "GameObject:SnailPluginsUtils",
+                "GameObject:xcq_guang",
+                "GameObject:effect_yunwu"
+            ]
+        },
+        {
+            "output": "UIAsset/UI/721F8271958BFE61629D152EDDFA9.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "GameObject:2d_PVE_Other_Atlas",
+                "GameObject:AchieveTargetPanel",
+                "GameObject:AreaMapMiniFont",
+                "GameObject:ArmChoosePanel",
+                "GameObject:ArmInfoPanel",
+                "GameObject:ArmToFuseAtlas",
+                "GameObject:ArmUnLockPanel",
+                "GameObject:Army",
+                "GameObject:ArmyItemCursorIcon",
+                "GameObject:armySetUpRecruitPanel",
+                "GameObject:ArrangArmy",
+                "GameObject:ArrangArmyNumPanel",
+                "GameObject:ArrangArmyPlan",
+                "GameObject:ArrangAtlas",
+                "GameObject:Backpack",
+                "GameObject:BattleFinish",
+                "GameObject:BattleFinishOtherAtlas",
+                "GameObject:BuyBoxPanel",
+                "GameObject:CallArmSucessPanel",
+                "GameObject:CallOfArm",
+                "GameObject:CallOrStarUp",
+                "GameObject:CityAtlas",
+                "GameObject:cityPanel",
+                "GameObject:ContractShopPanel",
+                "GameObject:DelayTimeTipsPanel",
+                "GameObject:FangSontTi",
+                "GameObject:fightOverPanel",
+                "GameObject:fightReady",
+                "GameObject:GameSettingPanel",
+                "GameObject:Gift",
+                "GameObject:GiftPanel",
+                "GameObject:GMCommand",
+                "GameObject:hero",
+                "GameObject:HeroBackpackPanel",
+                "GameObject:HeroHalfImage",
+                "GameObject:HeroLevelUpEffect",
+                "GameObject:KinghtUpAtlas",
+                "GameObject:KnightPanel",
+                "GameObject:MagicSkillAtlas",
+                "GameObject:MailBox",
+                "GameObject:MainCityAtlas",
+                "GameObject:WorldMap",
+                "GameObject:MissionCompleteEffect",
+                "GameObject:MissionPanel",
+                "GameObject:MogicTowerAtlas",
+                "GameObject:MonsterInvadePanel",
+                "GameObject:MoveConfirmPanel",
+                "GameObject:NewMogicTowerPanel",
+                "GameObject:NewWorldAtlas",
+                "GameObject:NewWorldMap",
+                "GameObject:NewWorldMinMapAtlas",
+                "GameObject:Numbers",
+                "GameObject:OccupyArmyBuildingPanel",
+                "GameObject:OccupyArmyTipPanel",
+                "GameObject:OccupyGoldBuildingPanel",
+                "GameObject:OpenTowerTipsPanel",
+                "GameObject:OtherAtlas",
+                "GameObject:PassRewardPanel",
+                "GameObject:PSJ_PLANE",
+                "GameObject:PublicAtlas",
+                "GameObject:PveLevelPanel",
+                "GameObject:PVETalk",
+                "GameObject:PVETalkPanel",
+                "GameObject:PveWipePanel",
+                "GameObject:RankAtlas",
+                "GameObject:RankingPanel",
+                "GameObject:ScientificCenter",
+                "GameObject:ScientificCenterPanel",
+                "GameObject:ShopPanel",
+                "GameObject:SportFieldPanel",
+                "GameObject:StarOfArm",
+                "GameObject:StarUpAfter",
+                "GameObject:TheSiegeOfBattle",
+                "GameObject:TipPanel",
+                "GameObject:TowerOfTryInfo",
+                "GameObject:VipCardInfoPanel",
+                "GameObject:WarCollegeAtlas",
+                "GameObject:WarCollegePanel",
+                "GameObject:WriteMailPanel",
+                "GameObject:effect_yunwu",
+                "GameObject:zhangjiekaiqiAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/UI/7FFC1AFEE98158589A7561C3655969.assetBundle",
+            "expectedName": "",
+            "expectedType": "",
+            "actual": [
+                "GameObject:1",
+                "GameObject:ArmUnLockPanel",
+                "GameObject:battleOtherPanel",
+                "GameObject:battlePanel",
+                "GameObject:BattleRoundPanel",
+                "GameObject:fightOverPanel",
+                "GameObject:MagicBook",
+                "GameObject:ShowSkillNamePanel",
+                "GameObject:TipPanel"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/16A67C1FC3E0D1195AD044F9E937FEF.assetBundle",
+            "expectedName": "HeroHalfImage",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:HeroHalfImage"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/208490E933C12B949540453FE1C89FF7.assetBundle",
+            "expectedName": "2d_PVE_Other_Atlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:2d_PVE_Other_Atlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/24BC1CA9C3DBBF9089976E86708D27A5.assetBundle",
+            "expectedName": "GuideOtherAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:GuideOtherAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/293FD46E313B66E076A2785757E5BFAE.assetBundle",
+            "expectedName": "MissionCompleteEffect",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:MissionCompleteEffect"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/2CAC5A22E299D8BAC93CD9558AB646F.assetBundle",
+            "expectedName": "hero",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:hero"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/303026B03FE9BBBE8FC6A7E398CA5F7.assetBundle",
+            "expectedName": "HeroTower",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:HeroTower"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/379449C4CEE6F3C25EFBC278404157E8.assetBundle",
+            "expectedName": "NewWorldMinMapAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:NewWorldMinMapAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/39C24F8AFDF68A48AEF5E5892C8DA2C.assetBundle",
+            "expectedName": "zhangjiekaiqiAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:zhangjiekaiqiAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/3D4C31C81EDFA2431B6CB5517FE513E.assetBundle",
+            "expectedName": "PVETalk",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:PVETalk"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/3E4A409CC8CE21D9DAD4FE347B7BCA3B.assetBundle",
+            "expectedName": "MogicTowerAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:MogicTowerAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/44F2F95DC89C93EC69A18A29A911F6C5.assetBundle",
+            "expectedName": "User_Register_Atlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:User_Register_Atlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/51635A4B5B715B65A2E91E22C8D311.assetBundle",
+            "expectedName": "ArrangAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:ArrangAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/548B96599C7AE1CE2DC3E1E4FBE659.assetBundle",
+            "expectedName": "CreactRoleOtherAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:CreactRoleOtherAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/5D7F284C79F967DA61135EEC8B87A8B.assetBundle",
+            "expectedName": "KinghtUpAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:KinghtUpAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/5FAB84E97E8E541B6AD52DE8B648B85.assetBundle",
+            "expectedName": "GuideAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:GuideAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/6210A5F55A253CACCE2A7D49D8B97A18.assetBundle",
+            "expectedName": "PublicAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:PublicAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/65528347E0AEEBA65D2D7584DA128C9E.assetBundle",
+            "expectedName": "ScientificCenter",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:ScientificCenter"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/6E2B88ABC135F3A69F948C34C4DD4F.assetBundle",
+            "expectedName": "ArmToFuseAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:ArmToFuseAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/6EA31368844B0F33D5514A91C3345.assetBundle",
+            "expectedName": "CreactRoleAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:CreactRoleAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/7F211058CE7D181733C9D55E5B3331C.assetBundle",
+            "expectedName": "PublicSceneAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:PublicSceneAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/7FC9491BE27B94FFCB907A38C217659C.assetBundle",
+            "expectedName": "RankAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:RankAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/80DF7469EE41A4A594CB4658E8BB2.assetBundle",
+            "expectedName": "BattleFinishOtherAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:BattleFinishOtherAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/8C71921AB2DCA51A4A9CCC538533D53.assetBundle",
+            "expectedName": "WarCollegeAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:WarCollegeAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/8DA7716B5CBC85C0F079755DE8451396.assetBundle",
+            "expectedName": "MainCityAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:MainCityAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/9081CD69FD97AF2255C6AC111B0C969.assetBundle",
+            "expectedName": "HeroLevelUpEffect",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:HeroLevelUpEffect"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/926FC4C221817548A86CA7395229C.assetBundle",
+            "expectedName": "BattleRoundAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:BattleRoundAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/932884F61ADFEA0676674E6AE02287.assetBundle",
+            "expectedName": "NewWorldAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:NewWorldAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/9581A21D5312ACA074EBC5E455B4FD3.assetBundle",
+            "expectedName": "Army",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Army"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/C4A46FC3E85D3C57DD97CAA2E0348D.assetBundle",
+            "expectedName": "Gift",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Gift"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/C4CE2DD103884302D4F1152ED83F0E2.assetBundle",
+            "expectedName": "mission",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:mission"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/CBCFC3D770E3AA20D5A9B56505764F3.assetBundle",
+            "expectedName": "CityAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:CityAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/CC826B5F6BAF99BB6BF141DFF29FD4BD.assetBundle",
+            "expectedName": "MagicSkillAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:MagicSkillAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/D1DA973DE085166B5FBC3DF38ACA6B.assetBundle",
+            "expectedName": "LoginScreenAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:LoginScreenAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/E0C5CD7826CD484D674EAA9595FB9DC4.assetBundle",
+            "expectedName": "Backpack",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Backpack"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/E45B553B3EFEA751A5C45D123C10DB96.assetBundle",
+            "expectedName": "OtherAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:OtherAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/EC49A6428E79BD53D1AA626DCD246D34.assetBundle",
+            "expectedName": "BattleAtlas",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:BattleAtlas"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/F91F74CEC5EDB14A3FF97FE9C3CFBD7.assetBundle",
+            "expectedName": "Numbers",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:Numbers"
+            ]
+        },
+        {
+            "output": "UIAsset/atlas/FCDDE1127511C29DAD5B7709A8D4648.assetBundle",
+            "expectedName": "BattleFinish",
+            "expectedType": "GameObject",
+            "actual": [
+                "GameObject:BattleFinish"
+            ]
+        }
+    ],
+    "errors": []
+}

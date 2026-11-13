@@ -1,0 +1,45 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/linux-release-reconnect-20261110/player.log",
+  "exception_count": 0,
+  "exception_types": [],
+  "exceptions": [],
+  "logged_error_count": 2,
+  "logged_errors": [
+    {
+      "line": 1454,
+      "stack": [],
+      "after_application_quit": false
+    },
+    {
+      "line": 1470,
+      "stack": [
+        "at System.Net.Sockets.Socket.EndSend (System.IAsyncResult asyncResult) [0x00012] in <29644300878340d7aabe2467c2459c0d>:0",
+        "at ServerRpc.OnSend (System.IAsyncResult ar) [0x00071] in <f074ceb2fafb471c9840d1e1e1d5482d>:0"
+      ],
+      "after_application_quit": false
+    }
+  ],
+  "native_error_count": 0,
+  "native_errors": [],
+  "severity_error_count": 2,
+  "severity_errors": [
+    {
+      "type": "Error",
+      "sequence": 1,
+      "fingerprint": "d8f3cb40d7474782",
+      "line": 1450,
+      "after_application_quit": false
+    },
+    {
+      "type": "Error",
+      "sequence": 2,
+      "fingerprint": "805ebab4b7906226",
+      "line": 1466,
+      "after_application_quit": false
+    }
+  ],
+  "severity_capture_enabled": true,
+  "runtime_error_count": 2,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-12",
+  "completed_utc": "2026-11-12T20:19:29.382090+00:00",
+  "complete": true,
+  "acceptance_scope": "Unity 2017 migration implementation and documented local core acceptance. See limitations for manual QA and original-data findings.",
+  "unity": "2017.4.40f1",
+  "scripting_runtime": "Mono .NET 4.6 equivalent / C# 6",
+  "plan_stages_complete": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "final_artifacts": "Verification/final-artifacts-20261112.json",
+  "final_graph_and_animation_fidelity": "Verification/final-graph-and-animation-fidelity-20261112.json",
+  "platforms": [
+    {
+      "target": "StandaloneLinux64",
+      "native_assets": 2272,
+      "prefabs": 703,
+      "native_graphs": 149,
+      "build_scenes": 6,
+      "required_findings": 0,
+      "optional_findings": 6,
+      "release_runtime": "Verification/final-release-runtime-linux-20261112.json",
+      "catalog_version": "2017.4.2507.71506"
+    },
+    {
+      "target": "StandaloneWindows64",
+      "native_assets": 2272,
+      "prefabs": 703,
+      "native_graphs": 149,
+      "build_scenes": 6,
+      "required_findings": 0,
+      "optional_findings": 6,
+      "release_runtime": "Verification/final-release-runtime-win64-20261112.json",
+      "catalog_version": "2017.4.2507.71484"
+    }
+  ],
+  "bundles_per_player": 493,
+  "catalog_entries_per_player": 434,
+  "main_hierarchies_per_platform": 259,
+  "main_hierarchy_differences": 0,
+  "animation_clip_uses_per_platform": 179,
+  "animation_bundles_per_platform": 39,
+  "lightmap_maps_per_player": 7,
+  "original_baked_renderer_bindings": 495,
+  "runtime_code_sync": "Verification/final-runtime-source-sync-20261112.json",
+  "protected_inputs": {
+    "hashes": 15086,
+    "passed": true,
+    "report": "Verification/protected-input-and-structure-hierarchy-final-20261112.txt"
+  },
+  "latest_observed_runtime": {
+    "windows_full_siege": "Verification/siege-repaired-runtime-win64-20261112.json",
+    "linux_map3_completion_reward_chapter_unlock_and_lighting": "Verification/linux-completion-and-lighting-retest-20261112.json",
+    "linux_final_release": "Verification/final-release-runtime-linux-20261112.json",
+    "windows_final_release": "Verification/final-release-runtime-win64-20261112.json"
+  },
+  "core_gameplay_evidence": [
+    "Verification/native-battle-upload-regression-20261110.json",
+    "Verification/role-timer-lifecycle-regression-20261110.json",
+    "Verification/release-audio-regression-20261110.json",
+    "Verification/network-drop-recovery-20261110.json",
+    "Verification/active-guide-enter-regression-20261110.json",
+    "Migration/runtime-testing-20261109.json"
+  ],
+  "original_reference": "Verification/original-wangling-reference-20261112.json",
+  "failed_and_intermediate_runs_preserved": "Verification/release-acceptance-before-final-signoff-20261112.json",
+  "limitations": [
+    "Windows runtime checks use Wine/Direct3D 11 with software rendering on Linux; native Windows GPU compatibility and performance remain manual QA.",
+    "Core migration scenarios were observed; exhaustive late-game, multiplayer/load testing and production deployment are outside this local acceptance scope.",
+    "Six optional source/example findings and 34 unreachable missing GUIDs remain documented; required scene/runtime dependency findings are zero.",
+    "Original effect_constraint material constraint_02 has a null shader in the shipped bundle. Its original data is preserved; Unity imports it with Hidden/InternalErrorShader. See Verification/hierarchy-original-null-shader-review-20261112.json.",
+    "Build Server.xml uses the local gate 127.0.0.1:9090. A client on another host needs a reachable server profile.",
+    "The final code/wall Windows development siege ended in normal defeat; earlier victory/reward scenarios are recorded separately. The bounded Linux chapter-one battle session establishes lighting/startup, not a completed battle or normal shutdown."
+  ],
+  "manual_testing": "Migration/USER-TESTING.txt",
+  "private_test_players_closed": true,
+  "original_sources_unchanged": true,
+  "progress_or_armies_modified_in_database_to_pass_tests": false
+}

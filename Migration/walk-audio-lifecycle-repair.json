@@ -1,0 +1,21 @@
+{
+  "cause": "Cold asynchronous walking clip finishes loading after the short path has already stopped; the late completion starts a looping sound while the hero is idle.",
+  "evidence": [
+    "MigrationPveState position=(584.000, -536.000, -1.000) spriteScale=(93.000, 60.000, 1.000) moving=False progress=0 pathCount=0",
+    "MigrationAudioSource name=Main Camera playing=True volume=0.15 muted=False loop=True clip=Yinyue_yewai01",
+    "MigrationPveState position=(584.000, -536.000, -1.000) spriteScale=(93.000, 60.000, 1.000) moving=False progress=0 pathCount=0",
+    "MigrationAudioSource name=Main Camera playing=True volume=0.15 muted=False loop=True clip=Yinyue_yewai01",
+    "MigrationPveState position=(600.000, -536.000, -1.000) spriteScale=(51.000, 81.000, 1.000) moving=False progress=1.001436 pathCount=0",
+    "MigrationAudioSource name=Main Camera playing=True volume=0.2 muted=False loop=True clip=Yinyue_herowalk",
+    "MigrationAudioSource name=Main Camera playing=True volume=0.15 muted=False loop=True clip=Yinyue_yewai01"
+  ],
+  "only_type_four_audio_id": 37,
+  "repair": "Version walking requests, invalidate pending playback on stop, and stop an existing walking source before replacing it.",
+  "runtime_retest_pending": false,
+  "normal_walk_output_verified": true,
+  "idle_after_walk_silent": true,
+  "evidence_session": "/home/dev/codes/coh/migration-runtime/linux-release-native-20261110",
+  "positive_capture": "walking-with-music-off.json",
+  "idle_capture": "after-walk-idle.json",
+  "note": "The first attempted short click selected the current tile and is not counted as a walking test. A later visible move produced audio and stopped to silence."
+}

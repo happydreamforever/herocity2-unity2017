@@ -1,0 +1,776 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: 210011_Atlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: e214945f59de2fc46b1baf1339286f12, type: 2}
+  sprites:
+  - name: 210011_walk_right_07
+    outer:
+      serializedVersion: 2
+      x: 181
+      y: 366
+      width: 91
+      height: 65
+    inner:
+      serializedVersion: 2
+      x: 181
+      y: 366
+      width: 91
+      height: 65
+    rotated: 0
+    paddingLeft: .219780222
+    paddingRight: .186813191
+    paddingTop: .430769235
+    paddingBottom: .538461566
+  - name: 210011_walk_up_02
+    outer:
+      serializedVersion: 2
+      x: 292
+      y: 197
+      width: 50
+      height: 91
+    inner:
+      serializedVersion: 2
+      x: 292
+      y: 197
+      width: 50
+      height: 91
+    rotated: 0
+    paddingLeft: .899999976
+    paddingRight: .660000026
+    paddingTop: .142857149
+    paddingBottom: .263736278
+  - name: 210011_walk_rightup_04
+    outer:
+      serializedVersion: 2
+      x: 263
+      y: 438
+      width: 88
+      height: 74
+    inner:
+      serializedVersion: 2
+      x: 263
+      y: 438
+      width: 88
+      height: 74
+    rotated: 0
+    paddingLeft: .375
+    paddingRight: .0795454532
+    paddingTop: .270270258
+    paddingBottom: .459459454
+  - name: 210011_walk_up_06
+    outer:
+      serializedVersion: 2
+      x: 179
+      y: 97
+      width: 56
+      height: 87
+    inner:
+      serializedVersion: 2
+      x: 179
+      y: 97
+      width: 56
+      height: 87
+    rotated: 0
+    paddingLeft: .803571403
+    paddingRight: .482142866
+    paddingTop: .160919547
+    paddingBottom: .310344815
+  - name: 210011_walk_right_08
+    outer:
+      serializedVersion: 2
+      x: 273
+      y: 366
+      width: 90
+      height: 65
+    inner:
+      serializedVersion: 2
+      x: 273
+      y: 366
+      width: 90
+      height: 65
+    rotated: 0
+    paddingLeft: .222222224
+    paddingRight: .200000003
+    paddingTop: .41538462
+    paddingBottom: .55384618
+  - name: 210011_walk_down_04
+    outer:
+      serializedVersion: 2
+      x: 429
+      y: 290
+      width: 55
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 429
+      y: 290
+      width: 55
+      height: 73
+    rotated: 0
+    paddingLeft: .472727269
+    paddingRight: .854545474
+    paddingTop: .397260278
+    paddingBottom: .356164396
+  - name: 210011_walk_down_03
+    outer:
+      serializedVersion: 2
+      x: 350
+      y: 124
+      width: 55
+      height: 72
+    inner:
+      serializedVersion: 2
+      x: 350
+      y: 124
+      width: 55
+      height: 72
+    rotated: 0
+    paddingLeft: .472727269
+    paddingRight: .854545474
+    paddingTop: .402777791
+    paddingBottom: .375
+  - name: 210011_walk_rightdown_07
+    outer:
+      serializedVersion: 2
+      x: 89
+      y: 155
+      width: 67
+      height: 74
+    inner:
+      serializedVersion: 2
+      x: 89
+      y: 155
+      width: 67
+      height: 74
+    rotated: 0
+    paddingLeft: .462686568
+    paddingRight: .447761208
+    paddingTop: .405405402
+    paddingBottom: .32432431
+  - name: 210011_walk_rightup_01
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 432
+      width: 87
+      height: 80
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 432
+      width: 87
+      height: 80
+    rotated: 0
+    paddingLeft: .356321841
+    paddingRight: .114942528
+    paddingTop: .275000006
+    paddingBottom: .324999988
+  - name: 210011_walk_rightup_03
+    outer:
+      serializedVersion: 2
+      x: 175
+      y: 436
+      width: 87
+      height: 76
+    inner:
+      serializedVersion: 2
+      x: 175
+      y: 436
+      width: 87
+      height: 76
+    rotated: 0
+    paddingLeft: .37931034
+    paddingRight: .0919540226
+    paddingTop: .263157904
+    paddingBottom: .421052635
+  - name: 210011_walk_rightdown_06
+    outer:
+      serializedVersion: 2
+      x: 441
+      y: 437
+      width: 67
+      height: 75
+    inner:
+      serializedVersion: 2
+      x: 441
+      y: 437
+      width: 67
+      height: 75
+    rotated: 0
+    paddingLeft: .477611929
+    paddingRight: .432835817
+    paddingTop: .400000006
+    paddingBottom: .306666672
+  - name: 210011_walk_down_08
+    outer:
+      serializedVersion: 2
+      x: 292
+      y: 42
+      width: 55
+      height: 76
+    inner:
+      serializedVersion: 2
+      x: 292
+      y: 42
+      width: 55
+      height: 76
+    rotated: 0
+    paddingLeft: .454545468
+    paddingRight: .872727275
+    paddingTop: .355263144
+    paddingBottom: .328947365
+  - name: 210011_walk_up_07
+    outer:
+      serializedVersion: 2
+      x: 179
+      y: 185
+      width: 55
+      height: 89
+    inner:
+      serializedVersion: 2
+      x: 179
+      y: 185
+      width: 55
+      height: 89
+    rotated: 0
+    paddingLeft: .818181813
+    paddingRight: .5090909
+    paddingTop: .146067411
+    paddingBottom: .292134821
+  - name: 210011_walk_up_08
+    outer:
+      serializedVersion: 2
+      x: 179
+      y: 6
+      width: 54
+      height: 90
+    inner:
+      serializedVersion: 2
+      x: 179
+      y: 6
+      width: 54
+      height: 90
+    rotated: 0
+    paddingLeft: .833333313
+    paddingRight: .537037015
+    paddingTop: .13333334
+    paddingBottom: .288888901
+  - name: 210011_walk_rightup_05
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 357
+      width: 88
+      height: 74
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 357
+      width: 88
+      height: 74
+    rotated: 0
+    paddingLeft: .375
+    paddingRight: .0795454532
+    paddingTop: .283783793
+    paddingBottom: .445945948
+  - name: 210011_walk_rightdown_04
+    outer:
+      serializedVersion: 2
+      x: 236
+      y: 289
+      width: 64
+      height: 74
+    inner:
+      serializedVersion: 2
+      x: 236
+      y: 289
+      width: 64
+      height: 74
+    rotated: 0
+    paddingLeft: .515625
+    paddingRight: .484375
+    paddingTop: .432432443
+    paddingBottom: .297297299
+  - name: 210011_walk_rightdown_03
+    outer:
+      serializedVersion: 2
+      x: 366
+      y: 290
+      width: 62
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 366
+      y: 290
+      width: 62
+      height: 73
+    rotated: 0
+    paddingLeft: .54838711
+    paddingRight: .516129017
+    paddingTop: .438356161
+    paddingBottom: .315068483
+  - name: 210011_walk_rightup_02
+    outer:
+      serializedVersion: 2
+      x: 88
+      y: 433
+      width: 86
+      height: 79
+    inner:
+      serializedVersion: 2
+      x: 88
+      y: 433
+      width: 86
+      height: 79
+    rotated: 0
+    paddingLeft: .372093022
+    paddingRight: .116279073
+    paddingTop: .265822798
+    paddingBottom: .354430377
+  - name: 210011_walk_up_03
+    outer:
+      serializedVersion: 2
+      x: 236
+      y: 21
+      width: 52
+      height: 88
+    inner:
+      serializedVersion: 2
+      x: 236
+      y: 21
+      width: 52
+      height: 88
+    rotated: 0
+    paddingLeft: .865384638
+    paddingRight: .596153855
+    paddingTop: .159090906
+    paddingBottom: .295454532
+  - name: 210011_walk_rightdown_05
+    outer:
+      serializedVersion: 2
+      x: 89
+      y: 5
+      width: 66
+      height: 74
+    inner:
+      serializedVersion: 2
+      x: 89
+      y: 5
+      width: 66
+      height: 74
+    rotated: 0
+    paddingLeft: .5
+    paddingRight: .439393938
+    paddingTop: .418918908
+    paddingBottom: .310810804
+  - name: 210011_walk_down_01
+    outer:
+      serializedVersion: 2
+      x: 350
+      y: 48
+      width: 52
+      height: 75
+    inner:
+      serializedVersion: 2
+      x: 350
+      y: 48
+      width: 52
+      height: 75
+    rotated: 0
+    paddingLeft: .538461566
+    paddingRight: .923076928
+    paddingTop: .373333335
+    paddingBottom: .333333343
+  - name: 210011_walk_rightdown_02
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 1
+      width: 62
+      height: 72
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 1
+      width: 62
+      height: 72
+    rotated: 0
+    paddingLeft: .516129017
+    paddingRight: .54838711
+    paddingTop: .444444448
+    paddingBottom: .333333343
+  - name: 210011_walk_rightdown_08
+    outer:
+      serializedVersion: 2
+      x: 89
+      y: 80
+      width: 67
+      height: 74
+    inner:
+      serializedVersion: 2
+      x: 89
+      y: 80
+      width: 67
+      height: 74
+    rotated: 0
+    paddingLeft: .447761208
+    paddingRight: .462686568
+    paddingTop: .405405402
+    paddingBottom: .32432431
+  - name: 210011_walk_right_01
+    outer:
+      serializedVersion: 2
+      x: 364
+      y: 367
+      width: 89
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 364
+      y: 367
+      width: 89
+      height: 64
+    rotated: 0
+    paddingLeft: .23595506
+    paddingRight: .202247187
+    paddingTop: .421875
+    paddingBottom: .578125
+  - name: 210011_walk_right_02
+    outer:
+      serializedVersion: 2
+      x: 89
+      y: 230
+      width: 89
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 89
+      y: 230
+      width: 89
+      height: 64
+    rotated: 0
+    paddingLeft: .247191012
+    paddingRight: .191011235
+    paddingTop: .421875
+    paddingBottom: .578125
+  - name: 210011_walk_right_05
+    outer:
+      serializedVersion: 2
+      x: 89
+      y: 295
+      width: 89
+      height: 68
+    inner:
+      serializedVersion: 2
+      x: 89
+      y: 295
+      width: 89
+      height: 68
+    rotated: 0
+    paddingLeft: .258426964
+    paddingRight: .179775283
+    paddingTop: .382352948
+    paddingBottom: .5
+  - name: 210011_walk_rightup_06
+    outer:
+      serializedVersion: 2
+      x: 352
+      y: 438
+      width: 88
+      height: 74
+    inner:
+      serializedVersion: 2
+      x: 352
+      y: 438
+      width: 88
+      height: 74
+    rotated: 0
+    paddingLeft: .375
+    paddingRight: .0795454532
+    paddingTop: .283783793
+    paddingBottom: .445945948
+  - name: 210011_walk_down_07
+    outer:
+      serializedVersion: 2
+      x: 403
+      y: 211
+      width: 57
+      height: 77
+    inner:
+      serializedVersion: 2
+      x: 403
+      y: 211
+      width: 57
+      height: 77
+    rotated: 0
+    paddingLeft: .403508782
+    paddingRight: .842105269
+    paddingTop: .350649357
+    paddingBottom: .311688304
+  - name: 210011_walk_right_04
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 141
+      width: 87
+      height: 67
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 141
+      width: 87
+      height: 67
+    rotated: 0
+    paddingLeft: .275862068
+    paddingRight: .195402294
+    paddingTop: .388059705
+    paddingBottom: .522388041
+  - name: 210011_walk_down_06
+    outer:
+      serializedVersion: 2
+      x: 292
+      y: 119
+      width: 57
+      height: 77
+    inner:
+      serializedVersion: 2
+      x: 292
+      y: 119
+      width: 57
+      height: 77
+    rotated: 0
+    paddingLeft: .403508782
+    paddingRight: .842105269
+    paddingTop: .350649357
+    paddingBottom: .311688304
+  - name: 210011_walk_up_04
+    outer:
+      serializedVersion: 2
+      x: 236
+      y: 202
+      width: 55
+      height: 86
+    inner:
+      serializedVersion: 2
+      x: 236
+      y: 202
+      width: 55
+      height: 86
+    rotated: 0
+    paddingLeft: .800000012
+    paddingRight: .527272701
+    paddingTop: .162790701
+    paddingBottom: .325581402
+  - name: 210011_walk_down_05
+    outer:
+      serializedVersion: 2
+      x: 343
+      y: 213
+      width: 59
+      height: 75
+    inner:
+      serializedVersion: 2
+      x: 343
+      y: 213
+      width: 59
+      height: 75
+    rotated: 0
+    paddingLeft: .372881353
+    paddingRight: .796610177
+    paddingTop: .373333335
+    paddingBottom: .333333343
+  - name: 210011_walk_up_05
+    outer:
+      serializedVersion: 2
+      x: 179
+      y: 275
+      width: 56
+      height: 88
+    inner:
+      serializedVersion: 2
+      x: 179
+      y: 275
+      width: 56
+      height: 88
+    rotated: 0
+    paddingLeft: .803571403
+    paddingRight: .482142866
+    paddingTop: .147727266
+    paddingBottom: .306818187
+  - name: 210011_walk_up_01
+    outer:
+      serializedVersion: 2
+      x: 236
+      y: 110
+      width: 51
+      height: 91
+    inner:
+      serializedVersion: 2
+      x: 236
+      y: 110
+      width: 51
+      height: 91
+    rotated: 0
+    paddingLeft: .882352948
+    paddingRight: .627451003
+    paddingTop: .142857149
+    paddingBottom: .263736278
+  - name: 210011_walk_rightdown_01
+    outer:
+      serializedVersion: 2
+      x: 301
+      y: 290
+      width: 64
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 301
+      y: 290
+      width: 64
+      height: 73
+    rotated: 0
+    paddingLeft: .484375
+    paddingRight: .515625
+    paddingTop: .424657524
+    paddingBottom: .328767121
+  - name: 210011_walk_rightup_08
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 209
+      width: 87
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 209
+      width: 87
+      height: 73
+    rotated: 0
+    paddingLeft: .356321841
+    paddingRight: .114942528
+    paddingTop: .301369876
+    paddingBottom: .452054799
+  - name: 210011_walk_down_02
+    outer:
+      serializedVersion: 2
+      x: 403
+      y: 50
+      width: 51
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 403
+      y: 50
+      width: 51
+      height: 73
+    rotated: 0
+    paddingLeft: .568627477
+    paddingRight: .941176474
+    paddingTop: .383561641
+    paddingBottom: .369863003
+  - name: 210011_walk_right_06
+    outer:
+      serializedVersion: 2
+      x: 89
+      y: 364
+      width: 91
+      height: 67
+    inner:
+      serializedVersion: 2
+      x: 89
+      y: 364
+      width: 91
+      height: 67
+    rotated: 0
+    paddingLeft: .230769232
+    paddingRight: .17582418
+    paddingTop: .402985066
+    paddingBottom: .50746268
+  - name: 210011_walk_right_03
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 74
+      width: 87
+      height: 66
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 74
+      width: 87
+      height: 66
+    rotated: 0
+    paddingLeft: .275862068
+    paddingRight: .195402294
+    paddingTop: .393939406
+    paddingBottom: .545454562
+  - name: 210011_walk_rightup_07
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 283
+      width: 88
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 283
+      width: 88
+      height: 73
+    rotated: 0
+    paddingLeft: .363636374
+    paddingRight: .0909090936
+    paddingTop: .301369876
+    paddingBottom: .452054799
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

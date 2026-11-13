@@ -1,0 +1,22 @@
+{
+  "asset": "Assets/MigrationRecoveredComponents/a122592963d650ca864c8657e591084f/HumanGameObject.asset",
+  "hierarchy": "HumanGameObject/City/CityBG",
+  "component_file_id": 154,
+  "original_component": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 70
+    },
+    "m_Enabled": 0,
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": ""
+  },
+  "before_sha256": "9da3091fe952b0950f14bd051abd6cbcc4b10cd0414b31c1686c6e03adfcdedc",
+  "reason": "Disabled header-only component already has a null script in the shipped city bundle; same inert CityBG component previously removed from source prefabs",
+  "backup": "Migration/before-recovered-city-inert-cleanup/Assets/MigrationRecoveredComponents/a122592963d650ca864c8657e591084f/HumanGameObject.asset",
+  "after_sha256": "cc4722ee5d952a27d1e9deb977f1ac1ce5bde33655e9d1ed488ff5520c2e93a2",
+  "only_original_inert_component_and_owner_link_removed": true
+}

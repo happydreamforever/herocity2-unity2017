@@ -1,0 +1,22 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-exit-20261110/player.log",
+  "exception_count": 0,
+  "exception_types": [],
+  "exceptions": [],
+  "logged_error_count": 0,
+  "logged_errors": [],
+  "native_error_count": 1,
+  "native_errors": [
+    {
+      "type": "AsyncUploadManager",
+      "line": 11463,
+      "after_application_quit": false
+    }
+  ],
+  "severity_error_count": 0,
+  "severity_errors": [],
+  "severity_capture_enabled": false,
+  "runtime_error_count": 1,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

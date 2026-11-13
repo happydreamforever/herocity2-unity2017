@@ -1,0 +1,41 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/linux-release-reconnect-20261110",
+  "role_id": 3,
+  "account": "mmig1109b",
+  "loopback_proxy_only": true,
+  "server_processes_restarted": false,
+  "drop_count": 1,
+  "baseline_runtime_errors": 0,
+  "injected_socket_diagnostics": 2,
+  "fault_fingerprints": [
+    "d8f3cb40d7474782",
+    "805ebab4b7906226"
+  ],
+  "errors_added_during_recovery": 0,
+  "reconnect_dialog_observed": true,
+  "reconnected_through_normal_confirm": true,
+  "proxy_connections_accepted": 2,
+  "same_role_and_resource_totals_restored": [
+    59094,
+    49800,
+    49730,
+    47856
+  ],
+  "worldmap_input_after_reconnect": true,
+  "map_after_reconnect": 181003,
+  "map_progress_after_reconnect": "1/9",
+  "recovery_passed": true,
+  "ordinary_zero_error_run": false,
+  "shutdown_check": "PASS: no additional runtime or shutdown errors",
+  "screenshots": [
+    "reconnect-city-baseline.png",
+    "reconnect-after-timeout.png",
+    "reconnect-recovered-city.png",
+    "reconnect-worldmap-working.png",
+    "reconnect-map-restored.png"
+  ],
+  "audit_before": "Verification/runtime-errors-reconnect-baseline-20261110.json",
+  "audit_fault": "Verification/runtime-errors-reconnect-after-drop-20261110.json",
+  "audit_after": "Verification/runtime-errors-reconnect-after-confirm-20261110.json",
+  "final_audit": "Verification/runtime-errors-reconnect-final-20261110.json"
+}

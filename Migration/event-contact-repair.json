@@ -1,0 +1,33 @@
+{
+  "cause": "Hero is already inside the original event collider at map entry. Physics.Raycast from inside the collider cannot detect it; path reaches its end without the ordinary event request.",
+  "evidence": [
+    "MigrationPveState position=(584.000, -536.000, -1.000) spriteScale=(93.000, 60.000, 1.000) moving=False progress=0 pathCount=0",
+    "MigrationPveCollider name=410105 enabled=True trigger=False layer=29 center=(600.000, -552.000, 0.000) size=(53.250, 36.000, 50.000) heroInsideXY=True rayHit=<none>",
+    "MigrationPveState position=(584.000, -536.000, -1.000) spriteScale=(93.000, 60.000, 1.000) moving=False progress=0 pathCount=0",
+    "MigrationPveCollider name=410105 enabled=True trigger=False layer=29 center=(600.000, -552.000, 0.000) size=(53.250, 36.000, 50.000) heroInsideXY=True rayHit=<none>",
+    "MigrationPveState position=(600.000, -536.000, -1.000) spriteScale=(51.000, 81.000, 1.000) moving=False progress=1.001436 pathCount=0",
+    "MigrationPveCollider name=410105 enabled=True trigger=False layer=29 center=(600.000, -552.000, 0.000) size=(53.250, 36.000, 50.000) heroInsideXY=True rayHit=410104 distance=211.537"
+  ],
+  "before_screenshot": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-20261109/inside-pickup-stalled.png",
+  "reference": "https://docs.unity3d.com/kr/2017.4/ScriptReference/Physics.Raycast.html",
+  "repair": "Detect an existing overlap with an active numeric event beneath the current EventPointManager before the original forward ray. Share the existing stop, one-second throttle and server request path.",
+  "bypass_used": false,
+  "runtime_retest_pending": true,
+  "pickup_retest": {
+    "passed": true,
+    "event_id": 410105,
+    "gold_before": 60070,
+    "gold_after": 60130,
+    "objective_before": 0,
+    "objective_after": 1,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-repaired-20261109/gold-contact-result.png"
+  },
+  "exit_regression": {
+    "observed": "Occupied 410106 keeps its collider; the last movement step was committed after StopAnimPlay, placing the hero inside it. The initial overlap fallback reopened it while trying to leave.",
+    "repair": "Handle containing events only while moving toward their centers; return immediately after a contact stops movement.",
+    "retest_pending": false,
+    "ordinary_exit_to_battle_passed": true,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-exit-20261110/exit-to-battle.png",
+    "note": "After normal relaunch, hero is outside the occupied box at (840,-648), follows the enemy route without reopening the building, and opens the first battle panel. Existing-overlap behavior remains direction-limited."
+  }
+}

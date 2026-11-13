@@ -1,0 +1,50 @@
+Manual testing of the Unity 2017 migration
+=========================================
+
+Run the complete player directory. Keep HeroCity2_Data beside the executable;
+do not copy the executable alone or mix Linux and Windows StreamingAssets.
+
+Linux release on this workspace:
+  /home/dev/codes/coh/coh2/herocity2-unity2017/Builds/StandaloneLinux64/Release/HeroCity2.x86_64
+Windows x64 release:
+  Builds/StandaloneWindows64/Release/HeroCity2.exe
+
+The current Server.xml connects to 127.0.0.1:9090. The isolated local gate, game,
+fight and database services use ports 9090, 7007, 7009 and 33306. A Windows PC
+needs a server address reachable from that PC; its localhost is a different host.
+Keep the whole release directory together when transferring it.
+
+Use normal game controls and a disposable local account. Do not change database
+progress, armies, resources or tutorial state to make a test pass. Existing test
+accounts have genuine gameplay changes, including casualties after defeats.
+
+Suggested acceptance run
+------------------------
+1. Log in and resume a saved character. In a separate disposable account, create
+   a new character and follow the initial guide. Check Chinese text and icons.
+2. In the city, open/close building panels, recruit troops and inspect formation,
+   equipment and summon screens. Drag the city vertically and horizontally:
+   the camera should stay inside the city background.
+3. Open the world map and enter an available adventure. Walk along visible paths,
+   uncover fog and collect a resource. Confirm its counter/progress changes.
+4. Enter a field battle. Terrain and static scenery should be lit, alongside
+   the units, effects and grid. Try manual movement, then auto battle. Inspect
+   damage, animations, result, casualties/rewards and return to the map.
+5. When an account has a suitable army and access, enter a siege. Watch tower
+   attacks and wall damage/collapse. Either victory or defeat should show its
+   correct result and return to the map. A defeat is not a victory/reward test.
+6. Complete a map when practical. Claim its normal completion reward and check
+   that the next map/chapter becomes available.
+7. Toggle music/sound. Quit normally, relaunch and log in again. Confirm the
+   character, resources, army, completed objectives and audio preferences persist.
+
+For a problem, record the build/catalog version, operating system/GPU, actions
+immediately before it, expected result, actual result and a screenshot. Preserve
+the player log locally. Logs can contain authentication/network data: use
+Tools/audit_runtime_errors.py for a safe summary before sharing anything.
+
+Background checks use separate private Xvfb displays, profiles and silent audio
+sinks. They do not control your desktop. See BACKGROUND-TESTING.txt for the
+automation procedure and Verification/release-acceptance-20261112.json for the
+actual recorded scope. Native Windows GPU/performance and exhaustive late-game
+play remain useful manual QA beyond the local Wine/software-rendering checks.

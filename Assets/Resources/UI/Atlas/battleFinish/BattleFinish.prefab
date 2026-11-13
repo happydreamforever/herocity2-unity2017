@@ -1,0 +1,326 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: BattleFinish
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: 8bf47b1860e97ab4b9b7a0ad4a1a2cbc, type: 2}
+  sprites:
+  - name: hero_public_015
+    outer:
+      serializedVersion: 2
+      x: 359
+      y: 328
+      width: 130
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 367
+      y: 336
+      width: 114
+      height: 16
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_03
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 315
+      width: 114
+      height: 45
+    inner:
+      serializedVersion: 2
+      x: 179
+      y: 342
+      width: 14
+      height: 10
+    rotated: 0
+    paddingLeft: .0789473653
+    paddingRight: .0438596494
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_08
+    outer:
+      serializedVersion: 2
+      x: 359
+      y: 315
+      width: 128
+      height: 12
+    inner:
+      serializedVersion: 2
+      x: 414
+      y: 320
+      width: 18
+      height: 2
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_05
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 282
+      width: 57
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 282
+      width: 57
+      height: 32
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_00
+    outer:
+      serializedVersion: 2
+      x: 482
+      y: 500
+      width: 12
+      height: 12
+    inner:
+      serializedVersion: 2
+      x: 482
+      y: 523
+      width: 12
+      height: -37
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .166666672
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_04
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 437
+      width: 408
+      height: 75
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 437
+      width: 408
+      height: 75
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: .0441176482
+    paddingTop: .119999997
+    paddingBottom: .0799999982
+  - name: hero_zhanqianjiesunui_01
+    outer:
+      serializedVersion: 2
+      x: 409
+      y: 437
+      width: 64
+      height: 2
+    inner:
+      serializedVersion: 2
+      x: 439
+      y: 437
+      width: 4
+      height: 2
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_017
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 15
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 15
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_018
+    outer:
+      serializedVersion: 2
+      x: 409
+      y: 440
+      width: 72
+      height: 72
+    inner:
+      serializedVersion: 2
+      x: 409
+      y: 440
+      width: 72
+      height: 72
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_06
+    outer:
+      serializedVersion: 2
+      x: 244
+      y: 315
+      width: 114
+      height: 45
+    inner:
+      serializedVersion: 2
+      x: 294
+      y: 342
+      width: 14
+      height: 10
+    rotated: 0
+    paddingLeft: .0789473653
+    paddingRight: .0438596494
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_02
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 250
+      width: 56
+      height: 31
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 250
+      width: 56
+      height: 31
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .0322580636
+    paddingBottom: 0
+  - name: hero_zhanqianjiesunui_07
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 361
+      width: 408
+      height: 75
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 361
+      width: 408
+      height: 75
+    rotated: 0
+    paddingLeft: .0318627469
+    paddingRight: .0416666679
+    paddingTop: .119999997
+    paddingBottom: .0799999982
+  - name: hero_public_029
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 100
+      width: 122
+      height: 131
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 100
+      width: 122
+      height: 131
+    rotated: 0
+    paddingLeft: .0409836061
+    paddingRight: .0245901644
+    paddingTop: .0305343512
+    paddingBottom: .0381679386
+  - name: hero_public_027
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 232
+      width: 128
+      height: 128
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 232
+      width: 128
+      height: 128
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_028
+    outer:
+      serializedVersion: 2
+      x: 409
+      y: 387
+      width: 60
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 409
+      y: 387
+      width: 60
+      height: 49
+    rotated: 0
+    paddingLeft: .0500000007
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-09",
+  "archived_differing_versions": 210,
+  "inventory": {
+    "animation_clips": 69,
+    "materials": 113,
+    "prefabs": 27,
+    "textures": 1
+  },
+  "animation_clips": {
+    "canonical_versions_previously_matching_shipped_curves": 21,
+    "archived_versions_selected_from_shipped_curve_evidence": 48,
+    "selected_guids_preserved": true,
+    "evidence": "Migration/animation-variant-selection.json"
+  },
+  "materials": {
+    "equivalent_runtime_properties": 100,
+    "different_runtime_properties": 13,
+    "resolution": "Use original per-bundle native graphs for affected roots rather than flattening different historical contents onto a shared GUID.",
+    "evidence": "Verification/material-variant-review.json"
+  },
+  "prefabs": {
+    "matching_reviewed_common_fields_after_schema_normalization": 9,
+    "different_reviewed_common_fields": 18,
+    "limitation": "The common-field comparison does not assert equivalence for fields absent from either schema.",
+    "resolution": "Original per-bundle native graphs preserve affected shipped hierarchies, components and values.",
+    "evidence": "Verification/prefab-variant-review.json"
+  },
+  "texture": {
+    "guid": "f1026f4849efc614ea578d83f908c8ab",
+    "referencing_source_material": "Assets/MigrationSources/9892798eab75/ToxinAttack_01.mat",
+    "source_material_in_native_runtime_material_scope": false,
+    "source_material_in_required_dependency_scope": false,
+    "resolution": "The affected toxin effect bundles use the recovered original native graphs with embedded original texture payloads."
+  },
+  "native_graph_integration": {
+    "affected_bundles": 51,
+    "extracted_graphs": 52,
+    "all_extracted_object_payloads_equal_original": true,
+    "material_shader_bindings_verified": 272,
+    "expanded_samples_built_and_loaded": 64,
+    "sample_errors": 0,
+    "evidence": "Verification/batched-staging-samples-20261109.json"
+  },
+  "visual_and_gameplay_parity_verified": false
+}

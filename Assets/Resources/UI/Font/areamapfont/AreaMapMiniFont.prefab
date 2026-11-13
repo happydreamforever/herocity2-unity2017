@@ -1,0 +1,498 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: AreaMapMiniFont
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 291fe1dc9b2e0ff41aac634736b95b0a, type: 3}
+  m_Name: 
+  dynamicFont: {fileID: 0}
+  dynamicFontMaterial: {fileID: 0}
+  dynamicFontSize: 12
+  dynamicFontStyle: 0
+  ttfSize: 12
+  fontConstYOffset: 0
+  mMat: {fileID: 2100000, guid: 332cf2bc047b1dd40a4947e9c8f7079a, type: 2}
+  mUVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  mFont:
+    mSize: 50
+    mBase: 40
+    mWidth: 512
+    mHeight: 256
+    mSpriteName: areamap_0
+    mSaved:
+    - index: 32
+      x: 507
+      y: 39
+      width: 1
+      height: 1
+      offsetX: 0
+      offsetY: 49
+      advance: 11
+      channel: 15
+      kerning: 
+    - index: 19968
+      x: 0
+      y: 117
+      width: 36
+      height: 4
+      offsetX: 3
+      offsetY: 20
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 19971
+      x: 233
+      y: 79
+      width: 38
+      height: 36
+      offsetX: 2
+      offsetY: 6
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 19977
+      x: 425
+      y: 78
+      width: 36
+      height: 32
+      offsetX: 3
+      offsetY: 8
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 19990
+      x: 194
+      y: 79
+      width: 38
+      height: 36
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20020
+      x: 200
+      y: 0
+      width: 36
+      height: 39
+      offsetX: 3
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20108
+      x: 462
+      y: 78
+      width: 38
+      height: 30
+      offsetX: 2
+      offsetY: 10
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20116
+      x: 311
+      y: 78
+      width: 37
+      height: 35
+      offsetX: 2
+      offsetY: 7
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20445
+      x: 393
+      y: 0
+      width: 39
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20449
+      x: 433
+      y: 0
+      width: 39
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20845
+      x: 272
+      y: 79
+      width: 38
+      height: 36
+      offsetX: 2
+      offsetY: 6
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20877
+      x: 154
+      y: 79
+      width: 39
+      height: 36
+      offsetX: 1
+      offsetY: 7
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 20987
+      x: 392
+      y: 39
+      width: 37
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 21147
+      x: 237
+      y: 0
+      width: 35
+      height: 39
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 21355
+      x: 349
+      y: 78
+      width: 37
+      height: 34
+      offsetX: 2
+      offsetY: 7
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 21453
+      x: 198
+      y: 40
+      width: 38
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 22235
+      x: 78
+      y: 79
+      width: 35
+      height: 37
+      offsetX: 3
+      offsetY: 6
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 22320
+      x: 40
+      y: 40
+      width: 39
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 24207
+      x: 237
+      y: 40
+      width: 38
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 25112
+      x: 161
+      y: 0
+      width: 38
+      height: 39
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 26032
+      x: 353
+      y: 0
+      width: 39
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 26063
+      x: 81
+      y: 0
+      width: 39
+      height: 39
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 26410
+      x: 0
+      y: 40
+      width: 39
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 28082
+      x: 41
+      y: 0
+      width: 39
+      height: 39
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 28857
+      x: 159
+      y: 40
+      width: 38
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 29579
+      x: 387
+      y: 78
+      width: 37
+      height: 34
+      offsetX: 2
+      offsetY: 7
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 30028
+      x: 0
+      y: 79
+      width: 38
+      height: 37
+      offsetX: 2
+      offsetY: 6
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 30340
+      x: 430
+      y: 39
+      width: 36
+      height: 38
+      offsetX: 3
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 30693
+      x: 354
+      y: 39
+      width: 37
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 31456
+      x: 120
+      y: 40
+      width: 38
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 31532
+      x: 313
+      y: 0
+      width: 39
+      height: 38
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 32477
+      x: 273
+      y: 0
+      width: 39
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 34880
+      x: 114
+      y: 79
+      width: 39
+      height: 36
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 35273
+      x: 473
+      y: 0
+      width: 38
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 36215
+      x: 121
+      y: 0
+      width: 39
+      height: 39
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 37117
+      x: 80
+      y: 40
+      width: 39
+      height: 38
+      offsetX: 0
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 37266
+      x: 39
+      y: 79
+      width: 38
+      height: 37
+      offsetX: 2
+      offsetY: 6
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 37327
+      x: 467
+      y: 39
+      width: 39
+      height: 37
+      offsetX: 1
+      offsetY: 6
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 38899
+      x: 276
+      y: 39
+      width: 38
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 39318
+      x: 315
+      y: 39
+      width: 38
+      height: 38
+      offsetX: 2
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 39764
+      x: 0
+      y: 0
+      width: 40
+      height: 39
+      offsetX: 1
+      offsetY: 5
+      advance: 42
+      channel: 15
+      kerning: 
+    - index: 65279
+      x: 509
+      y: 39
+      width: 1
+      height: 1
+      offsetX: 0
+      offsetY: 0
+      advance: 0
+      channel: 15
+      kerning: 
+  mSpacingX: 0
+  mSpacingY: 0
+  mAtlas: {fileID: 0}
+  mReplacement: {fileID: 0}
+  mPixelSize: 1
+  mSymbols: []
+  mDynamicFontOffset: 0
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

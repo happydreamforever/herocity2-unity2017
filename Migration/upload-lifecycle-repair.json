@@ -1,0 +1,10 @@
+{
+  "observed_native_error": "AsyncUploadManager: Failed to close file; ensure all async operations are complete before unloading bundles.",
+  "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-exit-20261110",
+  "source": "Assets/Scripts/UI/Loading/LoadingControl.cs:198",
+  "cause": "LoadingControl synchronously loads a prefab and immediately unloads its bundle while the native texture upload can still be pending. This matches the rare LoadAsset/Unload race identified in Unity issue 1181323.",
+  "primary_reference": "https://unity.com/releases/editor/whats-new/2018.4.24f1",
+  "repair": "Yield through the render-frame boundary before releasing each loaded bundle; await UnloadUnusedAssets before loading the next resource. Capture all Unity Error/Assert/Exception events in development and release players.",
+  "runtime_retest_pending": false,
+  "runtime_retest": "Verification/native-battle-upload-regression-20261110.json"
+}

@@ -1,0 +1,146 @@
+    sealed class Prepared
+    {
+        public Row row;
+        public string[] sources;
+        public UnityEngine.Object[] content;
+        public HeroCityBundleEntry entry;
+        public AssetBundleBuild build;
+    }
+
+    static void BuildRows(Row[] rows, bool install)
+    {
+        string stage = System.IO.Path.Combine(Root, "Builds/Bundles/" + EditorUserBuildSettings.activeBuildTarget + "/" + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(stage);
+        var report = new BuildReport { unity = Application.unityVersion,
+            target = EditorUserBuildSettings.activeBuildTarget.ToString(), stage = stage };
+        const string generatedDir = "Assets/MigrationGenerated";
+        if (AssetDatabase.IsValidFolder(generatedDir))
+            throw new InvalidOperationException("Remove a previous incomplete MigrationGenerated build before rebuilding.");
+        AssetDatabase.CreateFolder("Assets", "MigrationGenerated");
+        var shaderErrors = new List<string>();
+        Application.LogCallback captureShaderError = (message, stack, type) => {
+            if (message.StartsWith("Shader error", StringComparison.OrdinalIgnoreCase))
+                lock (shaderErrors) shaderErrors.Add(message);
+        };
+        Application.logMessageReceivedThreaded += captureShaderError;
+        try
+        {
+            var prepared = new List<Prepared>();
+            int index = 0;
+            foreach (var row in rows)
+            {
+                if (row.output.Contains("..") || System.IO.Path.IsPathRooted(row.output))
+                    throw new InvalidOperationException("Unsafe bundle path.");
+                string rowDir = generatedDir + "/" + index++;
+                AssetDatabase.CreateFolder(generatedDir, System.IO.Path.GetFileName(rowDir));
+                var sources = new List<string>();
+                // Give every explicit root a unique staged GUID. Canonical assets
+                // are never assigned to another bundle, so shared dependencies
+                // stay embedded in each bundle. The manifest check below enforces
+                // the independent-loading protocol even in a single build call.
+                int sourceIndex = 0;
+                foreach (var source in row.sources ?? new string[0])
+                {
+                    string sourceDir = rowDir + "/source" + sourceIndex++;
+                    AssetDatabase.CreateFolder(rowDir, System.IO.Path.GetFileName(sourceDir));
+                    string clonePath = sourceDir + "/" + System.IO.Path.GetFileName(source);
+                    if (!AssetDatabase.CopyAsset(source, clonePath)) throw new InvalidOperationException("Failed to stage source: " + source);
+                    sources.Add(clonePath);
+                }
+                if (row.mainAssetType == "GameObject" && sources.Count == 1)
+                {
+                    var clone = AssetDatabase.LoadAssetAtPath<GameObject>(sources[0]);
+                    if (clone != null && clone.name != row.mainAssetName && string.Equals(clone.name, row.mainAssetName, StringComparison.OrdinalIgnoreCase))
+                    {
+                        clone.name = row.mainAssetName;
+                        EditorUtility.SetDirty(clone);
+                    }
+                }
+                if (!string.IsNullOrEmpty(row.embeddedFontSource))
+                {
+                    if (sources.Count != 1) throw new InvalidOperationException("Expected one original font root.");
+                    var originalFont = AssetDatabase.LoadAssetAtPath<Font>(sources[0]);
+                    var sourceFont = AssetDatabase.LoadAssetAtPath<Font>(row.embeddedFontSource);
+                    if (originalFont == null || sourceFont == null || !sourceFont.dynamic)
+                        throw new InvalidOperationException("Missing embedded dynamic font: " + row.output);
+                    var font = UnityEngine.Object.Instantiate(sourceFont);
+                    font.name = originalFont.name;
+                    font.fontNames = originalFont.fontNames;
+                    string fontPath = rowDir + "/" + font.name + ".asset";
+                    AssetDatabase.CreateAsset(font, fontPath);
+                    sources.Clear(); sources.Add(fontPath);
+                }
+                foreach (var generated in row.generated ?? new Generated[0])
+                {
+                    var asset = ScriptableObject.CreateInstance<SysUIData>();
+                    asset.name = generated.name; asset.content = generated.content;
+                    string path = rowDir + "/" + generated.name + ".asset";
+                    AssetDatabase.CreateAsset(asset, path); sources.Add(path);
+                }
+                var content = sources.Select(AssetDatabase.LoadMainAssetAtPath).ToArray();
+                if (content.Any(o => o == null)) throw new InvalidOperationException("An input failed to import: " + row.output);
+                foreach (var go in content.OfType<GameObject>())
+                    if (go.GetComponentsInChildren<Component>(true).Any(c => c == null))
+                        throw new InvalidOperationException("Missing component in bundle root: " + row.output);
+                var entry = ScriptableObject.CreateInstance<HeroCityBundleEntry>();
+                entry.name = BundleMainAssetShim.EntryName; entry.contentAssets = content;
+                entry.legacyPath = row.output; entry.legacyEmpty = row.legacyEmpty;
+                if (!row.mainAssetIsNull)
+                {
+                    var candidates = content.Where(o => o.name == row.mainAssetName &&
+                        (o.GetType().Name == MainType(row) || (row.mainAssetType == "MonoBehaviour" && o is SysUIData))).ToArray();
+                    if (candidates.Length != 1) throw new InvalidOperationException("Cannot identify original main object: " + row.output);
+                    entry.mainAsset = candidates[0];
+                }
+                if (row.legacyEmpty && (content.Length != 0 || !row.mainAssetIsNull)) throw new InvalidOperationException("Invalid empty-bundle contract: " + row.output);
+                string entryPath = rowDir + "/" + BundleMainAssetShim.EntryName + ".asset";
+                AssetDatabase.CreateAsset(entry, entryPath); sources.Add(entryPath);
+                prepared.Add(new Prepared { row = row, sources = sources.ToArray(), content = content, entry = entry,
+                    build = new AssetBundleBuild { assetBundleName = row.output.ToLowerInvariant(), assetNames = sources.ToArray() } });
+            }
+            AssetDatabase.SaveAssets();
+            var result = BuildPipeline.BuildAssetBundles(stage, prepared.Select(p => p.build).ToArray(),
+                BuildAssetBundleOptions.ForceRebuildAssetBundle, EditorUserBuildSettings.activeBuildTarget);
+            lock (shaderErrors)
+                if (shaderErrors.Count != 0) throw new InvalidOperationException("Shader compilation failed: " + string.Join("\n", shaderErrors.ToArray()));
+            if (result == null) throw new InvalidOperationException("Bundle rebuild failed.");
+            foreach (var item in prepared)
+            {
+                var row = item.row; string name = item.build.assetBundleName;
+                if (result.GetAllDependencies(name).Length != 0)
+                    throw new InvalidOperationException("Independent bundle acquired an external dependency: " + row.output + ": " + string.Join(",", result.GetAllDependencies(name)));
+                var check = AssetBundle.LoadFromFile(System.IO.Path.Combine(stage, name));
+                if (check == null) throw new InvalidOperationException("Bundle verification failed: " + row.output);
+                try
+                {
+                    foreach (var source in item.sources)
+                        if (check.LoadAsset(source) == null) throw new InvalidOperationException("Missing rebuilt asset: " + source);
+                    var main = check.MainAsset(); var loaded = check.ContentAssets();
+                    if (loaded.Length != item.content.Length || loaded.Any(o => o == null)) throw new InvalidOperationException("Content contract changed: " + row.output);
+                    if (row.mainAssetIsNull ? main != null : main == null || main.name != row.mainAssetName) throw new InvalidOperationException("Main-object contract changed: " + row.output);
+                    if (main != null && main.GetType().Name != item.entry.mainAsset.GetType().Name) throw new InvalidOperationException("Main-object type changed: " + row.output);
+                    for (int i = 0; i < loaded.Length; i++)
+                        if (loaded[i].name != item.content[i].name || loaded[i].GetType() != item.content[i].GetType()) throw new InvalidOperationException("Content order/type changed: " + row.output);
+                    report.bundles.Add(new BuildCheck { output = row.output, mainName = main == null ? "" : main.name,
+                        mainType = main == null ? "" : main.GetType().Name, contentCount = loaded.Length });
+                }
+                finally { check.Unload(true); }
+                Debug.Log("Rebuilt and verified " + row.output);
+            }
+            if (install) foreach (var row in rows)
+            {
+                string destination = System.IO.Path.Combine(Application.streamingAssetsPath, row.output);
+                Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destination));
+                File.Copy(System.IO.Path.Combine(stage, row.output.ToLowerInvariant()), destination, true);
+            }
+            report.installed = install;
+            if (install) AssetDatabase.Refresh();
+        }
+        catch (Exception e) { report.errors.Add(e.ToString()); throw; }
+        finally
+        {
+            Application.logMessageReceivedThreaded -= captureShaderError;
+            File.WriteAllText(System.IO.Path.Combine(Root, install ? "Verification/bundle-build.json" : "Verification/bundle-recovery-samples.json"), JsonUtility.ToJson(report, true));
+            AssetDatabase.DeleteAsset(generatedDir);
+        }
+    }

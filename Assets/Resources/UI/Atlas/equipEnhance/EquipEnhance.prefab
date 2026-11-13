@@ -1,0 +1,182 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: EquipEnhance
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: 21b355aef2d214b4ebba16ef651bd6e4, type: 2}
+  sprites:
+  - name: hero_qianghua_00
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 405
+      width: 181
+      height: 107
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 405
+      width: 181
+      height: 107
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_qianghua_03
+    outer:
+      serializedVersion: 2
+      x: 203
+      y: 420
+      width: 17
+      height: 27
+    inner:
+      serializedVersion: 2
+      x: 203
+      y: 420
+      width: 17
+      height: 27
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_qianghua_04
+    outer:
+      serializedVersion: 2
+      x: 182
+      y: 411
+      width: 20
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 182
+      y: 411
+      width: 20
+      height: 36
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_qianghua_01
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 274
+      width: 133
+      height: 130
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 274
+      width: 133
+      height: 130
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_qianghua_02
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 242
+      width: 192
+      height: 31
+    inner:
+      serializedVersion: 2
+      x: 15
+      y: 242
+      width: 162
+      height: 31
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_qianghua_06
+    outer:
+      serializedVersion: 2
+      x: 182
+      y: 448
+      width: 64
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 182
+      y: 448
+      width: 64
+      height: 64
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_qianghua_05
+    outer:
+      serializedVersion: 2
+      x: 134
+      y: 308
+      width: 96
+      height: 96
+    inner:
+      serializedVersion: 2
+      x: 179
+      y: 348
+      width: 8
+      height: 6
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

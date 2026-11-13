@@ -1,0 +1,632 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: BattleAtlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: 5e64db6cf15235f42bbcabae75d310a9, type: 2}
+  sprites:
+  - name: liaotian_over
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 108
+      width: 65
+      height: 57
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 108
+      width: 65
+      height: 57
+    rotated: 0
+    paddingLeft: .0153846154
+    paddingRight: 0
+    paddingTop: .0526315793
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_04
+    outer:
+      serializedVersion: 2
+      x: 77
+      y: 2
+      width: 34
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 77
+      y: 2
+      width: 34
+      height: 34
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: .0294117648
+    paddingTop: .0294117648
+    paddingBottom: .0294117648
+  - name: hero_zhandoujiemian_16
+    outer:
+      serializedVersion: 2
+      x: 504
+      y: 380
+      width: 98
+      height: 86
+    inner:
+      serializedVersion: 2
+      x: 504
+      y: 380
+      width: 98
+      height: 86
+    rotated: 0
+    paddingLeft: .0408163257
+    paddingRight: .0408163257
+    paddingTop: .0465116277
+    paddingBottom: .0465116277
+  - name: hero_zhandoujiemian_15
+    outer:
+      serializedVersion: 2
+      x: 204
+      y: 390
+      width: 299
+      height: 122
+    inner:
+      serializedVersion: 2
+      x: 204
+      y: 390
+      width: 299
+      height: 122
+    rotated: 0
+    paddingLeft: .0100334445
+    paddingRight: 0
+    paddingTop: .0327868834
+    paddingBottom: .0245901644
+  - name: hero_zhandoujiemian_11
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 35
+      width: 34
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 35
+      width: 34
+      height: 34
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: .0294117648
+    paddingTop: .0294117648
+    paddingBottom: .0294117648
+  - name: hero_zhandoujiemian_08
+    outer:
+      serializedVersion: 2
+      x: 305
+      y: 119
+      width: 102
+      height: 87
+    inner:
+      serializedVersion: 2
+      x: 305
+      y: 119
+      width: 102
+      height: 87
+    rotated: 0
+    paddingLeft: .0196078438
+    paddingRight: .0196078438
+    paddingTop: .0574712642
+    paddingBottom: .0459770113
+  - name: hero_zhandoujiemian_01
+    outer:
+      serializedVersion: 2
+      x: 504
+      y: 121
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 504
+      y: 121
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0357142873
+    paddingRight: .0357142873
+    paddingTop: .0833333358
+    paddingBottom: .0357142873
+  - name: hero_zhandoujiemian_12
+    outer:
+      serializedVersion: 2
+      x: 164
+      y: 35
+      width: 34
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 164
+      y: 35
+      width: 34
+      height: 34
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: .0294117648
+    paddingTop: .0294117648
+    paddingBottom: .0294117648
+  - name: hero_zhandoujiemian_17
+    outer:
+      serializedVersion: 2
+      x: 504
+      y: 293
+      width: 98
+      height: 86
+    inner:
+      serializedVersion: 2
+      x: 504
+      y: 293
+      width: 98
+      height: 86
+    rotated: 0
+    paddingLeft: .0408163257
+    paddingRight: .0408163257
+    paddingTop: .0465116277
+    paddingBottom: .0465116277
+  - name: hero_zhandoujiemian_18
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 70
+      width: 44
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 70
+      width: 44
+      height: 37
+    rotated: 0
+    paddingLeft: .0227272734
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_05
+    outer:
+      serializedVersion: 2
+      x: 468
+      y: 355
+      width: 34
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 468
+      y: 355
+      width: 34
+      height: 34
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: .0294117648
+    paddingTop: .0294117648
+    paddingBottom: .0294117648
+  - name: hero_zhandoujiemian_00
+    outer:
+      serializedVersion: 2
+      x: 504
+      y: 36
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 504
+      y: 36
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0357142873
+    paddingRight: .0357142873
+    paddingTop: .0833333358
+    paddingBottom: .0357142873
+  - name: hero_zhandoujiemian_09
+    outer:
+      serializedVersion: 2
+      x: 333
+      y: 271
+      width: 134
+      height: 118
+    inner:
+      serializedVersion: 2
+      x: 333
+      y: 271
+      width: 134
+      height: 118
+    rotated: 0
+    paddingLeft: .00746268639
+    paddingRight: .00746268639
+    paddingTop: .0338983051
+    paddingBottom: .0338983051
+  - name: hero_zhandoujiemian_03
+    outer:
+      serializedVersion: 2
+      x: 408
+      y: 119
+      width: 84
+      height: 87
+    inner:
+      serializedVersion: 2
+      x: 408
+      y: 119
+      width: 84
+      height: 87
+    rotated: 0
+    paddingLeft: .0357142873
+    paddingRight: .0357142873
+    paddingTop: .0459770113
+    paddingBottom: .0344827585
+  - name: hero_zhandoujiemian_02
+    outer:
+      serializedVersion: 2
+      x: 408
+      y: 31
+      width: 84
+      height: 87
+    inner:
+      serializedVersion: 2
+      x: 408
+      y: 31
+      width: 84
+      height: 87
+    rotated: 0
+    paddingLeft: .0357142873
+    paddingRight: .0357142873
+    paddingTop: .0459770113
+    paddingBottom: .0344827585
+  - name: hero_zhandoujiemian_19
+    outer:
+      serializedVersion: 2
+      x: 504
+      y: 206
+      width: 98
+      height: 86
+    inner:
+      serializedVersion: 2
+      x: 504
+      y: 206
+      width: 98
+      height: 86
+    rotated: 0
+    paddingLeft: .0306122452
+    paddingRight: .0510204099
+    paddingTop: .0465116277
+    paddingBottom: .0465116277
+  - name: photo_player_male
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 37
+      width: 128
+      height: 128
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 37
+      width: 128
+      height: 128
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: photo_player_female
+    outer:
+      serializedVersion: 2
+      x: 204
+      y: 261
+      width: 128
+      height: 128
+    inner:
+      serializedVersion: 2
+      x: 204
+      y: 261
+      width: 128
+      height: 128
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_21
+    outer:
+      serializedVersion: 2
+      x: 305
+      y: 31
+      width: 102
+      height: 87
+    inner:
+      serializedVersion: 2
+      x: 305
+      y: 31
+      width: 102
+      height: 87
+    rotated: 0
+    paddingLeft: .0196078438
+    paddingRight: .0196078438
+    paddingTop: .0574712642
+    paddingBottom: .0459770113
+  - name: hero_zhandoujiemian_25
+    outer:
+      serializedVersion: 2
+      x: 693
+      y: 483
+      width: 131
+      height: 29
+    inner:
+      serializedVersion: 2
+      x: 693
+      y: 483
+      width: 131
+      height: 29
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: .0534351133
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_29
+    outer:
+      serializedVersion: 2
+      x: 504
+      y: 467
+      width: 188
+      height: 45
+    inner:
+      serializedVersion: 2
+      x: 504
+      y: 467
+      width: 188
+      height: 45
+    rotated: 0
+    paddingLeft: .0851063803
+    paddingRight: .0531914905
+    paddingTop: .266666681
+    paddingBottom: .155555561
+  - name: hero_zhandoujiemian_28
+    outer:
+      serializedVersion: 2
+      x: 204
+      y: 207
+      width: 196
+      height: 53
+    inner:
+      serializedVersion: 2
+      x: 204
+      y: 207
+      width: 196
+      height: 53
+    rotated: 0
+    paddingLeft: .0561224483
+    paddingRight: .0357142873
+    paddingTop: .150943398
+    paddingBottom: .0566037744
+  - name: hero_zhandoujiemian_14
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 303
+      width: 203
+      height: 209
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 303
+      width: 203
+      height: 209
+    rotated: 0
+    paddingLeft: .00985221658
+    paddingRight: 0
+    paddingTop: .0239234455
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_07
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 166
+      width: 136
+      height: 136
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 166
+      width: 136
+      height: 136
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_36
+    outer:
+      serializedVersion: 2
+      x: 204
+      y: 5
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 204
+      y: 5
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_xian_00
+    outer:
+      serializedVersion: 2
+      x: 333
+      y: 265
+      width: 128
+      height: 5
+    inner:
+      serializedVersion: 2
+      x: 333
+      y: 265
+      width: 128
+      height: 5
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_37
+    outer:
+      serializedVersion: 2
+      x: 137
+      y: 238
+      width: 64
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 137
+      y: 238
+      width: 64
+      height: 64
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zhandoujiemian_38
+    outer:
+      serializedVersion: 2
+      x: 137
+      y: 173
+      width: 64
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 137
+      y: 173
+      width: 64
+      height: 64
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mofajieshao_01
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 16
+      width: 76
+      height: 20
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 16
+      width: 76
+      height: 20
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mofaxiaoguo_02
+    outer:
+      serializedVersion: 2
+      x: 401
+      y: 240
+      width: 76
+      height: 20
+    inner:
+      serializedVersion: 2
+      x: 401
+      y: 240
+      width: 76
+      height: 20
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_henbiao_03
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 3
+      width: 71
+      height: 12
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 3
+      width: 71
+      height: 12
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 'hero_zhandoujiemian_39 '
+    outer:
+      serializedVersion: 2
+      x: 204
+      y: 106
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 204
+      y: 106
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

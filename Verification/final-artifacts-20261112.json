@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "players": [
+    {
+      "target": "StandaloneLinux64",
+      "configuration": "development",
+      "executable": "Builds/StandaloneLinux64/Development/HeroCity2.x86_64",
+      "executable_sha256": "5d53a6bc20d9c0363674cf5463b24aa87caf74bfec71f48a03886bfddac610f3",
+      "content_report": "Verification/final-content-linux-development-20261112.json",
+      "shader_report": "Verification/final-lightmap-variants-linux-development-20261112.json",
+      "bundles": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.71506",
+      "lightmap_maps": 7,
+      "player_terrain_shader_variants": {
+        "T4M 4 Textures": 128
+      },
+      "passed": true
+    },
+    {
+      "target": "StandaloneLinux64",
+      "configuration": "release",
+      "executable": "Builds/StandaloneLinux64/Release/HeroCity2.x86_64",
+      "executable_sha256": "3b38fab256bfbb2b17896ebccf56b0fa8ba9da5cbd6a891eac703e65434bd7dc",
+      "content_report": "Verification/final-content-linux-release-20261112.json",
+      "shader_report": "Verification/final-lightmap-variants-linux-release-20261112.json",
+      "bundles": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.71506",
+      "lightmap_maps": 7,
+      "player_terrain_shader_variants": {
+        "T4M 4 Textures": 128
+      },
+      "passed": true
+    },
+    {
+      "target": "StandaloneWindows64",
+      "configuration": "development",
+      "executable": "Builds/StandaloneWindows64/Development/HeroCity2.exe",
+      "executable_sha256": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe",
+      "content_report": "Verification/final-content-win64-development-20261112.json",
+      "shader_report": "Verification/final-lightmap-variants-win64-development-20261112.json",
+      "bundles": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.71484",
+      "lightmap_maps": 7,
+      "player_terrain_shader_variants": {
+        "T4M 4 Textures": 64
+      },
+      "passed": true
+    },
+    {
+      "target": "StandaloneWindows64",
+      "configuration": "release",
+      "executable": "Builds/StandaloneWindows64/Release/HeroCity2.exe",
+      "executable_sha256": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037",
+      "content_report": "Verification/final-content-win64-release-20261112.json",
+      "shader_report": "Verification/final-lightmap-variants-win64-release-20261112.json",
+      "bundles": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.71484",
+      "lightmap_maps": 7,
+      "player_terrain_shader_variants": {
+        "T4M 4 Textures": 64
+      },
+      "passed": true
+    }
+  ],
+  "scope": "Successful native final build exits, installed bundle SHA-256/catalog checks and baked shader variants. Runtime acceptance is recorded separately."
+}

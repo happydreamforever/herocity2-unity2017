@@ -1,0 +1,1388 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: ArmToFuseAtlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: 350b60cc481bd034498f421158529485, type: 2}
+  sprites:
+  - name: ICON_kuangshi
+    outer:
+      serializedVersion: 2
+      x: 802
+      y: 369
+      width: 35
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 802
+      y: 369
+      width: 35
+      height: 32
+    rotated: 0
+    paddingLeft: .0571428575
+    paddingRight: .0571428575
+    paddingTop: .125
+    paddingBottom: .0625
+  - name: ICON_shuijing
+    outer:
+      serializedVersion: 2
+      x: 519
+      y: 174
+      width: 31
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 519
+      y: 174
+      width: 31
+      height: 36
+    rotated: 0
+    paddingLeft: .129032254
+    paddingRight: .129032254
+    paddingTop: .027777778
+    paddingBottom: .027777778
+  - name: ICON_jinbi
+    outer:
+      serializedVersion: 2
+      x: 86
+      y: 2
+      width: 39
+      height: 31
+    inner:
+      serializedVersion: 2
+      x: 86
+      y: 2
+      width: 39
+      height: 31
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .129032254
+    paddingBottom: .0967741907
+  - name: ICON_mucai
+    outer:
+      serializedVersion: 2
+      x: 838
+      y: 370
+      width: 36
+      height: 31
+    inner:
+      serializedVersion: 2
+      x: 838
+      y: 370
+      width: 36
+      height: 31
+    rotated: 0
+    paddingLeft: .027777778
+    paddingRight: .055555556
+    paddingTop: .129032254
+    paddingBottom: .0967741907
+  - name: hero_bingzhong_18
+    outer:
+      serializedVersion: 2
+      x: 788
+      y: 475
+      width: 143
+      height: 2
+    inner:
+      serializedVersion: 2
+      x: 788
+      y: 475
+      width: 143
+      height: 2
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_04
+    outer:
+      serializedVersion: 2
+      x: 176
+      y: 265
+      width: 175
+      height: 126
+    inner:
+      serializedVersion: 2
+      x: 176
+      y: 265
+      width: 175
+      height: 126
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .825396836
+    paddingBottom: 0
+  - name: hero_bingzhong_17
+    outer:
+      serializedVersion: 2
+      x: 788
+      y: 478
+      width: 150
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 796
+      y: 486
+      width: 134
+      height: 18
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_24
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 200
+      width: 233
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 200
+      width: 233
+      height: 64
+    rotated: 0
+    paddingLeft: .0171673819
+    paddingRight: .0128755365
+    paddingTop: .046875
+    paddingBottom: .0625
+  - name: hero_bingzhong_00
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 141
+      width: 227
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 141
+      width: 227
+      height: 58
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_14
+    outer:
+      serializedVersion: 2
+      x: 975
+      y: 410
+      width: 47
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 975
+      y: 410
+      width: 47
+      height: 22
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_08
+    outer:
+      serializedVersion: 2
+      x: 375
+      y: 367
+      width: 3
+      height: 1
+    inner:
+      serializedVersion: 2
+      x: 375
+      y: 367
+      width: 3
+      height: 1
+    rotated: 0
+    paddingLeft: 4.33333349
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 48
+  - name: hero_bingzhong_22
+    outer:
+      serializedVersion: 2
+      x: 352
+      y: 348
+      width: 19
+      height: 20
+    inner:
+      serializedVersion: 2
+      x: 352
+      y: 348
+      width: 19
+      height: 20
+    rotated: 0
+    paddingLeft: .0526315793
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_03
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 265
+      width: 175
+      height: 126
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 265
+      width: 175
+      height: 126
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .825396836
+    paddingBottom: 0
+  - name: hero_bingzhong_01
+    outer:
+      serializedVersion: 2
+      x: 939
+      y: 486
+      width: 82
+      height: 26
+    inner:
+      serializedVersion: 2
+      x: 939
+      y: 486
+      width: 82
+      height: 26
+    rotated: 0
+    paddingLeft: .024390243
+    paddingRight: .024390243
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_15
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 7
+      width: 85
+      height: 26
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 7
+      width: 85
+      height: 26
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: .0117647061
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_23
+    outer:
+      serializedVersion: 2
+      x: 834
+      y: 406
+      width: 140
+      height: 26
+    inner:
+      serializedVersion: 2
+      x: 834
+      y: 406
+      width: 140
+      height: 26
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_19
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 402
+      width: 150
+      height: 30
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 402
+      width: 150
+      height: 30
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_20
+    outer:
+      serializedVersion: 2
+      x: 843
+      y: 444
+      width: 150
+      height: 30
+    inner:
+      serializedVersion: 2
+      x: 843
+      y: 444
+      width: 150
+      height: 30
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_06
+    outer:
+      serializedVersion: 2
+      x: 654
+      y: 93
+      width: 2
+      height: 229
+    inner:
+      serializedVersion: 2
+      x: 654
+      y: 93
+      width: 2
+      height: 229
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .0043668123
+    paddingBottom: 0
+  - name: hero_bingzhong_21
+    outer:
+      serializedVersion: 2
+      x: 352
+      y: 327
+      width: 19
+      height: 20
+    inner:
+      serializedVersion: 2
+      x: 352
+      y: 327
+      width: 19
+      height: 20
+    rotated: 0
+    paddingLeft: .0526315793
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_05
+    outer:
+      serializedVersion: 2
+      x: 681
+      y: 443
+      width: 161
+      height: 31
+    inner:
+      serializedVersion: 2
+      x: 681
+      y: 443
+      width: 161
+      height: 31
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: .192546591
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_16
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 319
+      width: 48
+      height: 82
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 319
+      width: 48
+      height: 82
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhong_07
+    outer:
+      serializedVersion: 2
+      x: 372
+      y: 358
+      width: 2
+      height: 10
+    inner:
+      serializedVersion: 2
+      x: 372
+      y: 358
+      width: 2
+      height: 10
+    rotated: 0
+    paddingLeft: 21
+    paddingRight: 0
+    paddingTop: 4.80000019
+    paddingBottom: 7.0999999
+  - name: hero_bingzhong_02
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 4
+      width: 82
+      height: 26
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 4
+      width: 82
+      height: 26
+    rotated: 0
+    paddingLeft: .0121951215
+    paddingRight: .0365853645
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shilian_10
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 102
+      width: 48
+      height: 42
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 102
+      width: 48
+      height: 42
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shilian_01
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 392
+      width: 382
+      height: 120
+    inner:
+      serializedVersion: 2
+      x: 10
+      y: 402
+      width: 362
+      height: 80
+    rotated: 0
+    paddingLeft: .0104712043
+    paddingRight: .0104712043
+    paddingTop: .0333333351
+    paddingBottom: .0166666675
+  - name: hero_shilian_07
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 145
+      width: 48
+      height: 42
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 145
+      width: 48
+      height: 42
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shilian_08
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 231
+      width: 48
+      height: 42
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 231
+      width: 48
+      height: 42
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shilian_11
+    outer:
+      serializedVersion: 2
+      x: 702
+      y: 403
+      width: 131
+      height: 29
+    inner:
+      serializedVersion: 2
+      x: 702
+      y: 403
+      width: 131
+      height: 29
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: .0534351133
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shilian_09
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 188
+      width: 48
+      height: 42
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 188
+      width: 48
+      height: 42
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shilian_02
+    outer:
+      serializedVersion: 2
+      x: 462
+      y: 10
+      width: 67
+      height: 62
+    inner:
+      serializedVersion: 2
+      x: 462
+      y: 10
+      width: 67
+      height: 62
+    rotated: 0
+    paddingLeft: .0597014911
+    paddingRight: .0447761193
+    paddingTop: .161290318
+    paddingBottom: .0967741907
+  - name: hero_shilian_04
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 60
+      width: 42
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 60
+      width: 42
+      height: 41
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .024390243
+    paddingBottom: 0
+  - name: hero_shilian_06
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 162
+      width: 135
+      height: 48
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 162
+      width: 135
+      height: 48
+    rotated: 0
+    paddingLeft: .0666666701
+    paddingRight: .0444444455
+    paddingTop: .104166664
+    paddingBottom: .104166664
+  - name: hero_shilian_03
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 475
+      width: 236
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 475
+      width: 236
+      height: 37
+    rotated: 0
+    paddingLeft: .0211864412
+    paddingRight: .0211864412
+    paddingTop: 0
+    paddingBottom: .0810810775
+  - name: shilian_7
+    outer:
+      serializedVersion: 2
+      x: 512
+      y: 74
+      width: 34
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 512
+      y: 74
+      width: 34
+      height: 43
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: 0
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_4
+    outer:
+      serializedVersion: 2
+      x: 515
+      y: 218
+      width: 35
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 515
+      y: 218
+      width: 35
+      height: 43
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_5
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 17
+      width: 32
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 17
+      width: 32
+      height: 43
+    rotated: 0
+    paddingLeft: .0625
+    paddingRight: .03125
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_1
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 55
+      width: 32
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 55
+      width: 32
+      height: 43
+    rotated: 0
+    paddingLeft: .0625
+    paddingRight: .03125
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_9
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 267
+      width: 34
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 267
+      width: 34
+      height: 43
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: 0
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_3
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 135
+      width: 33
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 135
+      width: 33
+      height: 43
+    rotated: 0
+    paddingLeft: .0303030312
+    paddingRight: .0303030312
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_8
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 223
+      width: 34
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 223
+      width: 34
+      height: 43
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: 0
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_10
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 311
+      width: 51
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 311
+      width: 51
+      height: 43
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: shilian_6
+    outer:
+      serializedVersion: 2
+      x: 512
+      y: 118
+      width: 34
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 512
+      y: 118
+      width: 34
+      height: 43
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: 0
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_2
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 179
+      width: 33
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 179
+      width: 33
+      height: 43
+    rotated: 0
+    paddingLeft: .0303030312
+    paddingRight: .0303030312
+    paddingTop: .0232558139
+    paddingBottom: .0465116277
+  - name: shilian_11
+    outer:
+      serializedVersion: 2
+      x: 352
+      y: 369
+      width: 28
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 352
+      y: 369
+      width: 28
+      height: 22
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_044
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 274
+      width: 46
+      height: 44
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 274
+      width: 46
+      height: 44
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: .173913047
+    paddingTop: 0
+    paddingBottom: .0681818202
+  - name: hero_public_045
+    outer:
+      serializedVersion: 2
+      x: 875
+      y: 370
+      width: 33
+      height: 31
+    inner:
+      serializedVersion: 2
+      x: 875
+      y: 370
+      width: 33
+      height: 31
+    rotated: 0
+    paddingLeft: .303030312
+    paddingRight: .333333343
+    paddingTop: .290322572
+    paddingBottom: .225806445
+  - name: hero_public_048
+    outer:
+      serializedVersion: 2
+      x: 654
+      y: 323
+      width: 34
+      height: 39
+    inner:
+      serializedVersion: 2
+      x: 654
+      y: 323
+      width: 34
+      height: 39
+    rotated: 0
+    paddingLeft: .294117659
+    paddingRight: .294117659
+    paddingTop: .0769230798
+    paddingBottom: .128205135
+  - name: hero_public_047
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 99
+      width: 40
+      height: 35
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 99
+      width: 40
+      height: 35
+    rotated: 0
+    paddingLeft: .174999997
+    paddingRight: .174999997
+    paddingTop: .200000003
+    paddingBottom: .142857149
+  - name: hero_public_046
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 17
+      width: 37
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 17
+      width: 37
+      height: 37
+    rotated: 0
+    paddingLeft: .270270258
+    paddingRight: .189189196
+    paddingTop: .162162155
+    paddingBottom: .108108111
+  - name: hero_public_043
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 17
+      width: 39
+      height: 42
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 17
+      width: 39
+      height: 42
+    rotated: 0
+    paddingLeft: .205128208
+    paddingRight: .179487184
+    paddingTop: .095238097
+    paddingBottom: .0238095243
+  - name: hero_mofata_00
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 34
+      width: 108
+      height: 108
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 34
+      width: 108
+      height: 108
+    rotated: 0
+    paddingLeft: .027777778
+    paddingRight: .00925925933
+    paddingTop: .0185185187
+    paddingBottom: .0185185187
+  - name: hero_mofata_03
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 211
+      width: 131
+      height: 50
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 211
+      width: 131
+      height: 50
+    rotated: 0
+    paddingLeft: .19847329
+    paddingRight: .0458015278
+    paddingTop: .0799999982
+    paddingBottom: 0
+  - name: hero_mofata_01
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 83
+      width: 78
+      height: 78
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 83
+      width: 78
+      height: 78
+    rotated: 0
+    paddingLeft: .0384615399
+    paddingRight: .012820513
+    paddingTop: .0384615399
+    paddingBottom: .012820513
+  - name: hero_public_008
+    outer:
+      serializedVersion: 2
+      x: 681
+      y: 440
+      width: 111
+      height: 2
+    inner:
+      serializedVersion: 2
+      x: 713
+      y: 440
+      width: 47
+      height: 2
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shengjichenggong_01
+    outer:
+      serializedVersion: 2
+      x: 551
+      y: 433
+      width: 129
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 551
+      y: 433
+      width: 129
+      height: 41
+    rotated: 0
+    paddingLeft: .0465116277
+    paddingRight: .0387596898
+    paddingTop: .146341458
+    paddingBottom: .073170729
+  - name: 0_00009
+    outer:
+      serializedVersion: 2
+      x: 654
+      y: 363
+      width: 36
+      height: 38
+    inner:
+      serializedVersion: 2
+      x: 654
+      y: 363
+      width: 36
+      height: 38
+    rotated: 0
+    paddingLeft: 1.27777779
+    paddingRight: 1.27777779
+    paddingTop: .973684192
+    paddingBottom: 1.39473689
+  - name: 0_00010
+    outer:
+      serializedVersion: 2
+      x: 691
+      y: 363
+      width: 36
+      height: 38
+    inner:
+      serializedVersion: 2
+      x: 691
+      y: 363
+      width: 36
+      height: 38
+    rotated: 0
+    paddingLeft: 1.27777779
+    paddingRight: 1.27777779
+    paddingTop: .973684192
+    paddingBottom: 1.39473689
+  - name: 0_00004
+    outer:
+      serializedVersion: 2
+      x: 600
+      y: 355
+      width: 53
+      height: 46
+    inner:
+      serializedVersion: 2
+      x: 600
+      y: 355
+      width: 53
+      height: 46
+    rotated: 0
+    paddingLeft: .716981113
+    paddingRight: .698113203
+    paddingTop: .652173936
+    paddingBottom: 1.13043475
+  - name: 0_00000
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 143
+      width: 128
+      height: 121
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 143
+      width: 128
+      height: 121
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: .05785124
+  - name: 0_00006
+    outer:
+      serializedVersion: 2
+      x: 478
+      y: 273
+      width: 69
+      height: 68
+    inner:
+      serializedVersion: 2
+      x: 478
+      y: 273
+      width: 69
+      height: 68
+    rotated: 0
+    paddingLeft: .434782594
+    paddingRight: .420289844
+    paddingTop: .411764711
+    paddingBottom: .470588237
+  - name: 0_00011
+    outer:
+      serializedVersion: 2
+      x: 728
+      y: 363
+      width: 36
+      height: 38
+    inner:
+      serializedVersion: 2
+      x: 728
+      y: 363
+      width: 36
+      height: 38
+    rotated: 0
+    paddingLeft: 1.27777779
+    paddingRight: 1.27777779
+    paddingTop: .973684192
+    paddingBottom: 1.39473689
+  - name: 0_00003
+    outer:
+      serializedVersion: 2
+      x: 318
+      y: 5
+      width: 40
+      height: 61
+    inner:
+      serializedVersion: 2
+      x: 318
+      y: 5
+      width: 40
+      height: 61
+    rotated: 0
+    paddingLeft: 1.14999998
+    paddingRight: 1.04999995
+    paddingTop: .409836054
+    paddingBottom: .688524604
+  - name: 0_00008
+    outer:
+      serializedVersion: 2
+      x: 318
+      y: 67
+      width: 63
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 318
+      y: 67
+      width: 63
+      height: 73
+    rotated: 0
+    paddingLeft: .714285731
+    paddingRight: .317460328
+    paddingTop: .506849289
+    paddingBottom: .246575341
+  - name: 0_00005
+    outer:
+      serializedVersion: 2
+      x: 223
+      y: 5
+      width: 61
+      height: 55
+    inner:
+      serializedVersion: 2
+      x: 223
+      y: 5
+      width: 61
+      height: 55
+    rotated: 0
+    paddingLeft: .590163946
+    paddingRight: .508196712
+    paddingTop: .545454562
+    paddingBottom: .781818211
+  - name: 0_00002
+    outer:
+      serializedVersion: 2
+      x: 462
+      y: 73
+      width: 49
+      height: 88
+    inner:
+      serializedVersion: 2
+      x: 462
+      y: 73
+      width: 49
+      height: 88
+    rotated: 0
+    paddingLeft: .795918345
+    paddingRight: .816326559
+    paddingTop: .113636367
+    paddingBottom: .340909094
+  - name: 0_00007
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 17
+      width: 77
+      height: 65
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 17
+      width: 77
+      height: 65
+    rotated: 0
+    paddingLeft: .337662339
+    paddingRight: .324675322
+    paddingTop: .55384618
+    paddingBottom: .41538462
+  - name: 0_00001
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 31
+      width: 93
+      height: 109
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 31
+      width: 93
+      height: 109
+    rotated: 0
+    paddingLeft: .172043011
+    paddingRight: .204301074
+    paddingTop: 0
+    paddingBottom: .174311921
+  - name: 0_00012
+    outer:
+      serializedVersion: 2
+      x: 765
+      y: 363
+      width: 36
+      height: 38
+    inner:
+      serializedVersion: 2
+      x: 765
+      y: 363
+      width: 36
+      height: 38
+    rotated: 0
+    paddingLeft: 1.27777779
+    paddingRight: 1.27777779
+    paddingTop: .973684192
+    paddingBottom: 1.39473689
+  - name: hero_public_005
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 342
+      width: 167
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 342
+      width: 167
+      height: 56
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_004
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 399
+      width: 167
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 399
+      width: 167
+      height: 56
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_037
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 456
+      width: 167
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 456
+      width: 167
+      height: 56
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_bingzhongzhaomu_yizhaohuan_08
+    outer:
+      serializedVersion: 2
+      x: 383
+      y: 262
+      width: 94
+      height: 79
+    inner:
+      serializedVersion: 2
+      x: 383
+      y: 262
+      width: 94
+      height: 79
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .0126582282
+    paddingBottom: 0
+  - name: hero_bingzhongzhaomu_manxing_07
+    outer:
+      serializedVersion: 2
+      x: 223
+      y: 61
+      width: 94
+      height: 79
+    inner:
+      serializedVersion: 2
+      x: 223
+      y: 61
+      width: 94
+      height: 79
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: .0126582282
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

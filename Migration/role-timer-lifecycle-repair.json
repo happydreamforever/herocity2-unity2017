@@ -1,0 +1,12 @@
+{
+  "trigger": "Release normal logout and login in the same process logs duplicate FightValue identifier",
+  "cause": "Persistent GameInit retains both role timer components; OnDestroy did not remove identifiers or interval entries",
+  "files": [
+    "Assets/Scripts/UI/HeroTower/LoopTimer.cs",
+    "Assets/Scripts/Business/Modules/SceneControl.cs",
+    "Assets/Scripts/UI/UIControl/InitGame.cs"
+  ],
+  "repair": "Remove and unregister role timers on login scene transition and before role timer startup; skip deferred-destroy components when reusing timers; clean all registries on destroy",
+  "runtime_retest": "Verification/role-timer-lifecycle-regression-20261110.json",
+  "evidence": "Verification/runtime-errors-release-relogin-20261110.json"
+}

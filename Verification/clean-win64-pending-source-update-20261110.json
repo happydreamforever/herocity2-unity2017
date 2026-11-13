@@ -1,0 +1,15 @@
+{
+  "reason": "Reconcile runtime fixes identified after snapshot creation, then rebuild both Windows players before promotion.",
+  "files": [
+    "Assets/Scripts/Business/PVE/PVEAnimationController.cs",
+    "Assets/Scripts/AudioManager/AudioManagerControl.cs",
+    "Assets/Scripts/UI/Loading/LoadingControl.cs",
+    "Assets/Scripts/Main/MigrationRuntimeLog.cs",
+    "Assets/Scripts/Main/MigrationRuntimeLog.cs.meta",
+    "Assets/Scripts/UI/HeroTower/LoopTimer.cs",
+    "Assets/Scripts/Business/Modules/SceneControl.cs",
+    "Assets/Scripts/UI/UIControl/InitGame.cs"
+  ],
+  "promotion_allowed": true,
+  "reconciled_by": "background-win64-source-reconcile-20261110-process.json"
+}

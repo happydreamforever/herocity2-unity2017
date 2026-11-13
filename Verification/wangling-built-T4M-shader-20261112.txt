@@ -1,0 +1,227 @@
+//////////////////////////////////////////
+//
+// NOTE: This is *not* a valid shader file
+//
+///////////////////////////////////////////
+Shader "T4MShaders/ShaderModel2/Diffuse/T4M 4 Textures" {
+Properties {
+
+_Splat0 ("Layer 1", 2D) = "white" { }
+
+_Splat1 ("Layer 2", 2D) = "white" { }
+
+_Splat2 ("Layer 3", 2D) = "white" { }
+
+_Splat3 ("Layer 4", 2D) = "white" { }
+
+_Control ("Control (RGBA)", 2D) = "white" { }
+
+_MainTex ("Never Used", 2D) = "white" { }
+
+}
+SubShader {
+ Tags { "RenderType" = "Opaque" "SplatCount" = "4" }
+ Pass {
+ Name "FORWARD"
+  Tags { "LIGHTMODE" = "FORWARDBASE" "RenderType" = "Opaque" "SHADOWSUPPORT" = "true" "SplatCount" = "4" }
+  GpuProgramID 13358
+Program "vp" {
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "SHADOWS_SCREEN" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "SHADOWS_SCREEN" "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "VERTEXLIGHT_ON" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "LIGHTPROBE_SH" "VERTEXLIGHT_ON" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "SHADOWS_SCREEN" "VERTEXLIGHT_ON" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "SHADOWS_SCREEN" "LIGHTPROBE_SH" "VERTEXLIGHT_ON" }
+"// shader disassembly not supported on DXBC"
+}
+}
+Program "fp" {
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "SHADOWS_SCREEN" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" "SHADOWS_SCREEN" "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+}
+}
+ Pass {
+ Name "FORWARD"
+  Tags { "LIGHTMODE" = "FORWARDADD" "RenderType" = "Opaque" "SplatCount" = "4" }
+ ZWrite Off
+  GpuProgramID 130294
+Program "vp" {
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "POINT" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "SPOT" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "POINT_COOKIE" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL_COOKIE" }
+"// shader disassembly not supported on DXBC"
+}
+}
+Program "fp" {
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "POINT" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "SPOT" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "POINT_COOKIE" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "DIRECTIONAL_COOKIE" }
+"// shader disassembly not supported on DXBC"
+}
+}
+}
+ Pass {
+ Name "PREPASS"
+  Tags { "LIGHTMODE" = "PREPASSBASE" "RenderType" = "Opaque" "SplatCount" = "4" }
+  GpuProgramID 172723
+Program "vp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+}
+Program "fp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+}
+}
+ Pass {
+ Name "PREPASS"
+  Tags { "LIGHTMODE" = "PREPASSFINAL" "RenderType" = "Opaque" "SplatCount" = "4" }
+ ZWrite Off
+  GpuProgramID 219314
+Program "vp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" "UNITY_HDR_ON" }
+"// shader disassembly not supported on DXBC"
+}
+}
+Program "fp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" "UNITY_HDR_ON" }
+"// shader disassembly not supported on DXBC"
+}
+}
+}
+ Pass {
+ Name "DEFERRED"
+  Tags { "LIGHTMODE" = "DEFERRED" "RenderType" = "Opaque" "SplatCount" = "4" }
+  GpuProgramID 296388
+Program "vp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" "UNITY_HDR_ON" }
+"// shader disassembly not supported on DXBC"
+}
+}
+Program "fp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" }
+"// shader disassembly not supported on DXBC"
+}
+SubProgram "d3d11 " {
+Keywords { "LIGHTPROBE_SH" "UNITY_HDR_ON" }
+"// shader disassembly not supported on DXBC"
+}
+}
+}
+ Pass {
+ Name "META"
+  Tags { "LIGHTMODE" = "META" "RenderType" = "Opaque" "SplatCount" = "4" }
+ Cull Off
+  GpuProgramID 365769
+Program "vp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+}
+Program "fp" {
+SubProgram "d3d11 " {
+"// shader disassembly not supported on DXBC"
+}
+}
+}
+}
+Fall back "Diffuse"
+}

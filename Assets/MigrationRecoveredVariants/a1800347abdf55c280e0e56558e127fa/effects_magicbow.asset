@@ -1,0 +1,2443 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Effects_StabBow_02
+  m_Shader: {fileID: 0}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Floats: []
+    m_Colors: []
+--- !u!21 &3
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Effects_StabBow_03
+  m_Shader: {fileID: 0}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Floats: []
+    m_Colors: []
+--- !u!21 &4
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Effects_StabBow_04
+  m_Shader: {fileID: 0}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Floats: []
+    m_Colors: []
+--- !u!21 &5
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Effects_StabBow_05
+  m_Shader: {fileID: 0}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Floats: []
+    m_Colors: []
+--- !u!21 &6
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Effects_StabBow_06
+  m_Shader: {fileID: 0}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Floats: []
+    m_Colors: []
+--- !u!43 &7
+Mesh:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Cylinder001
+  serializedVersion: 8
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 24
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 10
+    localAABB:
+      m_Center: {x: -5.114024, y: 12.672799, z: 0}
+      m_Extent: {x: 5.000005, y: 12.080459, z: 25}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200000002000300040001000000040005000100060005000400060007000500080007000600080009000700
+  m_Skin: []
+  m_VertexData:
+    m_CurrentChannels: 139
+    m_VertexCount: 10
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 32
+      format: 0
+      dimension: 4
+    m_DataSize: 480
+    _typelessdata: 10d321c1874d8f410000c8c1000080bf000000000000000088d93e3f13c58f3c000000000000803f00000000000080bf10d321c1874d8f410000c841000080bf000000000000000088d93e3f6a117f3f000000000000803f00000000000080bfae860ec1ac06c6410000c8415c1c7cbfd8d0313e000000000ae27c3f6a117f3fd8d0313e5c1c7c3f00000000000080bfae860ec1ac06c6410000c8c15c1c7cbfd9d0313e000000000ae27c3f13c58f3cd9d0313e5c1c7c3f00000000000080bfaa860ec1b62831410000c8c1af8f70bf531dafbe00000000fed0003f13c58f3c531dafbeaf8f703f00000000000080bfaa860ec1b62831410000c841af8f70bf541dafbe00000000fed0003f6a117f3f541dafbeaf8f703f00000000000080bfc8eaadc0b6d3a1400000c8c1771b44bfc28d24bf00000000f190853e13c58f3cc28d24bf771b443f00000000000080bfc8eaadc0b6d3a1400000c841771b44bfc38d24bf00000000f190853e6a117f3fc38d24bf761b443f00000000000080bf0083e9bda0a3173f0000c8c1b58d24bf831b44bf00000000ecfe973c13c58f3c821b44bfb48d243f00000000000080bf0083e9bda0a3173f0000c841b68d24bf821b44bf00000000ecfe973c6a117f3f811b44bfb58d243f00000000000080bf
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -5.114024, y: 12.672799, z: 0}
+    m_Extent: {x: 5.000005, y: 12.080459, z: 25}
+  m_MeshUsageFlags: 1
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  m_MeshOptimized: 0
+--- !u!43 &8
+Mesh:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: arrow
+  serializedVersion: 8
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 186
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 94
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 20.809269}
+      m_Extent: {x: 1.6211537, y: 3.9769375, z: 35.006283}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200000003000100020004000000030005000100060007000800060009000700070009000a0007000a000b0009000c000a0009000d000c000e000d0009000e0009000f0010000b001100100012000b00130012001000130010001400150011000c00150010001100160010001500160015001700180019001a0018001b0019001b001c0019001d001c001b001e001c001f0020001e001f0020001f002100220023001e00240025002600240027002500280029002a0028002b0029002c002d002e002c002f002d002c0030002f002c00310030002d0032002e002d003300320034003500360034003700350035003800360035003900380034003a00370034003b003a003c003d003e003f0040004100420043004400420045004300460047004800460049004700480047004a0048004a004b004c004d004e004c004f004d005000510052005000530051005200510054005200540055005600570058005600590057005a005b005c005a005d005b00
+  m_Skin: []
+  m_VertexData:
+    m_CurrentChannels: 139
+    m_VertexCount: 94
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 32
+      format: 0
+      dimension: 4
+    m_DataSize: 4512
+    _typelessdata: deb5573f4ecb71bf6b52514200000000c734c73e2cd46b3f4a24733f9acfbb3e0000803f00000000000000000000803fdeb557bf4ecb713f6b52514200000000c734c7be2cd46b3f4a24733f3318223f0000803f00000000000000000000803fdeb557bf4ecb71bf6b52514200000000c734c73e2cd46b3f4a24733f98cfbb3e0000803f00000000000000000000803fdeb5573f4ecb713f6b52514200000000c734c7be2cd46b3f4a24733f3418223f0000803f00000000000000000000803f0000000025867ec020435f42000000003720413ffb0a283f44df7f3f00f4023a0000803f0000000000000000000080bf0000000025867e4020435f4200000000372041bffb0a283f44df7f3f43df7f3f0000803f00000000000000000000803fdeb5573f4ecb71bf0000000061cb333f5b4b32bfe3c916bee2f24f3e9acfbb3e8523d63d245ad4bd91357d3f000080bf62e096bfda1ea9bf40a25840fc6434bf5da435bf000000000fb4803e949ca03e00000000000000000000803f000080bfdeb557bf4ecb71bf0000000061cb33bf5b4b32bfe3c916bee2f24f3e98cfbb3e8523d6bd245ad4bd91357d3f0000803f62e0963fda1ea9bf40a25840fc64343f5da435bf000000000fb4803e979ca03e00000000000000000000803f000080bfdeb5573f4ecb71bf40a2d84061cb333f5a4b32bfe3c9163eae6e993e9acfbb3e8523d6bd235ad43d91357d3f000080bfdeb557bf4ecb71bf40a2d84061cb33bf5a4b32bfe3c9163eae6e993e98cfbb3e8523d63d235ad43d91357d3f0000803fdeb5573f4ecb713f40a2d84061cb333f5a4b323fe3c9163eae6e993e3418223f8523d6bd235ad4bd91357d3f000080bf62e0963fda1ea93f40a25840fc64343f5da4353f000000000fb4803eb6b12f3f2c7b84b23b9283320000803f000080bfdeb5573f4ecb713f0000000061cb333f5b4b323fe3c916bee2f24f3e3418223ff007813dcab7143e90c57c3f000080bfdeb5573f4ecb71bf0000000061cb333f5b4b32bfe3c916bee2f24f3e9acfbb3e90384c3c807847be64137b3f000080bf62e096bfda1ea93f40a25840fc6434bf5da4353f000000000fb4803eb4b12f3f217b84322f9283320000803f0000803fdeb557bf4ecb713f40a2d84061cb33bf5a4b323fe3c9163eae6e993e3318223f5e92ea3d40b4bfbd0c2f7d3f0000803f62e096bfda1ea9bf40a25840fc6434bf5da435bf000000000fb4803e949ca03e2d7b84323b9283b20000803f0000803fdeb557bf4ecb71bf0000000061cb33bf5b4b32bfe3c916bee2f24f3e98cfbb3ef10781bdcab714be90c57c3f0000803fdeb557bf4ecb713f0000000061cb33bf5b4b323fe3c916bee2f24f3e3318223f82384cbc8178473e64137b3f0000803f62e0963fda1ea93f40a25840fc64343f5da4353f000000000fb4803eb6b12f3f00000000000000000000803f0000803fdeb557bf4ecb713f0000000061cb33bf5b4b323fe3c916bee2f24f3e3318223f8523d6bd245ad43d91357d3f0000803fdeb5573f4ecb713f0000000061cb333f5b4b323fe3c916bee2f24f3e3418223f8523d63d245ad43d91357d3f000080bfdeb5573f4ecb71bf0000000043ac253f018903bf4c2d103fe2f24f3e9acfbb3e609603bf2bc3803e42f1513f000080bff781cf3fd4db1340390009c08ae62c3f3fd3373f4e082c3ed2ab303e6a65533fd3dc85bd48ac2cbe59c77b3f000080bfdeb5573f4ecb713f0000000043ac253f0189033f4c2d103fe2f24f3e3418223f1e38f4bed5549bbed52b533f000080bff781cf3fd4db13c0390009c08ae62c3f3fd337bf4e082c3ed2ab303e606a323e86a793bdf852263ee2ec7b3f000080bf0000000000000000f62663c10000000000000000000080bf00f0023a0000003f0000803f0000000000000000000080bff781cfbfd4db13c0390009c08ae62cbf3fd337bf4e082c3ed2ab303e586a323ee82a963e8e2a57bd2e5f743f000080bff781cfbfd4db1340390009c08ae62cbf3fd3373f4e082c3ed2ab303e6865533f86a7933df85226bee2ec7b3f0000803ff781cfbfd4db13c0390009c08ae62cbf3fd337bf4e082c3ed2ab303e586a323ed3dc853d48ac2c3e59c77b3f0000803fdeb557bf4ecb713f0000000043ac25bf0189033f4c2d103fe2f24f3e3318223f6096033f2ac380be42f1513f0000803fdeb557bf4ecb71bf0000000043ac25bf018903bf4c2d103fe2f24f3e98cfbb3e1d38f43ed6549b3ed52b533f0000803ff781cf3fd4db1340390009c08ae62c3f3fd3373f4e082c3ed2ab303e6a65533fe82a96be8e2a573d2e5f743f0000803f0000000000000000f62663c10000000000000000000080bf00f0023a0000003f000080bf98fc8b34000000000000803fdeb5573f4ecb713f0000000043ac253f0189033f4c2d103fe2f24f3e3418223f6d72c6bea19f5b3fd7b2acbe0000803ff781cfbfd4db1340390009c08ae62cbf3fd3373f4e082c3ed2ab303e6865533fb8baeb3db29ffabd885c7c3f0000803fdeb557bf4ecb713f0000000043ac25bf0189033f4c2d103fe2f24f3e3318223f6d72c63ea19f5b3fd7b2acbe000080bff781cf3fd4db1340390009c08ae62c3f3fd3373f4e082c3ed2ab303e6a65533fb8baebbdb29ffabd885c7c3f0000803fdeb557bf4ecb71bf0000000043ac25bf018903bf4c2d103fe2f24f3e98cfbb3e6d72c6bea19f5b3fd7b2ac3e000080bff781cf3fd4db13c0390009c08ae62c3f3fd337bf4e082c3ed2ab303e606a323eb8baebbdb29ffa3d885c7c3f000080bfdeb5573f4ecb71bf0000000043ac253f018903bf4c2d103fe2f24f3e9acfbb3e6d72c63ea19f5b3fd7b2ac3e0000803ff781cfbfd4db13c0390009c08ae62cbf3fd337bf4e082c3ed2ab303e586a323eb8baeb3db29ffa3d885c7c3f000080bfdeb557bf4ecb71bf2a5b3042450d7fbfe119b0bd000000007e09553f98cfbb3e600fb1b706388039ffff7f3f0000803fdeb557bf4ecb713f6b525142cb8e7cbf0e5c273e000000004a24733f3318223f00000000000000000000803f0000803fdeb557bf4ecb713f2a5b3042450d7fbfe119b03d000000007e09553f3318223ffb89b1b7cf9080b9ffff7f3f0000803fdeb557bf4ecb71bf6b525142cb8e7cbf0f5c27be000000004a24733f98cfbb3e00000000000000000000803f0000803f0000000025867ec020435f429ea776bf571389be0000000044df7f3f00f4023a00000000000000000000803f0000803f0000000025867ec0df4b3e429ea776bf581389be0000000078c4613f00f4023a00000000000000000000803f0000803f0000000025867e40df4b3e429ea776bf5713893e0000000078c4613f43df7f3f00000000000000000000803f0000803f0000000025867e4020435f429ea776bf5713893e0000000044df7f3f43df7f3f00000000000000000000803f0000803fdeb5573f4ecb713f2a5b3042450d7f3fe119b03d000000007e09553f3418223f600fb137063880b9ffff7f3f000080bfdeb5573f4ecb71bf6b525142cb8e7c3f0e5c27be000000004a24733f9acfbb3e00000000000000000000803f000080bfdeb5573f4ecb71bf2a5b3042450d7f3fe119b0bd000000007e09553f9acfbb3efb89b137cf908039ffff7f3f000080bfdeb5573f4ecb713f6b525142cb8e7c3f0f5c273e000000004a24733f3418223f00000000000000000000803f000080bf0000000025867ec0df4b3e429ea7763f571389be0000000078c4613f00f4023a00000000000000000000803f000080bf0000000025867ec020435f429ea7763f571389be0000000044df7f3f00f4023a00000000000000000000803f000080bf0000000025867e4020435f429ea7763f5713893e0000000044df7f3f43df7f3f00000000000000000000803f000080bf0000000025867e40df4b3e429ea7763f5813893e0000000078c4613f43df7f3f00000000000000000000803f000080bfdeb5573f4ecb71bf2a5b304200000000372041bffa0a28bf7e09553f9acfbb3e0000803f00000000000000000000803f0000000025867ec0df4b3e4200000000372041bffb0a28bf78c4613f00f4023a0000803f00000000000000000000803fdeb557bf4ecb71bf2a5b304200000000372041bffa0a28bf7e09553f98cfbb3e0000803f00000000000000000000803fdeb557bf4ecb713f2a5b3042000000003720413ffa0a28bf7e09553f3318223f0000803f0000000000000000000080bf0000000025867e40df4b3e42000000003720413ffb0a28bf78c4613f43df7f3f0000803f0000000000000000000080bfdeb5573f4ecb713f2a5b3042000000003720413ffa0a28bf7e09553f3418223f0000803f0000000000000000000080bfdeb557bf4ecb71bf40a2d8403cfb34bf450c35bf22aceb3bae6e993e98cfbb3eaa0e35bfe2f8343f0e66e9bb000080bf4659403f8a9b57bf4163ce41b70d353f2ffc34bf12a918b98639123f2632c33e2ffc34bfb70d35bfcd2797b8000080bf465940bf8a9b57bf4163ce41b70d35bf2ffc34bf12a918b98639123f2432c33e2ffc34bfb70d353f7d546639000080bfdeb5573f4ecb71bf40a2d8403cfb343f450c35bf22aceb3bae6e993e9acfbb3ecf9c5fbd97fa35bd755d7f3f000080bfdeb557bf4ecb713f40a2d8403cfb34bf450c353f22aceb3bae6e993e3318223ff3e8763c1a71a03bc6f77f3f0000803f465940bf8a9b57bf4163ce41b70d35bf2ffc34bf12a918b98639123f2432c33eb7cdc4b819feeab80000803f0000803f465940bf8a9b573f4163ce41b70d35bf2ffc343f12a918b98639123fed661e3f808becb8763cc3380000803f0000803fdeb557bf4ecb71bf40a2d8403cfb34bf450c35bf22aceb3bae6e993e98cfbb3ef683833cc6adc0bb6cf67f3f0000803fdeb557bf4ecb71bf2a5b3042ccfa34bf830c35bfaa2ef5bb7e09553f98cfbb3e4520dcbb30437dbb08fe7f3f0000803fdeb557bf4ecb713f2a5b3042ccfa34bf830c353faa2ef5bb7e09553f3318223fe240dcbbfd017d3b08fe7f3f0000803fdeb5573f4ecb713f40a2d8403cfb343f450c353f22aceb3bae6e993e3418223faa0e353fe2f834bf0e66e9bb0000803f465940bf8a9b573f4163ce41b70d35bf2ffc343f12a918b98639123fed661e3f2ffc343fb70d353fcd2797b80000803f4659403f8a9b573f4163ce41b70d353f2ffc343f12a918b98639123fee661e3f2ffc343fb70d35bf7d5466390000803fdeb557bf4ecb713f40a2d8403cfb34bf450c353f22aceb3bae6e993e3318223fc79c5f3d8ffa353d755d7f3f0000803fdeb5573f4ecb71bf40a2d8403cfb343f450c35bf22aceb3bae6e993e9acfbb3ef8e876bc2571a0bbc6f77f3f000080bf4659403f8a9b573f4163ce41b70d353f2ffc343f12a918b98639123fee661e3fb7cdc43819feea380000803f000080bf4659403f8a9b57bf4163ce41b70d353f2ffc34bf12a918b98639123f2632c33e808bec38763cc3b80000803f000080bfdeb5573f4ecb713f40a2d8403cfb343f450c353f22aceb3bae6e993e3418223ff48383bcbfadc03b6cf67f3f000080bfdeb5573f4ecb713f2a5b3042ccfa343f830c353faa2ef5bb7e09553f3418223f4520dc3b30437d3b08fe7f3f000080bfdeb5573f4ecb71bf2a5b3042ccfa343f830c35bfaa2ef5bb7e09553f9acfbb3ee240dc3bfd017dbb08fe7f3f000080bf465940bf8a9b57bf4163ce41b70d35bf2ffc34bf12a918b98639123f2432c33e2ffc343fb70d35bf082d9db8000080bfdeb5573f4ecb71bf2a5b3042ccfa343f830c35bfaa2ef5bb7e09553f9acfbb3e190f353f29f8343f7a2af73b000080bfdeb557bf4ecb71bf2a5b3042ccfa34bf830c35bfaa2ef5bb7e09553f98cfbb3e190f353f40f834bf3cfff2bb000080bf4659403f8a9b57bf4163ce41b70d353f2ffc34bf12a918b98639123f2632c33e2ffc343fb70d353fdb516339000080bf4659403f8a9b573f4163ce41b70d353f2ffc343f12a918b98639123fee661e3f2ffc34bfb70d353f082d9db80000803fdeb557bf4ecb713f2a5b3042ccfa34bf830c353faa2ef5bb7e09553f3318223f190f35bf29f834bf7a2af73b0000803fdeb5573f4ecb713f2a5b3042ccfa343f830c353faa2ef5bb7e09553f3418223f190f35bf40f8343f3cfff2bb0000803f465940bf8a9b573f4163ce41b70d35bf2ffc343f12a918b98639123fed661e3f2ffc34bfb70d35bfdb5163390000803f
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 20.809269}
+    m_Extent: {x: 1.6211537, y: 3.9769375, z: 35.006283}
+  m_MeshUsageFlags: 0
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  m_MeshOptimized: 0
+--- !u!74 &9
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Effects_StabBow_01
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: -0.00000029460102, y: 1.0238442, z: 0.73852074}
+        inSlope: {x: 9.040105e-35, y: 0, z: 30.068897}
+        outSlope: {x: 3.756612e-39, y: 0, z: 31.474478}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.25
+        value: {x: -0.00000029460102, y: 1.0238442, z: 13.877645}
+        inSlope: {x: 9.040105e-35, y: 0, z: 31.401674}
+        outSlope: {x: 3.756612e-39, y: 0, z: 30.068897}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: -0.19458777, y: 0.25697523, z: 61.00092}
+        inSlope: {x: 0, y: 0, z: 456.91885}
+        outSlope: {x: 0, y: 0, z: 456.91885}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.21666667
+        value: {x: -0.19458777, y: 0.25697523, z: 160}
+        inSlope: {x: 0, y: 0, z: 455.6831}
+        outSlope: {x: 0, y: 0, z: -2171.5408}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.23333333
+        value: {x: -0.19458777, y: 0.25697523, z: 95.34638}
+        inSlope: {x: 0, y: 0, z: -2366.342}
+        outSlope: {x: 0, y: 0, z: -2366.342}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.25
+        value: {x: -0.19458777, y: 0.25697523, z: 81.12193}
+        inSlope: {x: 0, y: 0, z: -853.467}
+        outSlope: {x: 0, y: 0, z: -853.467}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: arrow_til
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 2.4446354, y: 0.87534666, z: 1}
+        inSlope: {x: 72.55544, y: 0, z: 0}
+        outSlope: {x: 72.55544, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.21666667
+        value: {x: 18.164982, y: 0.87534666, z: 1}
+        inSlope: {x: -197.60297, y: 0, z: 0}
+        outSlope: {x: -197.60297, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.23333333
+        value: {x: 10.368959, y: 0.87534666, z: 1}
+        inSlope: {x: -467.76138, y: 0, z: 0}
+        outSlope: {x: -467.76138, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: arrow_til
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.20000002
+        value: 1
+        inSlope: -11.999999
+        outSlope: -11.999999
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.25000003
+        value: 0
+        inSlope: -11.999999
+        outSlope: -11.999999
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.20000002
+        value: 0.4
+        inSlope: -4.7999997
+        outSlope: -2.5508435
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.26666668
+        value: 0.0019184239
+        inSlope: -6.381497
+        outSlope: -4.7999997
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: arrow_glow
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.21666667
+        value: 0.4392157
+        inSlope: -8.784311
+        outSlope: -8.784311
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.26666668
+        value: 0
+        inSlope: -8.784311
+        outSlope: -8.784311
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: arrow_til
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 12
+        outSlope: 12
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.016666668
+        value: 0.2
+        inSlope: 6
+        outSlope: -0.01101724
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.2
+        value: 0.2
+        inSlope: -0.02844035
+        outSlope: -1.1645386
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.33333334
+        value: 0
+        inSlope: -1.5
+        outSlope: -1.5
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: arrow_glow2
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!74 &10
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: stabbow_01_1
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: -0, y: 0, z: 3.2620587}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.16666667
+        value: {x: -0, y: 0, z: 3.2620587}
+        inSlope: {x: -0.08425452, y: 0, z: 0.00000053644186}
+        outSlope: {x: -0.08425452, y: 0, z: 0.00000053644186}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8333333
+        value: {x: -0.112339355, y: 0, z: 3.2620595}
+        inSlope: {x: -0.16850904, y: 0, z: 0.0000010728837}
+        outSlope: {x: -0.16850904, y: 0, z: 0.0000010728837}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+        inSlope: {x: 0.41946092, y: 0.23241006, z: 0}
+        outSlope: {x: 0.41946092, y: 0.23241006, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.16666667
+        value: {x: 0.11107106, y: 0.11107105, z: 0.13459493}
+        inSlope: {x: 0.30176705, y: 0.1623241, z: 0}
+        outSlope: {x: 0.30176705, y: 0.1623241, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8333333
+        value: {x: 0.23378652, y: 0.17256314, z: 0.13459493}
+        inSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        outSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1.317647
+        outSlope: 1.317647
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.33333334
+        value: 0.4392157
+        inSlope: 0.21960777
+        outSlope: 0.21960777
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8333333
+        value: 0
+        inSlope: -0.87843144
+        outSlope: -0.87843144
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!74 &11
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: stabbow_01_2
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.06666667
+        value: {x: -0.0000009684479, y: 0, z: 8.123931}
+        inSlope: {x: 0.000005810688, y: 0, z: 0}
+        outSlope: {x: 0.000005810688, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.23333333
+        value: {x: -0, y: 0, z: 8.123931}
+        inSlope: {x: -0.34084362, y: 0, z: 0}
+        outSlope: {x: -0.34084362, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.73333335
+        value: {x: -0.3408465, y: 0, z: 8.123931}
+        inSlope: {x: -0.681693, y: 0, z: 0}
+        outSlope: {x: -0.681693, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+        inSlope: {x: 1.0486523, y: 0.5810251, z: 0}
+        outSlope: {x: 1.0486523, y: 0.5810251, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.06666667
+        value: {x: 0.11107106, y: 0.11107105, z: 0.13459493}
+        inSlope: {x: 0.61636275, y: 0.33663163, z: 0}
+        outSlope: {x: 0.61636275, y: 0.33663163, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.7333333
+        value: {x: 0.23378652, y: 0.17256314, z: 0.13459493}
+        inSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        outSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.06666667
+        value: 0
+        inSlope: 2.6352937
+        outSlope: 2.6352937
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.23333336
+        value: 0.4392157
+        inSlope: 0.9882351
+        outSlope: -0.55362713
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.73333335
+        value: 0
+        inSlope: -0.8784314
+        outSlope: -0.8784314
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!74 &12
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: stabbow_01_3
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.06666667
+        value: {x: -0.0000012944627, y: 0, z: 10.858741}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.14999992
+        value: {x: -0.0000012944627, y: 0, z: 10.858741}
+        inSlope: {x: 0.000007766774, y: 0, z: 0}
+        outSlope: {x: 0.000007766774, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.31666663
+        value: {x: -0, y: 0, z: 10.858741}
+        inSlope: {x: -0.80461544, y: 0, z: 0}
+        outSlope: {x: -0.80461544, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.98333323
+        value: {x: -1.0728257, y: 0, z: 10.858741}
+        inSlope: {x: -1.6092386, y: 0, z: 0}
+        outSlope: {x: -1.6092386, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+        inSlope: {x: 0.46606785, y: 0.2582335, z: 0}
+        outSlope: {x: 0.46606785, y: 0.2582335, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.14999995
+        value: {x: 0.11107106, y: 0.11107105, z: 0.13459493}
+        inSlope: {x: 0.32507053, y: 0.17523581, z: 0}
+        outSlope: {x: 0.32507053, y: 0.17523581, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8166666
+        value: {x: 0.23378652, y: 0.17256314, z: 0.13459493}
+        inSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        outSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.15
+        value: -0.0034318564
+        inSlope: 2.6352947
+        outSlope: 2.6352947
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.31666663
+        value: 0.43578383
+        inSlope: 0.9882351
+        outSlope: -0.55362713
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.98333323
+        value: -0.0034318564
+        inSlope: -0.65882355
+        outSlope: -0.65882355
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!74 &13
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: stabbow_02_1
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: -0, y: 0, z: 3.2620587}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.16666667
+        value: {x: -0, y: 0, z: 3.2620587}
+        inSlope: {x: 0.42951998, y: 0, z: 0.00000053644186}
+        outSlope: {x: 0.42951998, y: 0, z: 0.00000053644186}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8333333
+        value: {x: 0.5726933, y: 0, z: 3.2620595}
+        inSlope: {x: 0.85903996, y: 0, z: 0.0000010728837}
+        outSlope: {x: 0.85903996, y: 0, z: 0.0000010728837}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+        inSlope: {x: 0.41946092, y: 0.23241006, z: 0}
+        outSlope: {x: 0.41946092, y: 0.23241006, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.16666667
+        value: {x: 0.11107106, y: 0.11107105, z: 0.13459493}
+        inSlope: {x: 0.30176705, y: 0.1623241, z: 0}
+        outSlope: {x: 0.30176705, y: 0.1623241, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8333333
+        value: {x: 0.23378652, y: 0.17256314, z: 0.13459493}
+        inSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        outSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: 0
+        inSlope: 1.317647
+        outSlope: 1.317647
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.33333334
+        value: 0.4392157
+        inSlope: 0.21960777
+        outSlope: 0.21960777
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8333333
+        value: 0
+        inSlope: -0.87843144
+        outSlope: -0.87843144
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!74 &14
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: stabbow_02_2
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.06666667
+        value: {x: -0.0000009684479, y: 0, z: 8.123931}
+        inSlope: {x: 0.000005810688, y: 0, z: 0}
+        outSlope: {x: 0.000005810688, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.23333333
+        value: {x: -0, y: 0, z: 8.123931}
+        inSlope: {x: 0.5201317, y: 0, z: 0}
+        outSlope: {x: 0.5201317, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.9
+        value: {x: 0.693505, y: 0, z: 8.123931}
+        inSlope: {x: 1.0402576, y: 0, z: 0}
+        outSlope: {x: 1.0402576, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+        inSlope: {x: 1.0486523, y: 0.5810251, z: 0}
+        outSlope: {x: 1.0486523, y: 0.5810251, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.06666667
+        value: {x: 0.11107106, y: 0.11107105, z: 0.13459493}
+        inSlope: {x: 0.61636275, y: 0.33663163, z: 0}
+        outSlope: {x: 0.61636275, y: 0.33663163, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.7333333
+        value: {x: 0.23378652, y: 0.17256314, z: 0.13459493}
+        inSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        outSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.06666667
+        value: 0
+        inSlope: 2.6352937
+        outSlope: 2.6352937
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.23333336
+        value: 0.4392157
+        inSlope: 0.9882351
+        outSlope: -0.55362713
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.9
+        value: 0
+        inSlope: -0.65882355
+        outSlope: -0.65882355
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!74 &15
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: stabbow_02_3
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.06666667
+        value: {x: -0.0000012944627, y: 0, z: 10.858741}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.14999992
+        value: {x: -0.0000012944627, y: 0, z: 10.858741}
+        inSlope: {x: 0.000007766774, y: 0, z: 0}
+        outSlope: {x: 0.000007766774, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.31666663
+        value: {x: -0, y: 0, z: 10.858741}
+        inSlope: {x: 1.0153418, y: 0, z: 0}
+        outSlope: {x: 1.0153418, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.98333323
+        value: {x: 1.3537836, y: 0, z: 10.858741}
+        inSlope: {x: 2.0306756, y: 0, z: 0}
+        outSlope: {x: 2.0306756, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+        inSlope: {x: 0.46606785, y: 0.2582335, z: 0}
+        outSlope: {x: 0.46606785, y: 0.2582335, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.14999995
+        value: {x: 0.11107106, y: 0.11107105, z: 0.13459493}
+        inSlope: {x: 0.32507053, y: 0.17523581, z: 0}
+        outSlope: {x: 0.32507053, y: 0.17523581, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.8166666
+        value: {x: 0.23378652, y: 0.17256314, z: 0.13459493}
+        inSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        outSlope: {x: 0.18407321, y: 0.092238136, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.15
+        value: -0.0034318564
+        inSlope: 2.6352947
+        outSlope: 2.6352947
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.31666663
+        value: 0.43578383
+        inSlope: 0.9882351
+        outSlope: -0.55362713
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.98333323
+        value: -0.0034318564
+        inSlope: -0.65882355
+        outSlope: -0.65882355
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!74 &16
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: stabbow_03
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 0.2, y: 0.2, z: 0.2}
+        inSlope: {x: 1.8000001, y: 1.8000001, z: 1.8000001}
+        outSlope: {x: 1.460228, y: 1.4319466, z: 1.4319466}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.33333334
+        value: {x: 0.35353613, y: 0.35353613, z: 0.35353613}
+        inSlope: {x: 0.093432225, y: 0.08229704, z: 0.09205331}
+        outSlope: {x: 1.8000001, y: 1.8000001, z: 1.8000001}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: 
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0.083333336
+        value: 0.5
+        inSlope: -2
+        outSlope: -2
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.33333334
+        value: 0
+        inSlope: -2
+        outSlope: -2
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
+--- !u!1 &18
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 33}
+  - component: {fileID: 61}
+  - component: {fileID: 48}
+  - component: {fileID: 74}
+  m_Layer: 0
+  m_Name: plane_02_3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &21
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 36}
+  - component: {fileID: 64}
+  - component: {fileID: 51}
+  - component: {fileID: 77}
+  m_Layer: 0
+  m_Name: plane_02_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &22
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 37}
+  - component: {fileID: 65}
+  - component: {fileID: 52}
+  - component: {fileID: 78}
+  m_Layer: 0
+  m_Name: plane_02_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &23
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 38}
+  - component: {fileID: 66}
+  - component: {fileID: 53}
+  - component: {fileID: 79}
+  m_Layer: 0
+  m_Name: plane_01_3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &24
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 39}
+  - component: {fileID: 67}
+  - component: {fileID: 54}
+  - component: {fileID: 80}
+  m_Layer: 0
+  m_Name: plane_01_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &25
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 40}
+  - component: {fileID: 68}
+  - component: {fileID: 55}
+  - component: {fileID: 81}
+  m_Layer: 0
+  m_Name: plane_01_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &26
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 41}
+  m_Layer: 0
+  m_Name: smook
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &27
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 42}
+  - component: {fileID: 69}
+  - component: {fileID: 56}
+  - component: {fileID: 82}
+  m_Layer: 0
+  m_Name: boom_01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &28
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 43}
+  - component: {fileID: 70}
+  - component: {fileID: 57}
+  m_Layer: 0
+  m_Name: arrow_til
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &29
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 44}
+  - component: {fileID: 71}
+  - component: {fileID: 58}
+  m_Layer: 0
+  m_Name: arrow_glow2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &30
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 45}
+  - component: {fileID: 72}
+  - component: {fileID: 59}
+  m_Layer: 0
+  m_Name: arrow_glow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &31
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 46}
+  - component: {fileID: 73}
+  - component: {fileID: 60}
+  - component: {fileID: 83}
+  m_Layer: 0
+  m_Name: arrow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &32
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 47}
+  m_Layer: 0
+  m_Name: effects_magicbow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &33
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_LocalRotation: {x: 0.23175906, y: 0.9716693, z: 0.010748422, w: 0.045067064}
+  m_LocalPosition: {x: -0.0000022647005, y: 0, z: 10.997684}
+  m_LocalScale: {x: 0.04116099, y: 0.072336, z: 0.13459496}
+  m_Children: []
+  m_Father: {fileID: 41}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &36
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_LocalRotation: {x: 0.2319753, y: 0.97257596, z: -0.0039071226, w: -0.016377496}
+  m_LocalPosition: {x: 0.26429224, y: -0.13522494, z: 7.0892344}
+  m_LocalScale: {x: 0.04116099, y: 0.072336, z: 0.13459496}
+  m_Children: []
+  m_Father: {fileID: 41}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &37
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_LocalRotation: {x: 0.2230336, y: 0.9742281, z: -0.008126233, w: -0.032706853}
+  m_LocalPosition: {x: 0.2946475, y: -0.14533734, z: 3.4344783}
+  m_LocalScale: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+  m_Children: []
+  m_Father: {fileID: 41}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &38
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_LocalRotation: {x: 0.008121923, y: 0.034049157, z: 0.23186585, w: 0.9721178}
+  m_LocalPosition: {x: 0.015188243, y: -0.00000023841858, z: 10.996709}
+  m_LocalScale: {x: 0.11107098, y: 0.111071, z: 0.13459498}
+  m_Children: []
+  m_Father: {fileID: 41}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &39
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_LocalRotation: {x: -0.032294124, y: -0.020124627, z: 0.29440537, w: 0.95492285}
+  m_LocalPosition: {x: -0.5593825, y: 0.0054883957, z: 8.047735}
+  m_LocalScale: {x: 0.041160908, y: 0.07233604, z: 0.13459493}
+  m_Children: []
+  m_Father: {fileID: 41}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &40
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_LocalRotation: {x: -0.018723205, y: -0.039610542, z: 0.21679257, w: 0.97523403}
+  m_LocalPosition: {x: 0.15106267, y: 0.044066608, z: 3.1660988}
+  m_LocalScale: {x: 0.11107106, y: 0.11107105, z: 0.13459493}
+  m_Children: []
+  m_Father: {fileID: 41}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &41
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 26}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 40}
+  - {fileID: 39}
+  - {fileID: 38}
+  - {fileID: 37}
+  - {fileID: 36}
+  - {fileID: 33}
+  m_Father: {fileID: 47}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &42
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_LocalRotation: {x: 0.7071068, y: -0.0000002528811, z: 0.0000002528811, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0.22744751, z: 0}
+  m_LocalScale: {x: 0.258461, y: 0.46650133, z: 0.258461}
+  m_Children: []
+  m_Father: {fileID: 47}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &43
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_LocalRotation: {x: 0.29850778, y: 0.6410095, z: -0.2985078, w: 0.6410094}
+  m_LocalPosition: {x: -0.19458777, y: 0.25697523, z: 61.00092}
+  m_LocalScale: {x: 2.4446354, y: 1.0707469, z: 1}
+  m_Children: []
+  m_Father: {fileID: 46}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &44
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 29}
+  m_LocalRotation: {x: -0.70710534, y: 0.0014495493, z: -0.0014496695, w: 0.70710534}
+  m_LocalPosition: {x: -0.28581885, y: -49.445816, z: 143}
+  m_LocalScale: {x: 20.73896, y: 44, z: 5.2225037}
+  m_Children: []
+  m_Father: {fileID: 46}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &45
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 30}
+  m_LocalRotation: {x: -0.691405, y: -0.14818676, z: 0.14818673, w: 0.69140476}
+  m_LocalPosition: {x: -0.19458026, y: 0.25697905, z: 29.157145}
+  m_LocalScale: {x: 2.4446273, y: 12.146624, z: 1}
+  m_Children: []
+  m_Father: {fileID: 46}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &46
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
+  m_LocalPosition: {x: -0.00000029460102, y: 1.5459237, z: 0.73852074}
+  m_LocalScale: {x: 0.031196877, y: 0.031196877, z: 0.031196877}
+  m_Children:
+  - {fileID: 45}
+  - {fileID: 44}
+  - {fileID: 43}
+  m_Father: {fileID: 47}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &47
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 32}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 46}
+  - {fileID: 42}
+  - {fileID: 41}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &48
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 4}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &51
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 4}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &52
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 4}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &53
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 4}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &54
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 4}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &55
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 4}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &56
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 5}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &57
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &58
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 29}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 6}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &59
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 30}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!23 &60
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_Materials:
+  - {fileID: 4}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+--- !u!33 &61
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Mesh: {fileID: 7}
+--- !u!33 &64
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Mesh: {fileID: 7}
+--- !u!33 &65
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Mesh: {fileID: 7}
+--- !u!33 &66
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_Mesh: {fileID: 7}
+--- !u!33 &67
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Mesh: {fileID: 7}
+--- !u!33 &68
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_Mesh: {fileID: 7}
+--- !u!33 &69
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Mesh: {fileID: 0}
+--- !u!33 &70
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 28}
+  m_Mesh: {fileID: 0}
+--- !u!33 &71
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 29}
+  m_Mesh: {fileID: 0}
+--- !u!33 &72
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 30}
+  m_Mesh: {fileID: 0}
+--- !u!33 &73
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_Mesh: {fileID: 8}
+--- !u!111 &74
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 18}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 15}
+  m_Animations:
+  - {fileID: 15}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!111 &77
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 21}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 14}
+  m_Animations:
+  - {fileID: 14}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!111 &78
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 22}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 13}
+  m_Animations:
+  - {fileID: 13}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!111 &79
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 23}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 12}
+  m_Animations:
+  - {fileID: 12}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!111 &80
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 24}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 11}
+  m_Animations:
+  - {fileID: 11}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!111 &81
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 25}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 10}
+  m_Animations:
+  - {fileID: 10}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!111 &82
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 27}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 16}
+  m_Animations:
+  - {fileID: 16}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
+--- !u!111 &83
+Animation:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 31}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 9}
+  m_Animations:
+  - {fileID: 9}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0

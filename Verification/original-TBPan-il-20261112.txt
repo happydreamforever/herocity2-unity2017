@@ -1,0 +1,131 @@
+System.Void TBPan::Awake()
+IL_0000: ldarg.0
+IL_0001: ldarg.0
+IL_0002: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0007: stfld UnityEngine.Transform TBPan::cachedTransform
+IL_000c: ret
+System.Void TBPan::Update()
+IL_0000: ldarg.0
+IL_0001: ldfld DragGesture TBPan::dragGesture
+IL_0006: brfalse IL_009d
+IL_000b: ldarg.0
+IL_000c: ldfld DragGesture TBPan::dragGesture
+IL_0011: callvirt UnityEngine.Vector2 DragGesture::get_DeltaMove()
+IL_0016: stloc.2
+IL_0017: ldloca.s V_2
+IL_0019: call System.Single UnityEngine.Vector2::SqrMagnitude()
+IL_001e: ldc.r4 0
+IL_0023: ble.un IL_009d
+IL_0028: ldarg.0
+IL_0029: ldfld System.Single TBPan::sensitivity
+IL_002e: ldarg.0
+IL_002f: ldfld DragGesture TBPan::dragGesture
+IL_0034: callvirt UnityEngine.Vector2 DragGesture::get_DeltaMove()
+IL_0039: call UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(System.Single,UnityEngine.Vector2)
+IL_003e: stloc.0
+IL_003f: ldloca.s V_0
+IL_0041: ldfld System.Single UnityEngine.Vector2::x
+IL_0046: ldarg.0
+IL_0047: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_004c: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_right()
+IL_0051: call UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(System.Single,UnityEngine.Vector3)
+IL_0056: ldloca.s V_0
+IL_0058: ldfld System.Single UnityEngine.Vector2::y
+IL_005d: ldarg.0
+IL_005e: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_0063: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_up()
+IL_0068: call UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(System.Single,UnityEngine.Vector3)
+IL_006d: call UnityEngine.Vector3 UnityEngine.Vector3::op_Addition(UnityEngine.Vector3,UnityEngine.Vector3)
+IL_0072: stloc.1
+IL_0073: ldarg.0
+IL_0074: dup
+IL_0075: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_007a: ldloc.1
+IL_007b: call UnityEngine.Vector3 UnityEngine.Vector3::op_Subtraction(UnityEngine.Vector3,UnityEngine.Vector3)
+IL_0080: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_0085: ldarg.0
+IL_0086: ldfld TBPan/PanEventHandler TBPan::OnPan
+IL_008b: brfalse IL_009d
+IL_0090: ldarg.0
+IL_0091: ldfld TBPan/PanEventHandler TBPan::OnPan
+IL_0096: ldarg.0
+IL_0097: ldloc.1
+IL_0098: callvirt System.Void TBPan/PanEventHandler::Invoke(TBPan,UnityEngine.Vector3)
+IL_009d: ldarg.0
+IL_009e: ldarg.0
+IL_009f: ldarg.0
+IL_00a0: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_00a5: call UnityEngine.Vector3 TBPan::ConstrainToMoveArea(UnityEngine.Vector3)
+IL_00aa: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_00af: ldarg.0
+IL_00b0: ldfld System.Single TBPan::smoothSpeed
+IL_00b5: ldc.r4 0
+IL_00ba: ble.un IL_00f1
+IL_00bf: ldarg.0
+IL_00c0: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_00c5: ldarg.0
+IL_00c6: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_00cb: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_position()
+IL_00d0: ldarg.0
+IL_00d1: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_00d6: call System.Single UnityEngine.Time::get_deltaTime()
+IL_00db: ldarg.0
+IL_00dc: ldfld System.Single TBPan::smoothSpeed
+IL_00e1: mul
+IL_00e2: call UnityEngine.Vector3 UnityEngine.Vector3::Lerp(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
+IL_00e7: callvirt System.Void UnityEngine.Transform::set_position(UnityEngine.Vector3)
+IL_00ec: br IL_0102
+IL_00f1: ldarg.0
+IL_00f2: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_00f7: ldarg.0
+IL_00f8: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_00fd: callvirt System.Void UnityEngine.Transform::set_position(UnityEngine.Vector3)
+IL_0102: ret
+UnityEngine.Vector3 TBPan::ConstrainToMoveArea(UnityEngine.Vector3)
+IL_0000: ldarg.0
+IL_0001: ldfld UnityEngine.BoxCollider TBPan::moveArea
+IL_0006: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_000b: brfalse IL_009b
+IL_0010: ldarg.0
+IL_0011: ldfld UnityEngine.BoxCollider TBPan::moveArea
+IL_0016: callvirt UnityEngine.Bounds UnityEngine.Collider::get_bounds()
+IL_001b: stloc.2
+IL_001c: ldloca.s V_2
+IL_001e: call UnityEngine.Vector3 UnityEngine.Bounds::get_min()
+IL_0023: stloc.0
+IL_0024: ldarg.0
+IL_0025: ldfld UnityEngine.BoxCollider TBPan::moveArea
+IL_002a: callvirt UnityEngine.Bounds UnityEngine.Collider::get_bounds()
+IL_002f: stloc.3
+IL_0030: ldloca.s V_3
+IL_0032: call UnityEngine.Vector3 UnityEngine.Bounds::get_max()
+IL_0037: stloc.1
+IL_0038: ldarga.s p
+IL_003a: ldarga.s p
+IL_003c: ldfld System.Single UnityEngine.Vector3::x
+IL_0041: ldloca.s V_0
+IL_0043: ldfld System.Single UnityEngine.Vector3::x
+IL_0048: ldloca.s V_1
+IL_004a: ldfld System.Single UnityEngine.Vector3::x
+IL_004f: call System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
+IL_0054: stfld System.Single UnityEngine.Vector3::x
+IL_0059: ldarga.s p
+IL_005b: ldarga.s p
+IL_005d: ldfld System.Single UnityEngine.Vector3::y
+IL_0062: ldloca.s V_0
+IL_0064: ldfld System.Single UnityEngine.Vector3::y
+IL_0069: ldloca.s V_1
+IL_006b: ldfld System.Single UnityEngine.Vector3::y
+IL_0070: call System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
+IL_0075: stfld System.Single UnityEngine.Vector3::y
+IL_007a: ldarga.s p
+IL_007c: ldarga.s p
+IL_007e: ldfld System.Single UnityEngine.Vector3::z
+IL_0083: ldloca.s V_0
+IL_0085: ldfld System.Single UnityEngine.Vector3::z
+IL_008a: ldloca.s V_1
+IL_008c: ldfld System.Single UnityEngine.Vector3::z
+IL_0091: call System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
+IL_0096: stfld System.Single UnityEngine.Vector3::z
+IL_009b: ldarg.1
+IL_009c: ret

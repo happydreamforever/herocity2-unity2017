@@ -1,0 +1,40 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/original-wangling-saved-route-20261112/player.log",
+  "exception_count": 3,
+  "exception_types": [
+    "DirectoryNotFoundException",
+    "System.NullReferenceException"
+  ],
+  "exceptions": [
+    {
+      "type": "DirectoryNotFoundException",
+      "line": 773,
+      "stack": [
+        "at System.IO.File.Copy (System.String sourceFileName, System.String destFileName, Boolean overwrite) [0x00000] in <filename unknown>:0"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 2623,
+      "stack": [],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 2633,
+      "stack": [],
+      "after_application_quit": false
+    }
+  ],
+  "logged_error_count": 0,
+  "logged_errors": [],
+  "native_error_count": 0,
+  "native_errors": [],
+  "severity_error_count": 0,
+  "severity_errors": [],
+  "severity_capture_enabled": false,
+  "runtime_error_count": 3,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

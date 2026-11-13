@@ -1,0 +1,776 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: PublicSceneAtlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: 3d8c0f89b21a2594bbac8e779a5ef8f2, type: 2}
+  sprites:
+  - name: systeminfo
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 302
+      width: 128
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 32
+      y: 302
+      width: 64
+      height: 56
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: tanchukuang
+    outer:
+      serializedVersion: 2
+      x: 101
+      y: 412
+      width: 128
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 151
+      y: 412
+      width: 28
+      height: 43
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: mouseIcon
+    outer:
+      serializedVersion: 2
+      x: 436
+      y: 361
+      width: 50
+      height: 50
+    inner:
+      serializedVersion: 2
+      x: 436
+      y: 361
+      width: 50
+      height: 50
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_042
+    outer:
+      serializedVersion: 2
+      x: 56
+      y: 22
+      width: 36
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 56
+      y: 22
+      width: 36
+      height: 36
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_039
+    outer:
+      serializedVersion: 2
+      x: 377
+      y: 419
+      width: 36
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 377
+      y: 419
+      width: 36
+      height: 36
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_015
+    outer:
+      serializedVersion: 2
+      x: 93
+      y: 28
+      width: 30
+      height: 30
+    inner:
+      serializedVersion: 2
+      x: 100
+      y: 35
+      width: 16
+      height: 16
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_013
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 412
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 41
+      y: 452
+      width: 19
+      height: 20
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_014
+    outer:
+      serializedVersion: 2
+      x: 48
+      y: 146
+      width: 60
+      height: 60
+    inner:
+      serializedVersion: 2
+      x: 76
+      y: 174
+      width: 4
+      height: 4
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_004
+    outer:
+      serializedVersion: 2
+      x: 101
+      y: 456
+      width: 167
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 143
+      y: 456
+      width: 83
+      height: 56
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_041
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 22
+      width: 36
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 22
+      width: 36
+      height: 36
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_034
+    outer:
+      serializedVersion: 2
+      x: 437
+      y: 422
+      width: 60
+      height: 90
+    inner:
+      serializedVersion: 2
+      x: 437
+      y: 422
+      width: 60
+      height: 90
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_040
+    outer:
+      serializedVersion: 2
+      x: 230
+      y: 419
+      width: 36
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 230
+      y: 419
+      width: 36
+      height: 36
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_005
+    outer:
+      serializedVersion: 2
+      x: 269
+      y: 456
+      width: 167
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 311
+      y: 456
+      width: 83
+      height: 56
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_010
+    outer:
+      serializedVersion: 2
+      x: 240
+      y: 235
+      width: 58
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 240
+      y: 235
+      width: 58
+      height: 58
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_009
+    outer:
+      serializedVersion: 2
+      x: 299
+      y: 235
+      width: 58
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 299
+      y: 235
+      width: 58
+      height: 58
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_pve_03
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 124
+      width: 47
+      height: 82
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 124
+      width: 47
+      height: 82
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_anniu_up_05
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 359
+      width: 153
+      height: 52
+    inner:
+      serializedVersion: 2
+      x: 33
+      y: 359
+      width: 87
+      height: 52
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_anniu_over_04
+    outer:
+      serializedVersion: 2
+      x: 154
+      y: 359
+      width: 153
+      height: 52
+    inner:
+      serializedVersion: 2
+      x: 154
+      y: 359
+      width: 153
+      height: 52
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_036
+    outer:
+      serializedVersion: 2
+      x: 308
+      y: 363
+      width: 127
+      height: 48
+    inner:
+      serializedVersion: 2
+      x: 326
+      y: 381
+      width: 91
+      height: 12
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_035
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 253
+      width: 127
+      height: 48
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 253
+      width: 127
+      height: 48
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_20
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 207
+      width: 107
+      height: 45
+    inner:
+      serializedVersion: 2
+      x: 21
+      y: 207
+      width: 65
+      height: 45
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_21
+    outer:
+      serializedVersion: 2
+      x: 269
+      y: 414
+      width: 107
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 290
+      y: 414
+      width: 65
+      height: 41
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: xiaoxian
+    outer:
+      serializedVersion: 2
+      x: 308
+      y: 360
+      width: 64
+      height: 2
+    inner:
+      serializedVersion: 2
+      x: 330
+      y: 360
+      width: 20
+      height: 2
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_login05
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 3
+      width: 30
+      height: 30
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 3
+      width: 30
+      height: 30
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_login06
+    outer:
+      serializedVersion: 2
+      x: 460
+      y: 328
+      width: 30
+      height: 30
+    inner:
+      serializedVersion: 2
+      x: 460
+      y: 328
+      width: 30
+      height: 30
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00011
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 164
+      width: 54
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 164
+      width: 54
+      height: 64
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00001
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 59
+      width: 55
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 59
+      width: 55
+      height: 64
+    rotated: 0
+    paddingLeft: .0909090936
+    paddingRight: .0727272704
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00008
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 99
+      width: 54
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 99
+      width: 54
+      height: 64
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00010
+    outer:
+      serializedVersion: 2
+      x: 185
+      y: 165
+      width: 53
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 185
+      y: 165
+      width: 53
+      height: 64
+    rotated: 0
+    paddingLeft: .132075474
+    paddingRight: .0754716992
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00005
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 34
+      width: 54
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 34
+      width: 54
+      height: 64
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00014
+    outer:
+      serializedVersion: 2
+      x: 405
+      y: 295
+      width: 54
+      height: 63
+    inner:
+      serializedVersion: 2
+      x: 405
+      y: 295
+      width: 54
+      height: 63
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: .0158730168
+    paddingBottom: 0
+  - name: 0_00006
+    outer:
+      serializedVersion: 2
+      x: 185
+      y: 294
+      width: 54
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 185
+      y: 294
+      width: 54
+      height: 64
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00007
+    outer:
+      serializedVersion: 2
+      x: 240
+      y: 294
+      width: 54
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 240
+      y: 294
+      width: 54
+      height: 64
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00002
+    outer:
+      serializedVersion: 2
+      x: 56
+      y: 59
+      width: 55
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 56
+      y: 59
+      width: 55
+      height: 64
+    rotated: 0
+    paddingLeft: .0909090936
+    paddingRight: .0727272704
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00003
+    outer:
+      serializedVersion: 2
+      x: 295
+      y: 294
+      width: 54
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 295
+      y: 294
+      width: 54
+      height: 64
+    rotated: 0
+    paddingLeft: .0925925896
+    paddingRight: .0925925896
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00004
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 294
+      width: 55
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 294
+      width: 55
+      height: 64
+    rotated: 0
+    paddingLeft: .0909090936
+    paddingRight: .0727272704
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00013
+    outer:
+      serializedVersion: 2
+      x: 350
+      y: 295
+      width: 54
+      height: 63
+    inner:
+      serializedVersion: 2
+      x: 350
+      y: 295
+      width: 54
+      height: 63
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: 0
+    paddingBottom: .0158730168
+  - name: 0_00000
+    outer:
+      serializedVersion: 2
+      x: 129
+      y: 229
+      width: 55
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 129
+      y: 229
+      width: 55
+      height: 64
+    rotated: 0
+    paddingLeft: .0909090936
+    paddingRight: .0727272704
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00012
+    outer:
+      serializedVersion: 2
+      x: 185
+      y: 230
+      width: 54
+      height: 63
+    inner:
+      serializedVersion: 2
+      x: 185
+      y: 230
+      width: 54
+      height: 63
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: 0
+    paddingBottom: .0158730168
+  - name: 0_00009
+    outer:
+      serializedVersion: 2
+      x: 185
+      y: 100
+      width: 53
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 185
+      y: 100
+      width: 53
+      height: 64
+    rotated: 0
+    paddingLeft: .132075474
+    paddingRight: .0754716992
+    paddingTop: 0
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

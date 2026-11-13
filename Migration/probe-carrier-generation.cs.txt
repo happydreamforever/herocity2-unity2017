@@ -1,0 +1,113 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Rendering;
+
+public static class HeroCity2017ProbeRecovery
+{
+    [Serializable] public class Row { public Vector3 position; public float[] rgbCoefficients; }
+    [Serializable] public class Input { public Row[] rows; }
+    [Serializable] public class Report { public int probes; public int coefficientsVerified; public int carrierCountBeforeClone; public int carrierCountAfterClone; public Vector3[] carrierPositions; public List<string> errors = new List<string>(); }
+    public static void ConvertLegacyProbes()
+    {
+        string root = Directory.GetParent(Application.dataPath).FullName;
+        var report = new Report();
+        bool oldRealtime = Lightmapping.realtimeGI, oldBaked = Lightmapping.bakedGI;
+        var oldWorkflow = Lightmapping.giWorkflowMode;
+        const string temp = "Assets/MigrationProbeBake";
+        try
+        {
+            if (AssetDatabase.IsValidFolder(temp)) throw new InvalidOperationException("Probe conversion work folder already exists.");
+            AssetDatabase.CreateFolder("Assets", "MigrationProbeBake");
+            var input = JsonUtility.FromJson<Input>(File.ReadAllText(System.IO.Path.Combine(root, "Migration/light-probe-conversion-input.json")));
+            var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+            var group = new GameObject("Legacy probe positions").AddComponent<LightProbeGroup>();
+            var positions = new Vector3[input.rows.Length];
+            for (int i = 0; i < positions.Length; i++) positions[i] = input.rows[i].position;
+            group.probePositions = positions;
+            Lightmapping.giWorkflowMode = Lightmapping.GIWorkflowMode.OnDemand;
+            Lightmapping.realtimeGI = false;
+            Lightmapping.bakedGI = true;
+            RenderSettings.ambientMode = AmbientMode.Flat;
+            RenderSettings.ambientLight = Color.black;
+            EditorSceneManager.SaveScene(scene, temp + "/ProbeCarrier.unity");
+            // Generate only an engine-native carrier/topology. Its lighting
+            // samples are replaced below with the original baked coefficients.
+            if (!Lightmapping.Bake()) throw new InvalidOperationException("Native light-probe carrier bake failed.");
+            var carrier = LightmapSettings.lightProbes;
+            if (carrier == null || carrier.count != input.rows.Length) throw new InvalidOperationException("Carrier probe count mismatch.");
+            report.carrierCountBeforeClone = carrier.count;
+            report.carrierPositions = carrier.positions;
+            var clone = UnityEngine.Object.Instantiate(carrier);
+            report.carrierCountAfterClone = carrier.count;
+            clone.name = "LightProbes";
+            var coefficients = new SphericalHarmonicsL2[carrier.count];
+            var exactPositions = new Vector3[carrier.count];
+            var matched = new HashSet<int>();
+            for (int i = 0; i < carrier.count; i++)
+            {
+                int source = -1;
+                for (int j = 0; j < positions.Length; j++)
+                    // Enlighten snaps its carrier positions to a centimeter
+                    // grid. Match those, then restore the exact original data.
+                    if ((carrier.positions[i] - positions[j]).sqrMagnitude < 0.0009f)
+                    { if (source != -1) throw new InvalidOperationException("Ambiguous probe position."); source = j; }
+                if (source < 0 || !matched.Add(source)) throw new InvalidOperationException("Probe position was lost or duplicated: index=" + i + " position=" + carrier.positions[i] + " source=" + source);
+                if (input.rows[source].rgbCoefficients.Length != 27) throw new InvalidOperationException("Invalid original SH sample.");
+                exactPositions[i] = positions[source];
+                for (int channel = 0; channel < 3; channel++)
+                    for (int coefficient = 0; coefficient < 9; coefficient++)
+                        coefficients[i][channel, coefficient] = input.rows[source].rgbCoefficients[coefficient * 3 + channel];
+            }
+            var serialized = new SerializedObject(clone);
+            var storedPositions = serialized.FindProperty("m_Data.m_Positions");
+            if (storedPositions == null || storedPositions.arraySize != exactPositions.Length)
+                throw new InvalidOperationException("Native probe position schema mismatch.");
+            for (int i = 0; i < exactPositions.Length; i++) storedPositions.GetArrayElementAtIndex(i).vector3Value = exactPositions[i];
+            serialized.ApplyModifiedPropertiesWithoutUndo();
+            clone.bakedProbes = coefficients;
+            LightmapSettings.lightProbes = clone;
+            LightProbes.Tetrahedralize();
+            for (int i = 0; i < clone.count; i++)
+                if ((clone.positions[i] - exactPositions[i]).sqrMagnitude > 0.00000001f)
+                    throw new InvalidOperationException("Exact original probe positions did not persist.");
+            AssetDatabase.CreateFolder(temp, "Output");
+            string output = temp + "/Output/LightProbes.asset";
+            AssetDatabase.CreateAsset(clone, output);
+            AssetDatabase.SaveAssets();
+            AssetDatabase.ImportAsset(output, ImportAssetOptions.ForceUpdate | ImportAssetOptions.ForceSynchronousImport);
+            var saved = AssetDatabase.LoadAssetAtPath<LightProbes>(output);
+            if (saved == null || saved.count != carrier.count) throw new InvalidOperationException("Converted probes did not persist.");
+            for (int i = 0; i < saved.count; i++)
+                for (int channel = 0; channel < 3; channel++)
+                    for (int coefficient = 0; coefficient < 9; coefficient++)
+                    {
+                        if (saved.bakedProbes[i][channel, coefficient] != coefficients[i][channel, coefficient])
+                            throw new InvalidOperationException("Original SH coefficient changed.");
+                        report.coefficientsVerified++;
+                    }
+            string original = System.IO.Path.Combine(root, "Assets/Resources/Textures/LightProbes.asset");
+            string backup = System.IO.Path.Combine(root, "Migration/before-light-probe-format-conversion/LightProbes.asset");
+            if (File.Exists(backup)) throw new InvalidOperationException("Probe source backup already exists.");
+            Directory.CreateDirectory(System.IO.Path.GetDirectoryName(backup));
+            File.Copy(original, backup);
+            File.Copy(System.IO.Path.Combine(root, output), original, true);
+            AssetDatabase.ImportAsset("Assets/Resources/Textures/LightProbes.asset", ImportAssetOptions.ForceUpdate | ImportAssetOptions.ForceSynchronousImport);
+            var installed = AssetDatabase.LoadAssetAtPath<LightProbes>("Assets/Resources/Textures/LightProbes.asset");
+            if (installed == null || installed.count != saved.count) throw new InvalidOperationException("Converted original asset failed to load.");
+            report.probes = installed.count;
+        }
+        catch (Exception e) { report.errors.Add(e.ToString()); Debug.LogException(e); }
+        finally
+        {
+            Lightmapping.realtimeGI = oldRealtime; Lightmapping.bakedGI = oldBaked; Lightmapping.giWorkflowMode = oldWorkflow;
+            EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+            if (report.errors.Count == 0) AssetDatabase.DeleteAsset(temp);
+        }
+        File.WriteAllText(System.IO.Path.Combine(root, "Verification/light-probe-format-conversion.json"), JsonUtility.ToJson(report, true));
+        EditorApplication.Exit(report.errors.Count == 0 ? 0 : 1);
+    }
+}

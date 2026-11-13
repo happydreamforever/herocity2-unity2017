@@ -1,0 +1,1422 @@
+{
+  "rows": [
+    {
+      "bundle": "City/5B39EF7C8C7BCDA5A164FF4FB467861E.assetBundle",
+      "previous_source": "Assets/Models/City/HumanGameObject.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/a122592963d650ca864c8657e591084f/HumanGameObject.asset",
+      "guid": "a122592963d650ca864c8657e591084f",
+      "main_file_id": 72,
+      "objects": 155,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "CityControl",
+        "Transform"
+      ],
+      "root_legacy_clips": [],
+      "extracted_sha256": "db87e765bf8ee133a18e57659d15b537df43c0beff403cbee8997fcb2ef6a928"
+    },
+    {
+      "bundle": "MagicBook/1E6BAC15F01E2D6C21CA93E6C1EBB7.assetBundle",
+      "previous_source": "Assets/Resources/UI/Prefab/MagicBook.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/f1a054c5167c57998eb46d7e6e158512/magicbook.asset",
+      "guid": "f1a054c5167c57998eb46d7e6e158512",
+      "main_file_id": 31,
+      "objects": 64,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "Take 001"
+      ],
+      "extracted_sha256": "9387b636856021b33859d40dab176278f4df4266b6651510d2b57e88504e7676"
+    },
+    {
+      "bundle": "Role/066B6AA41179BE9D839A963F0A93337.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Hero/210012.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/769716428b165fe5991169fc993caa71/210012.asset",
+      "guid": "769716428b165fe5991169fc993caa71",
+      "main_file_id": 385,
+      "objects": 767,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "5ab90582bb9d6c7d8bb7c4df38479b2cb2b7884b5fc7146e90d81de66b10ed68"
+    },
+    {
+      "bundle": "Role/132EF5509B2729D591B0CAB7EA29112.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230036.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/6f27a0434c2d5cabae7492aaf605e992/230036.asset",
+      "guid": "6f27a0434c2d5cabae7492aaf605e992",
+      "main_file_id": 215,
+      "objects": 427,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "641ff53068688fb15eaea926f5312cc2e52e14a11c2db4ec68f922fc0103e42e"
+    },
+    {
+      "bundle": "Role/1C3A776EE53F38123E14DF89341D252B.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229012.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/94808629a1c15831a84a464eadc0824b/229012.asset",
+      "guid": "94808629a1c15831a84a464eadc0824b",
+      "main_file_id": 244,
+      "objects": 487,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "18a3e7efc28bfb0f2006d1b5921064e0d8956f4d25448a78ce1ba697bf325e8c"
+    },
+    {
+      "bundle": "Role/222CE142A21383C2EE109D05E7DF7D.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230023.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/9e80502088cb5f5789aafcf091e3c333/230023.asset",
+      "guid": "9e80502088cb5f5789aafcf091e3c333",
+      "main_file_id": 224,
+      "objects": 445,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "56cd370624fb61d70c0f1579e958da120a8a048596af6cf26b467023411f4553"
+    },
+    {
+      "bundle": "Role/25F563B5B14BB843470A6911BFA6B.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230007.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/bddae871f2545ed3a80a2beeee939a9c/230007.asset",
+      "guid": "bddae871f2545ed3a80a2beeee939a9c",
+      "main_file_id": 244,
+      "objects": 500,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "c3d47377f337361807857e6f8ae5f4cf638fc540db15598b470cb4c9dd44a1fe"
+    },
+    {
+      "bundle": "Role/26EC41B62392E66A8E737A55FF5634A1.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230018.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/ca977b4deff45cbb95e3c0431bae5877/230018.asset",
+      "guid": "ca977b4deff45cbb95e3c0431bae5877",
+      "main_file_id": 277,
+      "objects": 551,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "4a05a374b16846be64d48fe7cc5fdb41294040ccfcb44369dc9b0a4611303363"
+    },
+    {
+      "bundle": "Role/3BA0A3FCB9D31B35FDACA542BE21879.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230026.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/6e8b06a41f0b557a86646a33c04621ce/230026.asset",
+      "guid": "6e8b06a41f0b557a86646a33c04621ce",
+      "main_file_id": 259,
+      "objects": 515,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "6c71d0866ce27d77c0fa69154c7933fbe739446f9be3e1421f62c24f813fd84a"
+    },
+    {
+      "bundle": "Role/4183D7DA7FF2013EEBA18A578A23D75.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/240003.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/17651f683fe65a2b99584d4afa32096a/240003.asset",
+      "guid": "17651f683fe65a2b99584d4afa32096a",
+      "main_file_id": 308,
+      "objects": 613,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "92e456f33250940200252bc8088a5cdd303a713eefc013a65d9adc1dd09b585b"
+    },
+    {
+      "bundle": "Role/463BFEF357BC91A7599542799F86E94.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Hero/210010_legacy_8d51eb3b.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/e9f3692496005c0b942185fb1b303748/210010.asset",
+      "guid": "e9f3692496005c0b942185fb1b303748",
+      "main_file_id": 386,
+      "objects": 769,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "ac6010b3cf7805dadce8ccc4c7768a5557ca91463088c8132a9c1e34b79ea2d1"
+    },
+    {
+      "bundle": "Role/465F17A657E9B82016F7219028DA7E67.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230041.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/3f9eec669f6d576faced7f6d423f6291/230041.asset",
+      "guid": "3f9eec669f6d576faced7f6d423f6291",
+      "main_file_id": 251,
+      "objects": 502,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "c0d13ea92b605846a18eade3294dba23c55ca38a2a25505038114123c08f0b43"
+    },
+    {
+      "bundle": "Role/476A381CA6C82CB61779DE5283EFE861.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230003.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/ae3e3ef9949e57d6a4b4e2bbb05e7a42/230003.asset",
+      "guid": "ae3e3ef9949e57d6a4b4e2bbb05e7a42",
+      "main_file_id": 216,
+      "objects": 476,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "b61c23914c90606636303ce256066f5142efad084556eb6a5c0617efb3a5c4b5"
+    },
+    {
+      "bundle": "Role/4797C14C938EE39F8F125EDBD8C6D90.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230011.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/68717b5699ef56299885b54acce24a6a/230011.asset",
+      "guid": "68717b5699ef56299885b54acce24a6a",
+      "main_file_id": 384,
+      "objects": 830,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "1c21654e3693cf3a79f6b75fb003bbf8224f689c2a1a6b5fb7f272b80c0a52c8"
+    },
+    {
+      "bundle": "Role/4AD9A026A8DC285FC0BE77E995F8896.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230020.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/1336298318ee523ab8e08df86059a81f/230020.asset",
+      "guid": "1336298318ee523ab8e08df86059a81f",
+      "main_file_id": 358,
+      "objects": 718,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "95a77fb8ef181925c5d184555aeb81ebe043b24b7a732250e557d1446ba01fe2"
+    },
+    {
+      "bundle": "Role/4BAB171344EB8DE585C23493851E8F0.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Hero/210014.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/46ca6e5039f85fd6a741b74014932b1e/210014.asset",
+      "guid": "46ca6e5039f85fd6a741b74014932b1e",
+      "main_file_id": 342,
+      "objects": 681,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "stand"
+      ],
+      "extracted_sha256": "0c7d6a9ff1331813a3372dcd37cd23e2ad19865afd0cbc514b30389d34d42399"
+    },
+    {
+      "bundle": "Role/4C175182040C96CE6FEBAC8C4AE985D.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230029.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/23b03fe34e275ca9b7da7b0151e07e31/230029.asset",
+      "guid": "23b03fe34e275ca9b7da7b0151e07e31",
+      "main_file_id": 417,
+      "objects": 831,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "58db5f645ae157b25842bc6d01b0a746dd493e2ce4e0a6bbe5159834b4efebb5"
+    },
+    {
+      "bundle": "Role/4D6985964413EC49125315370B7D464.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/229004.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/4eb5e603a0695636a12c2c4d796515e2/229004.asset",
+      "guid": "4eb5e603a0695636a12c2c4d796515e2",
+      "main_file_id": 306,
+      "objects": 661,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "ee81cb327f5c074151675ebba4b308b00e94357920b9d3377939318776465c46"
+    },
+    {
+      "bundle": "Role/4E1ED4A647EDDC9F2EE8E8CD5861C4.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230027.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/98d141a870c0522fa8c308428196e0fa/230027.asset",
+      "guid": "98d141a870c0522fa8c308428196e0fa",
+      "main_file_id": 259,
+      "objects": 515,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "ffd25909df3b86e1e37bf431692beb6e43ed858a5447179a1ac89d98032f689d"
+    },
+    {
+      "bundle": "Role/51BC0257141D613A3FB30C8C898279F.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/229005.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/3bf785987e605c9aa096971dcbee06a1/229005.asset",
+      "guid": "3bf785987e605c9aa096971dcbee06a1",
+      "main_file_id": 264,
+      "objects": 527,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "d99c82ec53485608648a1d39820aebe7514170f00f7eaad32aca444eaf5c67b6"
+    },
+    {
+      "bundle": "Role/5DE9C4D08AA5FD52A7E2F9E76E2D47C.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Hero/210011.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/f71b07da0e345018835fcc8b5933f9d0/210011.asset",
+      "guid": "f71b07da0e345018835fcc8b5933f9d0",
+      "main_file_id": 274,
+      "objects": 545,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "acttack",
+        "stand"
+      ],
+      "extracted_sha256": "b661bff341559eb1a5f7639e9d57f31344fb65888503ca9dee15ba94e65301c5"
+    },
+    {
+      "bundle": "Role/5E25DE2FBABB5094D57741F3B5594AA.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230001.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/aed06c3028905304a5d67f5ad3a0aba8/230001.asset",
+      "guid": "aed06c3028905304a5d67f5ad3a0aba8",
+      "main_file_id": 258,
+      "objects": 514,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "5854afd703f87f99c277a574594e4da43554a1065d1c24086e971fe40898659e"
+    },
+    {
+      "bundle": "Role/5E5F25ED8334E3BA8B495C5B83D486B.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230019.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/f7fe5f21d56a5d8b97f88e1d0fc90a90/230019.asset",
+      "guid": "f7fe5f21d56a5d8b97f88e1d0fc90a90",
+      "main_file_id": 282,
+      "objects": 561,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "f4fef8e4611e603f5d3d4003ad7439ef453b8c764e3005cf24c327ba5e2f2622"
+    },
+    {
+      "bundle": "Role/5F1B48F9EB64C72FCA46375B5B836B6F.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/240001.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/87dace84a8575e318258b5fce857360e/240001.asset",
+      "guid": "87dace84a8575e318258b5fce857360e",
+      "main_file_id": 316,
+      "objects": 628,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "f8daf820585de666c07b8d626522c2e46e08fa2e3aee7c37e2a7ff8954241943"
+    },
+    {
+      "bundle": "Role/6167732F7D14D94DAA97F0B0DE3851B0.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230006.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/094ef997169a549a9d64960d82326fc5/230006.asset",
+      "guid": "094ef997169a549a9d64960d82326fc5",
+      "main_file_id": 188,
+      "objects": 400,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "3a2bcf5a98be709979df09d1a9accb93a850c7b0ff4b1697e8771bdcc3d9c0bb"
+    },
+    {
+      "bundle": "Role/65AC32F9BA37A9FE1F671BE453FDD54.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/240004.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/2204722f92805ba1bab99a38ffd9de09/240004.asset",
+      "guid": "2204722f92805ba1bab99a38ffd9de09",
+      "main_file_id": 288,
+      "objects": 572,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "9f88fd5748945d7707ef9c707c2e153f14981e87d90e55fdd90821f444d56b68"
+    },
+    {
+      "bundle": "Role/6BA532F9D3C7B14DD9D2498516E95083.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230032.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/65555e245ae1509ebcefaf1f6a100e65/230032.asset",
+      "guid": "65555e245ae1509ebcefaf1f6a100e65",
+      "main_file_id": 217,
+      "objects": 431,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "e261f8dfed1bb2096deb7e2a3bbbb99e860e3fc050909d9eb283a327f75fb76e"
+    },
+    {
+      "bundle": "Role/6D2E4EB37D7622CE923179DA47367376.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230031.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/13cee5aed7af5c849dc79fbe7a6b6433/230031.asset",
+      "guid": "13cee5aed7af5c849dc79fbe7a6b6433",
+      "main_file_id": 372,
+      "objects": 743,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "9d529ecad33eaac990e99b1e0b824798b54632589991f2bea10ff411e6a84b33"
+    },
+    {
+      "bundle": "Role/7366D09ADFD52BBADE35F2C4403FFC0.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230004.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/836c0bfb07b25e70a09061f155537c5f/230004.asset",
+      "guid": "836c0bfb07b25e70a09061f155537c5f",
+      "main_file_id": 209,
+      "objects": 440,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "49d622dd0a8c49ec17e9872b990d98890ac126b43e760a6e3c828fc0dfa42905"
+    },
+    {
+      "bundle": "Role/7424D779DE0EBDC9D7490FCD787B726.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230002.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/1edd9a720dfa5c11aaef630ffe370ebd/230002.asset",
+      "guid": "1edd9a720dfa5c11aaef630ffe370ebd",
+      "main_file_id": 469,
+      "objects": 938,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "4b27bba3b0cdf77282024533611436fd0832f64d1a9afc3d0e3703895101825b"
+    },
+    {
+      "bundle": "Role/74BBCFFBECB62471F7C41B7D7AB25DE.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Hero/210013.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/fcebdf63619b57ff89317eba28e0302a/210013.asset",
+      "guid": "fcebdf63619b57ff89317eba28e0302a",
+      "main_file_id": 302,
+      "objects": 601,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "stand"
+      ],
+      "extracted_sha256": "0bb4fd7274a9798e3e3380328d6992ac1aac44d6c4c345f8b2832ce93707a2d3"
+    },
+    {
+      "bundle": "Role/7637F1CFB62331B17EA1F6618EB31B2.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230039.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/6188dfff22765b9c94ad648e91cd8b51/230039.asset",
+      "guid": "6188dfff22765b9c94ad648e91cd8b51",
+      "main_file_id": 232,
+      "objects": 460,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "82048c7b7b9e6ffea1b9c979b816790c970faa11036fd33792bad7fdf2e8cf6e"
+    },
+    {
+      "bundle": "Role/7678AFEC72D1373A2915C762959194D.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230035.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/09f58e23a283563d8d8ff9ff618a8a10/230035.asset",
+      "guid": "09f58e23a283563d8d8ff9ff618a8a10",
+      "main_file_id": 252,
+      "objects": 501,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "d17abcf89978c1156ed437181e0945542265b430ff09a2d31663d231d0afe958"
+    },
+    {
+      "bundle": "Role/779A8D75AE34A13C0BA24827B969D20.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230012.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/0d47648f6e7c5f16accf2e65c4e0ef4e/230012.asset",
+      "guid": "0d47648f6e7c5f16accf2e65c4e0ef4e",
+      "main_file_id": 415,
+      "objects": 826,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "1e510ffb04913e2536fcbc8b6a0e1b0436380f10668d7d9274e672d4901cae38"
+    },
+    {
+      "bundle": "Role/80993C31ED7C1A969573C767569FF48A.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230014.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/06f734dbc0c853a88495ae6762e128d9/230014.asset",
+      "guid": "06f734dbc0c853a88495ae6762e128d9",
+      "main_file_id": 250,
+      "objects": 500,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "6a0ac8f089b7cdc8b9a1cb1270c202763fd8a6f790923d8a3887d209ab584f24"
+    },
+    {
+      "bundle": "Role/815D67F561F13C96C27EF66A213EE.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229008.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/dce950221dbd5b94a235ee65c996132e/229008.asset",
+      "guid": "dce950221dbd5b94a235ee65c996132e",
+      "main_file_id": 390,
+      "objects": 780,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "c79ff5ba30f91e4fea92f3bfe81ce4be6af7624ad3ffd01eb141f8d1a494b146"
+    },
+    {
+      "bundle": "Role/8172135EAC04E64AD2E9D1A457E3E2.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229009.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/c2d15d55860b5b649c49930731996cc9/229009.asset",
+      "guid": "c2d15d55860b5b649c49930731996cc9",
+      "main_file_id": 291,
+      "objects": 591,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "97150ae6a3531171bf11cd3c67cc37403ba2449c69e05c5e2545b1d691b4d727"
+    },
+    {
+      "bundle": "Role/843867F1CDF3A203B9D25AE3E5BBBB2.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230010.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/76f01ee3e28957c492777ce638dc9ee7/230010.asset",
+      "guid": "76f01ee3e28957c492777ce638dc9ee7",
+      "main_file_id": 250,
+      "objects": 532,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "3080809db0ff896495fb51223aedb1aa21e23fb060307fa951983d9312f2ed55"
+    },
+    {
+      "bundle": "Role/843E5D0719B7EB73E3656DEABCA89.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230034.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/011f8b23052953998797717c34fe85f8/230034.asset",
+      "guid": "011f8b23052953998797717c34fe85f8",
+      "main_file_id": 217,
+      "objects": 431,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "00749d4cb47f5ac9c54fc0494bd3795c4bb0945add66b3f7ff6c0aed91ac711a"
+    },
+    {
+      "bundle": "Role/8B6B49515EBD8A693DCBF11DFB78F9B2.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230021.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/3ec35001a32f5254a2810cc802537276/230021.asset",
+      "guid": "3ec35001a32f5254a2810cc802537276",
+      "main_file_id": 289,
+      "objects": 575,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "9b14e76729506d3103c33860754af15e070d9ec290193101c913c4065495fbe0"
+    },
+    {
+      "bundle": "Role/8EF4D1C66F698234B2BDC0F63058BAC1.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230008.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/c34121962ec65011ad04b8d98f05dc4b/230008.asset",
+      "guid": "c34121962ec65011ad04b8d98f05dc4b",
+      "main_file_id": 397,
+      "objects": 881,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "0d4caa32221838591db4f5a82c2ec2983c7e639964f5f5e89cb628bb5edfa5fd"
+    },
+    {
+      "bundle": "Role/8F9179912F3656E749E673356B768E24.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229006.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/c04b14640dde5c7fb23e62a8b550164d/229006.asset",
+      "guid": "c04b14640dde5c7fb23e62a8b550164d",
+      "main_file_id": 307,
+      "objects": 613,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "66b2f3d4038c58b1f5119c04f98efa4b8ce687fc882afc0aabfe914431134827"
+    },
+    {
+      "bundle": "Role/966EC841A4CFCE848072E2C24D80C0CA.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229013.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/d1f813f19516537da734e99c82d10dbf/229013.asset",
+      "guid": "d1f813f19516537da734e99c82d10dbf",
+      "main_file_id": 230,
+      "objects": 459,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "08d31f7e52be6a9e4f179845a4befcaaa35d22c801143c9cdbe8cee0ddcd0972"
+    },
+    {
+      "bundle": "Role/96E7C3EA444B946435B912DB861D8899.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230015.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/871c73e535e3599e9fd8e0d6a77e4707/230015.asset",
+      "guid": "871c73e535e3599e9fd8e0d6a77e4707",
+      "main_file_id": 245,
+      "objects": 487,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "90050793bf68248136ff659935480f1d482649c3035ab836c8037092802ea962"
+    },
+    {
+      "bundle": "Role/AAD8935EC8AE84B8BE8B41BB4B5A2F1.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230038.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/10cc0af859ef5a3d9c18f97b95d68d25/230038.asset",
+      "guid": "10cc0af859ef5a3d9c18f97b95d68d25",
+      "main_file_id": 245,
+      "objects": 487,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "ae723bcad6f132e5d73e6c0a8fccc97fddafb298e6d2ddb9fd847d5efabeb2e5"
+    },
+    {
+      "bundle": "Role/ADCB91CF69B53FDE55CD3952E3BE2A.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229007.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/635d70175d155c769bd81435f47498a5/229007.asset",
+      "guid": "635d70175d155c769bd81435f47498a5",
+      "main_file_id": 209,
+      "objects": 467,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "7823a1c49e20a0f217a3d0364db2cc3c8dbb9add33964d29f0cf4740c861d14a"
+    },
+    {
+      "bundle": "Role/BA17D377F68507130890BE94559DD1.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230017.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/f1c00219218954e7bd85b43a6fa928b4/230017.asset",
+      "guid": "f1c00219218954e7bd85b43a6fa928b4",
+      "main_file_id": 224,
+      "objects": 445,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "30dce93020a65783778bec984b5a2f32a20a25acab54b96391ce934e5d8c4554"
+    },
+    {
+      "bundle": "Role/BB7D8CEAF8D1A1D6C8ED5EA1947887A8.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230037.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/2bd05329748a53bfa998c5539d023ae6/230037.asset",
+      "guid": "2bd05329748a53bfa998c5539d023ae6",
+      "main_file_id": 427,
+      "objects": 851,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "cf869d202b69cddd4bf2f03fdc95a707e725e864b37cd4b8c24d47781130d82e"
+    },
+    {
+      "bundle": "Role/C53889658C7461449442ADF3717FC.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230040.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/c5e7b28ed4f5516b9a3dbdfb4da9cb77/230040.asset",
+      "guid": "c5e7b28ed4f5516b9a3dbdfb4da9cb77",
+      "main_file_id": 243,
+      "objects": 488,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "31dead018f13d383cb7238584b8aef036e6b9ef6a26bac5fe8f606b56b0405c2"
+    },
+    {
+      "bundle": "Role/CC2E406FF9D443FDEE722C434507AB1.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230042.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/55c19d4b09a550058e24914238bac2e9/230042.asset",
+      "guid": "55c19d4b09a550058e24914238bac2e9",
+      "main_file_id": 431,
+      "objects": 858,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "d98125b1df3cd060284dac3eaade142a628f662c4b35eae1895f9d4594d7750b"
+    },
+    {
+      "bundle": "Role/CF2695673D653F291AE96AF8FEE3269.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/240002.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/1abb28fa2d225f48bef7edd2061dfba2/240002.asset",
+      "guid": "1abb28fa2d225f48bef7edd2061dfba2",
+      "main_file_id": 476,
+      "objects": 949,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "560dab9d501bbb794e59a70a87fcaa118be5d71ff0859e243fb0403ccbe74a75"
+    },
+    {
+      "bundle": "Role/D06878932D2895B88FC76E04338CE.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230024.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/0864e6a8adc854de880b0a2bebf8b422/230024.asset",
+      "guid": "0864e6a8adc854de880b0a2bebf8b422",
+      "main_file_id": 203,
+      "objects": 403,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "2b4e526b8f234cec72ea4d9e6f6a218e0d1fd7951e9777bd23d7b3e89751a194"
+    },
+    {
+      "bundle": "Role/D35AA3CB27557A62FA9C8A880C3F3B.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Hero/210009_legacy_cffc42af.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/5ced20e24cf25349b174c5649c1abd7f/210009.asset",
+      "guid": "5ced20e24cf25349b174c5649c1abd7f",
+      "main_file_id": 359,
+      "objects": 718,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "5daa0e30469dc8d53893a0a61c53c8f3c403f82d61c4e94ee1a06d2567066830"
+    },
+    {
+      "bundle": "Role/D3B171BD6C3BFDD6B6CCAD5A49C6C86.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230009.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/650be570d16150d1b1b176028e892d9d/230009.asset",
+      "guid": "650be570d16150d1b1b176028e892d9d",
+      "main_file_id": 305,
+      "objects": 644,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "5fbab0eee7f5c4cc97d701959c22e626892790b1d429dc5ed994124ceeedf900"
+    },
+    {
+      "bundle": "Role/D655DBCE4224A1254EFC61C47342FA8C.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229011.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/e00bfd36c4f85562bab92ba2a3a1587e/229011.asset",
+      "guid": "e00bfd36c4f85562bab92ba2a3a1587e",
+      "main_file_id": 573,
+      "objects": 1145,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "29c809642e23103ff002d90247e254f2b210c198331a11aa8dcb2e96025c8496"
+    },
+    {
+      "bundle": "Role/D7E32D93AC25313197139D7D4256AB1.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230022.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/fef535fd699652d1b61eb6b9dce05507/230022.asset",
+      "guid": "fef535fd699652d1b61eb6b9dce05507",
+      "main_file_id": 198,
+      "objects": 393,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "cee27110cc30f8d1fc219ad7ffa37f3a31105e5fef42f3d54dace324067f642e"
+    },
+    {
+      "bundle": "Role/D8CF9EF85F9129ADD8D8728A78836FF.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230005.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/21af0ce1c83251b69d1e0b9343a74120/230005.asset",
+      "guid": "21af0ce1c83251b69d1e0b9343a74120",
+      "main_file_id": 349,
+      "objects": 698,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "7765a90b82f36fa697dd0906436b7b99e738eccc1888973c203ff4ef73c7cadb"
+    },
+    {
+      "bundle": "Role/DBA1EFC6527C4A16EA8D9F643449A1CB.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230016.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/5be28f92eb4d529c8c417a65b5cf6c7c/230016.asset",
+      "guid": "5be28f92eb4d529c8c417a65b5cf6c7c",
+      "main_file_id": 427,
+      "objects": 851,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "8cae11246388902a7ff5a66454bfd5cff69d41cc35f5d91f4154c60197036bfb"
+    },
+    {
+      "bundle": "Role/DF9022664DE63DE32C3C5CBE98DC019.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230025.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/36b370e7df5457248abb9f122f0f507b/230025.asset",
+      "guid": "36b370e7df5457248abb9f122f0f507b",
+      "main_file_id": 203,
+      "objects": 403,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "226895e9b6f8c587708594f81f687d035f7deebe3d9d2b5793412d2ecef8a848"
+    },
+    {
+      "bundle": "Role/E021465B28501DFB973532425462F839.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230028.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/7524352074d85f0fa2d3b68c0cdf5e11/230028.asset",
+      "guid": "7524352074d85f0fa2d3b68c0cdf5e11",
+      "main_file_id": 282,
+      "objects": 559,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "7bb2fd011d9c6664992e288a4df7fb3fd7311aad8adeca0fdc6aff95b97777a0"
+    },
+    {
+      "bundle": "Role/E21E17DB877D35EFF124B88F2094984.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230030.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/93d9acc74c05524da86cd10e6176363d/230030.asset",
+      "guid": "93d9acc74c05524da86cd10e6176363d",
+      "main_file_id": 369,
+      "objects": 734,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "61b987621cef482b2cea4d06d1f07cb257d9400dc04f29ca60911938f9cb7d01"
+    },
+    {
+      "bundle": "Role/E4409CF2322EF6BEF9DE7CEC4AEE0F2.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230033.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/7ee232e021715a9e8e1e747cb38ad6b7/230033.asset",
+      "guid": "7ee232e021715a9e8e1e747cb38ad6b7",
+      "main_file_id": 422,
+      "objects": 841,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "101d5533a974bc9515d02c3651c583356168e554d63ed9ed914d60845a50274e"
+    },
+    {
+      "bundle": "Role/E628E17E4844CDC53B68CC819B54A547.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/230013.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/9d25cd3cf4465164b786ee0a239ebfee/230013.asset",
+      "guid": "9d25cd3cf4465164b786ee0a239ebfee",
+      "main_file_id": 239,
+      "objects": 475,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "62759efd2890124026903913fc5e4357fe3fa0d39e15e3bab032c79aa903d3a6"
+    },
+    {
+      "bundle": "Role/EA92E396A5FD58E12D66E9D3F8941B7.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Npc/229010.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/bae0e33858a8549d8024b4e8e280f9be/229010.asset",
+      "guid": "bae0e33858a8549d8024b4e8e280f9be",
+      "main_file_id": 272,
+      "objects": 543,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "attacked",
+        "die",
+        "move",
+        "stand"
+      ],
+      "extracted_sha256": "d813cc6a2cffa4805682fe03ae97eeab8e225bf99378b8479482fa3cdfdd974a"
+    },
+    {
+      "bundle": "Role/FDD377DA1BE83AD2171F3BFD3381994.assetBundle",
+      "previous_source": "Assets/Prefabs/Act/Hero/210016.prefab",
+      "asset": "Assets/MigrationRecoveredComponents/7b14a4a1f488594093227693f5734ad6/210016.asset",
+      "guid": "7b14a4a1f488594093227693f5734ad6",
+      "main_file_id": 306,
+      "objects": 609,
+      "raw_payloads_equal": true,
+      "original_components": [
+        "Animation",
+        "Transform"
+      ],
+      "root_legacy_clips": [
+        "attack",
+        "stand"
+      ],
+      "extracted_sha256": "925c0c95d982a81b6ab6b6bcfd5c7ed3d40f2913d34ea487d08a3887415f3de2"
+    },
+    {
+      "bundle": "PVE/Other/5118F41F3A8BA375C63AEE495A2148B.assetBundle",
+      "changes": [
+        {
+          "previous_source": "Assets/Prefabs/Effects/Skill/effect_yunwu.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/6077273433ae57b1bcd3892d53b58ff3/xcq_plan_side.asset",
+          "original_root": {
+            "name": "xcq_plan_side",
+            "components": [
+              "Animation",
+              "MeshFilter",
+              "MeshRenderer",
+              "Transform"
+            ],
+            "layer": 0
+          },
+          "objects": 6,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        }
+      ]
+    },
+    {
+      "bundle": "UIAsset/UI/46696E696F9A5F3A72BFEA5A845491.assetBundle",
+      "changes": [
+        {
+          "previous_source": "Assets/Prefabs/Effects/Skill/effect_yunwu.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/45b8387dd2ae56da9ea045930ee5860b/xcq_plan_side.asset",
+          "original_root": {
+            "name": "xcq_plan_side",
+            "components": [
+              "Animation",
+              "MeshFilter",
+              "MeshRenderer",
+              "Transform"
+            ],
+            "layer": 0
+          },
+          "objects": 6,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        }
+      ]
+    },
+    {
+      "bundle": "UIAsset/UI/721F8271958BFE61629D152EDDFA9.assetBundle",
+      "changes": [
+        {
+          "previous_source": "Assets/Prefabs/Effects/Skill/effect_yunwu.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/8f30ba37c3cb58778db5bfdc37934edf/xcq_plan_side.asset",
+          "original_root": {
+            "name": "xcq_plan_side",
+            "components": [
+              "Animation",
+              "MeshFilter",
+              "MeshRenderer",
+              "Transform"
+            ],
+            "layer": 0
+          },
+          "objects": 6,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        },
+        {
+          "previous_source": "Assets/Resources/UI/Prefab/WorldMap.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/42d015d08e0354558e9ea9b1f8d588fd/mission.asset",
+          "original_root": {
+            "name": "mission",
+            "components": [
+              "Transform",
+              "UIAtlas"
+            ],
+            "layer": 0
+          },
+          "objects": 7,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        }
+      ]
+    }
+  ]
+}

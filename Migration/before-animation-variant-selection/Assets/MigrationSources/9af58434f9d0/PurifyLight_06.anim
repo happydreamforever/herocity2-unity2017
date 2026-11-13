@@ -1,0 +1,255 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: PurifyLight_06
+  serializedVersion: 4
+  m_AnimationType: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: {x: -.707106769, y: 0, z: 0, w: .707106769}
+        inSlope: {x: .0145375868, y: 1.1105938, z: 1.1105938, w: -.0145375868}
+        outSlope: {x: .0145375868, y: 1.1105938, z: 1.1105938, w: -.0145375868}
+        tangentMode: -559038737
+      - time: .783333063
+        value: {x: -.638224304, y: .304417044, z: .304417044, w: .638224304}
+        inSlope: {x: .478122115, y: 1.00240505, z: 1.00240505, w: -.478122115}
+        outSlope: {x: .478122115, y: 1.00240505, z: 1.00240505, w: -.478122115}
+        tangentMode: -559038737
+      - time: 1
+        value: {x: -.49999997, y: .49999997, z: .49999997, w: .49999997}
+        inSlope: {x: .775027871, y: .795587361, z: .795587361, w: -.775027871}
+        outSlope: {x: .775027871, y: .795587361, z: .795587361, w: -.775027871}
+        tangentMode: -559038737
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: 
+  m_CompressedRotationCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: 0
+        inSlope: 2
+        outSlope: 2
+        tangentMode: 10
+      - time: .75
+        value: .5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 10
+      - time: 1
+        value: 0
+        inSlope: -2
+        outSlope: -2
+        tangentMode: 10
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: 0
+        inSlope: 2
+        outSlope: 2
+        tangentMode: 10
+      - time: .75
+        value: .5
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 10
+      - time: 1
+        value: 0
+        inSlope: -2
+        outSlope: -2
+        tangentMode: 10
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _TintColor.a
+    path: 
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: -.707106769
+        inSlope: .0145375868
+        outSlope: .0145375868
+        tangentMode: 0
+      - time: .783333063
+        value: -.638224304
+        inSlope: .478122115
+        outSlope: .478122115
+        tangentMode: 0
+      - time: 1
+        value: -.49999997
+        inSlope: .775027871
+        outSlope: .775027871
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_LocalRotation.x
+    path: 
+    classID: 4
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: 0
+        inSlope: 1.1105938
+        outSlope: 1.1105938
+        tangentMode: 0
+      - time: .783333063
+        value: .304417044
+        inSlope: 1.00240505
+        outSlope: 1.00240505
+        tangentMode: 0
+      - time: 1
+        value: .49999997
+        inSlope: .795587361
+        outSlope: .795587361
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_LocalRotation.y
+    path: 
+    classID: 4
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: 0
+        inSlope: 1.1105938
+        outSlope: 1.1105938
+        tangentMode: 0
+      - time: .783333063
+        value: .304417044
+        inSlope: 1.00240505
+        outSlope: 1.00240505
+        tangentMode: 0
+      - time: 1
+        value: .49999997
+        inSlope: .795587361
+        outSlope: .795587361
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_LocalRotation.z
+    path: 
+    classID: 4
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: .707106769
+        inSlope: -.0145375868
+        outSlope: -.0145375868
+        tangentMode: 0
+      - time: .783333063
+        value: .638224304
+        inSlope: -.478122115
+        outSlope: -.478122115
+        tangentMode: 0
+      - time: 1
+        value: .49999997
+        inSlope: -.775027871
+        outSlope: -.775027871
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_LocalRotation.w
+    path: 
+    classID: 4
+    script: {fileID: 0}
+  m_EulerEditorCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: -90
+        inSlope: 3.20513393e-39
+        outSlope: 3.20513393e-39
+        tangentMode: 10
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: localEulerAnglesBaked.x
+    path: 
+    classID: 4
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: 0
+        inSlope: 180
+        outSlope: 180
+        tangentMode: 10
+      - time: 1
+        value: 90
+        inSlope: 180
+        outSlope: 180
+        tangentMode: 10
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: localEulerAnglesBaked.y
+    path: 
+    classID: 4
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: .5
+        value: 0
+        inSlope: 3.20513393e-39
+        outSlope: 3.20513393e-39
+        tangentMode: 10
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: localEulerAnglesBaked.z
+    path: 
+    classID: 4
+    script: {fileID: 0}
+  m_Events: []

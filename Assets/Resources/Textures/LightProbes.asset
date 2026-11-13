@@ -1,0 +1,4132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!258 &25800000
+LightProbes:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: LightProbes
+  m_Data:
+    m_Tetrahedralization:
+      m_Tetrahedra:
+      - indices[0]: 31
+        indices[1]: 14
+        indices[2]: 10
+        indices[3]: 32
+        neighbors[0]: 60
+        neighbors[1]: 25
+        neighbors[2]: 13
+        neighbors[3]: 9
+        matrix:
+          e00: -0.0000000028304732
+          e01: 0.123110265
+          e02: 0.16282901
+          e03: 0
+          e10: 0.2143568
+          e11: -0.07423471
+          e12: 0
+          e13: 0
+          e20: -0.2143568
+          e21: -0.13505968
+          e22: 0
+          e23: 0
+      - indices[0]: 1
+        indices[1]: 35
+        indices[2]: 17
+        indices[3]: 20
+        neighbors[0]: 34
+        neighbors[1]: 16
+        neighbors[2]: 5
+        neighbors[3]: 18
+        matrix:
+          e00: 0
+          e01: -0.17173536
+          e02: -0.22714189
+          e03: 0
+          e10: -0.2304107
+          e11: 0.04837041
+          e12: -0.020830832
+          e13: 0
+          e20: 0
+          e21: -0.037559032
+          e22: 0.22714189
+          e23: 0
+      - indices[0]: 0
+        indices[1]: 18
+        indices[2]: 16
+        indices[3]: 13
+        neighbors[0]: 55
+        neighbors[1]: 66
+        neighbors[2]: 17
+        neighbors[3]: 31
+        matrix:
+          e00: 0
+          e01: -0.075550534
+          e02: 0.17689419
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: 0.22127047
+          e21: 0.005671582
+          e22: -0.17689419
+          e23: 0
+      - indices[0]: 11
+        indices[1]: 28
+        indices[2]: 10
+        indices[3]: 32
+        neighbors[0]: 32
+        neighbors[1]: 48
+        neighbors[2]: 42
+        neighbors[3]: 50
+        matrix:
+          e00: 0
+          e01: -0.10071457
+          e02: -0.13320786
+          e03: 0
+          e10: -0.2143568
+          e11: 0.074234694
+          e12: 0.0000000018158353
+          e13: 0
+          e20: 0
+          e21: -0.10857982
+          e22: 0.13320786
+          e23: 0
+      - indices[0]: 5
+        indices[1]: 26
+        indices[2]: 4
+        indices[3]: 9
+        neighbors[0]: 63
+        neighbors[1]: 67
+        neighbors[2]: 64
+        neighbors[3]: 6
+        matrix:
+          e00: -0.18402354
+          e01: -0.040397108
+          e02: -0.17689419
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: -0.075550534
+          e22: 0.17689419
+          e23: 0
+      - indices[0]: 1
+        indices[1]: 19
+        indices[2]: 35
+        indices[3]: 20
+        neighbors[0]: 69
+        neighbors[1]: 1
+        neighbors[2]: 68
+        neighbors[3]: 11
+        matrix:
+          e00: 0
+          e01: -0.2092944
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0.037559032
+          e12: -0.22714189
+          e13: 0
+          e20: -0.2304107
+          e21: 0.010811376
+          e22: 0.20631106
+          e23: 0
+      - indices[0]: 5
+        indices[1]: 22
+        indices[2]: 4
+        indices[3]: 26
+        neighbors[0]: 71
+        neighbors[1]: 4
+        neighbors[2]: 28
+        neighbors[3]: 70
+        matrix:
+          e00: 0
+          e01: -0.13374385
+          e02: -0.17689419
+          e03: 0
+          e10: -0.18402368
+          e11: 0.09334683
+          e12: 0.0000000011566104
+          e13: 0
+          e20: 0
+          e21: -0.075550534
+          e22: 0.17689419
+          e23: 0
+      - indices[0]: 14
+        indices[1]: 34
+        indices[2]: 31
+        indices[3]: 13
+        neighbors[0]: 43
+        neighbors[1]: 33
+        neighbors[2]: 23
+        neighbors[3]: 44
+        matrix:
+          e00: 0.0000000028966491
+          e01: -0.12311022
+          e02: -0.16282912
+          e03: 0
+          e10: 0.2212701
+          e11: 0.13941556
+          e12: 0
+          e13: 0
+          e20: -0.2212701
+          e21: 0.06987883
+          e22: 0
+          e23: 0
+      - indices[0]: 16
+        indices[1]: 34
+        indices[2]: 17
+        indices[3]: 13
+        neighbors[0]: 23
+        neighbors[1]: 72
+        neighbors[2]: 55
+        neighbors[3]: 21
+        matrix:
+          e00: 0.22127047
+          e01: 0.053231258
+          e02: 0.16282912
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: -0.12311021
+          e22: -0.16282912
+          e23: 0
+      - indices[0]: 10
+        indices[1]: 14
+        indices[2]: 31
+        indices[3]: 9
+        neighbors[0]: 33
+        neighbors[1]: 24
+        neighbors[2]: 73
+        neighbors[3]: 0
+        matrix:
+          e00: -0.2143568
+          e01: -0.048875526
+          e02: -0.16282912
+          e03: 0
+          e10: 0.2143568
+          e11: -0.074234694
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 35
+        indices[1]: 14
+        indices[2]: 17
+        indices[3]: 34
+        neighbors[0]: 23
+        neighbors[1]: 34
+        neighbors[2]: 44
+        neighbors[3]: 18
+        matrix:
+          e00: -0.0000000012763413
+          e01: 0.08618413
+          e02: -0.16282901
+          e03: 0
+          e10: -0.22127047
+          e11: -0.13941544
+          e12: 0
+          e13: 0
+          e20: 0.22127047
+          e21: -0.06987895
+          e22: 0
+          e23: 0
+      - indices[0]: 35
+        indices[1]: 19
+        indices[2]: 1
+        indices[3]: 15
+        neighbors[0]: 74
+        neighbors[1]: 37
+        neighbors[2]: 62
+        neighbors[3]: 5
+        matrix:
+          e00: -0.10903991
+          e01: 0.09557945
+          e02: 0.21728387
+          e03: 0
+          e10: 0.10903991
+          e11: 0.11371494
+          e12: -0.21728387
+          e13: 0
+          e20: 0.19453454
+          e21: -0.07342712
+          e22: 0.01758736
+          e23: 0
+      - indices[0]: 8
+        indices[1]: 9
+        indices[2]: 30
+        indices[3]: 13
+        neighbors[0]: 38
+        neighbors[1]: 36
+        neighbors[2]: 75
+        neighbors[3]: 26
+        matrix:
+          e00: 0
+          e01: -0.075550534
+          e02: 0.17689419
+          e03: 0
+          e10: -0.2143568
+          e11: -0.059509166
+          e12: -0.17689419
+          e13: 0
+          e20: 0
+          e21: 0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 35
+        indices[1]: 14
+        indices[2]: 31
+        indices[3]: 32
+        neighbors[0]: 0
+        neighbors[1]: 76
+        neighbors[2]: 47
+        neighbors[3]: 44
+        matrix:
+          e00: 0.2212701
+          e01: 0.13941556
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: -0.2092944
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0.12311027
+          e22: 0.16282901
+          e23: 0
+      - indices[0]: 17
+        indices[1]: 20
+        indices[2]: 21
+        indices[3]: 2
+        neighbors[0]: 77
+        neighbors[1]: 40
+        neighbors[2]: 16
+        neighbors[3]: 45
+        matrix:
+          e00: -0.23041078
+          e01: -0.14517437
+          e02: 1.5465335e-10
+          e03: 0
+          e10: 0
+          e11: 0.08618412
+          e12: -0.16282901
+          e13: 0
+          e20: 0
+          e21: 0.12311027
+          e22: 0.16282901
+          e23: 0
+      - indices[0]: 31
+        indices[1]: 18
+        indices[2]: 30
+        indices[3]: 13
+        neighbors[0]: 54
+        neighbors[1]: 38
+        neighbors[2]: 43
+        neighbors[3]: 78
+        matrix:
+          e00: -0.000000009923928
+          e01: 0.075550325
+          e02: -0.17689374
+          e03: 0
+          e10: 0.2212701
+          e11: 0.13941556
+          e12: 0.0000000089829415
+          e13: 0
+          e20: -0.2212701
+          e21: -0.0056715067
+          e22: 0.17689373
+          e23: 0
+      - indices[0]: 1
+        indices[1]: 20
+        indices[2]: 17
+        indices[3]: 2
+        neighbors[0]: 14
+        neighbors[1]: 80
+        neighbors[2]: 79
+        neighbors[3]: 1
+        matrix:
+          e00: 0
+          e01: -0.17173536
+          e02: -0.22714189
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: -0.23041078
+          e21: 0.010811403
+          e22: 0.20631105
+          e23: 0
+      - indices[0]: 12
+        indices[1]: 18
+        indices[2]: 0
+        indices[3]: 13
+        neighbors[0]: 2
+        neighbors[1]: 82
+        neighbors[2]: 54
+        neighbors[3]: 81
+        matrix:
+          e00: -0.22127047
+          e01: -0.00567158
+          e02: 0.17689419
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: 0.22127047
+          e21: -0.06987895
+          e22: 0
+          e23: 0
+      - indices[0]: 17
+        indices[1]: 35
+        indices[2]: 1
+        indices[3]: 14
+        neighbors[0]: 37
+        neighbors[1]: 83
+        neighbors[2]: 10
+        neighbors[3]: 1
+        matrix:
+          e00: 0.22127047
+          e01: 0.11698122
+          e02: 0.24714637
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: -0.17173536
+          e22: -0.22714189
+          e23: 0
+      - indices[0]: 21
+        indices[1]: 34
+        indices[2]: 16
+        indices[3]: 18
+        neighbors[0]: 55
+        neighbors[1]: 46
+        neighbors[2]: 84
+        neighbors[3]: 21
+        matrix:
+          e00: 0.23041071
+          e01: 0.14517441
+          e02: 0.0000000059182206
+          e03: 0
+          e10: -0.2304107
+          e11: -0.06962407
+          e12: -0.17689374
+          e13: 0
+          e20: 0
+          e21: -0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 10
+        indices[1]: 27
+        indices[2]: 5
+        indices[3]: 9
+        neighbors[0]: 64
+        neighbors[1]: 85
+        neighbors[2]: 24
+        neighbors[3]: 27
+        matrix:
+          e00: 0
+          e01: -0.12311022
+          e02: -0.16282912
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: -0.18402354
+          e21: -0.115947634
+          e22: 0
+          e23: 0
+      - indices[0]: 17
+        indices[1]: 16
+        indices[2]: 21
+        indices[3]: 34
+        neighbors[0]: 19
+        neighbors[1]: 45
+        neighbors[2]: 8
+        neighbors[3]: 40
+        matrix:
+          e00: 0
+          e01: -0.123110205
+          e02: -0.16282912
+          e03: 0
+          e10: 0
+          e11: -0.08618419
+          e12: 0.16282912
+          e13: 0
+          e20: 0.2304107
+          e21: 0.14517441
+          e22: 0.0000000033740866
+          e23: 0
+      - indices[0]: 5
+        indices[1]: 27
+        indices[2]: 6
+        indices[3]: 23
+        neighbors[0]: 58
+        neighbors[1]: 86
+        neighbors[2]: 29
+        neighbors[3]: 27
+        matrix:
+          e00: 0
+          e01: -0.08618418
+          e02: 0.16282912
+          e03: 0
+          e10: 0.18402368
+          e11: 0.115947574
+          e12: 6.745805e-10
+          e13: 0
+          e20: 0
+          e21: -0.12311021
+          e22: -0.16282912
+          e23: 0
+      - indices[0]: 17
+        indices[1]: 34
+        indices[2]: 14
+        indices[3]: 13
+        neighbors[0]: 7
+        neighbors[1]: 87
+        neighbors[2]: 8
+        neighbors[3]: 10
+        matrix:
+          e00: 0.22127047
+          e01: -0.06987895
+          e02: 0.000000004904113
+          e03: 0
+          e10: 0
+          e11: 0.2092944
+          e12: 0
+          e13: 0
+          e20: -0.22127047
+          e21: -0.053231265
+          e22: -0.16282912
+          e23: 0
+      - indices[0]: 31
+        indices[1]: 27
+        indices[2]: 10
+        indices[3]: 9
+        neighbors[0]: 20
+        neighbors[1]: 9
+        neighbors[2]: 65
+        neighbors[3]: 25
+        matrix:
+          e00: 0.2143568
+          e01: 0.13505968
+          e02: 0
+          e03: 0
+          e10: -0.2143568
+          e11: 0.0742347
+          e12: 0
+          e13: 0
+          e20: 0.000000004628093
+          e21: -0.12311021
+          e22: -0.16282912
+          e23: 0
+      - indices[0]: 10
+        indices[1]: 27
+        indices[2]: 31
+        indices[3]: 32
+        neighbors[0]: 88
+        neighbors[1]: 0
+        neighbors[2]: 32
+        neighbors[3]: 24
+        matrix:
+          e00: 0
+          e01: -0.2092944
+          e02: 0
+          e03: 0
+          e10: -0.2143568
+          e11: 0.0742347
+          e12: -0.000000001736209
+          e13: 0
+          e20: 0.2143568
+          e21: 0.04887557
+          e22: 0.16282901
+          e23: 0
+      - indices[0]: 30
+        indices[1]: 8
+        indices[2]: 26
+        indices[3]: 9
+        neighbors[0]: 63
+        neighbors[1]: 49
+        neighbors[2]: 12
+        neighbors[3]: 89
+        matrix:
+          e00: 0.2143568
+          e01: 0.13505968
+          e02: 0
+          e03: 0
+          e10: -9.973937e-10
+          e11: -0.075550534
+          e12: 0.17689419
+          e13: 0
+          e20: -0.2143568
+          e21: 0.0742347
+          e22: 0
+          e23: 0
+      - indices[0]: 5
+        indices[1]: 10
+        indices[2]: 6
+        indices[3]: 27
+        neighbors[0]: 57
+        neighbors[1]: 22
+        neighbors[2]: 20
+        neighbors[3]: 90
+        matrix:
+          e00: -0.0000000044213775
+          e01: -0.086184174
+          e02: 0.16282912
+          e03: 0
+          e10: 0.18402354
+          e11: -0.09334676
+          e12: 0.000000004904113
+          e13: 0
+          e20: -0.18402354
+          e21: -0.029763453
+          e22: -0.16282912
+          e23: 0
+      - indices[0]: 22
+        indices[1]: 26
+        indices[2]: 5
+        indices[3]: 27
+        neighbors[0]: 64
+        neighbors[1]: 29
+        neighbors[2]: 91
+        neighbors[3]: 6
+        matrix:
+          e00: -0.18402368
+          e01: 0.09334683
+          e02: -0.0000000059182206
+          e03: 0
+          e10: 0.18402368
+          e11: 0.040397234
+          e12: 0.17689374
+          e13: 0
+          e20: 0
+          e21: -0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 22
+        indices[1]: 27
+        indices[2]: 5
+        indices[3]: 23
+        neighbors[0]: 22
+        neighbors[1]: 93
+        neighbors[2]: 92
+        neighbors[3]: 28
+        matrix:
+          e00: 0
+          e01: 0.13374406
+          e02: 0.17689374
+          e03: 0
+          e10: 0.18402368
+          e11: 0.115947574
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: -0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 21
+        indices[1]: 16
+        indices[2]: 2
+        indices[3]: 3
+        neighbors[0]: 94
+        neighbors[1]: 95
+        neighbors[2]: 46
+        neighbors[3]: 40
+        matrix:
+          e00: 0
+          e01: 0.2092944
+          e02: 0
+          e03: 0
+          e10: -0.23041078
+          e11: -0.14517437
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: -0.12311021
+          e22: -0.16282912
+          e23: 0
+      - indices[0]: 0
+        indices[1]: 3
+        indices[2]: 16
+        indices[3]: 18
+        neighbors[0]: 46
+        neighbors[1]: 2
+        neighbors[2]: 97
+        neighbors[3]: 96
+        matrix:
+          e00: 0.0000000015905647
+          e01: -0.07555054
+          e02: 0.17689419
+          e03: 0
+          e10: 0.23041078
+          e11: 0.14517447
+          e12: -0.000000009576212
+          e13: 0
+          e20: -0.23041078
+          e21: -0.27891833
+          e22: -0.17689417
+          e23: 0
+      - indices[0]: 10
+        indices[1]: 28
+        indices[2]: 27
+        indices[3]: 32
+        neighbors[0]: 98
+        neighbors[1]: 25
+        neighbors[2]: 3
+        neighbors[3]: 57
+        matrix:
+          e00: 0
+          e01: -0.2092944
+          e02: 0
+          e03: 0
+          e10: -0.2143568
+          e11: -0.048875574
+          e12: -0.16282901
+          e13: 0
+          e20: 0
+          e21: 0.12311027
+          e22: 0.16282901
+          e23: 0
+      - indices[0]: 31
+        indices[1]: 9
+        indices[2]: 14
+        indices[3]: 13
+        neighbors[0]: 99
+        neighbors[1]: 7
+        neighbors[2]: 38
+        neighbors[3]: 9
+        matrix:
+          e00: 0
+          e01: 0.2092944
+          e02: 0
+          e03: 0
+          e10: -0.2143568
+          e11: -0.13505968
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: -0.12311021
+          e22: -0.16282912
+          e23: 0
+      - indices[0]: 17
+        indices[1]: 20
+        indices[2]: 35
+        indices[3]: 34
+        neighbors[0]: 100
+        neighbors[1]: 10
+        neighbors[2]: 45
+        neighbors[3]: 1
+        matrix:
+          e00: 0
+          e01: -0.2092944
+          e02: 0
+          e03: 0
+          e10: 0.2304107
+          e11: 0.1451744
+          e12: 0.00000001663737
+          e13: 0
+          e20: -0.2304107
+          e21: -0.05899027
+          e22: -0.16282903
+          e23: 0
+      - indices[0]: 11
+        indices[1]: 15
+        indices[2]: 33
+        indices[3]: 32
+        neighbors[0]: 61
+        neighbors[1]: 42
+        neighbors[2]: 48
+        neighbors[3]: 101
+        matrix:
+          e00: -0.2143568
+          e01: -0.13505968
+          e02: 0
+          e03: 0
+          e10: 0.2143568
+          e11: -0.0742347
+          e12: 0
+          e13: 0
+          e20: 0.01986978
+          e21: 0.11176344
+          e22: -0.14555554
+          e23: 0
+      - indices[0]: 12
+        indices[1]: 8
+        indices[2]: 30
+        indices[3]: 13
+        neighbors[0]: 12
+        neighbors[1]: 54
+        neighbors[2]: 103
+        neighbors[3]: 102
+        matrix:
+          e00: 0.2143568
+          e01: 0.05950917
+          e02: 0.17689419
+          e03: 0
+          e10: -0.2143568
+          e11: -0.1350597
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 1
+        indices[1]: 14
+        indices[2]: 35
+        indices[3]: 15
+        neighbors[0]: 47
+        neighbors[1]: 11
+        neighbors[2]: 104
+        neighbors[3]: 18
+        matrix:
+          e00: 0.20336042
+          e01: -0.06422282
+          e02: 0
+          e03: 0
+          e10: -0.07304437
+          e11: -0.07617611
+          e12: 0.14555554
+          e13: 0
+          e20: 0
+          e21: 0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 30
+        indices[1]: 9
+        indices[2]: 31
+        indices[3]: 13
+        neighbors[0]: 33
+        neighbors[1]: 15
+        neighbors[2]: 12
+        neighbors[3]: 49
+        matrix:
+          e00: 0
+          e01: 0.13374406
+          e02: 0.17689374
+          e03: 0
+          e10: -0.2143568
+          e11: -0.1350597
+          e12: 0.0000000051174243
+          e13: 0
+          e20: 0
+          e21: 0.07555034
+          e22: -0.17689374
+          e23: 0
+      - indices[0]: 33
+        indices[1]: 29
+        indices[2]: 11
+        indices[3]: 28
+        neighbors[0]: 41
+        neighbors[1]: 42
+        neighbors[2]: 106
+        neighbors[3]: 105
+        matrix:
+          e00: 0.2143568
+          e01: 0.1350597
+          e02: -0.000000013150927
+          e03: 0
+          e10: -0.1961726
+          e11: -0.015022572
+          e12: -0.13320784
+          e13: 0
+          e20: 0
+          e21: -0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 17
+        indices[1]: 2
+        indices[2]: 21
+        indices[3]: 16
+        neighbors[0]: 30
+        neighbors[1]: 21
+        neighbors[2]: 107
+        neighbors[3]: 14
+        matrix:
+          e00: -0.23041078
+          e01: -0.058990195
+          e02: -0.16282912
+          e03: 0
+          e10: 0.23041078
+          e11: -0.064120024
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 11
+        indices[1]: 29
+        indices[2]: 7
+        indices[3]: 28
+        neighbors[0]: 53
+        neighbors[1]: 50
+        neighbors[2]: 39
+        neighbors[3]: 108
+        matrix:
+          e00: 0.18402354
+          e01: -0.09334676
+          e02: 0
+          e03: 0
+          e10: -0.038051788
+          e11: 0.084604554
+          e12: -0.13320786
+          e13: 0
+          e20: -0.18402354
+          e21: -0.115947634
+          e22: 0
+          e23: 0
+      - indices[0]: 33
+        indices[1]: 28
+        indices[2]: 11
+        indices[3]: 32
+        neighbors[0]: 3
+        neighbors[1]: 35
+        neighbors[2]: 109
+        neighbors[3]: 39
+        matrix:
+          e00: 0
+          e01: 0.11864462
+          e02: -0.14555554
+          e03: 0
+          e10: -0.2143568
+          e11: 0.074234694
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: -0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 34
+        indices[1]: 18
+        indices[2]: 31
+        indices[3]: 13
+        neighbors[0]: 15
+        neighbors[1]: 7
+        neighbors[2]: 55
+        neighbors[3]: 110
+        matrix:
+          e00: 0.2212701
+          e01: 0.005671505
+          e02: -0.17689374
+          e03: 0
+          e10: -0.000000005190007
+          e11: 0.13374406
+          e12: 0.17689374
+          e13: 0
+          e20: -0.2212701
+          e21: 0.06987883
+          e22: -0.0000000023199973
+          e23: 0
+      - indices[0]: 31
+        indices[1]: 14
+        indices[2]: 35
+        indices[3]: 34
+        neighbors[0]: 10
+        neighbors[1]: 111
+        neighbors[2]: 7
+        neighbors[3]: 13
+        matrix:
+          e00: -0.2212701
+          e01: 0.06987883
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: -0.2092944
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0.08618413
+          e22: -0.16282901
+          e23: 0
+      - indices[0]: 21
+        indices[1]: 20
+        indices[2]: 17
+        indices[3]: 34
+        neighbors[0]: 34
+        neighbors[1]: 21
+        neighbors[2]: 112
+        neighbors[3]: 14
+        matrix:
+          e00: 0.2304107
+          e01: 0.058990274
+          e02: 0.16282901
+          e03: 0
+          e10: 0
+          e11: 0.08618413
+          e12: -0.16282901
+          e13: 0
+          e20: 0
+          e21: -0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 16
+        indices[1]: 3
+        indices[2]: 21
+        indices[3]: 18
+        neighbors[0]: 113
+        neighbors[1]: 19
+        neighbors[2]: 31
+        neighbors[3]: 30
+        matrix:
+          e00: -0.23041078
+          e01: -0.27891847
+          e02: -0.17689382
+          e03: 0
+          e10: 0.23041078
+          e11: 0.06962409
+          e12: 0.17689382
+          e13: 0
+          e20: 0.0000000010720896
+          e21: 0.07555034
+          e22: -0.17689374
+          e23: 0
+      - indices[0]: 35
+        indices[1]: 15
+        indices[2]: 14
+        indices[3]: 32
+        neighbors[0]: 60
+        neighbors[1]: 13
+        neighbors[2]: 62
+        neighbors[3]: 37
+        matrix:
+          e00: 0.2212701
+          e01: 0.13941556
+          e02: -0.0000000013673586
+          e03: 0
+          e10: 0
+          e11: -0.110050306
+          e12: -0.14555554
+          e13: 0
+          e20: 0
+          e21: -0.09924409
+          e22: 0.14555554
+          e23: 0
+      - indices[0]: 10
+        indices[1]: 15
+        indices[2]: 11
+        indices[3]: 32
+        neighbors[0]: 35
+        neighbors[1]: 3
+        neighbors[2]: 60
+        neighbors[3]: 114
+        matrix:
+          e00: -0.018184194
+          e01: -0.10228238
+          e02: 0.13320786
+          e03: 0
+          e10: 0.2143568
+          e11: -0.0742347
+          e12: -0.000000013150927
+          e13: 0
+          e20: -0.1961726
+          e21: -0.032777313
+          e22: -0.13320784
+          e23: 0
+      - indices[0]: 30
+        indices[1]: 26
+        indices[2]: 31
+        indices[3]: 9
+        neighbors[0]: 65
+        neighbors[1]: 38
+        neighbors[2]: 26
+        neighbors[3]: 115
+        matrix:
+          e00: 0.2143568
+          e01: 0.059509363
+          e02: 0.17689374
+          e03: 0
+          e10: -0.2143568
+          e11: 0.074234694
+          e12: 0.0000000024113436
+          e13: 0
+          e20: 9.973912e-10
+          e21: 0.07555034
+          e22: -0.17689374
+          e23: 0
+      - indices[0]: 7
+        indices[1]: 10
+        indices[2]: 11
+        indices[3]: 28
+        neighbors[0]: 3
+        neighbors[1]: 41
+        neighbors[2]: 56
+        neighbors[3]: 116
+        matrix:
+          e00: -0.18402354
+          e01: -0.11594763
+          e02: 0.0000000021683368
+          e03: 0
+          e10: 0.038051784
+          e11: -0.084604554
+          e12: 0.13320786
+          e13: 0
+          e20: 0.14597176
+          e21: -0.008742207
+          e22: -0.13320786
+          e23: 0
+      - indices[0]: 24
+        indices[1]: 6
+        indices[2]: 7
+        indices[3]: 28
+        neighbors[0]: 56
+        neighbors[1]: 52
+        neighbors[2]: 59
+        neighbors[3]: 117
+        matrix:
+          e00: -0.18402368
+          e01: 0.09334683
+          e02: 0.0000000024834643
+          e03: 0
+          e10: 0
+          e11: -0.08232564
+          e12: 0.16793236
+          e13: 0
+          e20: 0
+          e21: -0.12696876
+          e22: -0.16793236
+          e23: 0
+      - indices[0]: 7
+        indices[1]: 25
+        indices[2]: 24
+        indices[3]: 28
+        neighbors[0]: 119
+        neighbors[1]: 51
+        neighbors[2]: 53
+        neighbors[3]: 118
+        matrix:
+          e00: 0
+          e01: -0.2092944
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0.08232564
+          e12: -0.16793236
+          e13: 0
+          e20: -0.18402368
+          e21: 0.011021185
+          e22: 0.16793236
+          e23: 0
+      - indices[0]: 7
+        indices[1]: 29
+        indices[2]: 25
+        indices[3]: 28
+        neighbors[0]: 121
+        neighbors[1]: 52
+        neighbors[2]: 41
+        neighbors[3]: 120
+        matrix:
+          e00: 0
+          e01: -0.2092944
+          e02: 0
+          e03: 0
+          e10: 0.14597186
+          e11: -0.0087422645
+          e12: -0.13320786
+          e13: 0
+          e20: -0.18402368
+          e21: 0.09334683
+          e22: 0
+          e23: 0
+      - indices[0]: 30
+        indices[1]: 18
+        indices[2]: 12
+        indices[3]: 13
+        neighbors[0]: 17
+        neighbors[1]: 36
+        neighbors[2]: 15
+        neighbors[3]: 122
+        matrix:
+          e00: -0.2212701
+          e01: 0.06987885
+          e02: 0
+          e03: 0
+          e10: 0.2212701
+          e11: 0.13941555
+          e12: 0
+          e13: 0
+          e20: 0.0000000010295611
+          e21: -0.075550534
+          e22: 0.17689419
+          e23: 0
+      - indices[0]: 16
+        indices[1]: 18
+        indices[2]: 34
+        indices[3]: 13
+        neighbors[0]: 43
+        neighbors[1]: 8
+        neighbors[2]: 2
+        neighbors[3]: 19
+        matrix:
+          e00: 0.22127047
+          e01: -0.06987894
+          e02: -7.074115e-10
+          e03: 0
+          e10: 0
+          e11: 0.13374405
+          e12: 0.17689374
+          e13: 0
+          e20: 0
+          e21: 0.07555034
+          e22: -0.17689374
+          e23: 0
+      - indices[0]: 6
+        indices[1]: 10
+        indices[2]: 7
+        indices[3]: 28
+        neighbors[0]: 50
+        neighbors[1]: 51
+        neighbors[2]: 57
+        neighbors[3]: 123
+        matrix:
+          e00: -0.18402354
+          e01: 0.011021114
+          e02: 0.16793236
+          e03: 0
+          e10: 0.18402354
+          e11: -0.09334675
+          e12: 0.0000000010980133
+          e13: 0
+          e20: -0.0000000012282785
+          e21: -0.12696876
+          e22: -0.16793236
+          e23: 0
+      - indices[0]: 6
+        indices[1]: 27
+        indices[2]: 10
+        indices[3]: 28
+        neighbors[0]: 32
+        neighbors[1]: 56
+        neighbors[2]: 58
+        neighbors[3]: 27
+        matrix:
+          e00: -0.18402354
+          e01: -0.11594764
+          e02: 0
+          e03: 0
+          e10: 0.000000001190952
+          e11: 0.12311027
+          e12: 0.16282901
+          e13: 0
+          e20: 0.18402354
+          e21: -0.09334676
+          e22: 0
+          e23: 0
+      - indices[0]: 6
+        indices[1]: 23
+        indices[2]: 27
+        indices[3]: 28
+        neighbors[0]: 124
+        neighbors[1]: 57
+        neighbors[2]: 59
+        neighbors[3]: 22
+        matrix:
+          e00: 0
+          e01: -0.2092944
+          e02: 0
+          e03: 0
+          e10: -0.18402368
+          e11: 0.09334683
+          e12: -0.000000001736209
+          e13: 0
+          e20: 0.18402368
+          e21: 0.029763445
+          e22: 0.16282901
+          e23: 0
+      - indices[0]: 24
+        indices[1]: 23
+        indices[2]: 6
+        indices[3]: 28
+        neighbors[0]: 58
+        neighbors[1]: 51
+        neighbors[2]: 126
+        neighbors[3]: 125
+        matrix:
+          e00: -0.18402368
+          e01: -0.02976345
+          e02: -0.16282901
+          e03: 0
+          e10: 0
+          e11: 0.12311027
+          e12: 0.16282901
+          e13: 0
+          e20: 0
+          e21: -0.2092944
+          e22: 0
+          e23: 0
+      - indices[0]: 14
+        indices[1]: 15
+        indices[2]: 10
+        indices[3]: 32
+        neighbors[0]: 48
+        neighbors[1]: 0
+        neighbors[2]: 47
+        neighbors[3]: 127
+        matrix:
+          e00: 0.2143568
+          e01: 0.035815593
+          e02: 0.14555554
+          e03: 0
+          e10: 0.0000000012400952
+          e11: -0.1100503
+          e12: -0.14555554
+          e13: 0
+          e20: -0.2143568
+          e21: -0.13505968
+          e22: -0.00000000421083
+          e23: 0
+      - indices[0]: 33
+        indices[1]: 15
+        indices[2]: 19
+        indices[3]: 32
+        neighbors[0]: 62
+        neighbors[1]: 129
+        neighbors[2]: 35
+        neighbors[3]: 128
+        matrix:
+          e00: -0.13031587
+          e01: 0.017136035
+          e02: -0.14555554
+          e03: 0
+          e10: 0
+          e11: -0.2092944
+          e12: 0
+          e13: 0
+          e20: 0.20336011
+          e21: 0.12813102
+          e22: 0
+          e23: 0
+      - indices[0]: 19
+        indices[1]: 15
+        indices[2]: 35
+        indices[3]: 32
+        neighbors[0]: 47
+        neighbors[1]: 130
+        neighbors[2]: 61
+        neighbors[3]: 11
+        matrix:
+          e00: -0.000000011446954
+          e01: 0.15487209
+          e02: -0.2271419
+          e03: 0
+          e10: 0
+          e11: -0.2092944
+          e12: 0
+          e13: 0
+          e20: 0.22127011
+          e21: -0.029096162
+          e22: 0.24714635
+          e23: 0
+      - indices[0]: 26
+        indices[1]: 8
+        indices[2]: 4
+        indices[3]: 9
+        neighbors[0]: 132
+        neighbors[1]: 4
+        neighbors[2]: 26
+        neighbors[3]: 131
+        matrix:
+          e00: 0
+          e01: 0.2092944
+          e02: 0
+          e03: 0
+          e10: 0.18402354
+          e11: 0.040397104
+          e12: 0.17689419
+          e13: 0
+          e20: -0.18402354
+          e21: -0.115947634
+          e22: 0
+          e23: 0
+      - indices[0]: 5
+        indices[1]: 27
+        indices[2]: 26
+        indices[3]: 9
+        neighbors[0]: 65
+        neighbors[1]: 4
+        neighbors[2]: 20
+        neighbors[3]: 28
+        matrix:
+          e00: -0.18402354
+          e01: -0.11594764
+          e02: -0.000000004336966
+          e03: 0
+          e10: 0
+          e11: 0.07555033
+          e12: -0.17689374
+          e13: 0
+          e20: 0
+          e21: 0.13374406
+          e22: 0.17689374
+          e23: 0
+      - indices[0]: 26
+        indices[1]: 27
+        indices[2]: 31
+        indices[3]: 9
+        neighbors[0]: 24
+        neighbors[1]: 49
+        neighbors[2]: 64
+        neighbors[3]: 133
+        matrix:
+          e00: 0.000000005713791
+          e01: 0.13374406
+          e02: 0.17689374
+          e03: 0
+          e10: -0.2143568
+          e11: -0.059509348
+          e12: -0.17689374
+          e13: 0
+          e20: 0.2143568
+          e21: 0.13505968
+          e22: -0.0000000051174243
+          e23: 0
+      - indices[0]: 16
+        indices[1]: 13
+        indices[2]: 0
+        indices[3]: -2
+        neighbors[0]: 82
+        neighbors[1]: 96
+        neighbors[2]: 72
+        neighbors[3]: 2
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 3.7683501
+          e10: 0
+          e11: 3.7683501
+          e12: -3.070217
+          e13: 87.370514
+          e20: 0
+          e21: 25.548357
+          e22: 0
+          e23: 13.237341
+      - indices[0]: 4
+        indices[1]: 9
+        indices[2]: 5
+        indices[3]: -1
+        neighbors[0]: 85
+        neighbors[1]: 70
+        neighbors[2]: 132
+        neighbors[3]: 4
+        matrix:
+          e00: 0.2576228
+          e01: 1
+          e02: -0.5763298
+          e03: 26.892694
+          e10: 1.8209646
+          e11: 18.314905
+          e12: -6.242923
+          e13: 188.25269
+          e20: 0
+          e21: 79.49453
+          e22: 0
+          e23: 41.18841
+      - indices[0]: 1
+        indices[1]: 20
+        indices[2]: 19
+        indices[3]: -1
+        neighbors[0]: 69
+        neighbors[1]: 74
+        neighbors[2]: 79
+        neighbors[3]: 5
+        matrix:
+          e00: -1.2831688
+          e01: 0.068605274
+          e02: 0.66164446
+          e03: 42.771046
+          e10: -22.279753
+          e11: 0.76252675
+          e12: 18.227596
+          e13: 385.25226
+          e20: -61.515118
+          e21: 2.886425
+          e22: 55.08099
+          e23: 856.69354
+      - indices[0]: 19
+        indices[1]: 20
+        indices[2]: 35
+        indices[3]: -1
+        neighbors[0]: 100
+        neighbors[1]: 130
+        neighbors[2]: 68
+        neighbors[3]: 5
+        matrix:
+          e00: -0.19553344
+          e01: -1
+          e02: 0.5102825
+          e03: 23.843237
+          e10: -5.121101
+          e11: -20.936802
+          e12: 6.719364
+          e13: 189.45695
+          e20: 0
+          e21: -70.95038
+          e22: 0
+          e23: 302.23657
+      - indices[0]: 5
+        indices[1]: 22
+        indices[2]: 4
+        indices[3]: -1
+        neighbors[0]: 71
+        neighbors[1]: 67
+        neighbors[2]: 93
+        neighbors[3]: 6
+        matrix:
+          e00: 1.3463
+          e01: 0.39918822
+          e02: -0.3325539
+          e03: 10.457581
+          e10: 15.600473
+          e11: 6.309867
+          e12: -2.4378166
+          e13: -15.655949
+          e20: 39.87145
+          e21: 25.121756
+          e22: 0
+          e23: -262.29965
+      - indices[0]: 22
+        indices[1]: 26
+        indices[2]: 4
+        indices[3]: -1
+        neighbors[0]: 131
+        neighbors[1]: 70
+        neighbors[2]: 91
+        neighbors[3]: 6
+        matrix:
+          e00: 0.3452851
+          e01: -0.46073171
+          e02: -1.3188226
+          e03: 40.512527
+          e10: 2.7143707
+          e11: -7.435206
+          e12: -15.052964
+          e13: 374.59222
+          e20: 0
+          e21: -29.631878
+          e22: -39.19213
+          e23: 970.45593
+      - indices[0]: 17
+        indices[1]: 13
+        indices[2]: 16
+        indices[3]: -2
+        neighbors[0]: 66
+        neighbors[1]: 107
+        neighbors[2]: 87
+        neighbors[3]: 8
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 27.755207
+          e20: 0
+          e21: 27.755207
+          e22: 0
+          e23: 14.3807745
+      - indices[0]: 10
+        indices[1]: 9
+        indices[2]: 14
+        indices[3]: -2
+        neighbors[0]: 99
+        neighbors[1]: 127
+        neighbors[2]: 85
+        neighbors[3]: 9
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 28.6504
+          e20: 0
+          e21: 28.6504
+          e22: 0
+          e23: 14.8446
+      - indices[0]: 19
+        indices[1]: 15
+        indices[2]: 1
+        indices[3]: -1
+        neighbors[0]: 104
+        neighbors[1]: 68
+        neighbors[2]: 128
+        neighbors[3]: 11
+        matrix:
+          e00: -0.18117915
+          e01: 0.21343763
+          e02: 1.4774255
+          e03: 21.040304
+          e10: -15.501089
+          e11: 7.5984097
+          e12: 33.758007
+          e13: 149.46484
+          e20: -50.78965
+          e21: 44.51991
+          e22: 101.20856
+          e23: 230.01707
+      - indices[0]: 8
+        indices[1]: 13
+        indices[2]: 9
+        indices[3]: -2
+        neighbors[0]: 99
+        neighbors[1]: 132
+        neighbors[2]: 103
+        neighbors[3]: 12
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 4.1766405
+          e10: 0
+          e11: 4.1766405
+          e12: -2.5868955
+          e13: 78.98124
+          e20: 0
+          e21: 26.372372
+          e22: 0
+          e23: 13.664288
+      - indices[0]: 31
+        indices[1]: 32
+        indices[2]: 35
+        indices[3]: -2
+        neighbors[0]: 130
+        neighbors[1]: 111
+        neighbors[2]: 88
+        neighbors[3]: 13
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 27.755272
+          e20: 0
+          e21: -27.755272
+          e22: 0
+          e23: 118.23274
+      - indices[0]: 20
+        indices[1]: 2
+        indices[2]: 21
+        indices[3]: -1
+        neighbors[0]: 95
+        neighbors[1]: 112
+        neighbors[2]: 79
+        neighbors[3]: 14
+        matrix:
+          e00: -1.3931564
+          e01: -0.33181795
+          e02: -0.25332767
+          e03: 55.67088
+          e10: -23.383217
+          e11: -7.977912
+          e12: -0.22446567
+          e13: 642.4308
+          e20: -68.11664
+          e21: -42.918087
+          e22: 0
+          e23: 1739.5132
+      - indices[0]: 31
+        indices[1]: 18
+        indices[2]: 30
+        indices[3]: -1
+        neighbors[0]: 122
+        neighbors[1]: 115
+        neighbors[2]: 110
+        neighbors[3]: 15
+        matrix:
+          e00: -0.10878843
+          e01: -1
+          e02: -0.23504627
+          e03: 46.544064
+          e10: -1.4231874
+          e11: -37.027527
+          e12: -5.72047
+          e13: 577.3738
+          e20: 0
+          e21: -308.842
+          e22: 0
+          e23: 1315.6145
+      - indices[0]: 1
+        indices[1]: 2
+        indices[2]: 20
+        indices[3]: -1
+        neighbors[0]: 77
+        neighbors[1]: 68
+        neighbors[2]: 80
+        neighbors[3]: 16
+        matrix:
+          e00: -0.92101
+          e01: -0.014409856
+          e02: 1.1103464
+          e03: 26.2702
+          e10: -16.465876
+          e11: 0.199867
+          e12: 15.637767
+          e13: 265.69714
+          e20: -46.049538
+          e21: 2.160749
+          e22: 41.232998
+          e23: 641.31146
+      - indices[0]: 17
+        indices[1]: 2
+        indices[2]: 1
+        indices[3]: -1
+        neighbors[0]: 79
+        neighbors[1]: 83
+        neighbors[2]: 107
+        neighbors[3]: 16
+        matrix:
+          e00: -0.62074757
+          e01: 1
+          e02: -0.015467721
+          e03: 30.89621
+          e10: -6.616004
+          e11: 16.810694
+          e12: 2.9141746
+          e13: 166.03972
+          e20: 0
+          e21: 53.85873
+          e22: 0
+          e23: 27.905764
+      - indices[0]: 12
+        indices[1]: 18
+        indices[2]: 0
+        indices[3]: -1
+        neighbors[0]: 97
+        neighbors[1]: 82
+        neighbors[2]: 122
+        neighbors[3]: 17
+        matrix:
+          e00: -0.059446547
+          e01: -0.44504136
+          e02: -1.3383996
+          e03: 47.3896
+          e10: 0.36928707
+          e11: -8.339692
+          e12: -18.607832
+          e13: 485.76584
+          e20: 0
+          e21: -38.338356
+          e22: -50.707615
+          e23: 1255.5966
+      - indices[0]: 0
+        indices[1]: 13
+        indices[2]: 12
+        indices[3]: -1
+        neighbors[0]: 103
+        neighbors[1]: 81
+        neighbors[2]: 66
+        neighbors[3]: 17
+        matrix:
+          e00: -0.36252135
+          e01: 1
+          e02: -0.6193723
+          e03: 35.1321
+          e10: -1.754088
+          e11: 16.371704
+          e12: -6.2293057
+          e13: 223.28734
+          e20: 0
+          e21: 63.5053
+          e22: 0
+          e23: 32.903927
+      - indices[0]: 1
+        indices[1]: 14
+        indices[2]: 17
+        indices[3]: -2
+        neighbors[0]: 87
+        neighbors[1]: 80
+        neighbors[2]: 104
+        neighbors[3]: 18
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 2.3300428
+          e10: 0
+          e11: 2.3300428
+          e12: 1.297526
+          e13: 3.7705762
+          e20: 0
+          e21: 19.89662
+          e22: 0
+          e23: 10.309013
+      - indices[0]: 21
+        indices[1]: 18
+        indices[2]: 34
+        indices[3]: -1
+        neighbors[0]: 110
+        neighbors[1]: 112
+        neighbors[2]: 113
+        neighbors[3]: 19
+        matrix:
+          e00: -0.23495407
+          e01: -1
+          e02: -0.18276717
+          e03: 35.30811
+          e10: -3.8941445
+          e11: -23.794777
+          e12: -2.7463489
+          e13: 340.76236
+          e20: 0
+          e21: -123.67441
+          e22: 0
+          e23: 526.8319
+      - indices[0]: 5
+        indices[1]: 9
+        indices[2]: 10
+        indices[3]: -2
+        neighbors[0]: 73
+        neighbors[1]: 90
+        neighbors[2]: 67
+        neighbors[3]: 20
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 2.967389
+          e10: 0.7644671
+          e11: 2.967389
+          e12: 0
+          e13: 25.477541
+          e20: 0
+          e21: 33.372948
+          e22: 0
+          e23: 17.291489
+      - indices[0]: 6
+        indices[1]: 23
+        indices[2]: 5
+        indices[3]: -2
+        neighbors[0]: 93
+        neighbors[1]: 90
+        neighbors[2]: 125
+        neighbors[3]: 22
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0.000000017106816
+          e03: 6.1414075
+          e10: 8.34433
+          e11: 2.4095519
+          e12: -0.0000000370421
+          e13: -26.00486
+          e20: 29.343395
+          e21: 18.488358
+          e22: 0
+          e23: -193.03946
+      - indices[0]: 14
+        indices[1]: 13
+        indices[2]: 17
+        indices[3]: -2
+        neighbors[0]: 72
+        neighbors[1]: 83
+        neighbors[2]: 99
+        neighbors[3]: 23
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 27.755207
+          e20: 0
+          e21: 27.755207
+          e22: 0
+          e23: 14.3807745
+      - indices[0]: 27
+        indices[1]: 32
+        indices[2]: 31
+        indices[3]: -2
+        neighbors[0]: 76
+        neighbors[1]: 133
+        neighbors[2]: 98
+        neighbors[3]: 25
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 28.650417
+          e20: 0
+          e21: -28.650417
+          e22: 0
+          e23: 122.045906
+      - indices[0]: 30
+        indices[1]: 8
+        indices[2]: 26
+        indices[3]: -2
+        neighbors[0]: 131
+        neighbors[1]: 115
+        neighbors[2]: 102
+        neighbors[3]: 26
+        matrix:
+          e00: 0.000000026810762
+          e01: 0
+          e02: 0
+          e03: 4.665119
+          e10: 0.00000021531923
+          e11: -2.098417
+          e12: -6.254864
+          e13: 168.69118
+          e20: 0
+          e21: -16.852543
+          e22: -22.289747
+          e23: 551.92755
+      - indices[0]: 5
+        indices[1]: 10
+        indices[2]: 6
+        indices[3]: -2
+        neighbors[0]: 123
+        neighbors[1]: 86
+        neighbors[2]: 85
+        neighbors[3]: 27
+        matrix:
+          e00: 0
+          e01: 0
+          e02: -0.000000025089895
+          e03: 2.967389
+          e10: 0.76446676
+          e11: 2.9673889
+          e12: -0.00000032389684
+          e13: 25.477549
+          e20: 0
+          e21: 33.372948
+          e22: 0
+          e23: 17.291489
+      - indices[0]: 22
+        indices[1]: 27
+        indices[2]: 26
+        indices[3]: -1
+        neighbors[0]: 133
+        neighbors[1]: 71
+        neighbors[2]: 92
+        neighbors[3]: 28
+        matrix:
+          e00: 0.54634356
+          e01: -1
+          e02: -0.23504642
+          e03: 22.469328
+          e10: 6.7024956
+          e11: -19.57185
+          e12: -1.6175789
+          e13: 133.87782
+          e20: 0
+          e21: -87.33128
+          e22: 0
+          e23: 372.01642
+      - indices[0]: 22
+        indices[1]: 23
+        indices[2]: 27
+        indices[3]: -1
+        neighbors[0]: 124
+        neighbors[1]: 91
+        neighbors[2]: 93
+        neighbors[3]: 29
+        matrix:
+          e00: 0.59030193
+          e01: -1
+          e02: -0.14476094
+          e03: 21.964119
+          e10: 8.680076
+          e11: -20.911142
+          e12: -0.07976616
+          e13: 100.63696
+          e20: 0
+          e21: -91.26585
+          e22: 0
+          e23: 388.777
+      - indices[0]: 5
+        indices[1]: 23
+        indices[2]: 22
+        indices[3]: -1
+        neighbors[0]: 92
+        neighbors[1]: 70
+        neighbors[2]: 86
+        neighbors[3]: 29
+        matrix:
+          e00: 1.3586998
+          e01: 0.39234516
+          e02: -0.29857367
+          e03: 15.563155
+          e10: 24.71049
+          e11: 7.972424
+          e12: -1.0289966
+          e13: -73.728386
+          e20: 70.25734
+          e21: 44.266956
+          e22: 0
+          e23: -462.19733
+      - indices[0]: 16
+        indices[1]: 3
+        indices[2]: 2
+        indices[3]: -1
+        neighbors[0]: 95
+        neighbors[1]: 107
+        neighbors[2]: 96
+        neighbors[3]: 30
+        matrix:
+          e00: -0.6617754
+          e01: 1
+          e02: -0.20161895
+          e03: 34.94515
+          e10: -8.363881
+          e11: 16.251595
+          e12: -1.0124416
+          e13: 264.6093
+          e20: 0
+          e21: 56.424877
+          e22: 0
+          e23: 29.235357
+      - indices[0]: 2
+        indices[1]: 3
+        indices[2]: 21
+        indices[3]: -1
+        neighbors[0]: 113
+        neighbors[1]: 77
+        neighbors[2]: 94
+        neighbors[3]: 30
+        matrix:
+          e00: -1.3555865
+          e01: -0.3981593
+          e02: 0.07985665
+          e03: 48.04496
+          e10: -20.522837
+          e11: -7.6877666
+          e12: 0.64681184
+          e13: 550.81934
+          e20: -57.329655
+          e21: -36.121555
+          e22: 0
+          e23: 1464.043
+      - indices[0]: 0
+        indices[1]: 3
+        indices[2]: 16
+        indices[3]: -1
+        neighbors[0]: 94
+        neighbors[1]: 66
+        neighbors[2]: 97
+        neighbors[3]: 31
+        matrix:
+          e00: -0.52548486
+          e01: 1
+          e02: -0.53155017
+          e03: 37.38074
+          e10: -6.4978313
+          e11: 15.186955
+          e12: -5.267896
+          e13: 294.28662
+          e20: 0
+          e21: 43.83602
+          e22: 0
+          e23: 22.712708
+      - indices[0]: 0
+        indices[1]: 18
+        indices[2]: 3
+        indices[3]: -1
+        neighbors[0]: 113
+        neighbors[1]: 96
+        neighbors[2]: 81
+        neighbors[3]: 31
+        matrix:
+          e00: -1.014686
+          e01: -0.49597016
+          e02: -0.8431994
+          e03: 56.772392
+          e10: -15.922144
+          e11: -10.590598
+          e12: -12.258741
+          e13: 678.4694
+          e20: -46.919304
+          e21: -56.79705
+          e22: -36.021545
+          e23: 1886.5052
+      - indices[0]: 28
+        indices[1]: 32
+        indices[2]: 27
+        indices[3]: -2
+        neighbors[0]: 88
+        neighbors[1]: 124
+        neighbors[2]: 109
+        neighbors[3]: 32
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 28.650417
+          e20: 0
+          e21: -28.650417
+          e22: 0
+          e23: 122.045906
+      - indices[0]: 9
+        indices[1]: 13
+        indices[2]: 14
+        indices[3]: -2
+        neighbors[0]: 87
+        neighbors[1]: 73
+        neighbors[2]: 75
+        neighbors[3]: 33
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 28.6504
+          e20: 0
+          e21: 28.6504
+          e22: 0
+          e23: 14.8446
+      - indices[0]: 20
+        indices[1]: 34
+        indices[2]: 35
+        indices[3]: -2
+        neighbors[0]: 111
+        neighbors[1]: 69
+        neighbors[2]: 112
+        neighbors[3]: 34
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 3.8229365
+          e10: -1.9238632
+          e11: -3.8229365
+          e12: 0
+          e13: 78.556145
+          e20: 0
+          e21: -26.654196
+          e22: 0
+          e23: 113.54234
+      - indices[0]: 11
+        indices[1]: 15
+        indices[2]: 33
+        indices[3]: -1
+        neighbors[0]: 128
+        neighbors[1]: 105
+        neighbors[2]: 114
+        neighbors[3]: 35
+        matrix:
+          e00: 0.20586447
+          e01: 0.35958603
+          e02: 1.4028616
+          e03: 18.500488
+          e10: -4.1040196
+          e11: 12.605992
+          e12: 37.012337
+          e13: -35.602562
+          e20: -15.757285
+          e21: 77.344765
+          e22: 115.42959
+          e23: -440.94943
+      - indices[0]: 12
+        indices[1]: 8
+        indices[2]: 30
+        indices[3]: -2
+        neighbors[0]: 89
+        neighbors[1]: 122
+        neighbors[2]: 103
+        neighbors[3]: 36
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 4.6651196
+          e10: 0
+          e11: -2.098417
+          e12: -6.254864
+          e13: 168.69118
+          e20: 0
+          e21: -16.852543
+          e22: -22.289747
+          e23: 551.92755
+      - indices[0]: 12
+        indices[1]: 13
+        indices[2]: 8
+        indices[3]: -2
+        neighbors[0]: 75
+        neighbors[1]: 102
+        neighbors[2]: 82
+        neighbors[3]: 36
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 4.1766405
+          e10: 0
+          e11: 4.1766405
+          e12: -2.5868955
+          e13: 78.98124
+          e20: 0
+          e21: 26.372372
+          e22: 0
+          e23: 13.664288
+      - indices[0]: 1
+        indices[1]: 15
+        indices[2]: 14
+        indices[3]: -1
+        neighbors[0]: 127
+        neighbors[1]: 83
+        neighbors[2]: 74
+        neighbors[3]: 37
+        matrix:
+          e00: -0.41228327
+          e01: 1
+          e02: 0.17673849
+          e03: 39.11278
+          e10: -8.064597
+          e11: 33.94507
+          e12: 6.0258207
+          e13: 304.75137
+          e20: 0
+          e21: 230.52798
+          e22: 0
+          e23: 119.44321
+      - indices[0]: 33
+        indices[1]: 29
+        indices[2]: 11
+        indices[3]: -1
+        neighbors[0]: 108
+        neighbors[1]: 101
+        neighbors[2]: 106
+        neighbors[3]: 39
+        matrix:
+          e00: -0.31726637
+          e01: 0.41651794
+          e02: 1.3058206
+          e03: 16.36474
+          e10: -4.219949
+          e11: 9.261197
+          e12: 24.179972
+          e13: -8.882231
+          e20: -9.639676
+          e21: 47.31643
+          e22: 70.6152
+          e23: -269.7552
+      - indices[0]: 33
+        indices[1]: 28
+        indices[2]: 29
+        indices[3]: -1
+        neighbors[0]: 121
+        neighbors[1]: 105
+        neighbors[2]: 109
+        neighbors[3]: 39
+        matrix:
+          e00: 0.12531516
+          e01: -1
+          e02: 0.6553812
+          e03: 19.653461
+          e10: 0.6117923
+          e11: -22.950178
+          e12: 9.943601
+          e13: 116.689674
+          e20: 0
+          e21: -121.545975
+          e22: 0
+          e23: 517.7652
+      - indices[0]: 17
+        indices[1]: 16
+        indices[2]: 2
+        indices[3]: -2
+        neighbors[0]: 94
+        neighbors[1]: 80
+        neighbors[2]: 72
+        neighbors[3]: 40
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 5.303731
+          e10: -3.2741969
+          e11: 5.303731
+          e12: 0
+          e13: 99.87486
+          e20: 0
+          e21: 26.65417
+          e22: 0
+          e23: 13.810294
+      - indices[0]: 11
+        indices[1]: 29
+        indices[2]: 7
+        indices[3]: -1
+        neighbors[0]: 120
+        neighbors[1]: 116
+        neighbors[2]: 105
+        neighbors[3]: 41
+        matrix:
+          e00: 0.6263804
+          e01: 0.46455798
+          e02: 1.2116557
+          e03: 4.1174703
+          e10: 6.7581162
+          e11: 10.433252
+          e12: 19.575356
+          e13: -117.76366
+          e20: 16.347464
+          e21: 53.568127
+          e22: 57.22756
+          e23: -508.83588
+      - indices[0]: 33
+        indices[1]: 32
+        indices[2]: 28
+        indices[3]: -2
+        neighbors[0]: 98
+        neighbors[1]: 106
+        neighbors[2]: 129
+        neighbors[3]: 42
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 4.0210385
+          e10: 0
+          e11: -4.0210385
+          e12: 2.5124824
+          e13: 24.692076
+          e20: 0
+          e21: -32.05044
+          e22: 0
+          e23: 136.52943
+      - indices[0]: 34
+        indices[1]: 18
+        indices[2]: 31
+        indices[3]: -2
+        neighbors[0]: 78
+        neighbors[1]: 111
+        neighbors[2]: 84
+        neighbors[3]: 43
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 2.0252988
+          e10: 0
+          e11: -2.0252988
+          e12: -0.56733644
+          e13: 43.18955
+          e20: 0
+          e21: -25.548466
+          e22: 0
+          e23: 108.83212
+      - indices[0]: 35
+        indices[1]: 34
+        indices[2]: 31
+        indices[3]: -2
+        neighbors[0]: 110
+        neighbors[1]: 76
+        neighbors[2]: 100
+        neighbors[3]: 44
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 27.755272
+          e20: 0
+          e21: -27.755272
+          e22: 0
+          e23: 118.23274
+      - indices[0]: 21
+        indices[1]: 34
+        indices[2]: 20
+        indices[3]: -1
+        neighbors[0]: 100
+        neighbors[1]: 77
+        neighbors[2]: 84
+        neighbors[3]: 45
+        matrix:
+          e00: -0.34186152
+          e01: -1
+          e02: 0.26762238
+          e03: 26.388958
+          e10: -3.2676294
+          e11: -20.052069
+          e12: 2.9842417
+          e13: 202.27696
+          e20: 0
+          e21: -103.77687
+          e22: 0
+          e23: 442.07184
+      - indices[0]: 3
+        indices[1]: 18
+        indices[2]: 21
+        indices[3]: -1
+        neighbors[0]: 84
+        neighbors[1]: 95
+        neighbors[2]: 97
+        neighbors[3]: 46
+        matrix:
+          e00: -0.98652124
+          e01: -0.47682244
+          e02: -0.89223343
+          e03: 61.76297
+          e10: -20.643562
+          e11: -12.716022
+          e12: -16.279766
+          e13: 890.9551
+          e20: -65.43401
+          e21: -79.20965
+          e22: -50.235813
+          e23: 2630.9321
+      - indices[0]: 10
+        indices[1]: 15
+        indices[2]: 11
+        indices[3]: -1
+        neighbors[0]: 101
+        neighbors[1]: 116
+        neighbors[2]: 127
+        neighbors[3]: 48
+        matrix:
+          e00: -0.19131497
+          e01: 1
+          e02: 0.2626172
+          e03: 36.702744
+          e10: -4.5642056
+          e11: 37.332176
+          e12: 5.745785
+          e13: 337.28687
+          e20: 0
+          e21: 338.38184
+          e22: 0
+          e23: 175.3254
+      - indices[0]: 30
+        indices[1]: 26
+        indices[2]: 31
+        indices[3]: -2
+        neighbors[0]: 133
+        neighbors[1]: 78
+        neighbors[2]: 89
+        neighbors[3]: 49
+        matrix:
+          e00: 0.000000026552756
+          e01: 0
+          e02: 0
+          e03: 2.078223
+          e10: 0.0000003369517
+          e11: -2.0782235
+          e12: -0.48847872
+          e13: 42.986103
+          e20: 0
+          e21: -26.372438
+          e22: 0
+          e23: 112.3421
+      - indices[0]: 7
+        indices[1]: 10
+        indices[2]: 11
+        indices[3]: -1
+        neighbors[0]: 114
+        neighbors[1]: 108
+        neighbors[2]: 123
+        neighbors[3]: 50
+        matrix:
+          e00: 0.16893663
+          e01: 1
+          e02: 0.25942326
+          e03: 22.640934
+          e10: 1.511606
+          e11: 27.672913
+          e12: 3.2206907
+          e13: 142.33533
+          e20: 0
+          e21: 189.67351
+          e22: 0
+          e23: 98.27532
+      - indices[0]: 24
+        indices[1]: 6
+        indices[2]: 7
+        indices[3]: -1
+        neighbors[0]: 123
+        neighbors[1]: 118
+        neighbors[2]: 125
+        neighbors[3]: 51
+        matrix:
+          e00: 1.3586999
+          e01: 0.39234513
+          e02: 0.23441944
+          e03: 15.163145
+          e10: 34.646744
+          e11: 12.258773
+          e12: 0.94549024
+          e13: -135.84874
+          e20: 105.97924
+          e21: 66.77421
+          e22: 0
+          e23: -697.1986
+      - indices[0]: 7
+        indices[1]: 25
+        indices[2]: 24
+        indices[3]: -1
+        neighbors[0]: 119
+        neighbors[1]: 117
+        neighbors[2]: 120
+        neighbors[3]: 52
+        matrix:
+          e00: 1.3637744
+          e01: 0.40154004
+          e02: 0.19674979
+          e03: 3.8694892
+          e10: 18.643251
+          e11: 7.271877
+          e12: 0.22966775
+          e13: -76.836555
+          e20: 50.758785
+          e21: 31.981525
+          e22: 0
+          e23: -333.92346
+      - indices[0]: 25
+        indices[1]: 28
+        indices[2]: 24
+        indices[3]: -1
+        neighbors[0]: 126
+        neighbors[1]: 118
+        neighbors[2]: 121
+        neighbors[3]: 52
+        matrix:
+          e00: 0.59030193
+          e01: -1
+          e02: 0.43453276
+          e03: 10.530869
+          e10: 5.7886186
+          e11: -16.012877
+          e12: 1.8473529
+          e13: 57.070778
+          e20: 0
+          e21: -60.8639
+          e22: 0
+          e23: 259.26987
+      - indices[0]: 7
+        indices[1]: 29
+        indices[2]: 25
+        indices[3]: -1
+        neighbors[0]: 121
+        neighbors[1]: 118
+        neighbors[2]: 108
+        neighbors[3]: 53
+        matrix:
+          e00: 0.54489547
+          e01: 0.49905273
+          e02: 1.2360674
+          e03: 1.5118574
+          e10: 4.9185114
+          e11: 9.066938
+          e12: 15.767878
+          e13: -94.60722
+          e20: 12.279503
+          e21: 40.238014
+          e22: 42.98682
+          e23: -382.21515
+      - indices[0]: 29
+        indices[1]: 28
+        indices[2]: 25
+        indices[3]: -1
+        neighbors[0]: 119
+        neighbors[1]: 120
+        neighbors[2]: 106
+        neighbors[3]: 53
+        matrix:
+          e00: 0.43922028
+          e01: -1
+          e02: 0.61732453
+          e03: 10.383426
+          e10: 2.6088483
+          e11: -16.23757
+          e12: 5.5121264
+          e13: 58.48711
+          e20: 0
+          e21: -67.37769
+          e22: 0
+          e23: 287.0175
+      - indices[0]: 30
+        indices[1]: 18
+        indices[2]: 12
+        indices[3]: -1
+        neighbors[0]: 81
+        neighbors[1]: 102
+        neighbors[2]: 78
+        neighbors[3]: 54
+        matrix:
+          e00: -0.031264324
+          e01: -0.4498099
+          e02: -1.3407725
+          e03: 60.746273
+          e10: -0.33678332
+          e11: -14.516694
+          e12: -37.071564
+          e13: 995.61725
+          e20: 0
+          e21: -87.918655
+          e22: -116.284195
+          e23: 2879.371
+      - indices[0]: 6
+        indices[1]: 10
+        indices[2]: 7
+        indices[3]: -1
+        neighbors[0]: 116
+        neighbors[1]: 117
+        neighbors[2]: 90
+        neighbors[3]: 56
+        matrix:
+          e00: 0.25762272
+          e01: 1
+          e02: 0.11320668
+          e03: 29.254412
+          e10: 5.7142935
+          e11: 33.427433
+          e12: 0.8354481
+          e13: 185.10811
+          e20: 0
+          e21: 249.45862
+          e22: 0
+          e23: 129.25171
+      - indices[0]: 23
+        indices[1]: 28
+        indices[2]: 27
+        indices[3]: -2
+        neighbors[0]: 98
+        neighbors[1]: 92
+        neighbors[2]: 126
+        neighbors[3]: 58
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 5.376944
+          e10: 3.1740205
+          e11: -5.376944
+          e12: 0
+          e13: 26.668226
+          e20: 0
+          e21: -33.372944
+          e22: 0
+          e23: 142.16307
+      - indices[0]: 24
+        indices[1]: 23
+        indices[2]: 6
+        indices[3]: -2
+        neighbors[0]: 86
+        neighbors[1]: 117
+        neighbors[2]: 126
+        neighbors[3]: 59
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0.00000012775601
+          e03: 6.14141
+          e10: 8.344336
+          e11: 2.4095533
+          e12: 0.0000006436613
+          e13: -26.004889
+          e20: 29.343412
+          e21: 18.488369
+          e22: 0
+          e23: -193.03957
+      - indices[0]: 24
+        indices[1]: 28
+        indices[2]: 23
+        indices[3]: -2
+        neighbors[0]: 124
+        neighbors[1]: 125
+        neighbors[2]: 119
+        neighbors[3]: 59
+        matrix:
+          e00: 0
+          e01: 0
+          e02: -0.000000021380178
+          e03: 5.376944
+          e10: 3.1740203
+          e11: -5.3769436
+          e12: -0.00000032389661
+          e13: 26.66823
+          e20: 0
+          e21: -33.372944
+          e22: 0
+          e23: 142.16307
+      - indices[0]: 14
+        indices[1]: 15
+        indices[2]: 10
+        indices[3]: -2
+        neighbors[0]: 114
+        neighbors[1]: 73
+        neighbors[2]: 104
+        neighbors[3]: 60
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 2.4861865
+          e10: 0
+          e11: 2.4861865
+          e12: 0.8377734
+          e13: 22.147015
+          e20: 0
+          e21: 32.05044
+          e22: 0
+          e23: 16.606258
+      - indices[0]: 33
+        indices[1]: 15
+        indices[2]: 19
+        indices[3]: -1
+        neighbors[0]: 74
+        neighbors[1]: 129
+        neighbors[2]: 101
+        neighbors[3]: 61
+        matrix:
+          e00: -0.85699373
+          e01: 0.285365
+          e02: 1.1040437
+          e03: 31.709284
+          e10: -15.516562
+          e11: 7.2792516
+          e12: 28.083553
+          e13: 170.73854
+          e20: -42.921944
+          e21: 37.623466
+          e22: 85.530716
+          e23: 194.38483
+      - indices[0]: 19
+        indices[1]: 32
+        indices[2]: 33
+        indices[3]: -1
+        neighbors[0]: 109
+        neighbors[1]: 128
+        neighbors[2]: 130
+        neighbors[3]: 61
+        matrix:
+          e00: -0.025229035
+          e01: -1
+          e02: 0.6186843
+          e03: 25.440828
+          e10: -2.9062793
+          e11: -26.857807
+          e12: 11.141897
+          e13: 188.61934
+          e20: 0
+          e21: -142.13144
+          e22: 0
+          e23: 605.45575
+      - indices[0]: 35
+        indices[1]: 32
+        indices[2]: 19
+        indices[3]: -2
+        neighbors[0]: 129
+        neighbors[1]: 69
+        neighbors[2]: 76
+        neighbors[3]: 62
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 3.1731737
+          e10: 0
+          e11: -3.1731737
+          e12: 2.0141501
+          e13: 13.783403
+          e20: 0
+          e21: -19.896654
+          e22: 0
+          e23: 84.75636
+      - indices[0]: 26
+        indices[1]: 8
+        indices[2]: 4
+        indices[3]: -1
+        neighbors[0]: 132
+        neighbors[1]: 71
+        neighbors[2]: 89
+        neighbors[3]: 63
+        matrix:
+          e00: 0.29191637
+          e01: -0.4498099
+          e02: -1.3407725
+          e03: 45.798565
+          e10: 0.97326845
+          e11: -8.781374
+          e12: -22.138939
+          e13: 575.0581
+          e20: 0
+          e21: -47.0463
+          e22: -62.225037
+          e23: 1540.7854
+      - indices[0]: 8
+        indices[1]: 9
+        indices[2]: 4
+        indices[3]: -1
+        neighbors[0]: 67
+        neighbors[1]: 131
+        neighbors[2]: 75
+        neighbors[3]: 63
+        matrix:
+          e00: 0.17512105
+          e01: 1
+          e02: -0.6193723
+          e03: 29.772732
+          e10: 0.21052781
+          e11: 19.337606
+          e12: -8.066303
+          e13: 246.94847
+          e20: 0
+          e21: 82.232765
+          e22: 0
+          e23: 42.60717
+      - indices[0]: 26
+        indices[1]: 27
+        indices[2]: 31
+        indices[3]: -2
+        neighbors[0]: 88
+        neighbors[1]: 115
+        neighbors[2]: 91
+        neighbors[3]: 65
+        matrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 2.0782235
+          e10: 0
+          e11: -2.0782235
+          e12: -0.488479
+          e13: 42.98611
+          e20: 0
+          e21: -26.372438
+          e22: 0
+          e23: 112.3421
+      m_HullRays:
+      - {x: 0.44935405, y: -0.32065165, z: 0.83382463}
+      - {x: 0.4753605, y: -0.7128958, z: -0.5155697}
+      - {x: 0.8636018, y: -0.4668654, z: -0.19033842}
+      - {x: 0.86345994, y: -0.356669, z: 0.35668486}
+      - {x: -0.4172572, y: -0.4315693, z: 0.7997777}
+      - {x: -0.48317733, y: -0.8755225, z: 0}
+      - {x: -0.4831773, y: -0.87552255, z: 0}
+      - {x: -0.4426173, y: -0.85557973, z: -0.2684647}
+      - {x: 0, y: -0.44548136, z: 0.89529127}
+      - {x: 0, y: -1, z: 0}
+      - {x: 0, y: -1, z: 0}
+      - {x: -0.004331358, y: -0.8725287, z: -0.4885437}
+      - {x: 0, y: -0.44548136, z: 0.89529127}
+      - {x: 0, y: -1, z: 0}
+      - {x: 0, y: -1, z: 0}
+      - {x: 0.20712218, y: -0.8204176, z: -0.53293097}
+      - {x: 0, y: -1, z: 0}
+      - {x: 0, y: -1, z: 0}
+      - {x: 0.18569446, y: 0.8744654, z: 0.44813806}
+      - {x: 0.4469174, y: 0.5543288, z: -0.70212847}
+      - {x: 0.622485, y: 0.68673927, z: -0.3753687}
+      - {x: 0.49097437, y: 0.8633437, z: 0.11654094}
+      - {x: -0.78961337, y: 0.47823656, z: 0.38444856}
+      - {x: -0.8755225, y: 0.48317736, z: 0}
+      - {x: -0.87552243, y: 0.48317742, z: 0}
+      - {x: -0.7346999, y: 0.30243683, z: -0.6072463}
+      - {x: 0, y: 0.8952912, z: 0.44548133}
+      - {x: 0, y: 1, z: 0}
+      - {x: 0, y: 1, z: 0}
+      - {x: -0.11103477, y: 0.3858517, z: -0.91585463}
+      - {x: 0, y: 0.89529127, z: 0.44548133}
+      - {x: 0, y: 1, z: 0}
+      - {x: 0, y: 1, z: 0}
+      - {x: 0.21010712, y: 0.4614323, z: -0.8619369}
+      - {x: 0, y: 1, z: 0}
+      - {x: 0, y: 1, z: 0}
+    m_ProbeSets:
+    - m_Hash:
+        serializedVersion: 2
+        Hash: 5cab8d19388d722fd50362de7a5d6e90
+      m_Offset: 0
+      m_Size: 36
+    m_Positions:
+    - {x: 21.523653, y: -0.5181289, z: 25.15324}
+    - {x: 21.921675, y: -0.5181289, z: 8.956201}
+    - {x: 25.863728, y: -0.5181289, z: 13.358735}
+    - {x: 25.863728, y: -0.5181289, z: 19.500143}
+    - {x: 6.905091, y: -0.5181289, z: 25.15324}
+    - {x: 6.905091, y: -0.5181289, z: 19.500143}
+    - {x: 6.905091, y: -0.5181289, z: 13.358735}
+    - {x: 6.905091, y: -0.5181289, z: 7.4039564}
+    - {x: 12.339178, y: -0.5181289, z: 25.15324}
+    - {x: 12.339178, y: -0.5181289, z: 19.500143}
+    - {x: 12.339178, y: -0.5181289, z: 13.358735}
+    - {x: 12.339178, y: -0.5181289, z: 5.8516703}
+    - {x: 17.004297, y: -0.5181289, z: 25.15324}
+    - {x: 17.004297, y: -0.5181289, z: 19.500143}
+    - {x: 17.004297, y: -0.5181289, z: 13.358735}
+    - {x: 17.004297, y: -0.5181289, z: 6.4885054}
+    - {x: 21.523653, y: -0.5181289, z: 19.500143}
+    - {x: 21.523653, y: -0.5181289, z: 13.358735}
+    - {x: 18.513214, y: 4.25983, z: 21.540783}
+    - {x: 18.911236, y: 4.25983, z: 5.343725}
+    - {x: 22.85329, y: 4.25983, z: 9.74626}
+    - {x: 22.85329, y: 4.25983, z: 15.887671}
+    - {x: 3.894648, y: 4.25983, z: 21.540783}
+    - {x: 3.894648, y: 4.25983, z: 15.887671}
+    - {x: 3.894648, y: 4.25983, z: 9.74626}
+    - {x: 3.894648, y: 4.25983, z: 3.791481}
+    - {x: 9.328732, y: 4.25983, z: 21.540783}
+    - {x: 9.328732, y: 4.25983, z: 15.887671}
+    - {x: 9.328732, y: 4.25983, z: 9.74626}
+    - {x: 9.328732, y: 4.25983, z: 2.2391949}
+    - {x: 13.993851, y: 4.25983, z: 21.540783}
+    - {x: 13.993851, y: 4.25983, z: 15.887671}
+    - {x: 13.993851, y: 4.25983, z: 9.74626}
+    - {x: 13.993851, y: 4.25983, z: 2.87603}
+    - {x: 18.513214, y: 4.25983, z: 15.887671}
+    - {x: 18.513214, y: 4.25983, z: 9.74626}
+    m_NonTetrahedralizedProbeSetIndexMap: []
+  m_BakedCoefficients:
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0.00009417293
+    sh[ 1]: -0.00001052393
+    sh[ 2]: 0.0000438863
+    sh[ 3]: -0.00015720735
+    sh[ 4]: 0.000022678802
+    sh[ 5]: -0.0000062202475
+    sh[ 6]: -0.000084600455
+    sh[ 7]: -0.00009292256
+    sh[ 8]: 0.00016863352
+    sh[ 9]: 0.0000936941
+    sh[10]: -0.00001047042
+    sh[11]: 0.000043663156
+    sh[12]: -0.00015640802
+    sh[13]: 0.00002256349
+    sh[14]: -0.00000618862
+    sh[15]: -0.0000841703
+    sh[16]: -0.000092450086
+    sh[17]: 0.00016777607
+    sh[18]: 0.000018272362
+    sh[19]: -0.0000020419568
+    sh[20]: 0.000008515252
+    sh[21]: -0.00003050292
+    sh[22]: 0.000004400365
+    sh[23]: -0.0000012069138
+    sh[24]: -0.000016415015
+    sh[25]: -0.000018029752
+    sh[26]: 0.000032719938
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0.00005785389
+    sh[ 1]: -0.0000056537883
+    sh[ 2]: 0.000053725656
+    sh[ 3]: -0.00008445693
+    sh[ 4]: 0.000010693597
+    sh[ 5]: -0.0000066834946
+    sh[ 6]: -0.000009415233
+    sh[ 7]: -0.00009984209
+    sh[ 8]: 0.00007951448
+    sh[ 9]: 0.000042421543
+    sh[10]: -0.000004145658
+    sh[11]: 0.000039394505
+    sh[12]: -0.0000619283
+    sh[13]: 0.000007841113
+    sh[14]: -0.000004900693
+    sh[15]: -0.0000069037483
+    sh[16]: -0.000073209514
+    sh[17]: 0.00005830424
+    sh[18]: 0.000021329919
+    sh[19]: -0.0000020844727
+    sh[20]: 0.000019807898
+    sh[21]: -0.00003113809
+    sh[22]: 0.0000039425795
+    sh[23]: -0.0000024641108
+    sh[24]: -0.0000034712646
+    sh[25]: -0.00003681038
+    sh[26]: 0.000029315877
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0.0007608321
+    sh[ 1]: -0.00020542179
+    sh[ 2]: 0.0012241959
+    sh[ 3]: -0.0004185172
+    sh[ 4]: 0.00014678085
+    sh[ 5]: -0.00042497387
+    sh[ 6]: 0.0013944916
+    sh[ 7]: -0.0008658234
+    sh[ 8]: 0.0001138276
+    sh[ 9]: 0.00053801434
+    sh[10]: -0.00014378922
+    sh[11]: 0.0008656771
+    sh[12]: -0.0002963669
+    sh[13]: 0.00010269007
+    sh[14]: -0.0002974692
+    sh[15]: 0.0009860997
+    sh[16]: -0.0006131203
+    sh[17]: 0.00008121607
+    sh[18]: 0.00022035037
+    sh[19]: -0.000060232825
+    sh[20]: 0.00035454874
+    sh[21]: -0.00012093889
+    sh[22]: 0.000043001524
+    sh[23]: -0.00012460888
+    sh[24]: 0.0004038693
+    sh[25]: -0.00025019693
+    sh[26]: 0.000032543834
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0
+    sh[ 1]: 0
+    sh[ 2]: 0
+    sh[ 3]: 0
+    sh[ 4]: 0
+    sh[ 5]: 0
+    sh[ 6]: 0
+    sh[ 7]: 0
+    sh[ 8]: 0
+    sh[ 9]: 0
+    sh[10]: 0
+    sh[11]: 0
+    sh[12]: 0
+    sh[13]: 0
+    sh[14]: 0
+    sh[15]: 0
+    sh[16]: 0
+    sh[17]: 0
+    sh[18]: 0
+    sh[19]: 0
+    sh[20]: 0
+    sh[21]: 0
+    sh[22]: 0
+    sh[23]: 0
+    sh[24]: 0
+    sh[25]: 0
+    sh[26]: 0
+  - sh[ 0]: 0.00011814706
+    sh[ 1]: -0.000039373135
+    sh[ 2]: 0.00005505875
+    sh[ 3]: -0.00019370925
+    sh[ 4]: 0.000083335435
+    sh[ 5]: -0.000023272487
+    sh[ 6]: -0.00010613771
+    sh[ 7]: -0.00011449809
+    sh[ 8]: 0.0001965294
+    sh[ 9]: 0.0001125114
+    sh[10]: -0.00003749502
+    sh[11]: 0.000052432428
+    sh[12]: -0.00018446925
+    sh[13]: 0.0000793603
+    sh[14]: -0.000022162381
+    sh[15]: -0.000101074904
+    sh[16]: -0.00010903649
+    sh[17]: 0.00018715487
+    sh[18]: 0.00002072127
+    sh[19]: -0.0000069054736
+    sh[20]: 0.000009656502
+    sh[21]: -0.000033973778
+    sh[22]: 0.00001461582
+    sh[23]: -0.000004081655
+    sh[24]: -0.000018615006
+    sh[25]: -0.000020081296
+    sh[26]: 0.00003446839
+  - sh[ 0]: 0.000003708241
+    sh[ 1]: -0.00000039346907
+    sh[ 2]: 0.000002588222
+    sh[ 3]: -0.0000058777605
+    sh[ 4]: 0.0000008063281
+    sh[ 5]: -0.00000034884616
+    sh[ 6]: -0.0000021922958
+    sh[ 7]: -0.000005211365
+    sh[ 8]: 0.000005995713
+    sh[ 9]: 0.000002933893
+    sh[10]: -0.00000031130557
+    sh[11]: 0.0000020477544
+    sh[12]: -0.0000046503774
+    sh[13]: 0.00000063795216
+    sh[14]: -0.00000027600075
+    sh[15]: -0.0000017345046
+    sh[16]: -0.0000041231374
+    sh[17]: 0.0000047436993
+    sh[18]: 0.0000015331192
+    sh[19]: -0.00000016267416
+    sh[20]: 0.0000010700634
+    sh[21]: -0.000002430076
+    sh[22]: 0.00000033336482
+    sh[23]: -0.00000014422545
+    sh[24]: -0.0000009063733
+    sh[25]: -0.0000021545643
+    sh[26]: 0.0000024788417
+  - sh[ 0]: 2.0803475
+    sh[ 1]: -0.4172802
+    sh[ 2]: -0.58836985
+    sh[ 3]: 0.80198145
+    sh[ 4]: -1.3925856
+    sh[ 5]: 0.37679502
+    sh[ 6]: -1.1048371
+    sh[ 7]: -0.29016137
+    sh[ 8]: -1.5846763
+    sh[ 9]: 1.322521
+    sh[10]: -0.2593751
+    sh[11]: -0.36953884
+    sh[12]: 0.5061254
+    sh[13]: -0.8821742
+    sh[14]: 0.24271822
+    sh[15]: -0.698731
+    sh[16]: -0.18216904
+    sh[17]: -1.0035157
+    sh[18]: 0.60786283
+    sh[19]: -0.11910388
+    sh[20]: -0.16912553
+    sh[21]: 0.23393135
+    sh[22]: -0.4043017
+    sh[23]: 0.11255279
+    sh[24]: -0.31976768
+    sh[25]: -0.08337201
+    sh[26]: -0.4625737
+  - sh[ 0]: 1.4949375
+    sh[ 1]: -1.0801592
+    sh[ 2]: 0.09154451
+    sh[ 3]: 0.70894724
+    sh[ 4]: -1.3882362
+    sh[ 5]: 1.2214692
+    sh[ 6]: -0.82638574
+    sh[ 7]: -0.25132734
+    sh[ 8]: -1.3655711
+    sh[ 9]: 0.96176356
+    sh[10]: -0.6710387
+    sh[11]: 0.061308652
+    sh[12]: 0.43690875
+    sh[13]: -0.8890591
+    sh[14]: 0.7752005
+    sh[15]: -0.53419894
+    sh[16]: -0.1662603
+    sh[17]: -0.8600152
+    sh[18]: 0.43816233
+    sh[19]: -0.31191626
+    sh[20]: 0.027090244
+    sh[21]: 0.20381527
+    sh[22]: -0.40649498
+    sh[23]: 0.35510302
+    sh[24]: -0.24239077
+    sh[25]: -0.074840054
+    sh[26]: -0.3963462
+  - sh[ 0]: 1.789092
+    sh[ 1]: -0.68442607
+    sh[ 2]: -0.055968255
+    sh[ 3]: 1.0236149
+    sh[ 4]: -0.97221017
+    sh[ 5]: 1.0812106
+    sh[ 6]: -1.1337934
+    sh[ 7]: -0.16654249
+    sh[ 8]: -1.5115566
+    sh[ 9]: 1.1445616
+    sh[10]: -0.42086923
+    sh[11]: -0.03482394
+    sh[12]: 0.638649
+    sh[13]: -0.6278073
+    sh[14]: 0.6862993
+    sh[15]: -0.72249377
+    sh[16]: -0.10638868
+    sh[17]: -0.9599246
+    sh[18]: 0.52441275
+    sh[19]: -0.19537747
+    sh[20]: -0.015343301
+    sh[21]: 0.29420263
+    sh[22]: -0.28763688
+    sh[23]: 0.3160047
+    sh[24]: -0.33222944
+    sh[25]: -0.04916619
+    sh[26]: -0.44001627
+  - sh[ 0]: 2.0568423
+    sh[ 1]: -0.36158645
+    sh[ 2]: -0.32862425
+    sh[ 3]: 1.0469278
+    sh[ 4]: -1.0227478
+    sh[ 5]: 0.76661575
+    sh[ 6]: -1.2560434
+    sh[ 7]: -0.34287888
+    sh[ 8]: -1.6611294
+    sh[ 9]: 1.3090632
+    sh[10]: -0.22411233
+    sh[11]: -0.20578787
+    sh[12]: 0.66006446
+    sh[13]: -0.65090734
+    sh[14]: 0.48685038
+    sh[15]: -0.7913753
+    sh[16]: -0.2179792
+    sh[17]: -1.0511283
+    sh[18]: 0.6014657
+    sh[19]: -0.10327542
+    sh[20]: -0.094595484
+    sh[21]: 0.30376798
+    sh[22]: -0.2989831
+    sh[23]: 0.2236403
+    sh[24]: -0.36331934
+    sh[25]: -0.0992419
+    sh[26]: -0.4833222
+  - sh[ 0]: 1.9586465
+    sh[ 1]: -0.69355005
+    sh[ 2]: 0.15566719
+    sh[ 3]: 0.7470017
+    sh[ 4]: -1.0834849
+    sh[ 5]: 1.1787325
+    sh[ 6]: -0.9740096
+    sh[ 7]: -0.44679332
+    sh[ 8]: -1.4152652
+    sh[ 9]: 1.2439914
+    sh[10]: -0.4370827
+    sh[11]: 0.09722555
+    sh[12]: 0.46992555
+    sh[13]: -0.68821
+    sh[14]: 0.74706537
+    sh[15]: -0.6171501
+    sh[16]: -0.28298265
+    sh[17]: -0.8937686
+    sh[18]: 0.570838
+    sh[19]: -0.20171458
+    sh[20]: 0.044859193
+    sh[21]: 0.21739997
+    sh[22]: -0.31515053
+    sh[23]: 0.34370065
+    sh[24]: -0.282748
+    sh[25]: -0.13030422
+    sh[26]: -0.41188145
+  - sh[ 0]: 1.5377245
+    sh[ 1]: -1.0846267
+    sh[ 2]: -0.17754252
+    sh[ 3]: 0.4993121
+    sh[ 4]: -1.5467004
+    sh[ 5]: 0.8500785
+    sh[ 6]: -0.95817775
+    sh[ 7]: -0.38727057
+    sh[ 8]: -1.2583399
+    sh[ 9]: 0.969558
+    sh[10]: -0.692401
+    sh[11]: -0.11694878
+    sh[12]: 0.33131486
+    sh[13]: -0.96383524
+    sh[14]: 0.5331174
+    sh[15]: -0.6079732
+    sh[16]: -0.23606423
+    sh[17]: -0.79016954
+    sh[18]: 0.44334298
+    sh[19]: -0.32006416
+    sh[20]: -0.054222677
+    sh[21]: 0.15042049
+    sh[22]: -0.4452086
+    sh[23]: 0.24490143
+    sh[24]: -0.28049564
+    sh[25]: -0.11002761
+    sh[26]: -0.3630365
+  - sh[ 0]: 1.6236401
+    sh[ 1]: -0.9162133
+    sh[ 2]: -0.066948116
+    sh[ 3]: 0.4472769
+    sh[ 4]: -1.5659888
+    sh[ 5]: 0.99166524
+    sh[ 6]: -1.1365621
+    sh[ 7]: -0.45295143
+    sh[ 8]: -1.3499504
+    sh[ 9]: 1.0416956
+    sh[10]: -0.5662937
+    sh[11]: -0.046716094
+    sh[12]: 0.2758322
+    sh[13]: -0.99931264
+    sh[14]: 0.6212739
+    sh[15]: -0.72283024
+    sh[16]: -0.2762053
+    sh[17]: -0.8589544
+    sh[18]: 0.4760798
+    sh[19]: -0.26314306
+    sh[20]: -0.021121666
+    sh[21]: 0.129042
+    sh[22]: -0.4566258
+    sh[23]: 0.2864098
+    sh[24]: -0.3315431
+    sh[25]: -0.12846652
+    sh[26]: -0.39382356
+  - sh[ 0]: 1.2963688
+    sh[ 1]: -1.2976989
+    sh[ 2]: -0.04255852
+    sh[ 3]: 0.5778601
+    sh[ 4]: -1.5046403
+    sh[ 5]: 1.0603669
+    sh[ 6]: -0.81534666
+    sh[ 7]: -0.42266038
+    sh[ 8]: -1.2635933
+    sh[ 9]: 0.8294453
+    sh[10]: -0.8152185
+    sh[11]: -0.020506456
+    sh[12]: 0.35794932
+    sh[13]: -0.9585587
+    sh[14]: 0.6768757
+    sh[15]: -0.5180776
+    sh[16]: -0.27254966
+    sh[17]: -0.79667264
+    sh[18]: 0.38192314
+    sh[19]: -0.37421396
+    sh[20]: -0.009689368
+    sh[21]: 0.16361603
+    sh[22]: -0.44093785
+    sh[23]: 0.3111581
+    sh[24]: -0.23962007
+    sh[25]: -0.1251122
+    sh[26]: -0.36546078
+  - sh[ 0]: 2.051834
+    sh[ 1]: -0.5842312
+    sh[ 2]: -0.39827922
+    sh[ 3]: 0.42915365
+    sh[ 4]: -1.6989287
+    sh[ 5]: 0.3471237
+    sh[ 6]: -0.92774135
+    sh[ 7]: -0.19687428
+    sh[ 8]: -1.5183557
+    sh[ 9]: 1.3033316
+    sh[10]: -0.36623293
+    sh[11]: -0.24852486
+    sh[12]: 0.27119672
+    sh[13]: -1.0754918
+    sh[14]: 0.22367656
+    sh[15]: -0.5860316
+    sh[16]: -0.12376038
+    sh[17]: -0.9620545
+    sh[18]: 0.59929836
+    sh[19]: -0.16840693
+    sh[20]: -0.113580085
+    sh[21]: 0.12470571
+    sh[22]: -0.49425915
+    sh[23]: 0.10315099
+    sh[24]: -0.2688261
+    sh[25]: -0.05671349
+    sh[26]: -0.44194323
+  - sh[ 0]: 2.0889134
+    sh[ 1]: -0.35857403
+    sh[ 2]: -0.2507598
+    sh[ 3]: 0.35814443
+    sh[ 4]: -1.77205
+    sh[ 5]: 0.7177767
+    sh[ 6]: -1.1606169
+    sh[ 7]: -0.35846087
+    sh[ 8]: -1.7112429
+    sh[ 9]: 1.3252435
+    sh[10]: -0.22587276
+    sh[11]: -0.15772754
+    sh[12]: 0.22553027
+    sh[13]: -1.1225927
+    sh[14]: 0.45560905
+    sh[15]: -0.7333831
+    sh[16]: -0.2267833
+    sh[17]: -1.0816602
+    sh[18]: 0.6089443
+    sh[19]: -0.103898734
+    sh[20]: -0.07188105
+    sh[21]: 0.10382104
+    sh[22]: -0.5160391
+    sh[23]: 0.20977703
+    sh[24]: -0.33680597
+    sh[25]: -0.104372494
+    sh[26]: -0.4977205
+  - sh[ 0]: 1.9052489
+    sh[ 1]: -0.5604394
+    sh[ 2]: 0.019258708
+    sh[ 3]: 0.4416791
+    sh[ 4]: -1.6590949
+    sh[ 5]: 1.1198677
+    sh[ 6]: -1.1685594
+    sh[ 7]: -0.4374627
+    sh[ 8]: -1.5975659
+    sh[ 9]: 1.2141434
+    sh[10]: -0.35148162
+    sh[11]: 0.005636975
+    sh[12]: 0.276953
+    sh[13]: -1.0509155
+    sh[14]: 0.70504475
+    sh[15]: -0.7329334
+    sh[16]: -0.27578226
+    sh[17]: -1.0074788
+    sh[18]: 0.55889595
+    sh[19]: -0.1613478
+    sh[20]: 0.00072546303
+    sh[21]: 0.12683128
+    sh[22]: -0.4834652
+    sh[23]: 0.3229395
+    sh[24]: -0.3342101
+    sh[25]: -0.12640029
+    sh[26]: -0.4637146
+  - sh[ 0]: 1.169433
+    sh[ 1]: -1.3967677
+    sh[ 2]: -0.20235284
+    sh[ 3]: 0.65771973
+    sh[ 4]: -1.417094
+    sh[ 5]: 0.91154605
+    sh[ 6]: -0.929896
+    sh[ 7]: -0.3429931
+    sh[ 8]: -1.2413906
+    sh[ 9]: 0.7613585
+    sh[10]: -0.8676557
+    sh[11]: -0.1045704
+    sh[12]: 0.40552846
+    sh[13]: -0.90791094
+    sh[14]: 0.59861845
+    sh[15]: -0.5779822
+    sh[16]: -0.22987856
+    sh[17]: -0.785328
+    sh[18]: 0.35443494
+    sh[19]: -0.39509854
+    sh[20]: -0.043128535
+    sh[21]: 0.18372981
+    sh[22]: -0.4199706
+    sh[23]: 0.2797921
+    sh[24]: -0.26342127
+    sh[25]: -0.10917896
+    sh[26]: -0.36132696
+  - sh[ 0]: 2.1207805
+    sh[ 1]: -0.36023736
+    sh[ 2]: -0.5696528
+    sh[ 3]: 0.6687545
+    sh[ 4]: -1.4110827
+    sh[ 5]: 0.41753465
+    sh[ 6]: -1.1017629
+    sh[ 7]: -0.21263349
+    sh[ 8]: -1.6425667
+    sh[ 9]: 1.3432806
+    sh[10]: -0.2281372
+    sh[11]: -0.36429155
+    sh[12]: 0.424055
+    sh[13]: -0.8923733
+    sh[14]: 0.26228318
+    sh[15]: -0.69908756
+    sh[16]: -0.13053054
+    sh[17]: -1.0381851
+    sh[18]: 0.6170925
+    sh[19]: -0.105275124
+    sh[20]: -0.16763839
+    sh[21]: 0.19517364
+    sh[22]: -0.4105271
+    sh[23]: 0.12024905
+    sh[24]: -0.32112005
+    sh[25]: -0.060399823
+    sh[26]: -0.47720778
+  - sh[ 0]: 2.252643
+    sh[ 1]: -0.15021408
+    sh[ 2]: -0.29410428
+    sh[ 3]: 0.62675536
+    sh[ 4]: -1.4652051
+    sh[ 5]: 0.73433733
+    sh[ 6]: -1.2297394
+    sh[ 7]: -0.31315774
+    sh[ 8]: -1.7539877
+    sh[ 9]: 1.4302386
+    sh[10]: -0.09349811
+    sh[11]: -0.18425149
+    sh[12]: 0.39579484
+    sh[13]: -0.92842764
+    sh[14]: 0.46645656
+    sh[15]: -0.77633315
+    sh[16]: -0.19890995
+    sh[17]: -1.1077642
+    sh[18]: 0.65777564
+    sh[19]: -0.042896092
+    sh[20]: -0.08443992
+    sh[21]: 0.18159914
+    sh[22]: -0.4271181
+    sh[23]: 0.21461633
+    sh[24]: -0.35630918
+    sh[25]: -0.0917768
+    sh[26]: -0.5091828
+  - sh[ 0]: 2.023438
+    sh[ 1]: -0.38379383
+    sh[ 2]: 0.04140228
+    sh[ 3]: 0.59568167
+    sh[ 4]: -1.4865046
+    sh[ 5]: 1.1722068
+    sh[ 6]: -1.2344677
+    sh[ 7]: -0.32095206
+    sh[ 8]: -1.6783215
+    sh[ 9]: 1.2845733
+    sh[10]: -0.24179244
+    sh[11]: 0.02622214
+    sh[12]: 0.3749799
+    sh[13]: -0.94209856
+    sh[14]: 0.7422939
+    sh[15]: -0.7809043
+    sh[16]: -0.20376407
+    sh[17]: -1.05914
+    sh[18]: 0.59020925
+    sh[19]: -0.11135265
+    sh[20]: 0.0122081265
+    sh[21]: 0.17280975
+    sh[22]: -0.4328584
+    sh[23]: 0.34132838
+    sh[24]: -0.35875925
+    sh[25]: -0.094496265
+    sh[26]: -0.48717076
+  - sh[ 0]: 1.3433579
+    sh[ 1]: -1.2049156
+    sh[ 2]: -0.023563504
+    sh[ 3]: 0.61985314
+    sh[ 4]: -1.4669896
+    sh[ 5]: 1.1107149
+    sh[ 6]: -0.86738753
+    sh[ 7]: -0.39627
+    sh[ 8]: -1.3798397
+    sh[ 9]: 0.85588306
+    sh[10]: -0.7582557
+    sh[11]: -0.012774721
+    sh[12]: 0.39101768
+    sh[13]: -0.9309994
+    sh[14]: 0.7054134
+    sh[15]: -0.5546971
+    sh[16]: -0.2514778
+    sh[17]: -0.86989176
+    sh[18]: 0.393766
+    sh[19]: -0.34799543
+    sh[20]: -0.0061091185
+    sh[21]: 0.18104185
+    sh[22]: -0.42748344
+    sh[23]: 0.32409877
+    sh[24]: -0.2557192
+    sh[25]: -0.11409086
+    sh[26]: -0.40000117
+  - sh[ 0]: 2.2417622
+    sh[ 1]: -0.15886319
+    sh[ 2]: -0.316291
+    sh[ 3]: 0.83938456
+    sh[ 4]: -1.2705295
+    sh[ 5]: 0.73626846
+    sh[ 6]: -1.2036607
+    sh[ 7]: -0.29686606
+    sh[ 8]: -1.7617338
+    sh[ 9]: 1.4239429
+    sh[10]: -0.0980196
+    sh[11]: -0.1994529
+    sh[12]: 0.5272243
+    sh[13]: -0.8075745
+    sh[14]: 0.46705973
+    sh[15]: -0.76100224
+    sh[16]: -0.18751071
+    sh[17]: -1.1122894
+    sh[18]: 0.65432847
+    sh[19]: -0.045173973
+    sh[20]: -0.09150705
+    sh[21]: 0.24258539
+    sh[22]: -0.37110314
+    sh[23]: 0.2147306
+    sh[24]: -0.34995574
+    sh[25]: -0.08606094
+    sh[26]: -0.51143533
+  - sh[ 0]: 2.0328586
+    sh[ 1]: -0.38921535
+    sh[ 2]: 0.044695973
+    sh[ 3]: 0.8227501
+    sh[ 4]: -1.2747619
+    sh[ 5]: 1.134036
+    sh[ 6]: -1.1935798
+    sh[ 7]: -0.2644453
+    sh[ 8]: -1.7002585
+    sh[ 9]: 1.2912266
+    sh[10]: -0.24417019
+    sh[11]: 0.028543621
+    sh[12]: 0.5165641
+    sh[13]: -0.81006736
+    sh[14]: 0.7179514
+    sh[15]: -0.7554288
+    sh[16]: -0.16851412
+    sh[17]: -1.0731599
+    sh[18]: 0.5929009
+    sh[19]: -0.11257982
+    sh[20]: 0.01347933
+    sh[21]: 0.2380411
+    sh[22]: -0.37205663
+    sh[23]: 0.33039033
+    sh[24]: -0.3474766
+    sh[25]: -0.077595025
+    sh[26]: -0.49373627
+  m_BakedLightOcclusion:
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff
+  - m_ProbeOcclusionLightIndex: ffffffffffffffffffffffffffffffff
+    m_Occlusion:
+    - 1
+    - 1
+    - 1
+    - 1
+    m_OcclusionMaskChannel: ffffffff

@@ -1,0 +1,411 @@
+System.Void BoxSizeControl::.ctor()
+IL_0000: ldarg.0
+IL_0001: ldc.r4 0
+IL_0006: ldc.r4 0.5
+IL_000b: ldc.r4 0
+IL_0010: newobj System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)
+IL_0015: stfld UnityEngine.Vector3 BoxSizeControl::boxSize
+IL_001a: ldarg.0
+IL_001b: ldc.r4 1
+IL_0020: stfld System.Single BoxSizeControl::size
+IL_0025: ldarg.0
+IL_0026: ldc.i4.8
+IL_0027: stfld System.Int32 BoxSizeControl::meshHeight
+IL_002c: ldarg.0
+IL_002d: ldc.i4.s 19
+IL_002f: stfld System.Int32 BoxSizeControl::meshWidth
+IL_0034: ldarg.0
+IL_0035: call System.Void UnityEngine.MonoBehaviour::.ctor()
+IL_003a: ret
+System.Void BoxSizeControl::Start()
+IL_0000: ldarg.0
+IL_0001: ldarg.0
+IL_0002: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0007: ldstr "City/CityBG"
+IL_000c: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0011: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0016: callvirt !!0 UnityEngine.GameObject::GetComponent<UnityEngine.BoxCollider>()
+IL_001b: stfld UnityEngine.BoxCollider BoxSizeControl::box
+IL_0020: ldarg.0
+IL_0021: call System.Void BoxSizeControl::SetBoxSize()
+IL_0026: ret
+System.Void BoxSizeControl::SetBoxSize()
+IL_0000: call System.Int32 UnityEngine.Screen::get_width()
+IL_0005: ldarg.0
+IL_0006: ldfld System.Int32 BoxSizeControl::meshHeight
+IL_000b: mul
+IL_000c: stloc.0
+IL_000d: ldarg.0
+IL_000e: ldfld System.Int32 BoxSizeControl::meshWidth
+IL_0013: call System.Int32 UnityEngine.Screen::get_height()
+IL_0018: mul
+IL_0019: stloc.1
+IL_001a: ldloc.1
+IL_001b: ldloc.0
+IL_001c: sub
+IL_001d: conv.r4
+IL_001e: ldloc.1
+IL_001f: conv.r4
+IL_0020: div
+IL_0021: stloc.2
+IL_0022: ldarg.0
+IL_0023: ldfld UnityEngine.BoxCollider BoxSizeControl::box
+IL_0028: ldc.r4 0
+IL_002d: ldloc.2
+IL_002e: ldc.r4 0
+IL_0033: newobj System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)
+IL_0038: callvirt System.Void UnityEngine.BoxCollider::set_size(UnityEngine.Vector3)
+IL_003d: ret
+System.Void CityControl::.ctor()
+IL_0000: ldarg.0
+IL_0001: call System.Void UnityEngine.MonoBehaviour::.ctor()
+IL_0006: ret
+System.Void CityControl::Start()
+IL_0000: ldsfld System.Int32 RoleInfo::castleStyle
+IL_0005: ldarg.0
+IL_0006: ldfld System.Int32 CityControl::style
+IL_000b: beq IL_001c
+IL_0010: ldarg.0
+IL_0011: call UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0016: call System.Void UnityEngine.Object::Destroy(UnityEngine.Object)
+IL_001b: ret
+IL_001c: ldarg.0
+IL_001d: call UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0022: callvirt !!0 UnityEngine.GameObject::AddComponent<BoxSizeControl>()
+IL_0027: pop
+IL_0028: ldarg.0
+IL_0029: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_002e: ldstr "City/CityBG/_building"
+IL_0033: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0038: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_003d: callvirt !!0 UnityEngine.GameObject::AddComponent<CityBuildingControl>()
+IL_0042: pop
+IL_0043: ldarg.0
+IL_0044: ldarg.0
+IL_0045: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_004a: ldstr "City/CityBG/_building"
+IL_004f: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0054: ldc.i4.1
+IL_0055: callvirt !!0[] UnityEngine.Component::GetComponentsInChildren<UnityEngine.Collider>(System.Boolean)
+IL_005a: stfld UnityEngine.Collider[] CityControl::buildColliders
+IL_005f: ldarg.0
+IL_0060: ldarg.0
+IL_0061: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0066: ldstr "City/Camera"
+IL_006b: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0070: callvirt !!0 UnityEngine.Component::GetComponent<DragRecognizer>()
+IL_0075: stfld DragRecognizer CityControl::drag
+IL_007a: ldarg.0
+IL_007b: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0080: ldstr "City/CityBG"
+IL_0085: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_008a: stloc.0
+IL_008b: ldloc.0
+IL_008c: ldstr "jiuguanName"
+IL_0091: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0096: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_009b: ldc.i4.1
+IL_009c: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00a1: ldloc.0
+IL_00a2: ldstr "mofataName"
+IL_00a7: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_00ac: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_00b1: ldc.i4.0
+IL_00b2: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00b7: ldarg.0
+IL_00b8: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_00bd: ldstr "City/CityBG/_building"
+IL_00c2: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_00c7: stloc.1
+IL_00c8: ldloc.1
+IL_00c9: ldstr "_jiuguan"
+IL_00ce: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_00d3: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_00d8: ldc.i4.1
+IL_00d9: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00de: ldloc.1
+IL_00df: ldstr "_mofata"
+IL_00e4: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_00e9: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_00ee: ldc.i4.0
+IL_00ef: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00f4: ldloc.0
+IL_00f5: ldstr "bingyingName"
+IL_00fa: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_00ff: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0104: stloc.2
+IL_0105: ldloc.1
+IL_0106: ldstr "_bingying"
+IL_010b: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0110: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0115: stloc.3
+IL_0116: ldloc.0
+IL_0117: ldstr "shiliantaName"
+IL_011c: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0121: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0126: stloc.s V_4
+IL_0128: ldloc.1
+IL_0129: ldstr "_shilianta"
+IL_012e: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0133: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0138: stloc.s V_5
+IL_013a: ldarg.0
+IL_013b: call System.Void CityControl::buildEnable()
+IL_0140: ldarg.0
+IL_0141: call System.Void CityControl::CreatAudio()
+IL_0146: ldstr "RoleResChange"
+IL_014b: ldarg.0
+IL_014c: call System.Void EventManager::RegisterEvent(System.String,EventManager/EventProcessInterface)
+IL_0151: ret
+System.Void CityControl::buildEnable()
+IL_0000: ldarg.0
+IL_0001: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0006: ldstr "City/CityBG"
+IL_000b: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0010: stloc.0
+IL_0011: ldarg.0
+IL_0012: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0017: ldstr "City/CityBG/_building"
+IL_001c: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0021: stloc.1
+IL_0022: ldloc.0
+IL_0023: ldstr "bingyingName"
+IL_0028: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_002d: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0032: stloc.2
+IL_0033: ldloc.1
+IL_0034: ldstr "_bingying"
+IL_0039: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_003e: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0043: stloc.3
+IL_0044: ldloc.0
+IL_0045: ldstr "shiliantaName"
+IL_004a: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_004f: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0054: stloc.s V_4
+IL_0056: ldloc.1
+IL_0057: ldstr "_shilianta"
+IL_005c: callvirt UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+IL_0061: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0066: stloc.s V_5
+IL_0068: ldloc.1
+IL_0069: ldstr "_mofata"
+IL_006e: callvirt UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+IL_0073: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_0078: stloc.s V_6
+IL_007a: ldloc.0
+IL_007b: ldstr "mofataName"
+IL_0080: callvirt UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+IL_0085: callvirt UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_008a: stloc.s V_7
+IL_008c: ldsfld System.Int32 RoleInfo::title
+IL_0091: ldsfld BaseInfoLoader XMLManager::baseInfo
+IL_0096: callvirt BaseInfo BaseInfoLoader::GetBaseInfo()
+IL_009b: callvirt System.Int32 BaseInfo::get_OpenMagicTowerLevel()
+IL_00a0: blt IL_00ba
+IL_00a5: ldloc.s V_6
+IL_00a7: ldc.i4.1
+IL_00a8: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00ad: ldloc.s V_7
+IL_00af: ldc.i4.1
+IL_00b0: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00b5: br IL_00ca
+IL_00ba: ldloc.s V_6
+IL_00bc: ldc.i4.0
+IL_00bd: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00c2: ldloc.s V_7
+IL_00c4: ldc.i4.0
+IL_00c5: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00ca: ldsfld System.Int32 RoleInfo::title
+IL_00cf: ldsfld BaseInfoLoader XMLManager::baseInfo
+IL_00d4: callvirt BaseInfo BaseInfoLoader::GetBaseInfo()
+IL_00d9: callvirt System.Int32 BaseInfo::get_IntoTryTowerOfCityLevel()
+IL_00de: blt IL_00f8
+IL_00e3: ldloc.s V_4
+IL_00e5: ldc.i4.1
+IL_00e6: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00eb: ldloc.s V_5
+IL_00ed: ldc.i4.1
+IL_00ee: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_00f3: br IL_0108
+IL_00f8: ldloc.s V_4
+IL_00fa: ldc.i4.0
+IL_00fb: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_0100: ldloc.s V_5
+IL_0102: ldc.i4.0
+IL_0103: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_0108: ldsfld System.Int32 RoleInfo::title
+IL_010d: ldsfld BaseInfoLoader XMLManager::baseInfo
+IL_0112: callvirt BaseInfo BaseInfoLoader::GetBaseInfo()
+IL_0117: callvirt System.Int32 BaseInfo::get_IntoSportOfCityLevel()
+IL_011c: blt IL_0134
+IL_0121: ldloc.2
+IL_0122: ldc.i4.1
+IL_0123: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_0128: ldloc.3
+IL_0129: ldc.i4.1
+IL_012a: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_012f: br IL_0142
+IL_0134: ldloc.2
+IL_0135: ldc.i4.0
+IL_0136: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_013b: ldloc.3
+IL_013c: ldc.i4.0
+IL_013d: callvirt System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+IL_0142: ret
+System.Void CityControl::ProcessEvent(System.String,EventManager/EventParamInterface)
+IL_0000: ldarg.1
+IL_0001: stloc.0
+IL_0002: ldloc.0
+IL_0003: brfalse IL_0053
+IL_0008: ldsfld System.Collections.Generic.Dictionary`2<System.String,System.Int32> CityControl::<>f__switch$mapB
+IL_000d: brtrue IL_002b
+IL_0012: ldc.i4.1
+IL_0013: newobj System.Void System.Collections.Generic.Dictionary`2<System.String,System.Int32>::.ctor(System.Int32)
+IL_0018: stloc.1
+IL_0019: ldloc.1
+IL_001a: ldstr "RoleResChange"
+IL_001f: ldc.i4.0
+IL_0020: callvirt System.Void System.Collections.Generic.Dictionary`2<System.String,System.Int32>::Add(!0,!1)
+IL_0025: ldloc.1
+IL_0026: stsfld System.Collections.Generic.Dictionary`2<System.String,System.Int32> CityControl::<>f__switch$mapB
+IL_002b: ldsfld System.Collections.Generic.Dictionary`2<System.String,System.Int32> CityControl::<>f__switch$mapB
+IL_0030: ldloc.0
+IL_0031: ldloca.s V_2
+IL_0033: callvirt System.Boolean System.Collections.Generic.Dictionary`2<System.String,System.Int32>::TryGetValue(!0,!1&)
+IL_0038: brfalse IL_0053
+IL_003d: ldloc.2
+IL_003e: brfalse IL_0048
+IL_0043: br IL_0053
+IL_0048: ldarg.0
+IL_0049: call System.Void CityControl::buildEnable()
+IL_004e: br IL_0058
+IL_0053: br IL_0058
+IL_0058: ret
+System.Void CityControl::OnDestroy()
+IL_0000: ldstr "RoleResChange"
+IL_0005: ldarg.0
+IL_0006: call System.Void EventManager::UnRegisterEvent(System.String,EventManager/EventProcessInterface)
+IL_000b: ret
+System.Void CityControl::AddSubWin()
+IL_0000: ldarg.0
+IL_0001: ldfld System.Int32 CityControl::subWinCount
+IL_0006: brtrue IL_003d
+IL_000b: ldarg.0
+IL_000c: ldfld UnityEngine.Collider[] CityControl::buildColliders
+IL_0011: stloc.1
+IL_0012: ldc.i4.0
+IL_0013: stloc.2
+IL_0014: br IL_0028
+IL_0019: ldloc.1
+IL_001a: ldloc.2
+IL_001b: ldelem.ref
+IL_001c: stloc.0
+IL_001d: ldloc.0
+IL_001e: ldc.i4.0
+IL_001f: callvirt System.Void UnityEngine.Collider::set_enabled(System.Boolean)
+IL_0024: ldloc.2
+IL_0025: ldc.i4.1
+IL_0026: add
+IL_0027: stloc.2
+IL_0028: ldloc.2
+IL_0029: ldloc.1
+IL_002a: ldlen
+IL_002b: conv.i4
+IL_002c: blt IL_0019
+IL_0031: ldarg.0
+IL_0032: ldfld DragRecognizer CityControl::drag
+IL_0037: ldc.i4.0
+IL_0038: callvirt System.Void UnityEngine.Behaviour::set_enabled(System.Boolean)
+IL_003d: ldarg.0
+IL_003e: dup
+IL_003f: ldfld System.Int32 CityControl::subWinCount
+IL_0044: ldc.i4.1
+IL_0045: add
+IL_0046: stfld System.Int32 CityControl::subWinCount
+IL_004b: ret
+System.Void CityControl::RemoveSubWin()
+IL_0000: ldarg.0
+IL_0001: dup
+IL_0002: ldfld System.Int32 CityControl::subWinCount
+IL_0007: ldc.i4.1
+IL_0008: sub
+IL_0009: stfld System.Int32 CityControl::subWinCount
+IL_000e: ldarg.0
+IL_000f: ldfld System.Int32 CityControl::subWinCount
+IL_0014: brtrue IL_0050
+IL_0019: ldarg.0
+IL_001a: ldfld UnityEngine.Collider[] CityControl::buildColliders
+IL_001f: stloc.1
+IL_0020: ldc.i4.0
+IL_0021: stloc.2
+IL_0022: br IL_0036
+IL_0027: ldloc.1
+IL_0028: ldloc.2
+IL_0029: ldelem.ref
+IL_002a: stloc.0
+IL_002b: ldloc.0
+IL_002c: ldc.i4.1
+IL_002d: callvirt System.Void UnityEngine.Collider::set_enabled(System.Boolean)
+IL_0032: ldloc.2
+IL_0033: ldc.i4.1
+IL_0034: add
+IL_0035: stloc.2
+IL_0036: ldloc.2
+IL_0037: ldloc.1
+IL_0038: ldlen
+IL_0039: conv.i4
+IL_003a: blt IL_0027
+IL_003f: ldarg.0
+IL_0040: ldfld DragRecognizer CityControl::drag
+IL_0045: ldc.i4.1
+IL_0046: callvirt System.Void UnityEngine.Behaviour::set_enabled(System.Boolean)
+IL_004b: br IL_0063
+IL_0050: ldarg.0
+IL_0051: ldfld System.Int32 CityControl::subWinCount
+IL_0056: ldc.i4.0
+IL_0057: bge IL_0063
+IL_005c: ldarg.0
+IL_005d: ldc.i4.0
+IL_005e: stfld System.Int32 CityControl::subWinCount
+IL_0063: ret
+System.Void CityControl::CreatAudio()
+IL_0000: ldarg.0
+IL_0001: ldc.r4 0.8
+IL_0006: ldsfld Callback CityControl::<>f__am$cache5
+IL_000b: brtrue.s IL_001e
+IL_000d: ldnull
+IL_000e: ldftn System.Void CityControl::<CreatAudio>m__35()
+IL_0014: newobj System.Void Callback::.ctor(System.Object,System.IntPtr)
+IL_0019: stsfld Callback CityControl::<>f__am$cache5
+IL_001e: ldsfld Callback CityControl::<>f__am$cache5
+IL_0023: call System.Void UnityTimer::Start(UnityEngine.MonoBehaviour,System.Single,Callback)
+IL_0028: ret
+System.Void CityControl::<CreatAudio>m__35()
+IL_0000: ldsfld System.Int32 RoleInfo::castleStyle
+IL_0005: brtrue IL_001a
+IL_000a: call AudioManagerControl AudioManagerControl::get_Instance()
+IL_000f: ldc.i4.2
+IL_0010: callvirt System.Void AudioManagerControl::PlayAudio(AudioType)
+IL_0015: br IL_0066
+IL_001a: ldsfld System.Int32 RoleInfo::castleStyle
+IL_001f: ldc.i4.1
+IL_0020: bne.un IL_0035
+IL_0025: call AudioManagerControl AudioManagerControl::get_Instance()
+IL_002a: ldc.i4.3
+IL_002b: callvirt System.Void AudioManagerControl::PlayAudio(AudioType)
+IL_0030: br IL_0066
+IL_0035: ldsfld System.Int32 RoleInfo::castleStyle
+IL_003a: ldc.i4.2
+IL_003b: bne.un IL_0050
+IL_0040: call AudioManagerControl AudioManagerControl::get_Instance()
+IL_0045: ldc.i4.5
+IL_0046: callvirt System.Void AudioManagerControl::PlayAudio(AudioType)
+IL_004b: br IL_0066
+IL_0050: ldsfld System.Int32 RoleInfo::castleStyle
+IL_0055: ldc.i4.3
+IL_0056: bne.un IL_0066
+IL_005b: call AudioManagerControl AudioManagerControl::get_Instance()
+IL_0060: ldc.i4.4
+IL_0061: callvirt System.Void AudioManagerControl::PlayAudio(AudioType)
+IL_0066: ret

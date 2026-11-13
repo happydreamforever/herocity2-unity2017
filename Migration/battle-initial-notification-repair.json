@@ -1,0 +1,22 @@
+{
+  "reason": "Initial round and turn notifications arrive during scene asset loading before battle UI and MagicOfHero.Start initialize.",
+  "evidence": "Verification/runtime-errors-win64-lightmaps-battle-20261112.json",
+  "repair": "Queue every battle notification after accepted battle start until actual scene, armies, UI and battle components are ready. Preserve arrival order; clear on scene exit/new battle; defer the result during loading as well.",
+  "exceptions_are_not_suppressed": true,
+  "runtime_retest": {
+    "session": "/home/dev/codes/coh/migration-runtime/win64-development-siege-city-20261112",
+    "queued_and_applied": 5,
+    "early_tower_attacks": 2,
+    "active_battle_runtime_errors": 0,
+    "full_combat_and_shutdown": "PASS: normal siege defeat, result and map return, exit 0; zero runtime/native/severity/after-quit errors.",
+    "report": "Verification/siege-repaired-runtime-win64-20261112.json"
+  },
+  "source_sha256": "ad4145466d23a2a062dfa984b5e579027431af513de9d328cc6feb9308aeb11e",
+  "siege_failed_retest": {
+    "session": "/home/dev/codes/coh/migration-runtime/win64-release-battle-variants-20261112",
+    "report": "Verification/runtime-errors-win64-capital-loading-20261112.json",
+    "error_count": 2,
+    "callsite": "ReceiveMessageOfFight.OnGroupAttackMessage",
+    "reason": "Initial siege tower attacks also arrive during asset loading."
+  }
+}

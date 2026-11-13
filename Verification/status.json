@@ -1,0 +1,68 @@
+{
+  "target": "2017.4.40f1",
+  "status": "COMPLETE_FOR_DOCUMENTED_LOCAL_MIGRATION_ACCEPTANCE",
+  "complete": true,
+  "acceptance_scope": "Unity 2017 migration implementation and documented local core acceptance. See limitations for manual QA and original-data findings.",
+  "scripting_runtime": "Mono .NET 4.6 equivalent / C# 6",
+  "release_acceptance": "Verification/release-acceptance-20261112.json",
+  "plan": "Migration/PLAN.txt",
+  "plan_stages_complete": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "platforms": [
+    {
+      "target": "StandaloneLinux64",
+      "native_assets": 2272,
+      "prefabs": 703,
+      "native_graphs": 149,
+      "build_scenes": 6,
+      "required_findings": 0,
+      "optional_findings": 6,
+      "release_runtime": "Verification/final-release-runtime-linux-20261112.json",
+      "catalog_version": "2017.4.2507.71506"
+    },
+    {
+      "target": "StandaloneWindows64",
+      "native_assets": 2272,
+      "prefabs": 703,
+      "native_graphs": 149,
+      "build_scenes": 6,
+      "required_findings": 0,
+      "optional_findings": 6,
+      "release_runtime": "Verification/final-release-runtime-win64-20261112.json",
+      "catalog_version": "2017.4.2507.71484"
+    }
+  ],
+  "players_built": 4,
+  "bundles_per_player": 493,
+  "catalog_entries_per_player": 434,
+  "required_dependency_findings": 0,
+  "full_main_hierarchy_differences": 0,
+  "latest_release_runtime_errors": {
+    "StandaloneLinux64": 0,
+    "StandaloneWindows64": 0
+  },
+  "latest_release_exit_codes": {
+    "StandaloneLinux64": 0,
+    "StandaloneWindows64": 0
+  },
+  "protected_input_hashes_verified": 15086,
+  "private_runtime_players_closed": true,
+  "manual_testing": "Migration/USER-TESTING.txt",
+  "limitations": [
+    "Windows runtime checks use Wine/Direct3D 11 with software rendering on Linux; native Windows GPU compatibility and performance remain manual QA.",
+    "Core migration scenarios were observed; exhaustive late-game, multiplayer/load testing and production deployment are outside this local acceptance scope.",
+    "Six optional source/example findings and 34 unreachable missing GUIDs remain documented; required scene/runtime dependency findings are zero.",
+    "Original effect_constraint material constraint_02 has a null shader in the shipped bundle. Its original data is preserved; Unity imports it with Hidden/InternalErrorShader. See Verification/hierarchy-original-null-shader-review-20261112.json.",
+    "Build Server.xml uses the local gate 127.0.0.1:9090. A client on another host needs a reachable server profile.",
+    "The final code/wall Windows development siege ended in normal defeat; earlier victory/reward scenarios are recorded separately. The bounded Linux chapter-one battle session establishes lighting/startup, not a completed battle or normal shutdown."
+  ],
+  "implementation_history": "Verification/status-before-final-signoff-20261112.json"
+}

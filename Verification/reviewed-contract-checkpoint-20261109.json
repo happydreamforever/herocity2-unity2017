@@ -1,0 +1,44 @@
+{
+  "original_native_graphs_recovered": 65,
+  "additional_original_roots": 4,
+  "reviewed_bundles_to_rebuild": 68,
+  "native_root_and_clip_input_audit": {
+    "rows": 493,
+    "errors": [],
+    "scope": "65 single-root native component recoveries; four later roots validated by their upcoming build"
+  },
+  "material_binding_checks": 414,
+  "material_errors": [],
+  "native_asset_audit_pending": false,
+  "scene_audit_pending": false,
+  "rebuilt_player_pending": false,
+  "runtime_retest_pending": true,
+  "independent_root_comparison": {
+    "roots": 377,
+    "component_mismatches": 0,
+    "parse_errors": 0
+  },
+  "scene_hierarchy_audit": {
+    "prefabs": 703,
+    "native_graphs": 128,
+    "scenes": 6,
+    "required_findings": 0,
+    "optional_findings": 6
+  },
+  "city_inert_component_cleanup": "Migration/recovered-city-inert-component-cleanup.json",
+  "native_asset_audit": {
+    "assets": 2251,
+    "errors": 0
+  },
+  "required_missing_guids": 0,
+  "structural_errors": 0,
+  "rebuilt_bundles_verified": 68,
+  "unchanged_bundle_hashes_preserved": 425,
+  "complete_installed_bundles": 493,
+  "catalog_entries": 434,
+  "catalog_version": "2017.4.2504.65806",
+  "independent_installed_content_passed": true,
+  "player_build_exit_code": 0,
+  "independent_player_content_passed": true,
+  "runtime_retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-contracts-20261109"
+}

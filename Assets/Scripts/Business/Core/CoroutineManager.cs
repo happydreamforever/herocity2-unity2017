@@ -1,0 +1,84 @@
+﻿using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Text;
+using UnityEngine;
+
+public static class CoroutineManager
+{
+    private static MonoBehaviour _main;
+    private static CoroutineBehaviour _private;
+    private static List<CoroutineInfo> routines = new List<CoroutineInfo>();
+
+    public static int DebugGetCoroutineCount()
+    {
+        return routines.Count;
+    }
+
+    public static string DumpCoroutines()
+    {
+        StringBuilder builder = new StringBuilder();
+        builder.AppendFormat("DumpCoroutines\n", new object[0]);
+        int num = 0;
+        foreach (CoroutineInfo info in routines)
+        {
+            if (info.obj.IsAlive)
+            {
+                object target = info.obj.Target;
+                num++;
+                builder.AppendFormat(" {0}: {1}\n", target, info.desc);
+            }
+        }
+        builder.AppendFormat("  count: {0}\n", num);
+        return builder.ToString();
+    }
+
+    public static void Init(MonoBehaviour main)
+    {
+        _main = main;
+    }
+
+    [Conditional("ENABLE_TRACE")]
+    private static void MiniszieRoutineList()
+    {
+        int num = 0;
+        while (num < routines.Count)
+        {
+            CoroutineInfo item = routines[num];
+            if (!item.obj.IsAlive)
+            {
+                routines.Remove(item);
+            }
+            else
+            {
+                num++;
+            }
+        }
+    }
+
+    public static Coroutine StartCoroutine(IEnumerator routine)
+    {
+        return StartCoroutine(routine, false);
+    }
+
+    public static Coroutine StartCoroutine(IEnumerator routine, bool bDestroyWhenLoadLevel)
+    {
+        if (!bDestroyWhenLoadLevel)
+        {
+            return _main.StartCoroutine(routine);
+        }
+        if (_private == null)
+        {
+            _private = new GameObject("CoroutineManager").AddComponent<CoroutineBehaviour>();
+        }
+        return _private.StartCoroutine(routine);
+    }
+
+    private class CoroutineInfo
+    {
+        public string desc;
+        public WeakReference obj;
+    }
+}
+

@@ -1,0 +1,48 @@
+{
+  "endpoint": "127.0.0.1:33306/hero2db",
+  "families": [
+    {
+      "family": "ARMYSKILL",
+      "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/Resources/Config/Games/ArmySkill.xml",
+      "sha256": "347906536f1a381cf81caf28c29c16ba1b4896bd1162520e076cdfe52aec4c6b",
+      "records": 81
+    },
+    {
+      "family": "MONSTERHERO",
+      "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/Resources/Config/Games/MonsterHero.xml",
+      "sha256": "99e1c9523bb051d7297e6cfc46637a25f477813fe5bd983d78bd8bdb6707f2f7",
+      "records": 180
+    },
+    {
+      "family": "HEROMAGIC",
+      "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/Resources/Config/Games/HeroMagic.xml",
+      "sha256": "c13cd580cb18683ea6a281a7abdecdc21838502ff38b192289f230082c423784",
+      "records": 33
+    }
+  ],
+  "rows": 294,
+  "role_or_progress_rows_modified": false,
+  "applied": true,
+  "backup": "/home/dev/codes/coh/migration-runtime/database/game-config-before-combat-seed-20261109.json",
+  "backup_rows": 5642,
+  "rollback_sql": "/home/dev/codes/coh/migration-runtime/database/rollback-combat-seed-20261109.sql",
+  "restarted_fight_server_pid": 3358445,
+  "restarted_fight_server_log": "/home/dev/codes/coh/migration-runtime/fight-server-combat-seed-20261109.log",
+  "configuration_reload_verification_pending": false,
+  "configuration_families_loaded": [
+    "ARMY.xml",
+    "FIGHTINFO.xml",
+    "ARMYSKILL.xml",
+    "MonsterHero.xml",
+    "HeroMagic.xml",
+    "SKILL.xml",
+    "WarCollege.xml",
+    "Equipsuit.xml"
+  ],
+  "reload_exception_count": 0,
+  "combat_runtime_retest_pending": true,
+  "restarted_game_server_pid": 3360093,
+  "restarted_game_server_log": "/home/dev/codes/coh/migration-runtime/game-server-combat-recovery-20261109.log",
+  "game_server_graceful_shutdown_completed": true,
+  "game_restart_reason": "Clear transient in-memory battle ID left by original fight initialization exception; no role/progress database edits"
+}

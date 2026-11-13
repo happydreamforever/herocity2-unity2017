@@ -1,0 +1,3956 @@
+{
+    "unity": "2017.4.40f1",
+    "target": "StandaloneWindows64",
+    "stage": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110/Builds/Bundles/StandaloneWindows64/1c579144fb914220b454be99c316002a",
+    "installed": true,
+    "strategy": "6 reviewed repairs plus unchanged payloads verified against the complete prior build",
+    "resourceCatalogEntries": 434,
+    "resourceCatalogVersion": "2017.4.2507.67917",
+    "bundles": [
+        {
+            "output": "CallOfArmy/effect_call.assetBundle",
+            "mainName": "effect_call",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8a8fa1c9d31ef1e4ff41fb5b146943a6d7ea42ebf5d78251d75911714d908265"
+        },
+        {
+            "output": "City/5B39EF7C8C7BCDA5A164FF4FB467861E.assetBundle",
+            "mainName": "HumanGameObject",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5ddef375c038eaeef7802db9ba32e684fecaf27b0ac0bba46ef422d5fdc28969"
+        },
+        {
+            "output": "City/67412FFCE2E84EEAC7DE26F94F753.assetBundle",
+            "mainName": "EidolonGameObject",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "42dba87eb719d03560912d1e5fe5dc8ba21136a6504cff9e0635589e9444c0e5"
+        },
+        {
+            "output": "City/807E36C4A332841A08CAD51AFCABFEE.assetBundle",
+            "mainName": "DeathGameObject",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d02a0217cfaeea27f3fadbe2c1e7ced8381aa3ed42fc11430b0be1d55fdddc2a"
+        },
+        {
+            "output": "City/8279C90186D9EA1D1781A716AEFC4E5.assetBundle",
+            "mainName": "BrutehoodGameObject",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bfa2aa6298eabd91c06abd06ce923cd4229b88f3c1a53ca13dc76da7aaad168f"
+        },
+        {
+            "output": "City/humangameobject.assetBundle",
+            "mainName": "humangameobject",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f439fd88e29ed4e03a686f4b93de2e88239f5ea0aa8219c19db5b2571cc19e63"
+        },
+        {
+            "output": "CityWall/27EF56F97EFAB71E39DBAE6B774686.assetBundle",
+            "mainName": "wall_hell11",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "98a9629cbaee76c376460832c06b707c8049cafa3939ccb6271108eb7f8918e0"
+        },
+        {
+            "output": "CityWall/2B424B5BEAD91E60B3ABBE52BEF04950.assetBundle",
+            "mainName": "wall_hell",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "115d6bd5a2d2860a6344844f3400fb6e7646fc6026e0cd7616ae3a1094802ea5"
+        },
+        {
+            "output": "CityWall/6486ABAAB94C134B80EEE912CCDAB917.assetBundle",
+            "mainName": "wall_orc",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "08d91106992ee6da1f5bc5190671670c17f28f59bc8842006570e9c30346bb22"
+        },
+        {
+            "output": "CityWall/75E42DA2F3E08C51C4E657E87E56B2D7.assetBundle",
+            "mainName": "wall_numen",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "73a2debb044c6f7e616c069cb7cbafd55e69cad9233f27209c74a5d4190ab74d"
+        },
+        {
+            "output": "CityWall/7FB9F04B736DB396B507A70DBE7BBD.assetBundle",
+            "mainName": "wall_human",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "605388fb08f5f79bf2ed202d1d40d39c14b9179b95b3e0d4ed8a55c868a234e5"
+        },
+        {
+            "output": "CityWall/84EAE05FA6281FC97CC8447A988B27E.assetBundle",
+            "mainName": "attack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "30ba0064a229c7e2cc872bcf043d2f397ec36172b5d0ba7ca9efe4d7f35070e1"
+        },
+        {
+            "output": "CityWall/A9A164302753B65BAF013847B47793.assetBundle",
+            "mainName": "effect_broken",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ab26dbf0a5bb9bcec68b2d9c555336d4895d85fcc0ba337ebe9380627484e9ef"
+        },
+        {
+            "output": "CityWall/AAC8C7F35DFE3B15C6DD0B256383D9.assetBundle",
+            "mainName": "wall_undead",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6fe8e463a69e3ac1a38fa1013bd857f6725117ebeb3ad808bcd1b4e8db40d7ff"
+        },
+        {
+            "output": "CityWall/C3FD45E4539E797F50F154DF95D3C06D.assetBundle",
+            "mainName": "tsceffect",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1c887e22f15ee27e55d18d0e6ea1d89735599ec1bcf18d91b6ba86a6b22e12d7"
+        },
+        {
+            "output": "CityWall/C6B95CD9D524C5BE21AF16A6EBCC02E.assetBundle",
+            "mainName": "jiantou",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "13c20cacf971fc53e76338024c0569b8e5ea36918883be442e12155c43902861"
+        },
+        {
+            "output": "CityWall/E153584B334B1AC68D7AD2FEC12496.assetBundle",
+            "mainName": "jlchengqiang",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9f6937149021ab60ff587bad30ba85880c7e643a6fa78e064299156fb609db55"
+        },
+        {
+            "output": "Config/196A46A5C744A57C787556FB7F78412.assetbundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 4,
+            "dependencyCount": 0,
+            "sha256": "f2143731267ca3acc9c59e84a6f75c9fd49782d0399735cbba01158dbda3b1e1"
+        },
+        {
+            "output": "Config/655F56B0F033E9D7C6C5FCAECDF4365.assetbundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 4,
+            "dependencyCount": 0,
+            "sha256": "d966e7052aa87feab6567c4399cae55946178150ab1a91fc3aafcbdbd0e1af40"
+        },
+        {
+            "output": "Config/915F47FE9E64839CCF49C5D716EEC7.assetbundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 62,
+            "dependencyCount": 0,
+            "sha256": "b1dc26821c455fd3ef68eb289908ef5b8b027c0be1cda433cab46f9b6a55cfb0"
+        },
+        {
+            "output": "Config/B218E722E711270E3A5806949A5928F.assetbundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 88,
+            "dependencyCount": 0,
+            "sha256": "33415ec34d8332e3db454bc221eb22f4500471d160310713e4fdc0c6591270de"
+        },
+        {
+            "output": "Effects/14898F1DAA30B97416CC391C8AF884A.assetBundle",
+            "mainName": "effects_action",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c05f2643886ba92ddbd566eb5ee2bd374b7924cb874d8095298d75c24fd70e1e"
+        },
+        {
+            "output": "Effects/19B52CF3676BFC22A479B78938996DE4.assetBundle",
+            "mainName": "effect_cisha",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8151c3e3eacc7b5e8dee10e37b77402c806141f0b9fbdd10743beba4fb3278ea"
+        },
+        {
+            "output": "Effects/1C87A3D9EBC5FB452CFC6CEDF06A5D69.assetBundle",
+            "mainName": "effect_zhenci",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e182b71505fc62b020c716cde74c7c74187f92a26cc5b67cd69a7b2a7e3e0a9c"
+        },
+        {
+            "output": "Effects/22676B235D4CD74D29CE5CE52DE83C3E.assetBundle",
+            "mainName": "effect_zhaihuanfenghuang",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e35a21bcca97146c364158f508898d925487933d1a96af0c194ca7afbd15426d"
+        },
+        {
+            "output": "Effects/22B28ABBBFF22C723DA57AD68B4252FD.assetBundle",
+            "mainName": "effects_entanglingroots",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1cdfc2d1800c903ef42565e66275d9aefdf726e21f987e773213c4dbda01f4bb"
+        },
+        {
+            "output": "Effects/25A49EFE56174AB6BAE631D73ADBD5.assetBundle",
+            "mainName": "effect_zdks",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0ae1c05ec41d36498b37a6961740760c06c54188551c281050fd6f43a6c91323"
+        },
+        {
+            "output": "Effects/285563534BF3FBB8F7F7E372AB5B7DA.assetBundle",
+            "mainName": "effect_yandongbinghuan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "15b97d48b2f7c3bc9e71448022adf089182d6e8b36b7f034d7be9810a4cc9f98"
+        },
+        {
+            "output": "Effects/2DC65D10EBFC11CFC4BF1EE513537315.assetBundle",
+            "mainName": "effect_weapon",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9a2b0dbcc7c6ef6e34cf194a48a12000843eb4aac89dba960960892aff3d8c0d"
+        },
+        {
+            "output": "Effects/30FD7E750981F4EE94360C08453C43F.assetBundle",
+            "mainName": "effects_attacked",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e8efbe11fb42b0306e7d15d8fec41ff6edb50a49f7f9e778924cbd2cc2e4e4d3"
+        },
+        {
+            "output": "Effects/3343EE76D93B8BAC48199AEEE777726.assetBundle",
+            "mainName": "effect_xieefuhuo",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4721023903d239da927cf2730dc97901f4e941643959d3fc4df12ff3b80f449a"
+        },
+        {
+            "output": "Effects/34C4DF6484274F1A1FC3387E449E1AEA.assetBundle",
+            "mainName": "effects_auradefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0d93bbf78d0d67f44586cf5bda43d702b5967d1fd0855d85e8f159d0b2165ffd"
+        },
+        {
+            "output": "Effects/374BB07B584FA7572DBF7DEA2D3CA47.assetBundle",
+            "mainName": "effect_TiSheng",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5d38bbab43ba2b4bee596380eac17b80c547722596c8bb8ecbe1a2afb36197fa"
+        },
+        {
+            "output": "Effects/39897D1D3A53AD2E61DCE185A224D.assetBundle",
+            "mainName": "effect_pohuaimianyi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c7181b363269ebd5fb1c8f7b27f93727a32d58b8e419b700a277a8fc6e6826cc"
+        },
+        {
+            "output": "Effects/3A96FB28B2E4E4351B73C3532D1FE0AC.assetBundle",
+            "mainName": "earthquake",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a5839d6c77cdffd26f13c4566ff520a6abfbaf4c3d1b7700bdbb0e311fa894cf"
+        },
+        {
+            "output": "Effects/3F5AB8C63ADA49FCF8D749A1C2926B41.assetBundle",
+            "mainName": "effect_toxinattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c46d476c037c1b7d7ae20ee028eb4a1dae58ead591e6f39644a030f130d6e48b"
+        },
+        {
+            "output": "Effects/489980D4445B135E865DB9C0787664.assetBundle",
+            "mainName": "effects_magicattacked_2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2392f0d60c26d5f4624ba1fe06d4edccbd5c15e8771842fab981dc20fde12890"
+        },
+        {
+            "output": "Effects/4B6BB9AF5142BA831558DBDAEBE8614.assetBundle",
+            "mainName": "frozen_ice",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b599e96a3c9ad656189494c6b4f7a5e1ff2ec7ebd821f8f631aeda5300912158"
+        },
+        {
+            "output": "Effects/4CADAF9991B3A2FCF79D39C1E177943.assetBundle",
+            "mainName": "effect_JingLingLong",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a67fc497f03bf71cb4ed220fbc4048c21015841adf36d82b3ef7cea3e17848c7"
+        },
+        {
+            "output": "Effects/4D896697E4498B1194361C4614B7CF.assetBundle",
+            "mainName": "effects_reducedefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e03d2c5f5633e6f5c525970a7bb07aa858769a917e9c58557047e4f3a92cd830"
+        },
+        {
+            "output": "Effects/4FEA108CC8936A102EAF6F43B1CABDDA.assetBundle",
+            "mainName": "effects_reduceattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b9e00e5ca36736fdf7c1c06bdc147dbe137003c03f76626cf0041ddc23446b09"
+        },
+        {
+            "output": "Effects/50F9A246F66B6B845011619B77A3B534.assetBundle",
+            "mainName": "effect_zuzhoumianyi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "88f5a03c0b78ebf022dd1d27bc4cfb7574e0c8d40a5105de74813fc0fa56b16e"
+        },
+        {
+            "output": "Effects/54F76228777C2B469C68D9AE68EF8A.assetBundle",
+            "mainName": "effects_rolehalo_blue",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4eab924b0ace64857534125c624425aed37268b7bfd298d4877accd29ec8e5a0"
+        },
+        {
+            "output": "Effects/57BF8BEB02A427AFF5A69E7DE6D343D.assetBundle",
+            "mainName": "effects_magicattack2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c32e8bf433decd61314e3324ee04214c534b528a44cc4c89d4189722524f8523"
+        },
+        {
+            "output": "Effects/595728FC93876A1A5ADDE46270778C68.assetBundle",
+            "mainName": "effect_constraint",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6b664b9b1114e6d2d14732d4edcdc916c9da0a2698731a04ae2b683965c1530f"
+        },
+        {
+            "output": "Effects/615C808EA360479E35B155C53902935.assetBundle",
+            "mainName": "effects_purge",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cf383060c2413eb0058d12498ed24992bf3a2108bedd52ad63de78e14aee0c5e"
+        },
+        {
+            "output": "Effects/64E35F1730BD52602C1266A361EE3E.assetBundle",
+            "mainName": "effect_magicshield",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ad4ca18c1fb0bca4f7315fff00f77a92b4bec9a87593e921b87e822ff312b15d"
+        },
+        {
+            "output": "Effects/67B6562DFDA6BB7F8B52675E82C37D2.assetBundle",
+            "mainName": "effect_binqiang",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e3f97bad1887eb1bd602d510fd750b257b833db7d6000ed5d8fdec4c58ce6c29"
+        },
+        {
+            "output": "Effects/6A39D026ACD3C563DE7931323ED9D03A.assetBundle",
+            "mainName": "effect_duyanjuren",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "596c07bf0737899cf499da24944ed9538b113292fac1019523931d9323f384c3"
+        },
+        {
+            "output": "Effects/7451BFCF32DAD617FA6829C4BAA8A7.assetBundle",
+            "mainName": "effect_luanzhan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "82fc93808c59ea5af5a5410c61d565bd3b4cb9bc159885cf92afccb1f37fc0d9"
+        },
+        {
+            "output": "Effects/7455F91763B48127BF0225566EA29AB.assetBundle",
+            "mainName": "effect_kanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d7b769c746a1c1260a00d6afb1292c5ee57e253e8ffebc38020d540eaba3001b"
+        },
+        {
+            "output": "Effects/75B76E29734E05D6EBD153CF89498B.assetBundle",
+            "mainName": "effect_luanshidici",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4563f2b500f6c29879168750981c5962a53de4e9e50298b96a31bac22f55a1a6"
+        },
+        {
+            "output": "Effects/76308BC3ECB3BF8DBA456C6293168C.assetBundle",
+            "mainName": "effects_auraattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9f97512d0b1b1fabcd79cfbc458bde8cbf2ec3ba6d675185dbb1295eb9f089b3"
+        },
+        {
+            "output": "Effects/77815F10839FC3B4B3A70C562C7BC59.assetBundle",
+            "mainName": "effect_mofashenjian",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "eeb8a1793b5d7c8355f971892987407a88e289692aa7cc4d05124913adc86aaf"
+        },
+        {
+            "output": "Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+            "mainName": "effects_magicbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7b3e597b52951046a46a085cfc8e5033c0c48ae3d899bcc8a6c0215b5b49ce62"
+        },
+        {
+            "output": "Effects/834778FB13132E98BF8920C77C15D3BF.assetBundle",
+            "mainName": "effect_SacredTreat",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e82186e5f5387c0bd827c2fc205083f4da973664474cc215b2321712fd8950d2"
+        },
+        {
+            "output": "Effects/850F6467B9DF260C93487364DB2B72.assetBundle",
+            "mainName": "effect_neixiangbaopo",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d67cb66888a8eaa36acee4f0f33741537b338695564fa0ee4dd718974a3a6811"
+        },
+        {
+            "output": "Effects/876BB76BEB7512F1B16C52297235E91A.assetBundle",
+            "mainName": "effect_angel",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "76d6a08282692a5beb5d0133a00952b3fe955985ef955bee8385a74b3be7d17a"
+        },
+        {
+            "output": "Effects/8C127B5646C89ECED1FD995AE4BA7BD.assetBundle",
+            "mainName": "effect_liuxinghuoyu",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "617f05fc786a9b77c0ce63d6e037dc113caaa653882cb380f6d0c6c87b831c5a"
+        },
+        {
+            "output": "Effects/8E4DCB85E6BC9C4C7C68338B7B99CC.assetBundle",
+            "mainName": "effect_chihuan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "52680dc6cd4c1323089edcc09d83e38216614cf7791855e95820a39fb95d734b"
+        },
+        {
+            "output": "Effects/912C7B1663A39A736BA497D45E52DE2.assetBundle",
+            "mainName": "effect_yunwu",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fa6ffd3cf3cfb614e9ae4a0f6765ed89405ad87261573658e9f795352a9c33e1"
+        },
+        {
+            "output": "Effects/92C598B11F4BA7243AAFD7347E2C63.assetBundle",
+            "mainName": "effects_torpor",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0778738091c76442e80b5cbd74fc470ee3933ee02fcab11a8a4703e0c17a3a02"
+        },
+        {
+            "output": "Effects/9330A89F6A735623D9C88B3D1CCA46F.assetBundle",
+            "mainName": "effects_magicattacked_1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7550f3c8e7070a160460cd0e34fecbf6f7e431e555bd3891c7ca0240d6a3e1bc"
+        },
+        {
+            "output": "Effects/9C5E4F10F974935BD2CC5574EDDE2213.assetBundle",
+            "mainName": "effect_miaozhun",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6fbe40706322f8f1e262d7e288a94ca694ceb1fb96c092a6ae14f9315549fb5f"
+        },
+        {
+            "output": "Effects/9FE75CD34189B9DE5BC4B6D4567C281.assetBundle",
+            "mainName": "effect_zhanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c96fead0d0809ce781679a1cbb00b5fdd3e8e0438473a6d7f87be9b97077c6ec"
+        },
+        {
+            "output": "Effects/A1B09D931B767EEC40C92EADD696A17.assetBundle",
+            "mainName": "effects_blindingattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "03a56668ab12aacc66c270867298e072385a625cc65db8687ab8b55afcbdae97"
+        },
+        {
+            "output": "Effects/A27AA96BF6CF20BC6EB91A965FF282DE.assetBundle",
+            "mainName": "effect_attackyc",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9f162c380ac44de9373a0552c2edfc72534876a4bea75ddade09debe04362c26"
+        },
+        {
+            "output": "Effects/A8984F425B722D8FDFD85BC199876D9.assetBundle",
+            "mainName": "effects_magicattack1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cfb3be962f9609cf227586d54f852f5c5bc7d89eb44dd5420e644f89215162f2"
+        },
+        {
+            "output": "Effects/AFBD9DAF1515ECB9FBD813C62B99B5C.assetBundle",
+            "mainName": "effect_jisu",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9bf2e4d6602b0b72f54f2f74c59495e8843423da968e33f3d26c313821fb0ec0"
+        },
+        {
+            "output": "Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+            "mainName": "effect_zhaohuanhuoyuansu",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2b2a346346aa75dd8fdacead8a1fc25ebb64d0dbfe64912864a9e65623669a97"
+        },
+        {
+            "output": "Effects/B313F5C630F0D2418E7393C5279B368C.assetBundle",
+            "mainName": "effects_purifylight",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a40d328695fdcc388dd10b84247672d54739c49ca0bf9afaee6da1ca58582da8"
+        },
+        {
+            "output": "Effects/C488A9FFA747C34C27E6550979BA451.assetBundle",
+            "mainName": "effect_minglong",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f7eeb97b6a20856cb891f5ebd47181d13eea974b092f9acd0691a7c411d143f3"
+        },
+        {
+            "output": "Effects/C722CFAE9E16CBDBC3559E759432CF60.assetBundle",
+            "mainName": "effect_gulong",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e66e776f73d39750f34fc4af8b30b4511d158d2edd84b9b4fadfb6cfc150631b"
+        },
+        {
+            "output": "Effects/CED3F48538BBE8F17173A31EFFAD6D.assetBundle",
+            "mainName": "effect_huiyan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "533dca49c56bd4b05906db53177844cb4557287fc0a25114654466d6dd0717b2"
+        },
+        {
+            "output": "Effects/CEFDF6934D869FFC66E1A8DF2C7A4CBC.assetBundle",
+            "mainName": "effect_nuandong",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "912d02a1989bda89fbf029a803b0a4c1c92ebdd718477b46a7fccc6de4320f7e"
+        },
+        {
+            "output": "Effects/D288926FF4622DB6FB519C55E7CE989.assetBundle",
+            "mainName": "effect_yuansuwuxiao",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1cb53bfa4f8bad070acad5ac9b1dae8baad63a7db98222a0ad2d05ee7039d5c9"
+        },
+        {
+            "output": "Effects/D7CBD44CE364528BB4A4C08B838B17C2.assetBundle",
+            "mainName": "effect_daji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ebcaf1ea697a039b7d228c5dcd8db1e5c05d93fbd4f67ee1701a8c5f8cf89ee5"
+        },
+        {
+            "output": "Effects/E55B45DDD26CF7CE3A249A343594717.assetBundle",
+            "mainName": "effect_youlingqishi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7cc24c54a808674a42176b3196fe074d3a10deea4beb821bf7746667d5099d8c"
+        },
+        {
+            "output": "Effects/E5D62E1C9AE12A1BACB33FBCB8544F21.assetBundle",
+            "mainName": "effect_liansuoshandian",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2768300439e4948f96764a78a24224c1d473e04d2eba01afcfc0356f66d818fc"
+        },
+        {
+            "output": "Effects/E6FAF013ADE686E6687532373D84778.assetBundle",
+            "mainName": "effect_bimeng",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0518466c2d5d2d9468a1e4d7a3440e81b66ef469659c25fbbf82ffd5b4e8235c"
+        },
+        {
+            "output": "Effects/E8213BE5DA69F6CCEC3FAED798C22CE0.assetBundle",
+            "mainName": "effects_recoverlife",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6dbb0b447344c81ef5cdd8605f1976dbc5880a0b88b68643abceafe6e0a36395"
+        },
+        {
+            "output": "Effects/EA8A4D77BDD2B672B5A3F6A469CAC79.assetBundle",
+            "mainName": "effect_paincurse",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "89753ca48a570516be560421ea4059b47237ad4821e147419cf8a39d13790bc6"
+        },
+        {
+            "output": "Effects/F12961C2EEE180978898BE8C6E7583C.assetBundle",
+            "mainName": "effect_blizzard",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b4440ab250ce0bb79ba58b9d1942eca916949f4ef835f56f0403765d567dd1d2"
+        },
+        {
+            "output": "Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+            "mainName": "effects_stabbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8618093fbb6eea30c6dd25bc414f979228b47c2cce8e3013ebd5af1fbc5c28dd"
+        },
+        {
+            "output": "Effects/F4196C5323A4C1B8B7A4E4D67A2E8AD0.assetBundle",
+            "mainName": "frozen_ice",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "35dfde7084036bacda1d4e79357e6cc4f8cc69f6fcc4ffcf24fc79a6471b8007"
+        },
+        {
+            "output": "Effects/F85F5669819AA863B14A6613E668B4FE.assetBundle",
+            "mainName": "effects_rolehalo_red",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "904626f17d732388c97f0a4adaddf4adc4f13e3268f8b9edb8b75e403ce9052c"
+        },
+        {
+            "output": "Effects/FD59F67E026D0D478A2DB91C6C944A.assetBundle",
+            "mainName": "effect_morishenpan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e18fc626e565043f5b9c70c0968fa712997b776ccb6d0679c201b96ce7385727"
+        },
+        {
+            "output": "Effects/FFDBB181926C8A713FC71B7292A3D89.assetBundle",
+            "mainName": "effect_feidan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "eaf7e6f68332cfc795203caf52ac045eaf20212559d6b2d6d44013d54e63d7c2"
+        },
+        {
+            "output": "Effects/earthquake.assetBundle",
+            "mainName": "earthquake",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f00cdac253f58ec611190bda295a77dd0be63397acdc16465bd4958d1e376f4e"
+        },
+        {
+            "output": "Effects/effect_angel.assetBundle",
+            "mainName": "effect_angel",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c0a1fcf828d172800f907a1285a628ce26868147db12b52a22cd47a2e17ed748"
+        },
+        {
+            "output": "Effects/effect_attackyc.assetBundle",
+            "mainName": "effect_attackyc",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4e98aabf2bb785bf3151675613fda5f97366df6431d6e4327c060077495b12cb"
+        },
+        {
+            "output": "Effects/effect_blizzard.assetBundle",
+            "mainName": "effect_blizzard",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d7beb15dff7a99fa1f29ff836d7504a109542ac5bd6d927edabb5c07b0fa788b"
+        },
+        {
+            "output": "Effects/effect_cisha.assetBundle",
+            "mainName": "effect_cisha",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bf9aba28f6c8e946ccb2fd49b36ff89acdc5c83ecb20e0a71594c957e72dc49f"
+        },
+        {
+            "output": "Effects/effect_constraint.assetBundle",
+            "mainName": "effect_constraint",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bb668077a18f8477786d75155249e37f79c537c41d8701d26cd6ec55e53d9127"
+        },
+        {
+            "output": "Effects/effect_daji.assetBundle",
+            "mainName": "effect_daji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1a630f8daebd375b30927ef51ca2f0ca870a373a4cecf341d42ef514c45efbbd"
+        },
+        {
+            "output": "Effects/effect_duyanjuren.assetBundle",
+            "mainName": "effect_duyanjuren",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f7693af2b02c45baff9a452d5b33dcb75d73d572a57aec4a0a76615f6ccfe1dd"
+        },
+        {
+            "output": "Effects/effect_frozen_ice.assetBundle",
+            "mainName": "frozen_ice",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d90e7242f7f4cd2327a8bb0d6e5a1f069201306eae3ac30c7287b5e76897ad60"
+        },
+        {
+            "output": "Effects/effect_kanji.assetBundle",
+            "mainName": "effect_kanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "938da9cb68700c20638fca3ff631073310ea9d35d1431c2739665666e1cf77a1"
+        },
+        {
+            "output": "Effects/effect_luanzhan.assetBundle",
+            "mainName": "effect_luanzhan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4ea45da408c88e8674b19901669ef5621d6fa87454c5f531a202db1f4be1150c"
+        },
+        {
+            "output": "Effects/effect_magicshield.assetBundle",
+            "mainName": "effect_magicshield",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "88280ec5618222c81ee7b5d6fdbff5b8a1448f879b7a8f8ec86793411a3f7c67"
+        },
+        {
+            "output": "Effects/effect_minglong.assetBundle",
+            "mainName": "effect_minglong",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8dc482542cb15a7f0d9fe6a5bb37888c0e1182a626d59bd7362f718ea910719c"
+        },
+        {
+            "output": "Effects/effect_paincurse.assetBundle",
+            "mainName": "effect_paincurse",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "582979589e0679f65a8a8b27fce3edcd0424918c3b5d2dd3036b045bbc134fff"
+        },
+        {
+            "output": "Effects/effect_sacredtreat.assetBundle",
+            "mainName": "effect_sacredtreat",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "134150bfbc8b07213cbf813f895bc4515004c22d5ced9197450c8ba0a6999959"
+        },
+        {
+            "output": "Effects/effect_toxinattack.assetBundle",
+            "mainName": "effect_toxinattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e97df1180b28bfdf8bbff6223027f9fafd8ecc3815db68e3b1a82dce90a08635"
+        },
+        {
+            "output": "Effects/effect_weapon.assetBundle",
+            "mainName": "effect_weapon",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "57eee9f25e5c3375c12808e55b9d1dd850f5e2dd8ddd638407b1d3e155ef2f7e"
+        },
+        {
+            "output": "Effects/effect_youlingqishi.assetBundle",
+            "mainName": "effect_youlingqishi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "860e73cf9b79f43af1ff1d9b4722e0951c5fd6a72b65e037f41cde8d769298c5"
+        },
+        {
+            "output": "Effects/effect_zdks.assetBundle",
+            "mainName": "effect_zdks",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cf7c84e24b1a6bb1c17c193befad751818b0ace8db4f5bf499e8bb73adc44fb4"
+        },
+        {
+            "output": "Effects/effect_zhanji.assetBundle",
+            "mainName": "effect_zhanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9e464fe7eead1204761668e458c23405891cde97f66d503a530ba3b6f24e6f30"
+        },
+        {
+            "output": "Effects/effect_zhenci.assetBundle",
+            "mainName": "effect_zhenci",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "60ac646d58c114fc476786bec411cba57b9ce4feeeedc70c48d686fbd17ea431"
+        },
+        {
+            "output": "Effects/effects_action.assetBundle",
+            "mainName": "effects_action",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b00bd310d268dd66c20643b5a9160f47ffa5e00aeb0d2d3715497bbfdd6157e1"
+        },
+        {
+            "output": "Effects/effects_attacked.assetBundle",
+            "mainName": "effects_attacked",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a7d625a6afe9da5e51c950305a0e1953fd323a0ce63c6e8fae8330fef074a4a6"
+        },
+        {
+            "output": "Effects/effects_auraattack.assetBundle",
+            "mainName": "effects_auraattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6068e02473ad757db348bc8ea695c3755140e2cc53b75f2be10f2dcd486f509d"
+        },
+        {
+            "output": "Effects/effects_auradefense.assetBundle",
+            "mainName": "effects_auradefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7b9beaf3f402a18be4e5aade84ff3b9ffef04688929be5163c45fcc48cdc5afc"
+        },
+        {
+            "output": "Effects/effects_blindingattack.assetBundle",
+            "mainName": "effects_blindingattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bf802a595af526e7e6b72240690b9a7a4c9bd5a55936a141334ed0d5ffddd843"
+        },
+        {
+            "output": "Effects/effects_entanglingroots.assetBundle",
+            "mainName": "effects_entanglingroots",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a5b8bfca03ba7f99db1c91629d66b3cc09274e892b3877c89ee793e895fb6893"
+        },
+        {
+            "output": "Effects/effects_magicattack1.assetBundle",
+            "mainName": "effects_magicattack1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d847f7781bfcf4e9d45b92d2a216fbf9f79ac8ee4130fd3b8396b048e699128e"
+        },
+        {
+            "output": "Effects/effects_magicattack2.assetBundle",
+            "mainName": "effects_magicattack2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "36703820c8864e6e3f1ce6fc9dcacb2e5d58b5fb1fd9aeeeb5ad594b426774a3"
+        },
+        {
+            "output": "Effects/effects_magicattacked_1.assetBundle",
+            "mainName": "effects_magicattacked_1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9ff5071be8c306d928f52adf316aafeb697d6e890a24c5caba158624c94c5009"
+        },
+        {
+            "output": "Effects/effects_magicattacked_2.assetBundle",
+            "mainName": "effects_magicattacked_2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ac6484483db0c0e2114ec892008bccde89f02b0760f4fe662a24c9690631f181"
+        },
+        {
+            "output": "Effects/effects_magicbow.assetBundle",
+            "mainName": "effects_magicbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "53d5fd913a7486afc56f62e39ac765fab0ededbfe4a20b5932c736c3d3645b90"
+        },
+        {
+            "output": "Effects/effects_purge.assetBundle",
+            "mainName": "effects_purge",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "aa30766b68b366ed58010dd23202c3783a3a1e70608a6ac42e7cd1b70dda9509"
+        },
+        {
+            "output": "Effects/effects_purifylight.assetBundle",
+            "mainName": "effects_purifylight",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ad15a0370729a2351b7e8192d2e54b40bb32a92a4cbc1373db64dfc8aa77a582"
+        },
+        {
+            "output": "Effects/effects_recoverlife.assetBundle",
+            "mainName": "effects_recoverlife",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "129651a5ea1f37cabf44ffeef354be55553e2822bbbe9d08390186cffc687616"
+        },
+        {
+            "output": "Effects/effects_reduceattack.assetBundle",
+            "mainName": "effects_reduceattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8ce9403630cf5e18a3a48411dacf8c924a34bd18918b37900b2cb50c07ab2861"
+        },
+        {
+            "output": "Effects/effects_reducedefense.assetBundle",
+            "mainName": "effects_reducedefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "03324d272afc89bff3a0edc2757033d4cf4b737624aacb417b72377b4b010e60"
+        },
+        {
+            "output": "Effects/effects_rolehalo_blue.assetBundle",
+            "mainName": "effects_rolehalo_blue",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "685acbf27bb5620be1fb5c9a7ed5b693ae6b34614c877acb9e6172a9c0e9ff3f"
+        },
+        {
+            "output": "Effects/effects_rolehalo_red.assetBundle",
+            "mainName": "effects_rolehalo_red",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "aeb29ec4451200012bef9fdb76451f32af0e850ed25d9ca4ece1d26d10993b2a"
+        },
+        {
+            "output": "Effects/effects_stabbow.assetBundle",
+            "mainName": "effects_stabbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "05248e23fa1f082c33297825487cf64263b135474a029ecb64f9827b10ab7043"
+        },
+        {
+            "output": "Effects/effects_torpor.assetBundle",
+            "mainName": "effects_torpor",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f6ad1fa1c70c202009e841bb878184363b7626e63664d7fd283c29ffbd690f75"
+        },
+        {
+            "output": "Effects/frozen_ice.assetBundle",
+            "mainName": "frozen_ice",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7a9575aae18ddd974a0c9b66dbf6c7422d7f7295f060c6ae56d9b150ec97818c"
+        },
+        {
+            "output": "GuiObjects/A5C2595CE79CD319339048E6DC21B5.assetBundle",
+            "mainName": "fightscene_snow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "783e24d02992cb5cb8e87d7d92e7d3817e7d4dcb1814377a3a0ad3429fadeb21"
+        },
+        {
+            "output": "GuiObjects/map001.assetBundle",
+            "mainName": "fightscene_snow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f6d36609683c1276021fabde21d5dac4a38714af312d9204a24b3ec69e9716ba"
+        },
+        {
+            "output": "GuiObjects/msyh.ab",
+            "mainName": "msyh",
+            "mainType": "Font",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b05114833de97618cc051301a3107fe137612e642acf577bb1cba593971b7a1b"
+        },
+        {
+            "output": "GuiObjects/simpleMsyh.ab",
+            "mainName": "simpleMsyh",
+            "mainType": "Font",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "30e1ef5be0e04f41e3921b65e0140dbcf4b6de6f6d02bce23cfc772a8eb4fb4a"
+        },
+        {
+            "output": "Lightmap/23C733E24C99D9D3C288AD394D72F5.assetBundle",
+            "mainName": "LightmapFar-0shamo",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c49f7f9df7339fdcfce3dbba08091bcaec255a49e5568f3ab1fa20aa1c7ba214"
+        },
+        {
+            "output": "Lightmap/2CFF3A78FC513E9F1155258FD187C2.assetBundle",
+            "mainName": "LightmapFar-0JJC",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5023c63b89b3d0dcb747c3bba4f53ec062d03d80705d6d8aaf196cbd9fe215c0"
+        },
+        {
+            "output": "Lightmap/6FBCFA3DBAE09C70B2B17FAEEDB963E0.assetBundle",
+            "mainName": "LightProbes",
+            "mainType": "LightProbes",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3e473e7c22f66d8713ab2281e3da43b9aca24c7347902c48880249fa70521426"
+        },
+        {
+            "output": "Lightmap/7C89DF592492E7E9EB17BB5C702B58.assetBundle",
+            "mainName": "LightmapFar-0DiXue",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "38ee1896c15061883ec14e148baac7d6a4b0056db05d8505554e3793f3bbb200"
+        },
+        {
+            "output": "Lightmap/95D776505B2917CE45B6416329BC65C.assetBundle",
+            "mainName": "LightmapFar-0WangLin",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "32bcf408c65a7362d4fb3451ffc05dbd69374664905a15a126b404f507d051f4"
+        },
+        {
+            "output": "Lightmap/E6BA1BB7664CAD958B67542A96607E.assetBundle",
+            "mainName": "LightmapFar-0",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e3f0960b67ce278091ab99dc5398b07bde2ae5dc01cc28d57bd1c5009c7e77bf"
+        },
+        {
+            "output": "Lightmap/E94156158591EA8B17D03BAE83215CC6.assetBundle",
+            "mainName": "LightmapFar-0CaoDi",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a9796716165b6915ee1eabfaf9e33ba6f994d1dbef74734ee4ff0e667d5e3f06"
+        },
+        {
+            "output": "Lightmap/F62F8E4B51E7F6FF540DBD07A4D7CF3.assetBundle",
+            "mainName": "LightmapFar-0snow",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5a9af920c2d1dc0a55ad6e77a21be00879f138c4c05a351e50415a9b3fcc83d2"
+        },
+        {
+            "output": "Lightmap/F64EA3147975D38E585822627FD98998.assetBundle",
+            "mainName": "LightmapFar-0magma",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b42ddfe09bd6c3a99271006dad172d9fad01a63f8f0d5247bebbdd8c4eaf46b9"
+        },
+        {
+            "output": "MagicBook/1E6BAC15F01E2D6C21CA93E6C1EBB7.assetBundle",
+            "mainName": "magicbook",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d045335809b7745f589131edfe51935d4f835ea3e15928fbd0b21aef25be5e3c"
+        },
+        {
+            "output": "MapOfFight/116C127EEBFB96E69D92EA52BD7E2AF.assetBundle",
+            "mainName": "herocity2_fightscene_wangling",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0dc9f430b103b3d682ac3afaedbe5d00d52e1e8944df83c8df16e4e0c0ae583e"
+        },
+        {
+            "output": "MapOfFight/3B3AC814F56D6A4A8CB5B2B13344A.assetBundle",
+            "mainName": "HeroCity2_DiXue",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6598dad720273b22aa4e0ebcb83bd96aee8a59f4b91fe206f6ae438a5f750e7c"
+        },
+        {
+            "output": "MapOfFight/5387112A63EF52CCE61C41E556AF9.assetBundle",
+            "mainName": "herocity2_fightscene_rongyan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f83801af1e7108df43050d55633651018b8d1a91b50611bff7b79f42e7a583e1"
+        },
+        {
+            "output": "MapOfFight/797FEA95C49323EAB7E3FE653CDB9B63.assetBundle",
+            "mainName": "herocity2_fightscene_shamo",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5e389a7463382f0c99d71ef92be6d12afb25f4f311d4e93b7d05c24b61e101bb"
+        },
+        {
+            "output": "MapOfFight/8E74143E29BDC5FC749773FE668EA0.assetBundle",
+            "mainName": "herocity2_fightscene_xuedi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "11a10ade3e153875530232b0d4431ca815159c509807cbd461c04cd008577fe0"
+        },
+        {
+            "output": "MapOfFight/8F1957779B11DBCF268229E132771D.assetBundle",
+            "mainName": "herocity2_fightscene_jingjichang",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9c855ccba026cef557d1502d34db9c1856ba6d360bb7b5333e2d614e7bdffe54"
+        },
+        {
+            "output": "MapOfFight/EFD2C31B9859AC813BF5EDE3A1B4F640.assetBundle",
+            "mainName": "herocity2_fightscene_caodi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fff72c74d2f739c2d82bc3041f84aef96873da8aae36328921907abd1d18403a"
+        },
+        {
+            "output": "MapOfFight/herocity2_dixue.assetBundle",
+            "mainName": "herocity2_dixue",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cf78c17f1746a9c548b392d1924bf4f9672999a81e71175504183b3138dceee1"
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_caodi.assetBundle",
+            "mainName": "herocity2_fightscene_caodi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f86fdad0e2a009de9ebefe5a865ec486cb4114d3a00a3d68f0a0a6d9aaa9aa34"
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_jingjichang.assetBundle",
+            "mainName": "herocity2_fightscene_jingjichang",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "08ca5362ccdaf115dea4dd3822a7283b342d12919bcad1d6e1309b9573ed80a0"
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_rongyan.assetBundle",
+            "mainName": "herocity2_fightscene_rongyan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "53eae0a008581fc0842a0d8459ac41eb2be3843c6e0dd50676fda96064b16822"
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_shamo.assetBundle",
+            "mainName": "herocity2_fightscene_shamo",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "499aed4ea6d72bdabb0ef997b582a9bf023ccc7d2f69e3cf13be5f4c2760c105"
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_wangling.assetBundle",
+            "mainName": "herocity2_fightscene_wangling",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2b12ea15f39575e6434d3ae1882777125f7729258a719812cff870f063e00036"
+        },
+        {
+            "output": "MapOfFight/herocity2_fightscene_xuedi.assetBundle",
+            "mainName": "herocity2_fightscene_xuedi",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a5bd308c25403d9a1d3d8ea925c4dbe606cf5c1723ef851ab05556674b3c26f8"
+        },
+        {
+            "output": "Music/0381291199B6957E381D965B89A3A39.assetBundle",
+            "mainName": "Yinyue_feixing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d1a25ea0282fca74c4eda5831a417099d5da1f42934eeb6e9d7d805940e2bca6"
+        },
+        {
+            "output": "Music/1132519894C3DA80897AE0D5FD2DF6BF.assetBundle",
+            "mainName": "yinyue_gongji02",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4acf0b3887a82890d5b5879b481e48890ef4b25988180697965738db3471e630"
+        },
+        {
+            "output": "Music/1143C6EA383CDFECD3A14D9BC1C81C5.assetBundle",
+            "mainName": "Yinyue_zhongxing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "01ad66e8c8e2c76fb047ee90c99abf13dc0d45fc71b2e3b2bf373fadf670f178"
+        },
+        {
+            "output": "Music/116A8846FD4192DD6D83B9C83DDCCE.assetBundle",
+            "mainName": "Yinyue_anniu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f15b5325b5e53e368844eca00c44bc8d9b686de4c6e1484f53080dc7eb8d71cf"
+        },
+        {
+            "output": "Music/129424CEA4BF6AA88F3D3768F06BA54.assetBundle",
+            "mainName": "Yinyue_jiemian",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a370cb87a1ec58003da435a5b2537b382c5e956083e083669172c950a49283a8"
+        },
+        {
+            "output": "Music/143E42B34B43AE6A415CB7694C4EDD2B.assetBundle",
+            "mainName": "Yinyue_shangcheng",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ebc3dfb1869d62cdd93ebfa1405179ceec640b55393b41361841cd0ee309e20f"
+        },
+        {
+            "output": "Music/1621CBE3D09393FF61A3D83A1E2A94DE.assetBundle",
+            "mainName": "AudioManager",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "587660dd1f5850dce07f431baae19dd2733050bf2d532d75b430d4e2c3cd2f91"
+        },
+        {
+            "output": "Music/19D9F6E21D50D2413C937D747BCA71A5.assetBundle",
+            "mainName": "Yinyue_zuzhoumianyi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6546a1d585e8056577d8c4ab4221bed6866856302c7809277f109c51e074187b"
+        },
+        {
+            "output": "Music/1A2B84767EA7A157C534369823540DE.assetBundle",
+            "mainName": "Yinyue_mofagongji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4c2bab912249c8eaf1d3af720be71bf64dd730db98cc11494fc457b5616c19c9"
+        },
+        {
+            "output": "Music/1CECBF1D2756F8BBFF91EFD1ED88B2.assetBundle",
+            "mainName": "Yinyue_paihang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5b4dcc9d9379d9e1cafdd1308856a37afcd41acb46edab71b3c40d35df3a5234"
+        },
+        {
+            "output": "Music/1D446E7F349CFC05491E777A1215F6.assetBundle",
+            "mainName": "yinyue_shou",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8da4c836966b325d6f0253c9039683688e48085c99a22879aff8e2c579479344"
+        },
+        {
+            "output": "Music/1EFE82F6C18DEDC0B91754FE89BCB47.assetBundle",
+            "mainName": "Peiyin_humannv",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5bf966ef8830a3315dcfb8a742bdbcf7e5a6339ddc4031c596f40e17c6703ca8"
+        },
+        {
+            "output": "Music/1FF2602D4E4AD4AA50AFA6B31EDD1193.assetBundle",
+            "mainName": "yinyue_kanji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a4799de2acbdd2dd03cf9ce8a1662ea6bb68f3f41e39949b4295fc937f4536a6"
+        },
+        {
+            "output": "Music/21A82013DE24B11D5AE5EFE98DF8BB2.assetBundle",
+            "mainName": "Yinyue_mofajisu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d5411a2b853a38b23ea23d714fccf22219d3d4704d31b06f598b3af616cc35ab"
+        },
+        {
+            "output": "Music/21B8ADFB5EADD35C5B4A5A368A729E2B.assetBundle",
+            "mainName": "Yinyue_dileixianjing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "dc263cb8cd70a6af7e313c50a80b5fa19c5f8b0861bfdddefafb7a05d246c106"
+        },
+        {
+            "output": "Music/22C6702C19938E4912C7974BABC6D492.assetBundle",
+            "mainName": "Yinyue_zengyi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "48a71016dd8243dd92494d22959769751e1ea5907c7b0b2dbe96939d5a68acc0"
+        },
+        {
+            "output": "Music/22FBE675BE89356E18B2DEB262C38A4D.assetBundle",
+            "mainName": "Peiyin_numannv",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "54001775b69a78f8bb814b8fbaf2b3aa144b1e4c732c2b52a4d3f77301458938"
+        },
+        {
+            "output": "Music/264484EC356DAE3642C562EC8D26AF3.assetBundle",
+            "mainName": "Yinyue_zhanqianjiemian",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ad787394862c8064037be28e5928f36db123b8b3966142ae2f89682ee14b282f"
+        },
+        {
+            "output": "Music/267956DA89B5636C9C2ADD7D37283F.assetBundle",
+            "mainName": "Yinyue_xingzou03",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c647af499cebf67c7b7d7dbd7584d41ef4dfd842af849e654110629b4c2c7cfc"
+        },
+        {
+            "output": "Music/267F886A90370F9351FAEC4E534E35.assetBundle",
+            "mainName": "Yinyue_liansuoshandian",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "79cf48681c4c75d3923b1402ef93daa33746f1996ba72c2e91edd6380dd3a293"
+        },
+        {
+            "output": "Music/294ACB116FF8A06D7D79ADDE1351CA70.assetBundle",
+            "mainName": "Yinyue_Daoju",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "92fd75d173122d501e01e9a97ad7f3133f25210cb55516491cc6928e7fab7c16"
+        },
+        {
+            "output": "Music/2B36A6CD14DBC0568B456EC3552324E2.assetBundle",
+            "mainName": "Yinyue_guankaxuanze",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f21990647d0731825614f497bb9eb86816f8499e0c3be07373a7309ff8aedfc3"
+        },
+        {
+            "output": "Music/2E9E9E661674B91DF5775C74DD7F9F6.assetBundle",
+            "mainName": "Yinyue_fayoujian",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9fc8fd34556a6e0b24034494b73c6bfd76776a9a4a5daddd4809618540084af5"
+        },
+        {
+            "output": "Music/2EF88D9FDF58B39C6D4BF06E6A7FCA2.assetBundle",
+            "mainName": "Yinyue_yandongbinghuan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "355e1cf852716fd95bd536654f106172994a7ac3ab26b95a5b311f136076a52b"
+        },
+        {
+            "output": "Music/2F0E3595AA8FAB7C370DCBFD74B2131.assetBundle",
+            "mainName": "yinyue_youlingqishi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b5e43e1eb25e981640769478e79c977ae71691ef9f6da5eda3824057319ce4ea"
+        },
+        {
+            "output": "Music/3015D59384BC40B8CECEBD52A533248.assetBundle",
+            "mainName": "Peiyin_undeadnv",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "30fe84fd9ed69de6e187d14b1d48d429185d972fa88299cf788b6fab71119434"
+        },
+        {
+            "output": "Music/31F419764CEBEA7F8E649709668F8F.assetBundle",
+            "mainName": "Yinyue_mofajian",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "12c081e0ee40d29fd96649bf0bfff4d8f646d1e6dda29ca841146108c16c609f"
+        },
+        {
+            "output": "Music/33C75EDE3ABAF0445A38B7E6DC6E481.assetBundle",
+            "mainName": "Yinyue_yeshou",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0c3e370fdfe955925750b9368b5bcf0c7bbc151fb2aa661160c459ef577c9b8a"
+        },
+        {
+            "output": "Music/351E7EC5EA454ED3D9259836E4F25E0.assetBundle",
+            "mainName": "Yinyue_zhuangbeibudui",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "629514b5e1664c730b43e88053873ac60479f516b6e44457fb1996bfa26ce135"
+        },
+        {
+            "output": "Music/37853E7D498ECD4B461F8AA46E5933.assetBundle",
+            "mainName": "Yinyue_denglu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e61c30e21fb286d775244fc3ae3597b79941b87fb4990443110a8d5f17301264"
+        },
+        {
+            "output": "Music/3BAF23FDA1F82523994EC2BF812D50E1.assetBundle",
+            "mainName": "yinyue_changqiangbing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cb8fe91ea6d6842cf597c34a692a6d41a63b81663aecd98410bb6d01d7fbcd4e"
+        },
+        {
+            "output": "Music/3F4BD8F9AD9B4E4E8F737AEE2BA54CCF.assetBundle",
+            "mainName": "Yinyue_shengxing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1b4872f091973698fb0497669777960c87da64647ff86102c6e1de9fb54cd80b"
+        },
+        {
+            "output": "Music/461ECAC751AD94396C957CDF5ED6760.assetBundle",
+            "mainName": "Peiyin_numannan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "95c800f52507da4fe2086c28d110ba10883a22c68205e25488db810dc484b8ae"
+        },
+        {
+            "output": "Music/462C96D84C41C5DDD9BF4D2A1C4C7FE.assetBundle",
+            "mainName": "yinyue_huihe",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "db48d569976159bf4a3bc45ab33e7217e42324851227a3e177f751542f1f201d"
+        },
+        {
+            "output": "Music/47AD44BB41D572199F4626455BF4A7.assetBundle",
+            "mainName": "Yinyue_pohuaimianyi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fa3269cd145652b155c262badb4f15bd67200684d428c3eb5a147fb0093bac06"
+        },
+        {
+            "output": "Music/4CF5BAC78A76B55E4F48F113FA46374.assetBundle",
+            "mainName": "Yinyue_zhucheng04",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e9dd6e29ab91c12ab6580e6ff71bd109bee8f9fe3c7c951f6715e138f30740db"
+        },
+        {
+            "output": "Music/4DB62529729449A94FF81F9ADE38B651.assetBundle",
+            "mainName": "yinyue_minglong",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c34febfda9208026f5db9fbefe97a21792102befb165c167cd4e909d80d27fdb"
+        },
+        {
+            "output": "Music/5113ABA545816B31582238482C70F28E.assetBundle",
+            "mainName": "Yinyue_bingqiang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "43a8a7379c21bfb2e60b2e7b118443985eb75efc3b3ad652b4b887bb22b2f3b7"
+        },
+        {
+            "output": "Music/52C44CE02756FB8347E021C3B2FB4BAA.assetBundle",
+            "mainName": "Yinyue_zhuangbei",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f9e27ae98b98890c26d46f32a94a6cd827ecc54515a2b62215471e8f616ad800"
+        },
+        {
+            "output": "Music/55AF44253FA276F8F8B4171B6B3167D3.assetBundle",
+            "mainName": "Yinyue_wanglingsiwang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "137f2c20b9cf164d34c8ff8ac64aa1798242fa5e90fdc70258d7dbe469249aff"
+        },
+        {
+            "output": "Music/576DAD35F86F27D984913F16D9F716.assetBundle",
+            "mainName": "Yinyue_fangyu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "22240156075c9fcaca6effa188aeb3e472579ac8b71950c3cfe0476cbf5856b3"
+        },
+        {
+            "output": "Music/57CEA9F3FDFF2973D4E578A216FF7471.assetBundle",
+            "mainName": "Yinyue_tongyong",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3629638cd9c1d5b40978d2791d9890c37fb4ce76f64576175fe572410a32c520"
+        },
+        {
+            "output": "Music/593FB2131A76A6E8D077E12FDA3C763.assetBundle",
+            "mainName": "Yinyue_jineng04",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "37af47d4a235e99d1d36355787eaeaa8bc39d9ccca581d047fb7c0acf7404cdf"
+        },
+        {
+            "output": "Music/596D8490A1DA48A53EAAEADFE048D4C3.assetBundle",
+            "mainName": "Yinyue_chuansong",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "36c52ad7472bd2211293b5f3f6326b4735741043c28be12b0eed081ed1ab4826"
+        },
+        {
+            "output": "Music/5C73E16AC2FFABBB1326241F1E35BB.assetBundle",
+            "mainName": "Yinyue_tishen",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "40cdf7a4f2bf2882ec3b8d4dbe908739f99345ef57e69213db29438bbc7f1853"
+        },
+        {
+            "output": "Music/5CF6345EBE5BCB505CD21FD94E6EECF.assetBundle",
+            "mainName": "Yinyue_beibaozhengli",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2724cf61ab943dab7c725d31095cf878201ee81c9bb9154c02998c3c932c2f3b"
+        },
+        {
+            "output": "Music/5DD4D330ECA6CD8A1DE8D99170A019B.assetBundle",
+            "mainName": "Yinyue_BOSSsiwang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1c7e432292d847910d994570a3feb76dc3e91fe2aae4c19e678982cf5b8bdc70"
+        },
+        {
+            "output": "Music/5FF4D0C0C026192859096FC5DF4DD33.assetBundle",
+            "mainName": "Yinyue_morishenpan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "170157041cfd6db62f0ffda5429eb97b13e6b1cc6c2c950440c43117a1a6cd75"
+        },
+        {
+            "output": "Music/63154DF42D8CC215CB61A5DC0E668FE.assetBundle",
+            "mainName": "Yinyue_zhaohuanhuoyuansu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a851b52687707396d81e52e0e8da998a39b45a02133cd84609a78fd2d3fdc7e1"
+        },
+        {
+            "output": "Music/65AB6C82C5CFC8A1E587B467A9DB888.assetBundle",
+            "mainName": "Yinyue_longhou",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "da595b724eca8e7560dabafcf82893cded3bfb8058c58cda9d4ed6234d82248f"
+        },
+        {
+            "output": "Music/6640E5F07BEEC0F89BFB84F54539E27F.assetBundle",
+            "mainName": "Yinyue_yemansiwang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "db3f8b7b0f97aceac01defed0b9cb6dc7cb8838d9f5a0064c7dc613cff196dba"
+        },
+        {
+            "output": "Music/665A74602540E33148AB23CC67A6B12.assetBundle",
+            "mainName": "Yinyue_shouyoujian",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ba6e95decf219954aad32564728bbf13178a3fdb9ce92fdeea63b16e42586cb8"
+        },
+        {
+            "output": "Music/67449AFA9DB6635C60EBB48D327EE1D.assetBundle",
+            "mainName": "yinyue_dadao",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1eaa9102d3492fe3461b7c17be72652854be87e048ab976c6ba529e19af19492"
+        },
+        {
+            "output": "Music/68AA3674A6319E68FA15F248DB48F8D.assetBundle",
+            "mainName": "Yinyue_shuijing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "56d4a8c64391dc6405a540e108de7ba49be395bcd321890ec208425835a6aa71"
+        },
+        {
+            "output": "Music/68B287CCA1481AF51A51CC6FF684C3D3.assetBundle",
+            "mainName": "Yinyue_liuxinghuoyu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b6a5d180a635b37f5a32faec220cbaf52e1264cbfcd32912c35a77d1fe2b9c0d"
+        },
+        {
+            "output": "Music/692DA6AD5A938C637DB931826E987932.assetBundle",
+            "mainName": "Yinyue_zhaohuanfenghuang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b511711d194a32ea0ef9c5d66f284f3576e141c3d8a4e2a12f76ad88512b9f3e"
+        },
+        {
+            "output": "Music/695FBB9A1CAC3CAC6121743B021EB8A.assetBundle",
+            "mainName": "Yinyue_jinruguanka",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f25813e4ee33b099b015c69ed834b14ec0347c5a24d5c415f8eed77953a8045e"
+        },
+        {
+            "output": "Music/6DAEF136DFF52ED3F93421452CDA571.assetBundle",
+            "mainName": "Yinyue_jinruyouxi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f6eb325cab61e0a8c41c92e8d25abec63b44dc6d97a1d1ac0c2ff4c22a4f7c19"
+        },
+        {
+            "output": "Music/6F161B2B2479A15FF19C39C885D23ED2.assetBundle",
+            "mainName": "yinyue_lvlong",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "85d1edccad3020ad57deaefa097c3b7f7f90701b58409918668c9db4faf4eb6d"
+        },
+        {
+            "output": "Music/70B8A2586B1CAEB034EC144FFBE2D3F4.assetBundle",
+            "mainName": "Yinyue_zhucheng01",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3cc4451fe8823bcc7fdaa35f48b09cce9cb47edfe89bcfa1507fd96026c6b972"
+        },
+        {
+            "output": "Music/72885C4C3984684BB94A461BBCE6BE2.assetBundle",
+            "mainName": "Peiyin_undeadnan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "56c9a30576a8fe9b1d86b8330764229ff0c4a01096418e3fb56b7e6b191126f3"
+        },
+        {
+            "output": "Music/745DF34F528F551ACBC7647D29984B70.assetBundle",
+            "mainName": "Yinyue_yingxiongxuanze",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a74286c4ded7297d5f33a216cc59642f2e31663a17966681b1c747d6c55a655c"
+        },
+        {
+            "output": "Music/753E2774C4AA56E59D1AF5C04318B64D.assetBundle",
+            "mainName": "yinyue_gongji01",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0a26aacaff4ee50e40f3b84b278fea359bfd1c792d1b2e3280f91114e4e1ebe2"
+        },
+        {
+            "output": "Music/798F6227119B48ABDEA48258CB71573.assetBundle",
+            "mainName": "yinyue_mubang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1950cee484a34785e3a5b3f99e3c68129c34c77d4a8426ee204d9f5a3b6ea459"
+        },
+        {
+            "output": "Music/7E23633158972E3859B7306AB3B28D.assetBundle",
+            "mainName": "yinyue_jinglinglong",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3c524aad69a37eb7ebc91a407cd30c9f4ddb91572d03807b3c55f65e7d06b18a"
+        },
+        {
+            "output": "Music/7ED8FACB276F310E1541952BC7ED1A1.assetBundle",
+            "mainName": "Yinyue_shougongji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fea5aa57c9dd534cd0140da2f3ef816d7dd458e37d4ebbea698b20ce8196ed97"
+        },
+        {
+            "output": "Music/812BE7087EE232B665A33782A7184F9.assetBundle",
+            "mainName": "Yinyue_renwuwancheng",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "71e980bc7d94f0eca086ef5d38e73e3f8cb7c76e2bab271ad00eb597737288fb"
+        },
+        {
+            "output": "Music/8688A0A363B8F571EEC65B14AC940D.assetBundle",
+            "mainName": "yinyue_tongyongshouji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fec7e2445254375cad22cdcc1c723b4dd8c9ec8ad92c4f1d5c47bf11d76dff5a"
+        },
+        {
+            "output": "Music/893A663717631BCB2722BBF8E0B08A97.assetBundle",
+            "mainName": "Yinyue_jineng03",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4280233ff57d8c62f5507759950e8614c3ed9a03dc6d30058d594724f027a685"
+        },
+        {
+            "output": "Music/8A2503086802A868F49F6ABDB44E47.assetBundle",
+            "mainName": "Yinyue_zhanlingjianzhu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8214c4dec11468b784d7214f83531a571153c36ddecb59c32b6d80874d700d9b"
+        },
+        {
+            "output": "Music/8A764CE01DB24739EFE79705C723B96.assetBundle",
+            "mainName": "yinyue_luanzhan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1e4286b37db02144509dff4a2794d4452429044bc04143050fdc54ae3b20c5e3"
+        },
+        {
+            "output": "Music/8F1EC8CE3323CD6A29CEB5B5EE5B83F.assetBundle",
+            "mainName": "Yinyue_shengji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4f272a1d54ef9bd01b5be1c05a8dd70c3fd597ce9693cbdd2609855e12a5d6f3"
+        },
+        {
+            "output": "Music/8FDFE24C4E71AAC8848D1A47E3C5E070.assetBundle",
+            "mainName": "Yinyue_zhongji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d24abaf4abfdfefd49254ecaf4ff399a2b0ca03911a65092de22026094ad5e1c"
+        },
+        {
+            "output": "Music/8FFC9C8CB5E314F859E9E1ABBEBC2A5.assetBundle",
+            "mainName": "Yinyue_zhandou01",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1db1d661c37e06a1308625e446e9a28f70829f197f854ed2427fa742490ba6b4"
+        },
+        {
+            "output": "Music/9115D46832DDDBD416BA15199EA4ED6.assetBundle",
+            "mainName": "Yinyue_herowalk",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5757292993c6522c8b531e21f6c5d1033bab31acece17294ae37dba71f1f41cc"
+        },
+        {
+            "output": "Music/91D07034F6A1AF7BE8EA9C7C4DE8FA7.assetBundle",
+            "mainName": "Yinyue_jinruzhandou",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "444bf9354ab5f0e30d144c004ec8c7fee05b8b41905f465ed9009c1cce76c978"
+        },
+        {
+            "output": "Music/92EB5ADD7FFE2FBA65E5FF73ED6EB.assetBundle",
+            "mainName": "Yinyue_jianyi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c3d521ff9824f8b9d6c0a691a70880b802e379e1da6ac9e099ed2e9786e90a53"
+        },
+        {
+            "output": "Music/9327F53F1F15D3702199ABE14483C314.assetBundle",
+            "mainName": "Yinyue_ziyuan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "914335d8ce7a03a68943b99af5991700bf45e3a254777b25ae584edc7dd9065a"
+        },
+        {
+            "output": "Music/9383D00BD87352B7991DE4C7CCEE1A6.assetBundle",
+            "mainName": "yinyue_liaotiankuang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "44c906983692a96509f9a4c79295bf7ac610201eb42423eadd2866b90b8f5793"
+        },
+        {
+            "output": "Music/97CA44B0D6489C91FFF596AFCB2F13.assetBundle",
+            "mainName": "Yinyue_zhandoukaishi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "22c3cb77f7eb7bd088da6c2760643db61a21c951068a4046adec3f6870ca97ae"
+        },
+        {
+            "output": "Music/99D20F274CB4775F8F67D55E89F094.assetBundle",
+            "mainName": "Yinyue_hengsao",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f4bdb110702c69f16579449b52edffc8a5461adf952ed9db9aec881e50380285"
+        },
+        {
+            "output": "Music/9DE2CB9AAF7DA1D350A054C8CAE9495.assetBundle",
+            "mainName": "Yinyue_zhandoushibai",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6ebaaef3aa3e27bb4e10dbaf7e536c57c1f2600c38614e5df15f734645b3c4e6"
+        },
+        {
+            "output": "Music/9EEABF7A134F08432777090105345E0.assetBundle",
+            "mainName": "Yinyue_zhuchengshengji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e765c3fbb89be20b66be8148c8d8f5860c8eea2b155407dfa70dec17bcdf06ef"
+        },
+        {
+            "output": "Music/9F23601CF3158616EC595BD160D7C6FC.assetBundle",
+            "mainName": "Yinyue_jinzhan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9e5786ce803681cde58b4659771b9ff96401e5b1c941f5bee044badaf4951805"
+        },
+        {
+            "output": "Music/9F3CC121434A11EB46ADA3C32858D46.assetBundle",
+            "mainName": "yinyue_xiaodao",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "36356fe33f478bde64fc44ec73826f8f53d6833b2619fcb633f7155373ead811"
+        },
+        {
+            "output": "Music/A2C8C973BE63651D82EAC4BF4A4D8364.assetBundle",
+            "mainName": "Yinyue_zhucheng03",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "dc7fe4425b0a33cee1d84b494bebe8439d95336f5120917380a79206b9ff528a"
+        },
+        {
+            "output": "Music/A3EDC931C3EBA56DB4A8DB57DC5906A.assetBundle",
+            "mainName": "Yinyue_mucai",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2d5be7f067dabd9654298f7b84a8e8c95289ea628595289502f91383c4099974"
+        },
+        {
+            "output": "Music/A44BB54AFBBCCE1BAAFDC99BB38D179B.assetBundle",
+            "mainName": "Yinyue_zhaohuan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "575f28353540f2df2cdf05eb90a22c6dfdd3e1b1ae335f4e5a1e162949938284"
+        },
+        {
+            "output": "Music/A4B8430A2D858F3E743B86A470C6FC.assetBundle",
+            "mainName": "Yinyue_chucheng",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4d72874019761aca7892361d964a07e1fa93baa529a96f9df11270f9747650ec"
+        },
+        {
+            "output": "Music/A4C8EDDDBCFF6A4E958CC26E4449BCB2.assetBundle",
+            "mainName": "Yinyue_daxingjineng",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "502ba4da2dcf11b84632581b43120f8833387f62ef8251ff27dde7665c96be85"
+        },
+        {
+            "output": "Music/A508B4D7B799786E968318C6BBF94.assetBundle",
+            "mainName": "Yinyue_nuanguang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d3eebe616b3734acf647a5dcc9d422c7d4e3b0a3663827850154b02c09268b5d"
+        },
+        {
+            "output": "Music/A73981398BD49B585FDF8285AA2F47E.assetBundle",
+            "mainName": "Yinyue_emosiwang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1dada0dbc5950031296bf83456e581408beb487073abfed1d3f6a3592712186b"
+        },
+        {
+            "output": "Music/A77763E2CA8BFA1F4C9B32B5A7DFF88.assetBundle",
+            "mainName": "Yinyue_baozha",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "644d6b6601998fff0a5bcce4818f08741e92ef9bc766dffeade5f715d4eda995"
+        },
+        {
+            "output": "Music/A88DB2FBE1373388CCBF6B9AB42FDC69.assetBundle",
+            "mainName": "Yinyue_renleisiwang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1323262e8b04a82f5e49d2e9e5c33fabbb03f958e3e0d160c2752fc28093403b"
+        },
+        {
+            "output": "Music/A92C1213C956B7272471FDE433C4A6E3.assetBundle",
+            "mainName": "Yinyue_chaidanzhuanjia",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a9762784c106568a2c34d0c8db0f7f0998871c20c7a5d8eb00b2640cb6035d86"
+        },
+        {
+            "output": "Music/AC18F0A46E92753124A2C325B1BB456F.assetBundle",
+            "mainName": "yinyue_duyanjuren",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1bff529844a303fac0ac4f229837279c0110b95a3451dd076973b41158ef3a92"
+        },
+        {
+            "output": "Music/AE5168EE66062FFF470DCFD962EBC88.assetBundle",
+            "mainName": "yinyue_bimeng",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3a02e062ab22b392bde6f91a1b719bfd03a4da454c179cab1bcdf35db377f375"
+        },
+        {
+            "output": "Music/B13CBA59491C1951982F42ECAA99A80.assetBundle",
+            "mainName": "Yinyue_zhucheng02",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fd4ec44270b4547ca765746fd832d41d32f3e51925b60ee9248649cfdd7017ae"
+        },
+        {
+            "output": "Music/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+            "mainName": "effect_zhaohuanhuoyuansu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9ea3be31332df7af79126ef7199bfcc4fe7bec02acecc99f6e0651d58ff7be3c"
+        },
+        {
+            "output": "Music/B2159DAB1524887AB58B245B8019B9CB.assetBundle",
+            "mainName": "Yinyue_guanbi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ddc8929825ac6ef7d026d686463f5b77451835d752fec9d2cdb1126186a61dc7"
+        },
+        {
+            "output": "Music/B21AAA7FD36C5FD9C839FD5EBB644.assetBundle",
+            "mainName": "Yinyue_bubing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fac8be4a3c1b5a39b334822cd2a38edd1410c0dddf3951bfb80da435da1c13e9"
+        },
+        {
+            "output": "Music/B3EF6F51A1BD7FADC269755B74679E2E.assetBundle",
+            "mainName": "yinyue_gulong",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e3e961276d09c60024a7406217e59713f26ce5aa5ec91d23d111a9dfb8afdcdf"
+        },
+        {
+            "output": "Music/B4044DBB9C3DC12FC4D626A07E3CD1.assetBundle",
+            "mainName": "Yinyue_jinzhangongji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "36ee5647cac904e9bfe495a661ded12569e02057af08d19ee467507b01df61dd"
+        },
+        {
+            "output": "Music/B42E147A169D40F068332B18C1DFFCC4.assetBundle",
+            "mainName": "Yinyue_mofashenjian",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "051d9f8ce28f3285d18c9a48438ab9fe77369d30fca937b6bd8e8771e8bf4d65"
+        },
+        {
+            "output": "Music/B5F9CBD1ECE8E787193BD395610EF21.assetBundle",
+            "mainName": "Yinyue_zluanshilici",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e85398370530b8b3bf466fe7126a4d3b3938d51c3986cf43024d24a241ce11b8"
+        },
+        {
+            "output": "Music/B73615A2F2FD1CB885F83EA2A02F4.assetBundle",
+            "mainName": "Yinyue_baopo",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a6e5420accd45e54ce3f5d5636efef199ea77a8a9b904dcdc1f85a3f1ab801eb"
+        },
+        {
+            "output": "Music/B8FDEEF7BD248372E8315C699B9E7C.assetBundle",
+            "mainName": "yinyue_cisha",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2632030b2e6613bdd1604b863b4963179e5e1eb47ad476a868b7b876135aa53d"
+        },
+        {
+            "output": "Music/B927989DCEF1CCABD03297724B92361.assetBundle",
+            "mainName": "Yinyue_zhandoushengli",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "91eee7eafb1c3f678b884397ecfc29ccc1841f9a67b916a212069654de14cbaf"
+        },
+        {
+            "output": "Music/C44C7E69AAD4F833F43D43E29E8CA1C.assetBundle",
+            "mainName": "Yinyue_baoxiang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "76722e03967797a4fb103ec4d51bdf62856aa12d4478f4d9b7feaa7d555b7cb1"
+        },
+        {
+            "output": "Music/C860A1A08596E86354652B2E2C603E47.assetBundle",
+            "mainName": "Yinyue_xingzou04",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "22b344ddce774e4a5cc1d9d79a77bfe514fe6a113da4b2876721e8c4e45879ee"
+        },
+        {
+            "output": "Music/C8D4936BA5F0EC9FFAD54FCE922E3C8.assetBundle",
+            "mainName": "Yinyue_xuanzebudui",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "32e411cb8a4635232622cf0b671d6e507da886252c316eed3830ceaf7414a68c"
+        },
+        {
+            "output": "Music/CAF4CC839254D49759AB9329E34E71B2.assetBundle",
+            "mainName": "Peiyin_orcnv",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0d7d170ab74513fb9f2151da23c1a056ed8b8efe6233ead5ea09407a1a719422"
+        },
+        {
+            "output": "Music/CB8B3555323E65BC84A894A3ED113330.assetBundle",
+            "mainName": "yinyue_pizhan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e9421c7c991649bd12c28055cfe5e362c1ad0b8a9429d8b72b857edc274775f2"
+        },
+        {
+            "output": "Music/CD5FA79178FD9F477D8D92B366C39927.assetBundle",
+            "mainName": "Peiyin_orcnan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6c7feb18986529a76fb7c326f50221873c8c77a267b0aa5067370d10de5b08bd"
+        },
+        {
+            "output": "Music/D2DAEBEF6663FAE48F88F51A4867394.assetBundle",
+            "mainName": "Yinyue_jinbi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "41486fd803f43a3b075c4ba488a8fa7c2dfce2665889d73bd5e4e4d1ff876a8b"
+        },
+        {
+            "output": "Music/D5B4179D95FD7657CBBB9CB8C897B1D.assetBundle",
+            "mainName": "yinyue_guangquan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "515d297c7b34e83ea2399f9ab6948c6518ffa7b063c10e0bb20260a5727951d8"
+        },
+        {
+            "output": "Music/D6AA7D806792427BAA99F691F3276C5.assetBundle",
+            "mainName": "Yinyue_yuanchenggongji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e61adbb68e643d54fea06c4d556a927151ff62020ba43c9a256f8a35df182921"
+        },
+        {
+            "output": "Music/D6E6941CD71BEE4AEA9DB4DED38CA92.assetBundle",
+            "mainName": "Yinyue_huicheng",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8613b883351572826b95238817906bd79fbfa3cf6f1a005f649d226dcc9e1d8c"
+        },
+        {
+            "output": "Music/D7AAB7E172DCB6233188E8BC268FE51.assetBundle",
+            "mainName": "Yinyue_qibing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a18029d51a68fdc004ee28f9d68ce53b0732fb040c2018a5521995367e1cdfda"
+        },
+        {
+            "output": "Music/D8CD67E6251ADCE9FC72469C1397AB.assetBundle",
+            "mainName": "Yinyue_xixueguiMove",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "225f38b6c700b10642ec9ec1278ffa16ae4e166b9dd44480ff0c3d2bc79ceba7"
+        },
+        {
+            "output": "Music/D94B43A4A43EF36F65E2AABA874D5.assetBundle",
+            "mainName": "Yinyue_xingzou02",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "be68feb1ec46b07673c86bdd495bb92d1e11bda6bbd53cade128f958c2e360d1"
+        },
+        {
+            "output": "Music/DB70E7C3762B8926F4D7D31FC7314355.assetBundle",
+            "mainName": "Yinyue_jinglingsiwang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7e7c898d751a29a5eb6895af5a613d4ed612c4ca3dc2bf1d47c7147881932cf0"
+        },
+        {
+            "output": "Music/DC531DFDA783A46169ADA4FF862ACFC2.assetBundle",
+            "mainName": "yinyue_yingxiongshengji",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e2cd313810bb2e0b778b63a81033beb1d5351994a10b02e7e566cb91764d2f13"
+        },
+        {
+            "output": "Music/DD7915FD3932B36A79CC943B988C8AA8.assetBundle",
+            "mainName": "Yinyue_caidan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6482f4966f96c9d3af42d306ae581df6d75a9cac555e9ea10e0daad5f5722afd"
+        },
+        {
+            "output": "Music/E1FBBA069128274EE15766D748C093.assetBundle",
+            "mainName": "yinyue_huodejiangli",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "214032fd3e7544670b0855d37c661c854e50a0fec2d26961fc445280e446a196"
+        },
+        {
+            "output": "Music/E2FE84196FCBB273FDFB44631C7C36FC.assetBundle",
+            "mainName": "yinyue_banrenma",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4d9db06222283a445dd569021c8a7cafb55dd3b3516f6917f91475eb8f545db6"
+        },
+        {
+            "output": "Music/E3D3CD3DF87429D33A6D9BD08603E.assetBundle",
+            "mainName": "yinyue_youling",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0bb61879b0928e83c656415afc33b25a96440809e2d5c032b3a613dd77909f83"
+        },
+        {
+            "output": "Music/E5C01D5A12EADEC1F31F66CF8481FB2.assetBundle",
+            "mainName": "Yinyue_xingzou01",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "17103470ddb3114a9693b0d8ccd9f0573913d5c90c25a76b3b13134a411556d5"
+        },
+        {
+            "output": "Music/EA7A776BF95AE0929A9B34A4DB924327.assetBundle",
+            "mainName": "Yinyue_chenggong",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1fc8b8d9e8354e0dd8f08fc0608ae2e52926f3c6bbd06bf40026da490ae76b1e"
+        },
+        {
+            "output": "Music/ECE5DBF2A6213FE292E5E117A33F158.assetBundle",
+            "mainName": "yinyue_mofadun",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "61da911542225ec0e2035937c152fe3d2347d89dc0265b0a570282b4da401811"
+        },
+        {
+            "output": "Music/F11BB7CD8BC760E2E76443B33896.assetBundle",
+            "mainName": "Peiyin_humannan",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "beb655e5696b2e41a09933c53ec49b2017664b82455e2f3070bb84efd0ba8daa"
+        },
+        {
+            "output": "Music/F1D259B07C7DA028B7C05675CAA918F.assetBundle",
+            "mainName": "yinyue_changqiang",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4a1f6d491d39ece4d248d6f85dc6aa0dc77c7eb126e6c398ea513ef5fc802ed7"
+        },
+        {
+            "output": "Music/F269AFB991786DB54588B78CBB4FA47.assetBundle",
+            "mainName": "Yinyue_qiehuanzhongzu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b9be5ce0a52251a5897ef1bd1dc76e079adb5b0788a3ba1d0850f8179a41f802"
+        },
+        {
+            "output": "Music/F4326BA882F98C4EC61733F47B63F30.assetBundle",
+            "mainName": "yinyue_wanchengrenwu",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f30f37c7a5b3a4d8e1087c7bacacc046e5e1884028acd7f5fd0c8fa8042394a9"
+        },
+        {
+            "output": "Music/F4C1E7F5648FC33413E611B52DE6CEB.assetBundle",
+            "mainName": "yinyue_zhenchabing",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "74e478f4a4dbfefe17beb8b44b4be31490f20c8e9e30c52185aa7f25e4779aaf"
+        },
+        {
+            "output": "Music/F6B0F132C8C85140F0D2A2877BF559.assetBundle",
+            "mainName": "Yinyue_yuansuwuxiao",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "dea6ea401d6a062288d7d79405d845427afec849d11e29d267468af12d9c868b"
+        },
+        {
+            "output": "Music/F74DE86362D33D8643DCD93F47BC58CC.assetBundle",
+            "mainName": "Yinyue_jineng01",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7b2d7a0b5bcb3a56e4a96fceb808e96f25d6e7781545dafa446c9ff156492f5f"
+        },
+        {
+            "output": "Music/FAA265D731455EB43F6770DD4E1392C.assetBundle",
+            "mainName": "yinyue_datianshi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6f177177a37c68d99b4012c8f81cf9788c33c59cd256de1328f59e582de7e9c1"
+        },
+        {
+            "output": "Music/FB1F5665347236ACEC83C4891F95EB.assetBundle",
+            "mainName": "Yinyue_zhengshou",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d50ae0861f8ada77c859e8c3910617ad7f6109925eaf8fe2b2d15537564d8446"
+        },
+        {
+            "output": "Music/FCBF469DDA6A4538F9A6FF54E2F54A1.assetBundle",
+            "mainName": "Yinyue_yewai01",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "85f5424c07f6eb4dcdb4a16927e9eabb984ff0f3bcc101475e1ff42b958bf014"
+        },
+        {
+            "output": "Music/FD11AC4878BC5C6176BE863661591B.assetBundle",
+            "mainName": "Yinyue_kuangshi",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "57b6bd5b24ba5b6f6463a540c8b0d2dff201a8a1452f3daeb62fb530e9b033d5"
+        },
+        {
+            "output": "Music/FDD6D5A258808DAD66141B96631FDBC5.assetBundle",
+            "mainName": "Yinyue_jineng02",
+            "mainType": "AudioClip",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "30b45daf4ad2ca4b036c3c0cb11ea28629df597d00523bbc1cdf5ea9c708b20d"
+        },
+        {
+            "output": "PVE/HeroMove/066B6AA41179BE9D839A963F0A93337.assetBundle",
+            "mainName": "210012",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9119534b620c07bf29bc63fd5cd58ba325e63214363dbee91f804354e63550ec"
+        },
+        {
+            "output": "PVE/HeroMove/33FAC8C2D1F55F14BED55168D2BC3.assetBundle",
+            "mainName": "210017",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7abc6c6844629c2e9ad52310be36ab97c32140acf02d068244bd33aebf2c916c"
+        },
+        {
+            "output": "PVE/HeroMove/463BFEF357BC91A7599542799F86E94.assetBundle",
+            "mainName": "210010",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6408ae9b7b61be452335bd6d41e85d27ee71847c764e235a10ccd87965767cbc"
+        },
+        {
+            "output": "PVE/HeroMove/4BAB171344EB8DE585C23493851E8F0.assetBundle",
+            "mainName": "210014",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "decf08d6b33e72d0e05052282be9eb3684ced163ce84233954b774340ea6e2f1"
+        },
+        {
+            "output": "PVE/HeroMove/5DE9C4D08AA5FD52A7E2F9E76E2D47C.assetBundle",
+            "mainName": "210011",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4adfbf49648c707c24368b4cc2e7fb410556ccec7a74fdccc31b3d22260d164f"
+        },
+        {
+            "output": "PVE/HeroMove/60E426CE162D2FE80977834C11E5FC6.assetBundle",
+            "mainName": "210018",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c3302386244f138677e5321823075eea949978e69591f54274569fa5399ea48f"
+        },
+        {
+            "output": "PVE/HeroMove/74BBCFFBECB62471F7C41B7D7AB25DE.assetBundle",
+            "mainName": "210013",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4e142bdfeac853dec8b79ec36834237782ce375a9901f117148d796032b892d2"
+        },
+        {
+            "output": "PVE/HeroMove/9283A0478395E63B4459DB42C0D207D.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 0,
+            "dependencyCount": 0,
+            "sha256": "2a03b61fc4bfb7fecfdb9cc553ef972443f3c160fbf36b03b2f50ac6e70477cc"
+        },
+        {
+            "output": "PVE/HeroMove/D35AA3CB27557A62FA9C8A880C3F3B.assetBundle",
+            "mainName": "210009",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "84bba83c5e642c7ab18b36a62326db560de62885facf6e5880d49b0458de7832"
+        },
+        {
+            "output": "PVE/HeroMove/D431B6BE7E87707AA39D8C512B8A8.assetBundle",
+            "mainName": "210015",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4743775914c22d8427ca340724a08a02d67ef24f49ea51c587c34e8e6afc2ff3"
+        },
+        {
+            "output": "PVE/HeroMove/FDD377DA1BE83AD2171F3BFD3381994.assetBundle",
+            "mainName": "210016",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e561a7e3ce6fa3ca939fd36a9f2a86445becd501c8503149ab5e84879f4b2775"
+        },
+        {
+            "output": "PVE/Other/5118F41F3A8BA375C63AEE495A2148B.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 12,
+            "dependencyCount": 0,
+            "sha256": "d85160c3551c5969442463726a0552f921632fe36b33f8e5d190a649fcf2d894"
+        },
+        {
+            "output": "PVE/Other/8816EF91F9A892D9FBD23048EDF59B34.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 11,
+            "dependencyCount": 0,
+            "sha256": "43fba79bc5e3a0254877d62407db1c66846404b5cd774ba4863faec56d0a63ca"
+        },
+        {
+            "output": "PVE/Tiles/122B306C43E876A3449678D568A11AB8.assetBundle",
+            "mainName": "Scene_260002",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9b45b01e55bb74f83e97028b4c0a56c228a3d40ceb7f69cf4b5d57a3df685852"
+        },
+        {
+            "output": "PVE/Tiles/1B94FFD2B79C48A749B34CD517E4666.assetBundle",
+            "mainName": "Scene_260028",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8689f97d80476903afa440103aca4b8636d22ebed51c13212d52e8b31be5d79c"
+        },
+        {
+            "output": "PVE/Tiles/1EEAF2D4E7968B8A9B6C44F89D08BF7.assetBundle",
+            "mainName": "Scene_260029",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c9ea5482ea69cc24b290c84a7212d9b797fd248e20578a54cce91cb1133cc146"
+        },
+        {
+            "output": "PVE/Tiles/25FD3083C33382CA3F9D89F30BAE61C.assetBundle",
+            "mainName": "Scene_260006",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "846fcb6593c729a4b7971eb31d005cd3c43214527a584389c5e7fedefbe1ac46"
+        },
+        {
+            "output": "PVE/Tiles/2A151E6D6E76D63CCFE19B9A897F76ED.assetBundle",
+            "mainName": "Scene_260026",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "104466851b32b095a4684fed36552ff0cc7792046386b0742efaa6d11f876323"
+        },
+        {
+            "output": "PVE/Tiles/3148823550997BD75FE5A0D477A9AFF.assetBundle",
+            "mainName": "Scene_260012",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e35189bf7baeee1723fc57ed24ad7099b36b7e26664896ed832026b1aa16ccf5"
+        },
+        {
+            "output": "PVE/Tiles/3769EDC7763B46CD9365D7C4F770FEDF.assetBundle",
+            "mainName": "Scene_260022",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "031f01abb97f8d79b23bc06d2042b329abf4b2ebb552bbaa9e3d13739c23101f"
+        },
+        {
+            "output": "PVE/Tiles/3A8624C9FD5A106E76C54E8B7C7CC4A9.assetBundle",
+            "mainName": "Scene_260017",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5376de40e60708353f38fd0bb08974a46f7b702f1afb91d560c1cc9f2b808464"
+        },
+        {
+            "output": "PVE/Tiles/4B6EB30C4C7B26FBDCD9CB1B632EFC.assetBundle",
+            "mainName": "Scene_260001",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0f1db6ca287c502d8efc090307029915a76405a9c5aa9d31b4dc53dcaeac8fbb"
+        },
+        {
+            "output": "PVE/Tiles/5528E614DCE18108451C0B44C8024BF.assetBundle",
+            "mainName": "Scene_260019",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "79334cbf9c16e3101225dc9bd73146905f405dfd45a73078a8bb2263ae1d7649"
+        },
+        {
+            "output": "PVE/Tiles/5638A8BD73E2B54783202D7733F196.assetBundle",
+            "mainName": "Scene_260011",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b61ae4934977e7cb85da278cfd87186a678c048402c4eea3282b20f35d325742"
+        },
+        {
+            "output": "PVE/Tiles/5FCB6B23A645435CC7D669453B32E1.assetBundle",
+            "mainName": "Scene_260021",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "35bfb9835ae3a3f45050ef25909cbe2a3e239c49fbe73f6f00eaadaba7f1e395"
+        },
+        {
+            "output": "PVE/Tiles/6831E16EBCE43F291F52667A9C1BE9AF.assetBundle",
+            "mainName": "Scene_260004",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ed92b48518ab8fb81862efbb815f386e33642222fb39231f1b59d29861334002"
+        },
+        {
+            "output": "PVE/Tiles/6EF29268537A405BC43EA02ECE3BC10.assetBundle",
+            "mainName": "Scene_260008",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "90b311967cfb7c0ec3eb4b8c0da9b0ba90c581a8655eee062b7ec77259dbef0b"
+        },
+        {
+            "output": "PVE/Tiles/8654CF6E7D61D8F2FFA35CC1A654044.assetBundle",
+            "mainName": "Scene_260020",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bca7dedccacec06c85d36aa28008d2eff2d4e214f28b5b96651b356d9fbb71e6"
+        },
+        {
+            "output": "PVE/Tiles/93A7D16F52288F5ED1473AC3B7C08DD3.assetBundle",
+            "mainName": "Scene_260030",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "075b2a5de3624f2f6f83de45319439445020abeebdb6a10150c44b6755a7430d"
+        },
+        {
+            "output": "PVE/Tiles/A4FB7DE781E5A8882076288F6FF5C01B.assetBundle",
+            "mainName": "Scene_260010",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b8a3d88b111fdeef352c5be73818bd30e12cd7553c8cfc56c994fe47163f5272"
+        },
+        {
+            "output": "PVE/Tiles/A8753F132A64261C8E5EDE3527DB4717.assetBundle",
+            "mainName": "Scene_260005",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "20b6408b0ebf8ccf6465446213ecd11f8008528f5abf913ca137854c55613924"
+        },
+        {
+            "output": "PVE/Tiles/C738537D769A2C48DED9A358F53388.assetBundle",
+            "mainName": "Scene_260013",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "dbf70ee3ff3632fa8bf6df90f40e447ad31a8ecff73acc51d06e0dac8da34bd5"
+        },
+        {
+            "output": "PVE/Tiles/C7CAE6AF4C3F46DAEFC156126DC2E760.assetBundle",
+            "mainName": "Scene_260003",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5cb76e8225c510d411c386174a38b38c8ceb6195aba5e964e5f287864f26a4f6"
+        },
+        {
+            "output": "PVE/Tiles/CE542E6DBFF2C3E076691D96BF183.assetBundle",
+            "mainName": "Scene_260016",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c547c64f4d1b5ca6fd4672fcf7bc6e44a81e414ad997aefc362476254be8b8d1"
+        },
+        {
+            "output": "PVE/Tiles/D0CAFBF656846BF90DC2877FBC6D2F.assetBundle",
+            "mainName": "Scene_260014",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5c12529d9d9153cbe04dc6d1d90baf8970064de45494ce5a55e22ba905dba53f"
+        },
+        {
+            "output": "PVE/Tiles/E29CF27FFC36363F68A976AC2F4BAB7.assetBundle",
+            "mainName": "Scene_260015",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3f80addf5a2113b51d53fcb4b74cb9d72c173a548864694b16da6d69a73a0278"
+        },
+        {
+            "output": "PVE/Tiles/E2A5EC63263BBF8EFDCAB515579E98F.assetBundle",
+            "mainName": "Scene_260023",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cac32e25f995e0ae47b1b5382b70e1c326a46b9ebdc17fbc9c8dc6060b3f929a"
+        },
+        {
+            "output": "PVE/Tiles/E75AC6CF9B89D91A5F8DAFEA818A52C.assetBundle",
+            "mainName": "Scene_260018",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "96070ecf57b8037687feba2548615afdb5119f7ce0409968ae601d862576affc"
+        },
+        {
+            "output": "PVE/Tiles/E99A612DEBA3FA16E6B72E811AD6BED.assetBundle",
+            "mainName": "Scene_260007",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5bb78776b877622fc360b1fdcae1026977a067b6ed5ea3ada0515c89727754a9"
+        },
+        {
+            "output": "PVE/Tiles/EBB8F47D4AE8B793EC48B2C31EC5CDB4.assetBundle",
+            "mainName": "Scene_260024",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "10cf5d6715c04681ede2c65ea7001cc66e571e2e73549ecd0368f6c842bbb4a3"
+        },
+        {
+            "output": "PVE/Tiles/ECBE6AA57569552BB26FCD67D584FF.assetBundle",
+            "mainName": "Scene_260025",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fc1a3f12211350ff41aa5b1961cef2489990bf99ae1de851cb4692263ab5325f"
+        },
+        {
+            "output": "PVE/Tiles/ECF38080EC2ED538FDD1314B9E764675.assetBundle",
+            "mainName": "Scene_260009",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ac5745c5fd9ae3d781fd5fbba5892969e32f32f2088be5ead418dc3746f4b086"
+        },
+        {
+            "output": "PVE/Tiles/F23E61DEAB234574AB7015132F1DA7.assetBundle",
+            "mainName": "Scene_260027",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8ddedf08500f7328e5c7348a18afddc4ad87efb956efab42a224261117d4071b"
+        },
+        {
+            "output": "Role/066B6AA41179BE9D839A963F0A93337.assetBundle",
+            "mainName": "210012",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "74ac5d0fb2543f93be677d2b92378ce9042beafb82cdb942ffb323de08393bdf"
+        },
+        {
+            "output": "Role/132EF5509B2729D591B0CAB7EA29112.assetBundle",
+            "mainName": "230036",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ef1be1f800f1372500f9fac6606f1330a0cfbb9f08e155edd3761b92bf738ca0"
+        },
+        {
+            "output": "Role/1C3A776EE53F38123E14DF89341D252B.assetBundle",
+            "mainName": "229012",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4ef5588fe65d9d93b85a73fa3561897514be03af1176f75ff02206d26dc9d57a"
+        },
+        {
+            "output": "Role/222CE142A21383C2EE109D05E7DF7D.assetBundle",
+            "mainName": "230023",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "879b7b89a08c6cbf12cedc7c2acd2c24aaecb2a28674f22e4a2391be0c678a90"
+        },
+        {
+            "output": "Role/25F563B5B14BB843470A6911BFA6B.assetBundle",
+            "mainName": "230007",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1583b57c307f21af1ed70c678dd2297e6a6fd0e659bdffb096bceaec8ac61b73"
+        },
+        {
+            "output": "Role/26EC41B62392E66A8E737A55FF5634A1.assetBundle",
+            "mainName": "230018",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "04e1b7afebda87ee20b245e70f1e90dbbc718f3532fb87ef00114cfb31037c97"
+        },
+        {
+            "output": "Role/3BA0A3FCB9D31B35FDACA542BE21879.assetBundle",
+            "mainName": "230026",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7e37615a03d458a0054885243663ffdc81083d87a3daca858b6ceca0bb465285"
+        },
+        {
+            "output": "Role/4183D7DA7FF2013EEBA18A578A23D75.assetBundle",
+            "mainName": "240003",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fc7f2135887f0c7f3d502a3f2a7d1b2cf74a6b05c6c439fd116b2fde08a67d17"
+        },
+        {
+            "output": "Role/463BFEF357BC91A7599542799F86E94.assetBundle",
+            "mainName": "210010",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "24d064f22659e013265bdb6a251b86718feda54c180f86a90f04cf629435c420"
+        },
+        {
+            "output": "Role/465F17A657E9B82016F7219028DA7E67.assetBundle",
+            "mainName": "230041",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9388dbb6d2e3d1b2828ac430d565dbe37517ebd4129db8adf88ce8e4557e3d32"
+        },
+        {
+            "output": "Role/476A381CA6C82CB61779DE5283EFE861.assetBundle",
+            "mainName": "230003",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "da557bdc69f770332c390cc525879fd616ec3f388f164f43bc3ec3027b8810e3"
+        },
+        {
+            "output": "Role/4797C14C938EE39F8F125EDBD8C6D90.assetBundle",
+            "mainName": "230011",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "02ee6c17308854f3ebc69e16387586a60780aa04c1cf08cb51625443896f8bc1"
+        },
+        {
+            "output": "Role/4AD9A026A8DC285FC0BE77E995F8896.assetBundle",
+            "mainName": "230020",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "228126277eb5aa6d8403dbbd193f3b8192a1bf6b5f119e9515fb9fa107343146"
+        },
+        {
+            "output": "Role/4BAB171344EB8DE585C23493851E8F0.assetBundle",
+            "mainName": "210014",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7d78349eb7a220fc2ebd6a06a339883a2d4349541970ecf3edbbf419d481846a"
+        },
+        {
+            "output": "Role/4C175182040C96CE6FEBAC8C4AE985D.assetBundle",
+            "mainName": "230029",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1ea037cb0fe97ca66ca57b3fa5edd5622890596aa2cc58b9e3b7c93d1ff4c852"
+        },
+        {
+            "output": "Role/4D6985964413EC49125315370B7D464.assetBundle",
+            "mainName": "229004",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "149dc0a63e1ffcb9b90e15b1526620ebe4750328fd7c8f64ae4aaf3fb074dc2e"
+        },
+        {
+            "output": "Role/4E1ED4A647EDDC9F2EE8E8CD5861C4.assetBundle",
+            "mainName": "230027",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4c99125f85a8a51bf0442cdd60767798543829bf70196e9da4532aceeb44a66e"
+        },
+        {
+            "output": "Role/51BC0257141D613A3FB30C8C898279F.assetBundle",
+            "mainName": "229005",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1518816017244f948553444692ebf80265cfdbdfa59772fbb7b7989fd4035b55"
+        },
+        {
+            "output": "Role/5DE9C4D08AA5FD52A7E2F9E76E2D47C.assetBundle",
+            "mainName": "210011",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "73c033288f8aa7387a0ee5b6285d779076e000b2f3f09a55c6e371535ada2ca8"
+        },
+        {
+            "output": "Role/5E25DE2FBABB5094D57741F3B5594AA.assetBundle",
+            "mainName": "230001",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "322598792af441716aa861099107466b9dc15a2656355af48da9fb8d1eb75319"
+        },
+        {
+            "output": "Role/5E5F25ED8334E3BA8B495C5B83D486B.assetBundle",
+            "mainName": "230019",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ce11b2748ad14eabdcadfea5f36d36e0969d6024ede1138ff965ad2a0254b138"
+        },
+        {
+            "output": "Role/5F1B48F9EB64C72FCA46375B5B836B6F.assetBundle",
+            "mainName": "240001",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "24a5fe1f2a0d9f4a62ceb650b1fb73343155505f55167b91031fc5b4cc85089b"
+        },
+        {
+            "output": "Role/6167732F7D14D94DAA97F0B0DE3851B0.assetBundle",
+            "mainName": "230006",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bb63ed951bd93f54750e27b68a714109f101c0bc0ab8dd782108e3f56a8955a2"
+        },
+        {
+            "output": "Role/65AC32F9BA37A9FE1F671BE453FDD54.assetBundle",
+            "mainName": "240004",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b147e4da0b0132b90dc4ccc8fbef92d3ad5d2bb22ccd960938e42aab37eb8299"
+        },
+        {
+            "output": "Role/6BA532F9D3C7B14DD9D2498516E95083.assetBundle",
+            "mainName": "230032",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a8704636ab17689f9358fad9f8af60be289ab3b3f4ea2256898e8f05687c60c5"
+        },
+        {
+            "output": "Role/6D2E4EB37D7622CE923179DA47367376.assetBundle",
+            "mainName": "230031",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "42b603a0b90437daf619cf79e76ca45e54f343c760448d65568930aa24b6302c"
+        },
+        {
+            "output": "Role/7366D09ADFD52BBADE35F2C4403FFC0.assetBundle",
+            "mainName": "230004",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e4d716438c8865b0c3cfffa57a3faeca1c30c96657e64507c483c913a8302b14"
+        },
+        {
+            "output": "Role/7424D779DE0EBDC9D7490FCD787B726.assetBundle",
+            "mainName": "230002",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a493f1e19b5f88bd3037af55bd87fc056d4c1ab2492edf835682046d958eb378"
+        },
+        {
+            "output": "Role/74BBCFFBECB62471F7C41B7D7AB25DE.assetBundle",
+            "mainName": "210013",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ff068318e6c7e6fef0aa40225495b6bf287ba66448a779b062d55bbec8d67f50"
+        },
+        {
+            "output": "Role/7637F1CFB62331B17EA1F6618EB31B2.assetBundle",
+            "mainName": "230039",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6fdf4abb2ec77a2af400798e655d0a0d42d9a0e0841ac88e4babe6f180270827"
+        },
+        {
+            "output": "Role/7678AFEC72D1373A2915C762959194D.assetBundle",
+            "mainName": "230035",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "671498740f715f9878ea16e4152e05da5dd0dad724cb3c7faa9b3a64c8efbbe4"
+        },
+        {
+            "output": "Role/779A8D75AE34A13C0BA24827B969D20.assetBundle",
+            "mainName": "230012",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "03874fdde354ca1fba6cc20ff493d1dafeb9be0dc3291207e94ceb308c56346f"
+        },
+        {
+            "output": "Role/80993C31ED7C1A969573C767569FF48A.assetBundle",
+            "mainName": "230014",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "91b75398e90e7d53258023eefd64fdc0b054b85a73e6fd9ac97dc7aa098209ff"
+        },
+        {
+            "output": "Role/815D67F561F13C96C27EF66A213EE.assetBundle",
+            "mainName": "229008",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "010772af8136173bba63290d586428dc366a8e924081e6f4bd4e647117185604"
+        },
+        {
+            "output": "Role/8172135EAC04E64AD2E9D1A457E3E2.assetBundle",
+            "mainName": "229009",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "031c9e7fe60d111eb52b5cf259941555b28039de28469da811f642e46eeed23b"
+        },
+        {
+            "output": "Role/843867F1CDF3A203B9D25AE3E5BBBB2.assetBundle",
+            "mainName": "230010",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cabfdf25df7a4c5e8e690a5493919102835986a2a2b06a242a25dfecab6b95cb"
+        },
+        {
+            "output": "Role/843E5D0719B7EB73E3656DEABCA89.assetBundle",
+            "mainName": "230034",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "55fcc1ec476f2f7a724d678252587492828a3d602669da1d2c2979ba500c6cdf"
+        },
+        {
+            "output": "Role/8B6B49515EBD8A693DCBF11DFB78F9B2.assetBundle",
+            "mainName": "230021",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "23505f8eec167bd0dc70d3c9c174622834677ed1a71dfa506c8eb419f0059b71"
+        },
+        {
+            "output": "Role/8EF4D1C66F698234B2BDC0F63058BAC1.assetBundle",
+            "mainName": "230008",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1a1393db4d0235729560780d8eef3e4c5eec900642eabc9ca23b7b7ed01861d4"
+        },
+        {
+            "output": "Role/8F9179912F3656E749E673356B768E24.assetBundle",
+            "mainName": "229006",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f12d5c8c5b016dc5bf89d12886353a0d352265777bca0a9785f4fb718c4d85e5"
+        },
+        {
+            "output": "Role/966EC841A4CFCE848072E2C24D80C0CA.assetBundle",
+            "mainName": "229013",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7c9c245babbd5726fbd4f75d1f14fb3e4d48973e0ae6f03ad812c0c25a9870d1"
+        },
+        {
+            "output": "Role/96E7C3EA444B946435B912DB861D8899.assetBundle",
+            "mainName": "230015",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0f26f37562dd7f4d6031abeebf284d781157c5b223c0009f5f80f005d73629e6"
+        },
+        {
+            "output": "Role/AAD8935EC8AE84B8BE8B41BB4B5A2F1.assetBundle",
+            "mainName": "230038",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3e08983eb6bbd6a5572d8acfe588c8ec9d3d1776f5671938170c59f1b9d31794"
+        },
+        {
+            "output": "Role/ADCB91CF69B53FDE55CD3952E3BE2A.assetBundle",
+            "mainName": "229007",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ae0bea54248b33dca53dc825566dbfec1ea0c1e5ff0b56b7e3747580670447af"
+        },
+        {
+            "output": "Role/BA17D377F68507130890BE94559DD1.assetBundle",
+            "mainName": "230017",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c1143553639e89444cb5c55ba8b68373a3c5a2cdbbcb48930718459f2087f9d9"
+        },
+        {
+            "output": "Role/BB7D8CEAF8D1A1D6C8ED5EA1947887A8.assetBundle",
+            "mainName": "230037",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "84961eb53f85dbcbd6fef027a0ca659d0ee169ca8fe3095150fa9c3846788d05"
+        },
+        {
+            "output": "Role/C53889658C7461449442ADF3717FC.assetBundle",
+            "mainName": "230040",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "35298ff42b87806f4a75f97ddf4fac2eec14377befb85aba6e72b002f638f1bc"
+        },
+        {
+            "output": "Role/CC0DBA446FF177DFFECF3883EFFB08F.assetBundle",
+            "mainName": "229001",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0a40fc6a5edc4abfe9a0506fd1d3c8915ad1ad0f0d506d58c7e48d2fde022db0"
+        },
+        {
+            "output": "Role/CC2E406FF9D443FDEE722C434507AB1.assetBundle",
+            "mainName": "230042",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6d9cf0b4d066cdbaecf6be5675c12d96f455664659f3a42ffd412d9437f0a342"
+        },
+        {
+            "output": "Role/CF2695673D653F291AE96AF8FEE3269.assetBundle",
+            "mainName": "240002",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "63955c8b90a4db25d341f03d77415105ffcfb7aa7650b85f2aa25477ace69853"
+        },
+        {
+            "output": "Role/D06878932D2895B88FC76E04338CE.assetBundle",
+            "mainName": "230024",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a4a4d4d9f1a9702977c550367ac445e9a10cc6c5a52718db32cf1b8f1830d4ca"
+        },
+        {
+            "output": "Role/D35AA3CB27557A62FA9C8A880C3F3B.assetBundle",
+            "mainName": "210009",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5edbd8ec9ebe86a6666ff887ef7496a440f3c059e2d8aa8905c2eed8d7c15b75"
+        },
+        {
+            "output": "Role/D3B171BD6C3BFDD6B6CCAD5A49C6C86.assetBundle",
+            "mainName": "230009",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "91d041e1e2b46eb271d7677a6e3b8c847b61e911843c6a0b8a9e94a8542ac868"
+        },
+        {
+            "output": "Role/D431B6BE7E87707AA39D8C512B8A8.assetBundle",
+            "mainName": "210015",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c518836a7d4e2278512800bb2811b68cfb5589146c035489f49ac8d4a1d8cd4e"
+        },
+        {
+            "output": "Role/D655DBCE4224A1254EFC61C47342FA8C.assetBundle",
+            "mainName": "229011",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c724f96f0ff8a68c4fdae0b2db2d841f3bfdf92af316dd7710419e926a6760c9"
+        },
+        {
+            "output": "Role/D7E32D93AC25313197139D7D4256AB1.assetBundle",
+            "mainName": "230022",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a0f2f9b0d12bc3f5eeacd308b7d9b16f8689f37fe245e85c883a797375b384a5"
+        },
+        {
+            "output": "Role/D8CF9EF85F9129ADD8D8728A78836FF.assetBundle",
+            "mainName": "230005",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a08eff984f605de9dd3fd4fbcadee0f77172732f04b8adbb3b6a73e1bd1e17f3"
+        },
+        {
+            "output": "Role/DBA1EFC6527C4A16EA8D9F643449A1CB.assetBundle",
+            "mainName": "230016",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f92d1c0de7478f55a5b97157a5907c98bb257a06ed0745efdae9ab16d252392b"
+        },
+        {
+            "output": "Role/DF9022664DE63DE32C3C5CBE98DC019.assetBundle",
+            "mainName": "230025",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "740f5c84683c7599e3083cc7950db962ff269ec508ffcc35125c9db938a62819"
+        },
+        {
+            "output": "Role/E021465B28501DFB973532425462F839.assetBundle",
+            "mainName": "230028",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "57d2bc3d25f258a28e8596714d4ad7b19ddf7c9aac9224e8f923bb7bba46f88a"
+        },
+        {
+            "output": "Role/E21E17DB877D35EFF124B88F2094984.assetBundle",
+            "mainName": "230030",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f7f463e2b68fd4f407e750e7c89be0da2899897df996489e9eb310fcdd881cfe"
+        },
+        {
+            "output": "Role/E4409CF2322EF6BEF9DE7CEC4AEE0F2.assetBundle",
+            "mainName": "230033",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ccc039f96a9be99d77cb06e550555bb0d1be244381d7cb0478b5a0858f6f7346"
+        },
+        {
+            "output": "Role/E628E17E4844CDC53B68CC819B54A547.assetBundle",
+            "mainName": "230013",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2104bcac9a033a7a869707c66d8241054c4dc1e9f2d3a8795618fca65c1f72b2"
+        },
+        {
+            "output": "Role/EA92E396A5FD58E12D66E9D3F8941B7.assetBundle",
+            "mainName": "229010",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "959923d1b94fb94b0a24639502078733b98a8edd8ff982ecb2523f6e0ceb9fb2"
+        },
+        {
+            "output": "Role/FDD377DA1BE83AD2171F3BFD3381994.assetBundle",
+            "mainName": "210016",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9240ab52f880b3b8546f474368266ab08d9a65a3d1ee77eab3eb790aed191589"
+        },
+        {
+            "output": "SingleObj/CB6CFE31FA2C17BE60F76B3086A2423.assetBundle",
+            "mainName": "shadow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "516ae6611c0c44e1d91eb940e1f934f0e53c2aab99531763dfb561e3815b0974"
+        },
+        {
+            "output": "SingleObj/shadow.assetBundle",
+            "mainName": "shadow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2bebfde9062ccea1647fa9e65027963ab533171b01b5d7ca42bb0f17b1452258"
+        },
+        {
+            "output": "Texture/108CFDBC2F4D84F39AFC4BE7AC2A8993.assetBundle",
+            "mainName": "hero_zhuchengshengji_renlei_03",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c2737773c5afb0f5fbdb895bd969594fa5c0f300febc48ae67d17b9b0674a7c5"
+        },
+        {
+            "output": "Texture/1F14D1CA842480E9794E13755A293F.assetBundle",
+            "mainName": "hero_wanglingnv_34",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "70bbcf48db50e6e240e48e9a660c2f071daa6446866fc37a89dad270472ba5af"
+        },
+        {
+            "output": "Texture/255E3547C6EC1512233947F6586E54.assetBundle",
+            "mainName": "jingjichangkaiqi",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4d3fc8b267505ba283567f0a5d6e4a41d42b4ba74d50a8ad9bbf90a0e714c9a0"
+        },
+        {
+            "output": "Texture/2F5FDB8B8D9AF682A8229A0CE9E9B53.assetBundle",
+            "mainName": "hero_zhuchengshengji_diguang_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c694f779393a7c483a6fa9d79e7390a86da36ab35c4de4836abcf769762cbecb"
+        },
+        {
+            "output": "Texture/3693D75ED26DA5FB3C43523D624CB0CF.assetBundle",
+            "mainName": "hero_shouren_13",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e3ea40362636148b11cfcaba94969d0b65d26a37b5f03a674061870e32cf23a2"
+        },
+        {
+            "output": "Texture/3D62312A480F33DB937C5C3F744F63.assetBundle",
+            "mainName": "hero_xinshouyindao_07",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f43c4969c0563df9ea6a2d54cc8dd6f9e36f8bcc6653f128e60654bef1ab294a"
+        },
+        {
+            "output": "Texture/45567ADA21A017791CD771BB4BE925.assetBundle",
+            "mainName": "half_orcnv_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bedb416981484d93e6e5f9ff8b9c5d19a2ee53f68cdf8b7a188c9d2537ef9399"
+        },
+        {
+            "output": "Texture/485FF9F138AC77D4DFDF4C949766032.assetBundle",
+            "mainName": "hero_zhuchengshengji_jingling_02",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bda27fe88b2fb57a5c99e105413f4bac457a7508ad437fc2a4a25911b89c50f5"
+        },
+        {
+            "output": "Texture/4B626F8E717B59D58AE769A243712EB.assetBundle",
+            "mainName": "yemanbeijing",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6c27f354050201e6fc4f8bf05d8510b7a8aa0ebc4a5660e99fb5f649ed890398"
+        },
+        {
+            "output": "Texture/4B9A2E5FA39354A96B98670C327D12.assetBundle",
+            "mainName": "hero_renwu_nan_16",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "68ecf284240b065caddc54f0f0b5b8b8688d903cf39ce77122de91cdddca6447"
+        },
+        {
+            "output": "Texture/4D15CFA7D06131144A2A4E854143A5A.assetBundle",
+            "mainName": "hero_zhuchengshengji_yaman_05",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cacb307ab7a0d6d0495b9288b6519d2adef2b60f6a5166562e3df57fac0039e7"
+        },
+        {
+            "output": "Texture/4D6853AADB8A262BCD5DA17149A757.assetBundle",
+            "mainName": "hero_wangling_14",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d6099f65af4a311b4d6eb7665b24b290862344f0e386ac73e93d93b3544ad185"
+        },
+        {
+            "output": "Texture/591F668F64AEAE135898F9ED9FCDF89F.assetBundle",
+            "mainName": "shiliantakaiqi",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "00ce6d5d9d32ef5e3ec95feec79374f542618a06c4cc0ffe263ad24a8e39c679"
+        },
+        {
+            "output": "Texture/5CA8BC5E1C9E8EC42A20C1CDE7CB8CF0.assetBundle",
+            "mainName": "hero_renwu_nv_17",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ef183818bf99fdcefaafaf19449538754fb53e93ef31db72ffb15b1da5a313da"
+        },
+        {
+            "output": "Texture/687DB52CF5F0DC5AE22622ECEDB298.assetBundle",
+            "mainName": "half_orcnan_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "69d720561b413e6d042978509aa36e377872816eaa71ab774f88845c36baff15"
+        },
+        {
+            "output": "Texture/68D4F9366A6459EE44C94127E548D6E3.assetBundle",
+            "mainName": "hero_jingling_11",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3b40ad88ae88367c8723c5ff555397b1a8235d7bdc086baaf169596530d991cb"
+        },
+        {
+            "output": "Texture/6BC682D57BE51F3F5E4E0376527A170.assetBundle",
+            "mainName": "half_numennan_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "76a272780bc70f76fac64e1d447e520bbccba2a12597ed5ba7a0101521602988"
+        },
+        {
+            "output": "Texture/7A2345A623653F4FBC399F665BBA540.assetBundle",
+            "mainName": "half_numennv_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5f9e3c0ceb5a1f5cccd2cd6c61bff62c8857efdae7cf8559391d225ccb236285"
+        },
+        {
+            "output": "Texture/7C6E4D1A4BC7D241434CECF1ADEDB1D.assetBundle",
+            "mainName": "half_undeadnan_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "533ebc6249b9c2f3e03b6024c0a44dc20ba5caade658f97d941b64ac3b660420"
+        },
+        {
+            "output": "Texture/7ECCFFF4870C82BC37DFFE69ACBC60.assetBundle",
+            "mainName": "hero_xinshouyindao_10",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bfa2cc7613473d4682966a85b46cadca0a01b60fb303b9d7356c41374705f108"
+        },
+        {
+            "output": "Texture/812DC596289FDFA66723FEB48F4B0.assetBundle",
+            "mainName": "hero_zhuchengshengji_wangling_04",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e8a8e1321cd3a9a17410ad887193ce5247c589fa8324ddd9c2e54c807bc904ff"
+        },
+        {
+            "output": "Texture/8A4399993FE2C3BAF05DEB477EB7DA6.assetBundle",
+            "mainName": "hero_wanglingnan_33",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f45c01f229bd8f41f76704b9e7969c1c94ab9823abb86d5ff1daa271031f883b"
+        },
+        {
+            "output": "Texture/93FFF33B8D27E0A3CD5DD3EF31B1383C.assetBundle",
+            "mainName": "heroCityBG",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "47219e545171fe52cd858f6fe4780bf819b574fe6f1f618d713eb60b7f495f88"
+        },
+        {
+            "output": "Texture/995E06111AFDF39393EF8B36646662.assetBundle",
+            "mainName": "half_humannv_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f8dbd6a23d1f7d6fc349d1ddccfd3675a8922f872ad8846c69f2b7a75073aee7"
+        },
+        {
+            "output": "Texture/A78E314D5CFD8F382C6C329DFCA1A54.assetBundle",
+            "mainName": "hero_xinshouyindao_11",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6c0cb6d9eac411a983049d59ddf66e15e7561706c230a3fe69683c2089bc1d03"
+        },
+        {
+            "output": "Texture/A977654EA4F9E4CBBF09C143050CC3.assetBundle",
+            "mainName": "hero_shourennan_31",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6241394b4e46c6b862f34cf6b54b92b47e8521550fecd10ea6b5606c7fdc083f"
+        },
+        {
+            "output": "Texture/AA13B71E5BA5E489AE936AFF5946F9AC.assetBundle",
+            "mainName": "hero_xinshouyindao_08",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "91215dffba46e4d4395ad32fbadb64abf6a60f5d5c979686359e46343f57aed7"
+        },
+        {
+            "output": "Texture/AA44FC49E3F15DF0D35FABD93FC3A655.assetBundle",
+            "mainName": "wanglingbeijing",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6dd8770bef51a6703abd09188370bc7b7a823d0df1b4b0e1a444449a914a6c9a"
+        },
+        {
+            "output": "Texture/AEAB5A8164022C27ED0F3A4333E09B.assetBundle",
+            "mainName": "hero_xinshouyindao_09",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "710967f68bb61bfde5c5056c685cb8a221a2edbfd5a0208674f6ed565102b96a"
+        },
+        {
+            "output": "Texture/B88A8252556241E87F5BE1247C1AEA69.assetBundle",
+            "mainName": "half_numennv_01",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2362af9e31c46db934d5e9218be38617ea6f787cabf30c6967bffc9e0a50dd05"
+        },
+        {
+            "output": "Texture/C15C2BD46C6959E3E9560415C8EBC93.assetBundle",
+            "mainName": "half_undeadnv_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e85d264be9c4de08d1abec8ed4643f2cd9d6f0ef423f88d750288bebc7598738"
+        },
+        {
+            "output": "Texture/C7655F33F032AF9DFD602E702C9A7819.assetBundle",
+            "mainName": "eidolonCityBG",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f2550bf686736dd7fc70eab962cdf7ff21cb24c4fd7e12f9a19e9b0913e411e1"
+        },
+        {
+            "output": "Texture/D4476372D19871C2926FC5822D21C5B.assetBundle",
+            "mainName": "showPic",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9c48d5fbf44aeafdfde51bc969478d74503ca647facf54d03b4233b35447d711"
+        },
+        {
+            "output": "Texture/D7A3752B9C5FDD4DD310B4AD7563F5F.assetBundle",
+            "mainName": "half_humannan_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0222e441565c91b01ec9113f25d0dadde2697dfde3719a6799b360d0dc487aba"
+        },
+        {
+            "output": "Texture/DCF9319BDBD2219F1B3CE96399DD4AE.assetBundle",
+            "mainName": "hero_jinglingnv_29",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7fd4888f3ef7cb6fbb2e7ba0b02a7ed66e9975b1c0444e5b50eabd88f19ca2e7"
+        },
+        {
+            "output": "Texture/E185628D4BFE364018FAE0631C349558.assetBundle",
+            "mainName": "half_demonnan_00",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f14e101554c4a67d5a9427b1a4dafacc478edf554b7aef23574e4a51b7abc460"
+        },
+        {
+            "output": "Texture/E446A6FBBDF2BD6A7E85F5E7685EBC75.assetBundle",
+            "mainName": "hero_renlei_12",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "99171ec0fdaa6549b414f7bb0570b2282eaa090ce5ecf2b8e50f588b362691f5"
+        },
+        {
+            "output": "Texture/ED77E4AE9FA67E6C7832521322BA64E0.assetBundle",
+            "mainName": "hero_shourennv_32",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0d988c61404acc674ccc0a0102cc4e004967b7c145f9fd5d2de265885652a410"
+        },
+        {
+            "output": "Texture/F95EA22EC95488D245F7816094A5C.assetBundle",
+            "mainName": "hero_jinglinnan_30",
+            "mainType": "Texture2D",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fdfc73cda25cecb15eee5c61266ef1ae2765be964d25d28b837cddf86fe0155e"
+        },
+        {
+            "output": "UIAsset/B6D4D8677D75B6CB7479C7E47A5121D.assetBundle",
+            "mainName": "SpriteAtlasInfo",
+            "mainType": "SysUIData",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "06736bf3eb82c66abe9a7a5cf1a5ee0512e384b276dedd5244375366f77733d1"
+        },
+        {
+            "output": "UIAsset/UI/289F93F0D2388346D79FECDBCEF176DC.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 10,
+            "dependencyCount": 0,
+            "sha256": "21bb42ad1905b2fe8a785d0a117e570948c90554b8f4f67f92b4047618565998"
+        },
+        {
+            "output": "UIAsset/UI/2BD911137C341572848C96B7304D75B2.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "782fb6b6afb8a884f2714f582c8a1c373c1bc7d29c42f4f757394d5232f1a915"
+        },
+        {
+            "output": "UIAsset/UI/46696E696F9A5F3A72BFEA5A845491.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 6,
+            "dependencyCount": 0,
+            "sha256": "6f599a46b494253977a8baf6b30bcec1c4d3d6d36b9a86d75897d7f10c889f5c"
+        },
+        {
+            "output": "UIAsset/UI/721F8271958BFE61629D152EDDFA9.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 81,
+            "dependencyCount": 0,
+            "sha256": "7b5989b5b8bb0876cfe96e30d469fbc519dd2e733178edc381702aa62c4ca4d6"
+        },
+        {
+            "output": "UIAsset/UI/7FFC1AFEE98158589A7561C3655969.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 9,
+            "dependencyCount": 0,
+            "sha256": "a2795a8a12a9fafa547aefe4c958b4c0e82a96ae162bb6aa1ccc4aa501e0ebec"
+        },
+        {
+            "output": "UIAsset/atlas/16A67C1FC3E0D1195AD044F9E937FEF.assetBundle",
+            "mainName": "HeroHalfImage",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f6f2890f7f5d782c3c707cac6f4c2279e298a7d9d46b58907afd7f539d4355fd"
+        },
+        {
+            "output": "UIAsset/atlas/208490E933C12B949540453FE1C89FF7.assetBundle",
+            "mainName": "2d_PVE_Other_Atlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7b6d38ed6864287722be45c019f3ff7ebe4114312c44af43f965f95bbd584c80"
+        },
+        {
+            "output": "UIAsset/atlas/24BC1CA9C3DBBF9089976E86708D27A5.assetBundle",
+            "mainName": "GuideOtherAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b2c87aca1492cae54c896e6a7e1a368ed476d636f69e43ca507545a8e426bb02"
+        },
+        {
+            "output": "UIAsset/atlas/293FD46E313B66E076A2785757E5BFAE.assetBundle",
+            "mainName": "MissionCompleteEffect",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6f18aa91acac13a48cb78c2d9555e5e938ae81a7fce1c3bc9725485aa876ad39"
+        },
+        {
+            "output": "UIAsset/atlas/2CAC5A22E299D8BAC93CD9558AB646F.assetBundle",
+            "mainName": "hero",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f22f624e9288b7e4e6c0da023598cb141d58a95da54e44cc059a70dc3d931e7e"
+        },
+        {
+            "output": "UIAsset/atlas/303026B03FE9BBBE8FC6A7E398CA5F7.assetBundle",
+            "mainName": "HeroTower",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "dd38b26048da9ec51f23907d57971557633a865d8c560b6a35ac770704953ca9"
+        },
+        {
+            "output": "UIAsset/atlas/379449C4CEE6F3C25EFBC278404157E8.assetBundle",
+            "mainName": "NewWorldMinMapAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c3bdc1d7b1005860811b10a4af2fa8c6e24f50ebb8a45ebf7252598007b80e8e"
+        },
+        {
+            "output": "UIAsset/atlas/39C24F8AFDF68A48AEF5E5892C8DA2C.assetBundle",
+            "mainName": "zhangjiekaiqiAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a4a76c98938c1467cc2f2ae5939b414f8daa8a58f8dc814fdee8a790d4ff6c47"
+        },
+        {
+            "output": "UIAsset/atlas/3D4C31C81EDFA2431B6CB5517FE513E.assetBundle",
+            "mainName": "PVETalk",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "16d522e758d8a2b425551c4be250e3ed306f86907188a0a09e107e4d8971c9d2"
+        },
+        {
+            "output": "UIAsset/atlas/3E4A409CC8CE21D9DAD4FE347B7BCA3B.assetBundle",
+            "mainName": "MogicTowerAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "be3037c03588e6e682922708595a66b59ac1a6a159a9632cb6a82b05296ea41c"
+        },
+        {
+            "output": "UIAsset/atlas/44F2F95DC89C93EC69A18A29A911F6C5.assetBundle",
+            "mainName": "User_Register_Atlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f29b6a8131c9236cc37b673c5626cb49cae46a945986030acecb884e6d558123"
+        },
+        {
+            "output": "UIAsset/atlas/51635A4B5B715B65A2E91E22C8D311.assetBundle",
+            "mainName": "ArrangAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "78e3bb6eebea2884fa05ae4364682d01cb02ffa86c3e151ff2e64c6dada52496"
+        },
+        {
+            "output": "UIAsset/atlas/548B96599C7AE1CE2DC3E1E4FBE659.assetBundle",
+            "mainName": "CreactRoleOtherAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "66f5277d2ff35f462212aec595a3e3ce10f514bb583bb06382a6f0bdb36d12d3"
+        },
+        {
+            "output": "UIAsset/atlas/5D7F284C79F967DA61135EEC8B87A8B.assetBundle",
+            "mainName": "KinghtUpAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1899def697e6c312161502375b9d54228b5942b5899f2e9b6fc06cc391d7a53a"
+        },
+        {
+            "output": "UIAsset/atlas/5FAB84E97E8E541B6AD52DE8B648B85.assetBundle",
+            "mainName": "GuideAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5097a7abfd76132d5ee89e7a6a812a9e73be04566fbe5731997c3b05e23ddb80"
+        },
+        {
+            "output": "UIAsset/atlas/6210A5F55A253CACCE2A7D49D8B97A18.assetBundle",
+            "mainName": "PublicAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9c1646a889e4f2d5b6a942855b79df60e5a785adcde0fdbf89c291d63fe0176d"
+        },
+        {
+            "output": "UIAsset/atlas/65528347E0AEEBA65D2D7584DA128C9E.assetBundle",
+            "mainName": "ScientificCenter",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "911682bed36584b51a08a60cef29faf53d0f99e532136f2308569bbd535ff168"
+        },
+        {
+            "output": "UIAsset/atlas/6E2B88ABC135F3A69F948C34C4DD4F.assetBundle",
+            "mainName": "ArmToFuseAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bb2f595516c6d43707046daadcd85f27202f2097c3c5a7464a334d2b745ecfd1"
+        },
+        {
+            "output": "UIAsset/atlas/6EA31368844B0F33D5514A91C3345.assetBundle",
+            "mainName": "CreactRoleAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1a59d25b7c08a764ad1115a86bf7f781a568baed3dc30157b13898483d1eb37f"
+        },
+        {
+            "output": "UIAsset/atlas/7F211058CE7D181733C9D55E5B3331C.assetBundle",
+            "mainName": "PublicSceneAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "08962378feabc715dfff49f1c05f1276b999759ef7f1c4932a67109773534143"
+        },
+        {
+            "output": "UIAsset/atlas/7FC9491BE27B94FFCB907A38C217659C.assetBundle",
+            "mainName": "RankAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "90d7ce3ce5ead05fe164bcaf0f2dd66ee7b917c4f657c19b976f102e9c3f2d1a"
+        },
+        {
+            "output": "UIAsset/atlas/80DF7469EE41A4A594CB4658E8BB2.assetBundle",
+            "mainName": "BattleFinishOtherAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "51e10b6e28527004edf27aef92aeafcedc8066a112ef1310f7353271f296fb10"
+        },
+        {
+            "output": "UIAsset/atlas/8C71921AB2DCA51A4A9CCC538533D53.assetBundle",
+            "mainName": "WarCollegeAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7d1fd3e11706e834903420439f4def0a85d0a44ebb9c4e0502a084d122fb2f5e"
+        },
+        {
+            "output": "UIAsset/atlas/8DA7716B5CBC85C0F079755DE8451396.assetBundle",
+            "mainName": "MainCityAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "71fee1b415bf49d1c50927963b6f1d45fbf0a62b04d553e6be3eefebc138090b"
+        },
+        {
+            "output": "UIAsset/atlas/9081CD69FD97AF2255C6AC111B0C969.assetBundle",
+            "mainName": "HeroLevelUpEffect",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d1eab45a3205ab8af59e28a20db079f1dae62d227a9d46830292bb48fc684e34"
+        },
+        {
+            "output": "UIAsset/atlas/926FC4C221817548A86CA7395229C.assetBundle",
+            "mainName": "BattleRoundAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8b0314d382c514aacbea869e3d35cfb57e390d224ae7d7955ce5204f1f1b801a"
+        },
+        {
+            "output": "UIAsset/atlas/932884F61ADFEA0676674E6AE02287.assetBundle",
+            "mainName": "NewWorldAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4a48ea2bb1e7992fc32988bd7c0e22d10fe6cd4554b05e1358ac74c4a6bf13a6"
+        },
+        {
+            "output": "UIAsset/atlas/9581A21D5312ACA074EBC5E455B4FD3.assetBundle",
+            "mainName": "Army",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ed671a2a64d709e2c30a9f2d5a8024a432d708c0cf4da926164d93ca3e570aa3"
+        },
+        {
+            "output": "UIAsset/atlas/C4A46FC3E85D3C57DD97CAA2E0348D.assetBundle",
+            "mainName": "Gift",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e4b4993eb85cb4b77579a66aa805146a04b7984228a6e461a3d273c9b58dc630"
+        },
+        {
+            "output": "UIAsset/atlas/C4CE2DD103884302D4F1152ED83F0E2.assetBundle",
+            "mainName": "mission",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "10b8865bbfe38a64af0e51887d471783ae48ac30a4fbe6c2bdf1b9fdf5dd3f78"
+        },
+        {
+            "output": "UIAsset/atlas/CBCFC3D770E3AA20D5A9B56505764F3.assetBundle",
+            "mainName": "CityAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cb90999543583804e9ec08c027861e07a187daecc2bd8d2b08c99be3126b994e"
+        },
+        {
+            "output": "UIAsset/atlas/CC826B5F6BAF99BB6BF141DFF29FD4BD.assetBundle",
+            "mainName": "MagicSkillAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7581d67fbfb5101a5bf9eaaa6661d64fa2da7d39d14737142369bc116446315c"
+        },
+        {
+            "output": "UIAsset/atlas/D1DA973DE085166B5FBC3DF38ACA6B.assetBundle",
+            "mainName": "LoginScreenAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5f2d13d730685ff2d002a35b193def47c0e74297a8122c588116e4fd7f06e634"
+        },
+        {
+            "output": "UIAsset/atlas/E0C5CD7826CD484D674EAA9595FB9DC4.assetBundle",
+            "mainName": "Backpack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2269c13220efc05897be0f25a1a4092b6a232155a275ed8b2ff201370cb3ca66"
+        },
+        {
+            "output": "UIAsset/atlas/E45B553B3EFEA751A5C45D123C10DB96.assetBundle",
+            "mainName": "OtherAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cae8bd9ff3e02c3d97c17df35ff40f3b7a4d17522c3f80f79fb505545fed590e"
+        },
+        {
+            "output": "UIAsset/atlas/EC49A6428E79BD53D1AA626DCD246D34.assetBundle",
+            "mainName": "BattleAtlas",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "eadc504b23424ebf3f7bd837ae189108726414d675765ea7913889229885ec9f"
+        },
+        {
+            "output": "UIAsset/atlas/F91F74CEC5EDB14A3FF97FE9C3CFBD7.assetBundle",
+            "mainName": "Numbers",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b75673d90845d7aab7f3ef5dbbdd793931cb5b56ee3aa891c3b877ca13629118"
+        },
+        {
+            "output": "UIAsset/atlas/FCDDE1127511C29DAD5B7709A8D4648.assetBundle",
+            "mainName": "BattleFinish",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "28b79f03974b60bf5a9c6ef470354cfaf688d536b89e1e66d62bf186520d0345"
+        }
+    ],
+    "errors": []
+}

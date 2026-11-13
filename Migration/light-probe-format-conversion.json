@@ -1,0 +1,16 @@
+{
+  "asset": "Assets/Resources/Textures/LightProbes.asset",
+  "probes": 36,
+  "coefficients": 972,
+  "original_tetrahedra": 134,
+  "original_hull_rays": 36,
+  "positions_and_topology_preserved": true,
+  "legacy_class_id": 197,
+  "runtime_class_id": 258,
+  "original_sha256": "f372e8225a114a58e2a340f89104b8b1803691375184e795e0ba0feb01fe40b4",
+  "carrier_source": "/home/dev/codes/coh/coh2/herocity2-unity2017/Migration/probe-carrier-attempt-2/ProbeCarrier/LightingData.asset",
+  "legacy_layout_source": "https://docs.unity3d.com/jp/460/ScriptReference/LightProbes-coefficients.html",
+  "modern_layout_source": "https://docs.unity3d.com/2017.4/Documentation/ScriptReference/Rendering.SphericalHarmonicsL2.Index_operator.html",
+  "native_verification_pending": false,
+  "native_verification": "Verification/light-probe-format-conversion.json"
+}

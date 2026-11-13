@@ -1,0 +1,62 @@
+<UIDependenceConfig>
+	<scene ID="1_GameStart">
+    <asset Name="LoginScreenAtlas" Url="login/LoginScreenAtlas"/>
+    <asset Name="User_Register_Atlas" Url="register/User_Register_Atlas"/>
+    <asset Name="PublicAtlas" Url="publicAtlas/PublicAtlas"/>
+	</scene>
+	<scene ID="2_GameCitying">
+    <asset Name="Army" Url="army/Army"/>
+    <asset Name="PublicAtlas" Url="publicAtlas/PublicAtlas"/>
+    <asset Name="HeroHalfImage" Url="hero/HeroHalfImage"/>
+    <asset Name="hero" Url="hero/hero"/>
+    <asset Name="Backpack" Url="backpack/Backpack"/>
+    <asset Name="CityAtlas" Url="city/CityAtlas"/>
+    <asset Name="2d_PVE_Other_Atlas" Url="pveMaps/2dOther/Atlas/2d_PVE_Other_Atlas"/>
+    <asset Name="BattleFinishOtherAtlas" Url="battleFinish/BattleFinishOtherAtlas"/>
+    <asset Name="ArmToFuseAtlas" Url="armtofuseandmagictower/ArmToFuseAtlas"/>
+    <asset Name="RankAtlas" Url="rank/RankAtlas"/>
+    <asset Name="mission" Url="mission/mission"/>
+    <asset Name="NewWorldAtlas" Url="NewWorldMap/NewWorldAtlas"/>
+    <asset Name="OtherAtlas" Url="other/OtherAtlas"/>
+    <asset Name="Gift" Url="gift/Gift"/>
+    <asset Name="BattleFinish" Url="battleFinish/BattleFinish"/>
+    <asset Name="KinghtUpAtlas" Url="KinghtUp/KinghtUpAtlas"/>
+    <asset Name="Numbers" Url="city/Numbers"/>
+    <asset Name="NewWorldMinMapAtlas" Url="NewWorldMap/NewWorldMinMapAtlas"/>
+    <asset Name="ArrangAtlas" Url="arrangArmy/ArrangAtlas"/>
+    <asset Name="PVETalk" Url="pveMaps/talk/PVETalk"/>
+    <asset Name="HeroLevelUpEffect" Url="effectAtlas/HeroLevelUpEffect"/>
+    <asset Name="MissionCompleteEffect" Url="effectAtlas/MissionCompleteEffect"/>
+    <asset Name="zhangjiekaiqiAtlas" Url="city/zhangjiekaiqiAtlas"/>
+    <asset Name="MogicTowerAtlas" Url="MogicTower/MogicTowerAtlas"/>
+    <asset Name="ScientificCenter" Url="ScientificCenter/ScientificCenter"/>
+    <asset Name="MagicSkillAtlas" Url="Skill/MagicSkillAtlas"/>
+    <atlas Name="WarCollegeAtlas" Url="warcollege/WarCollegeAtlas"/>
+    <asset Name ="MainCityAtlas" Url ="MainCity/MainCityAtlas"/>
+  </scene>
+	<scene ID="4_GameRun">
+    <asset Name="ArmToFuseAtlas" Url="armtofuseandmagictower/ArmToFuseAtlas"/>
+    <asset Name="CityAtlas" Url="city/CityAtlas"/>
+    <asset Name="BattleAtlas" Url="battle/BattleAtlas"/>
+    <asset Name="BattleRoundAtlas" Url="battle/BattleRoundAtlas"/>
+    <asset Name="PublicAtlas" Url="publicAtlas/PublicAtlas"/>
+    <asset Name="BattleFinish" Url="battleFinish/BattleFinish"/>
+    <asset Name="hero" Url="hero/hero"/>
+    <asset Name="BattleFinishOtherAtlas" Url="battleFinish/BattleFinishOtherAtlas"/>
+    <asset Name="Army" Url="army/Army"/>
+    <asset Name="Backpack" Url="backpack/Backpack"/>
+    <asset Name="GuideAtlas" Url="Guide/GuideAtlas"/>
+    <asset Name="GuideOtherAtlas" Url="Guide/GuideOtherAtlas"/>
+    <asset Name="MogicTowerAtlas" Url="MogicTower/MogicTowerAtlas"/>
+	</scene>
+	<scene ID="5_CreactRole">
+    <asset Name="CreactRoleAtlas" Url="creactRolePanel/CreactRoleAtlas"/>
+    <asset Name="CreactRoleOtherAtlas" Url="creactRolePanel/CreactRoleOtherAtlas"/>
+    <asset Name="OtherAtlas" Url="other/OtherAtlas"/>
+	</scene>
+  <scene ID="public">
+    <asset Name="PublicSceneAtlas" Url="publicAtlas/PublicSceneAtlas"/>
+    <asset Name="GuideAtlas" Url="Guide/GuideAtlas"/>
+    <asset Name="GuideOtherAtlas" Url="Guide/GuideOtherAtlas"/>
+  </scene>
+</UIDependenceConfig>

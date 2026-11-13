@@ -1,0 +1,30 @@
+{
+  "observed": [
+    "Battle timeout dialog after a cold textured scene load",
+    "Remote read completed with zero bytes during reconnection",
+    "Normal return-to-login then logs an interrupted receive on intentionally closed socket"
+  ],
+  "source_evidence": {
+    "client_heartbeat_send_seconds": 10,
+    "client_heartbeat_grace_seconds": 20,
+    "local_gate_idle_timeout_seconds": 600,
+    "client_timeout_clock": "Main-thread controller compares DateTime.Now to last dispatched heartbeat reply"
+  },
+  "hypothesis": "Long local frame stalls can expire the heartbeat window before a resumed ping reply is processed",
+  "pending_changes": [
+    "Refresh the heartbeat window after a local frame gap at least one ping interval",
+    "Bind receive callbacks to their originating socket and ignore stale/intentional-close callbacks",
+    "Keep unexpected runtime socket failures visible"
+  ],
+  "planned_validation": [
+    "Natural cold-scene-load retest",
+    "Pause only the disposable client for 35 seconds after an observed heartbeat reply, resume and require fresh heartbeat with no reconnect",
+    "Normal logout and process quit while connected without callback errors"
+  ],
+  "player_build_passed": true,
+  "runtime_retest_pending": true,
+  "retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-network-20261109",
+  "controlled_pause_retest_passed": true,
+  "controlled_pause_evidence": "Verification/network-pause-regression-20261109.json",
+  "normal_logout_retest_pending": true
+}

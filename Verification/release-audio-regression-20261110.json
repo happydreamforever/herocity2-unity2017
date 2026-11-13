@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "session": "/home/dev/codes/coh/migration-runtime/linux-release-native-20261110",
+  "phases": {
+    "music-on-city": {
+      "sample_seconds": 3.7,
+      "peak_amplitude": 4938,
+      "rms_amplitude": 1733.622,
+      "nonzero_samples": 324412
+    },
+    "music-off-city": {
+      "sample_seconds": 3.7,
+      "peak_amplitude": 0,
+      "rms_amplitude": 0.0,
+      "nonzero_samples": 0
+    },
+    "music-off-map-idle": {
+      "sample_seconds": 3.8,
+      "peak_amplitude": 0,
+      "rms_amplitude": 0.0,
+      "nonzero_samples": 0
+    },
+    "walking-with-music-off": {
+      "sample_seconds": 3.8,
+      "peak_amplitude": 4645,
+      "rms_amplitude": 151.805,
+      "nonzero_samples": 26140
+    },
+    "after-walk-idle": {
+      "sample_seconds": 3.8,
+      "peak_amplitude": 0,
+      "rms_amplitude": 0.0,
+      "nonzero_samples": 0
+    }
+  },
+  "cold_cancellation_branch_directly_traced": false,
+  "note": "Actual walking motion and sound were observed; output returned to silence after stopping. The initial current-tile click is excluded."
+}

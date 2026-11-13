@@ -1,0 +1,268 @@
+fileFormatVersion: 2
+guid: 02a7d91a9b747bb42ba28b0633db0d76
+ModelImporter:
+  serializedVersion: 15
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: '210015'
+    100004: Bip01
+    100006: Bip01 Footsteps
+    100008: Bip01 Head
+    100010: Bip01 HeadNub
+    100012: Bip01 L Calf
+    100014: Bip01 L Clavicle
+    100016: Bip01 L Finger0
+    100018: Bip01 L Finger01
+    100020: Bip01 L Finger0Nub
+    100022: Bip01 L Finger1
+    100024: Bip01 L Finger11
+    100026: Bip01 L Finger1Nub
+    100028: Bip01 L Finger2
+    100030: Bip01 L Finger21
+    100032: Bip01 L Finger2Nub
+    100034: Bip01 L Finger3
+    100036: Bip01 L Finger31
+    100038: Bip01 L Finger3Nub
+    100040: Bip01 L Finger4
+    100042: Bip01 L Finger41
+    100044: Bip01 L Finger4Nub
+    100046: Bip01 L Foot
+    100048: Bip01 L Forearm
+    100050: Bip01 L Hand
+    100052: Bip01 L Thigh
+    100054: Bip01 L Toe0
+    100056: Bip01 L Toe0Nub
+    100058: Bip01 L UpperArm
+    100060: Bip01 Neck
+    100062: Bip01 Pelvis
+    100064: Bip01 R Calf
+    100066: Bip01 R Clavicle
+    100068: Bip01 R Finger0
+    100070: Bip01 R Finger01
+    100072: Bip01 R Finger0Nub
+    100074: Bip01 R Finger1
+    100076: Bip01 R Finger11
+    100078: Bip01 R Finger1Nub
+    100080: Bip01 R Finger2
+    100082: Bip01 R Finger21
+    100084: Bip01 R Finger2Nub
+    100086: Bip01 R Finger3
+    100088: Bip01 R Finger31
+    100090: Bip01 R Finger3Nub
+    100092: Bip01 R Finger4
+    100094: Bip01 R Finger41
+    100096: Bip01 R Finger4Nub
+    100098: Bip01 R Foot
+    100100: Bip01 R Forearm
+    100102: Bip01 R Hand
+    100104: Bip01 R Thigh
+    100106: Bip01 R Toe0
+    100108: Bip01 R Toe0Nub
+    100110: Bip01 R UpperArm
+    100112: Bip01 Spine
+    100114: Bip01 Spine1
+    100116: Bip02
+    100118: Bip02 Footsteps
+    100120: Bip02 Head
+    100122: Bip02 HeadNub
+    100124: Bip02 L Calf
+    100126: Bip02 L Clavicle
+    100128: Bip02 L Foot
+    100130: Bip02 L Forearm
+    100132: Bip02 L Hand
+    100134: Bip02 L HorseLink
+    100136: Bip02 L Thigh
+    100138: Bip02 L Toe0
+    100140: Bip02 L Toe0Nub
+    100142: Bip02 L UpperArm
+    100144: Bip02 Neck
+    100146: Bip02 Neck1
+    100148: Bip02 Pelvis
+    100150: Bip02 R Calf
+    100152: Bip02 R Clavicle
+    100154: Bip02 R Foot
+    100156: Bip02 R Forearm
+    100158: Bip02 R Hand
+    100160: Bip02 R HorseLink
+    100162: Bip02 R Thigh
+    100164: Bip02 R Toe0
+    100166: Bip02 R Toe0Nub
+    100168: Bip02 R UpperArm
+    100170: Bip02 Spine
+    100172: Bip02 Spine1
+    100174: Bone01
+    100176: Bone02
+    100178: Bone03
+    100180: Bone04
+    100182: Bone05
+    100184: Bone06
+    100186: Bone07
+    100188: Bone08
+    100190: Bone09
+    100192: Bone10
+    100194: Bone11
+    100196: Bone12
+    100198: Bone13
+    100200: Bone14
+    100202: Bone15
+    100204: Bone16
+    400000: //RootNode
+    400002: '210015'
+    400004: Bip01
+    400006: Bip01 Footsteps
+    400008: Bip01 Head
+    400010: Bip01 HeadNub
+    400012: Bip01 L Calf
+    400014: Bip01 L Clavicle
+    400016: Bip01 L Finger0
+    400018: Bip01 L Finger01
+    400020: Bip01 L Finger0Nub
+    400022: Bip01 L Finger1
+    400024: Bip01 L Finger11
+    400026: Bip01 L Finger1Nub
+    400028: Bip01 L Finger2
+    400030: Bip01 L Finger21
+    400032: Bip01 L Finger2Nub
+    400034: Bip01 L Finger3
+    400036: Bip01 L Finger31
+    400038: Bip01 L Finger3Nub
+    400040: Bip01 L Finger4
+    400042: Bip01 L Finger41
+    400044: Bip01 L Finger4Nub
+    400046: Bip01 L Foot
+    400048: Bip01 L Forearm
+    400050: Bip01 L Hand
+    400052: Bip01 L Thigh
+    400054: Bip01 L Toe0
+    400056: Bip01 L Toe0Nub
+    400058: Bip01 L UpperArm
+    400060: Bip01 Neck
+    400062: Bip01 Pelvis
+    400064: Bip01 R Calf
+    400066: Bip01 R Clavicle
+    400068: Bip01 R Finger0
+    400070: Bip01 R Finger01
+    400072: Bip01 R Finger0Nub
+    400074: Bip01 R Finger1
+    400076: Bip01 R Finger11
+    400078: Bip01 R Finger1Nub
+    400080: Bip01 R Finger2
+    400082: Bip01 R Finger21
+    400084: Bip01 R Finger2Nub
+    400086: Bip01 R Finger3
+    400088: Bip01 R Finger31
+    400090: Bip01 R Finger3Nub
+    400092: Bip01 R Finger4
+    400094: Bip01 R Finger41
+    400096: Bip01 R Finger4Nub
+    400098: Bip01 R Foot
+    400100: Bip01 R Forearm
+    400102: Bip01 R Hand
+    400104: Bip01 R Thigh
+    400106: Bip01 R Toe0
+    400108: Bip01 R Toe0Nub
+    400110: Bip01 R UpperArm
+    400112: Bip01 Spine
+    400114: Bip01 Spine1
+    400116: Bip02
+    400118: Bip02 Footsteps
+    400120: Bip02 Head
+    400122: Bip02 HeadNub
+    400124: Bip02 L Calf
+    400126: Bip02 L Clavicle
+    400128: Bip02 L Foot
+    400130: Bip02 L Forearm
+    400132: Bip02 L Hand
+    400134: Bip02 L HorseLink
+    400136: Bip02 L Thigh
+    400138: Bip02 L Toe0
+    400140: Bip02 L Toe0Nub
+    400142: Bip02 L UpperArm
+    400144: Bip02 Neck
+    400146: Bip02 Neck1
+    400148: Bip02 Pelvis
+    400150: Bip02 R Calf
+    400152: Bip02 R Clavicle
+    400154: Bip02 R Foot
+    400156: Bip02 R Forearm
+    400158: Bip02 R Hand
+    400160: Bip02 R HorseLink
+    400162: Bip02 R Thigh
+    400164: Bip02 R Toe0
+    400166: Bip02 R Toe0Nub
+    400168: Bip02 R UpperArm
+    400170: Bip02 Spine
+    400172: Bip02 Spine1
+    400174: Bone01
+    400176: Bone02
+    400178: Bone03
+    400180: Bone04
+    400182: Bone05
+    400184: Bone06
+    400186: Bone07
+    400188: Bone08
+    400190: Bone09
+    400192: Bone10
+    400194: Bone11
+    400196: Bone12
+    400198: Bone13
+    400200: Bone14
+    400202: Bone15
+    400204: Bone16
+    4300000: '210015'
+    7400000: Take 001
+    9500000: //RootNode
+    13700000: '210015'
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1.0
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8.0
+    secondaryUVAreaDistortion: 15.000000953674316
+    secondaryUVHardAngle: 88.0
+    secondaryUVPackMargin: 4.0
+  tangentSpace:
+    normalSmoothAngle: 60.0
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    human: []
+    skeleton: []
+    handles: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05000000074505806
+    legStretch: 0.05000000074505806
+    feetSpacing: 0.0
+    rootMotionBoneName: ''
+  lastHumanDescriptionAvatarSource:
+    instanceID: 0
+  additionalBone: 1
+  animationType: 2
+  userData: ''

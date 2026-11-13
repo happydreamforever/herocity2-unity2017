@@ -1,0 +1,3367 @@
+{
+  "aliases": {
+    "Assets/Object/Effects/Material/Purge/Purge_04.mat": "Assets/MigrationSources/c3d4152500c9/Purge_04.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_58.png": "Assets/MigrationSources/a2cb314bd1b4/xcq_tex_58.png",
+    "Assets/Object/Effects/Animation/effect_zhaohuanhuoyuansu/zhaohuan_03.anim": "Assets/Object/Effects/Animation/effect_zhaohuan/zhaohuan_07.anim",
+    "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_02.mat": "Assets/MigrationSources/e2dee2cc4837/MagicAttack2_02.mat",
+    "Assets/Object/Effects/Material/attack_Kanji/Kanji_2.mat": "Assets/MigrationSources/4fcf84a006bf/Kanji_2.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_43.png": "Assets/MigrationSources/f1befe14134e/xcq_tex_43.png",
+    "Assets/Textures/Effects_Tex/zhandou_01.png": "Assets/MigrationSources/47293de5e2b3/zhandou_01.png",
+    "Assets/Object/Effects/Material/RecoverLife/RecoverLife_02.mat": "Assets/MigrationSources/c9b44420d880/RecoverLife_02.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_16.jpg": "Assets/MigrationSources/d2960a872ad1/xcq_tex_16.jpg",
+    "Assets/Prefabs/Effects/Skill/effect_kanji.prefab": "Assets/MigrationSources/51af390b3269/effect_kanji.prefab",
+    "Assets/Textures/Effects_Tex/xcq_01.png": "Assets/MigrationSources/897dba542d79/xcq_01.png",
+    "Assets/Textures/Effects_Tex/Btex/hero/wl_ch_01.png": "Assets/MigrationSources/897dba542d79/xcq_01.png",
+    "Assets/Object/Effects/Material/AuraDefense/AuraDefense_05.mat": "Assets/MigrationSources/8a22d9d673c1/AuraDefense_05.mat",
+    "Assets/Object/Effects/Material/effect_JingLingLong/004.mat": "Assets/MigrationSources/6c78918c43af/004.mat",
+    "Assets/Object/Effects/Material/effect_JingLingLong/001.mat": "Assets/MigrationSources/69eaa006d41e/001.mat",
+    "Assets/Object/Effects/Material/RecoverLife/RecoverLife_01.mat": "Assets/Object/Effects/Material/effect_ChuanSongdian/chuansongdian_01.mat",
+    "Assets/Object/Effects/Animation/Effects_EntanglingRoots/Roots_01.anim": "Assets/MigrationSources/404ac5e62398/Roots_01.anim",
+    "Assets/Object/Effects/Animation/effect_zhaohuanhuoyuansu/zhaohuan_00.anim": "Assets/Object/Effects/Animation/effect_zhaohuan/zhaohuan_00.anim",
+    "Assets/Textures/Act_tex/wangling_yz.tga": "Assets/wangling_yz.tga",
+    "Assets/Textures/Effects_Tex/xcq_tex_103.png": "Assets/MigrationSources/edd2bbec85d6/xcq_tex_103.png",
+    "Assets/Object/Effects/Material/attack_Kanji/Kanji_6.mat": "Assets/MigrationSources/668c9cff5708/Kanji_6.mat",
+    "Assets/Object/Effects/Animation/ReduceAttack/ReduceAttack_02.anim": "Assets/MigrationSources/6478fb7d0f0d/ReduceAttack_02.anim",
+    "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_01.anim": "Assets/MigrationSources/031bf6cdb4bf/attack_L_01.anim",
+    "Assets/Prefabs/Effects/Skill/effect_JingLingLong.prefab": "Assets/MigrationSources/7bed407b3339/effect_JingLingLong.prefab",
+    "Assets/Object/Effects/Animation/attack_daji/attack_D_5.anim": "Assets/MigrationSources/97ad19f14b2c/attack_D_5.anim",
+    "Assets/Prefabs/Effects/Skill/Effects_PurifyLight.prefab": "Assets/MigrationSources/fb17d1fe0853/effects_purifylight.prefab",
+    "Assets/Textures/Effects_Tex/Atex/flow/A_flow_12_01.png": "Assets/MigrationSources/3f3e278f7b2f/A_flow_12_01.png",
+    "Assets/Textures/Effects_Tex/xcq_tex_60.png": "Assets/MigrationSources/abf52dbccd7e/xcq_tex_60.png",
+    "Assets/Object/Effects/Animation/effect_zhaohuanhuoyuansu/zhaohuan_01.anim": "Assets/Object/Effects/Animation/effect_zhaohuan/zhaohuan_01.anim",
+    "Assets/Prefabs/Effects/Skill/effect_yanjiumofa_move.prefab": "Assets/Object/Effects/Material/effect_yanjiumofa/effect_yanjiumofa_move.prefab",
+    "Assets/Object/Effects/Animation/Purge/Purge_02.anim": "Assets/MigrationSources/50bbf154a3fc/Purge_02.anim",
+    "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_06.anim": "Assets/MigrationSources/d9e63466c250/attack_L_06.anim",
+    "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_05.anim": "Assets/MigrationSources/bee0a91037c0/attack_L_05.anim",
+    "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_04.anim": "Assets/MigrationSources/8fbbec27258a/PurifyLight_04.anim",
+    "Assets/Prefabs/Effects/Skill/Effects_MagicAttacked_1.prefab": "Assets/MigrationSources/a86e0ef6aba8/effects_magicattacked_1.prefab",
+    "Assets/Textures/Effects_Tex/xcq_tex_54.png": "Assets/MigrationSources/5e1f7a8999f2/xcq_tex_54.png",
+    "Assets/Object/Effects/Animation/attack_kanji/attack_k_01.anim": "Assets/MigrationSources/56f2ddc7bd15/attack_k_01.anim",
+    "Assets/Object/Effects/Material/PurifyLight/PurifyLight_10.mat": "Assets/MigrationSources/5d8b3037e240/PurifyLight_10.mat",
+    "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_03.mat": "Assets/MigrationSources/c81aab6a76e5/MagicAttack2_03.mat",
+    "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_03.anim": "Assets/MigrationSources/ba442b6ae7c3/AuraDefense_03.anim",
+    "Assets/Object/Effects/Material/Effects_EntanglingRoots/EarthBlast.mat": "Assets/MigrationSources/be94cd02549d/EarthBlast.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_10.jpg": "Assets/MigrationSources/84c9755ddee7/xcq_tex_10.jpg",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_10.mat": "Assets/MigrationSources/10a486fa78ac/xcq_10.mat",
+    "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_03.mat": "Assets/MigrationSources/353fa3b5c152/Nengliangqiu2_03.mat",
+    "Assets/Object/Effects/Animation/ReduceDefense/ReduceDefense_03.anim": "Assets/MigrationSources/689d5ec26724/ReduceDefense_03.anim",
+    "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_06.mat": "Assets/MigrationSources/3043b3278aa2/Nengliangqiu2_06.mat",
+    "Assets/Prefabs/Effects/Skill/effect_bimeng.prefab": "Assets/MigrationSources/b9a069ecf372/effect_bimeng.prefab",
+    "Assets/Object/Effects/Material/effect_zdks/zdks_07.mat": "Assets/MigrationSources/7cd06698a56b/zdks_07.mat",
+    "Assets/Object/Effects/Animation/attack_kanji/attack_k_05.anim": "Assets/MigrationSources/f5f8226611ae/attack_k_05.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_48.png": "Assets/MigrationSources/98c3441dc01a/xcq_tex_48.png",
+    "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_03.anim": "Assets/MigrationSources/7b4709b25f47/RecoverLife_03.anim",
+    "Assets/Object/Effects/Material/Effects_BlindingAttack/Blin_01.mat": "Assets/MigrationSources/d051b21f51d7/Blin_01.mat",
+    "Assets/Object/Effects/Material/attack_Luabzhan/Luanzhan_02.mat": "Assets/MigrationSources/b323c723c011/Luanzhan_02.mat",
+    "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_01.anim": "Assets/MigrationSources/bf4ce4e8aceb/PurifyLight_01.anim",
+    "Assets/Object/Effects/Animation/Nengliangqiu_2/Nengliangqiu2_01.anim": "Assets/MigrationSources/4b0c51ad8f06/Nengliangqiu2_01.anim",
+    "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_05.mat": "Assets/MigrationSources/3ca990d7ccd3/ToxinAttack_05.mat",
+    "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_05.mat": "Assets/MigrationSources/3ca990d7ccd3/ToxinAttack_05.mat",
+    "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_02.mat": "Assets/MigrationSources/46226cbf1ab5/Effects_StabBow_02.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_31.png": "Assets/Textures/Effects_Tex/xcq_tex_30.png",
+    "Assets/Object/Effects/Material/attack_Zhan/zhan_3.mat": "Assets/MigrationSources/e326b9e1a256/zhan_3.mat",
+    "Assets/Textures/Effects_Tex/Atex/start/A_start_16.png": "Assets/MigrationSources/97c3dfedc273/A_start_16.png",
+    "Assets/Object/Effects/Model/Effects_EntanglingRoots/RootTexture.jpg": "Assets/MigrationSources/224b9fc67a46/RootTexture.jpg",
+    "Assets/Textures/Effects_Tex/Atex/ball/A_ball_21.png": "Assets/MigrationSources/ff1aed55a382/A_ball_21.png",
+    "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_04.anim": "Assets/MigrationSources/789258e33b5d/AuraDefense_04.anim",
+    "Assets/Object/Effects/Animation/Nengliangqiu_2/Nengliangqiu2_02.anim": "Assets/MigrationSources/f64376aa4864/Nengliangqiu2_02.anim",
+    "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_05.mat": "Assets/MigrationSources/5a3f5626013d/Effects_StabBow_05.mat",
+    "Assets/Object/Effects/Material/Effects_Torpor/Torpor_02.mat": "Assets/MigrationSources/158d0e6d63f5/Torpor_02.mat",
+    "Assets/Object/Effects/Model/dynpai.FBX": "Assets/MigrationSources/4f630cddae32/dynpai.FBX",
+    "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_01_2.anim": "Assets/MigrationSources/db7f4c11c265/stabbow_01_2.anim",
+    "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_02_3.anim": "Assets/MigrationSources/dc68bd6d5dd2/stabbow_02_3.anim",
+    "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_04.mat": "Assets/MigrationSources/3748a17871be/ToxinAttack_04.mat",
+    "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_04.mat": "Assets/MigrationSources/3748a17871be/ToxinAttack_04.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_59.png": "Assets/MigrationSources/fbab1a3539c4/xcq_tex_59.png",
+    "Assets/Textures/Effects_Tex/xcq_TEX_127.tga": "Assets/MigrationSources/8e5846a34ac6/xcq_TEX_127.tga",
+    "Assets/Object/Effects/Material/Purge/Purge_01.mat": "Assets/MigrationSources/dd7463e40e2e/Purge_01.mat",
+    "Assets/Object/Effects/Material/AuraDefense/AuraDefense_04.mat": "Assets/MigrationSources/d98505a7b758/AuraDefense_04.mat",
+    "Assets/Object/Effects/Animation/Nengliangqiu_1/Nengliangqiu_02.anim": "Assets/MigrationSources/41e588b3ee58/Nengliangqiu_02.anim",
+    "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_01.mat": "Assets/MigrationSources/8cc98084cbf5/MagicAttack1_01.mat",
+    "Assets/Prefabs/Effects/Skill/Effects_MagicAttacked_2.prefab": "Assets/MigrationSources/22ff9317cb49/effects_magicattacked_2.prefab",
+    "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_03.mat": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_00.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_36.png": "Assets/MigrationSources/31469c4f6f8e/xcq_tex_36.png",
+    "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_03.anim": "Assets/MigrationSources/5a739ed33ea5/attack_L_03.anim",
+    "Assets/Textures/Effects_Tex/zhandou_03.png": "Assets/MigrationSources/9d0bd2203b4c/zhandou_03.png",
+    "Assets/Object/Effects/Animation/attack_zhan/attack_z_04.anim": "Assets/MigrationSources/77763a98fe2a/attack_z_04.anim",
+    "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_04.mat": "Assets/MigrationSources/d52df3479818/MagicAttack2_04.mat",
+    "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_05.anim": "Assets/MigrationSources/2d1aecc088e5/AuraDefense_05.anim",
+    "Assets/Prefabs/Effects/Skill/Effects_EntanglingRoots.prefab": "Assets/MigrationSources/d363fa022305/effects_entanglingroots.prefab",
+    "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_01.mat": "Assets/MigrationSources/9892798eab75/ToxinAttack_01.mat",
+    "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_01.mat": "Assets/MigrationSources/9892798eab75/ToxinAttack_01.mat",
+    "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_04.mat": "Assets/MigrationSources/444ad22238ca/Nengliangqiu2_04.mat",
+    "Assets/Object/Effects/Animation/attack_daji/attack_D_6.anim": "Assets/MigrationSources/6170d4c8558a/attack_D_6.anim",
+    "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_02.mat": "Assets/MigrationSources/f00b6cb4ec57/MagicAttack1_02.mat",
+    "Assets/Object/Effects/Material/effect_JingLingLong/003.mat": "Assets/MigrationSources/b1530733e7ff/003.mat",
+    "Assets/Object/Effects/Material/attack_zhuaji/zhua_4.mat": "Assets/MigrationSources/f730c4c4f778/zhua_4.mat",
+    "Assets/Textures/Effects_Tex/xcq_TEX_39.tga": "Assets/MigrationSources/3ad8e76784be/xcq_TEX_39.tga",
+    "Assets/Textures/Effects_Tex/xcq_tex_30\u201401.png": "Assets/MigrationSources/6b62c673bc3c/xcq_tex_30\u201401.png",
+    "Assets/Object/Effects/Material/RecoverLife/RecoverLife_07.mat": "Assets/MigrationSources/ac5b3ae2a34f/RecoverLife_07.mat",
+    "Assets/Object/Effects/Animation/attack_zhuao/zhao_01.anim": "Assets/MigrationSources/37231d8860c6/zhao_01.anim",
+    "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_04.mat": "Assets/MigrationSources/071f945e225c/MagicAttack1_04.mat",
+    "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_01.anim": "Assets/MigrationSources/843b28b6aca3/RecoverLife_01.anim",
+    "Assets/Object/Effects/Model/Effects_EntanglingRoots/Roots.FBX": "Assets/MigrationSources/c39b9f462c5c/Roots.FBX",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_5.mat": "Assets/MigrationSources/c5473c1b1e32/xcq_5.mat",
+    "Assets/Prefabs/Effects/Skill/effect_zhanji.prefab": "Assets/MigrationSources/73017a4fbb38/effect_zhanji.prefab",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_2.mat": "Assets/MigrationSources/3a208a185c6d/xcq_2.mat",
+    "Assets/Object/Effects/Material/PurifyLight/PurifyLight_08.mat": "Assets/MigrationSources/e688535af561/PurifyLight_08.mat",
+    "Assets/Object/Effects/Material/RecoverLife/RecoverLife_05.mat": "Assets/MigrationSources/666379b50f71/RecoverLife_05.mat",
+    "Assets/Object/Effects/Animation/attack_ciji/attack_1.anim": "Assets/MigrationSources/847e9dc76533/attack_1.anim",
+    "Assets/Object/Effects/Model/xcq_daoguang.FBX": "Assets/MigrationSources/dc3586f4556f/xcq_daoguang.FBX",
+    "Assets/Object/Effects/Animation/attack_Baodian/Baodian_01.anim": "Assets/MigrationSources/2a9d1cdbd176/Baodian_01.anim",
+    "Assets/Object/Effects/Animation/attack_kanji/attack_k_06.anim": "Assets/MigrationSources/1edd1dd85ebd/attack_k_06.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_53.tga": "Assets/MigrationSources/3bc0ffee1fd3/xcq_tex_53.tga",
+    "Assets/Textures/Effects_Tex/xcq_tex_101.png": "Assets/MigrationSources/75a2107f957c/xcq_tex_101.png",
+    "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_02_2.anim": "Assets/MigrationSources/23c84b9bab8b/stabbow_02_2.anim",
+    "Assets/Object/Effects/Animation/attack_daji/attack_D_4.anim": "Assets/MigrationSources/2249aa065a33/attack_D_4.anim",
+    "Assets/Object/Effects/Material/AuraDefense/AuraDefense_03.mat": "Assets/MigrationSources/e7a8a207c69a/AuraDefense_03.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_29.png": "Assets/MigrationSources/b581b606fbbe/xcq_tex_29.png",
+    "Assets/Textures/Effects_Tex/xcq_tex_33.png": "Assets/MigrationSources/b114dd2293f7/xcq_tex_33.png",
+    "Assets/Object/Effects/Animation/ReduceDefense/ReduceDefense_05.anim": "Assets/MigrationSources/665dd880cb49/ReduceDefense_05.anim",
+    "Assets/Object/Effects/Model/xcq_daohen01.FBX": "Assets/MigrationSources/943a4d61d234/xcq_daohen01.FBX",
+    "Assets/Object/Effects/Material/Effects_Torpor/Torpor_01.mat": "Assets/MigrationSources/64487edae23b/Torpor_01.mat",
+    "Assets/Prefabs/Effects/Skill/Effects_ReduceDefense.prefab": "Assets/MigrationSources/c378b1b51de4/effects_reducedefense.prefab",
+    "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_09.mat": "Assets/MigrationSources/9dcdbd575037/ToxinAttack_09.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_07.png": "Assets/MigrationSources/07592f6e2cc6/xcq_tex_07.png",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_11.mat": "Assets/MigrationSources/a7bf1e8576e1/xcq_11.mat",
+    "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_01.mat": "Assets/MigrationSources/f07d8afad03b/MagicAttack2_01.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_45.png": "Assets/MigrationSources/ba7388fcc2e5/xcq_tex_45.png",
+    "Assets/Object/Effects/Animation/Nengliangqiu_1/Nengliangqiu_01.anim": "Assets/MigrationSources/8d956de1341c/Nengliangqiu_01.anim",
+    "Assets/Textures/Effects_Tex/Btex/wl_aflow_05.png": "Assets/MigrationSources/9b772f84fb34/wl_aflow_05.png",
+    "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_04.mat": "Assets/MigrationSources/1e5d1c613dd5/ReduceDefense_04.mat",
+    "Assets/Prefabs/Effects/Skill/effect_luanzhan.prefab": "Assets/MigrationSources/f22cc502624d/effect_luanzhan.prefab",
+    "Assets/Object/Effects/Material/effect_zdks/zdks_04.mat": "Assets/MigrationSources/4c2c1d19bdb1/zdks_04.mat",
+    "Assets/Object/Effects/Material/attack_Luabzhan/Luanzhan_03.mat": "Assets/MigrationSources/9006eacd427d/Luanzhan_03.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_56.png": "Assets/MigrationSources/da42cde596f5/xcq_tex_56.png",
+    "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_04.mat": "Assets/MigrationSources/7f6ca37f4ef5/Nengliangqiu_04.mat",
+    "Assets/Object/Effects/Material/PurifyLight/PurifyLight_04.mat": "Assets/MigrationSources/ae15fa20e2c5/PurifyLight_04.mat",
+    "Assets/Prefabs/Effects/Skill/Effects_BlindingAttack.prefab": "Assets/MigrationSources/2a028ee48f88/effects_blindingattack.prefab",
+    "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_03.mat": "Assets/MigrationSources/e0a3297e9fca/MagicAttack1_03.mat",
+    "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_01_1.anim": "Assets/MigrationSources/b9bfc841464a/stabbow_01_1.anim",
+    "Assets/Object/Effects/Animation/attack_daji/attack_D_2.anim": "Assets/MigrationSources/b05d6069e861/attack_D_2.anim",
+    "Assets/Object/Effects/Material/attack_zhuaji/zhua_3.mat": "Assets/MigrationSources/7b607fd66c6d/zhua_3.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_24.png": "Assets/MigrationSources/83f3965b8bde/xcq_tex_24.png",
+    "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_07.mat": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_06.mat",
+    "Assets/Object/Effects/Model/zhaohen.FBX": "Assets/MigrationSources/43b6a4bd0939/zhaohen.FBX",
+    "Assets/Object/Effects/Model/Effects_EntanglingRoots/Materials/RootTexture.mat": "Assets/MigrationSources/dc858fd019d9/RootTexture.mat",
+    "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_07.anim": "Assets/MigrationSources/e5adb6659997/PurifyLight_07.anim",
+    "Assets/Object/Effects/Material/effect_zdks/zdks_06.mat": "Assets/MigrationSources/565fe38acadf/zdks_06.mat",
+    "Assets/Object/Effects/Material/attack_zhuaji/zhua_1.mat": "Assets/MigrationSources/c15ff187a8e0/zhua_1.mat",
+    "Assets/Object/Effects/Material/attack_Zhan/zhan_4.mat": "Assets/MigrationSources/41592ae1d483/zhan_4.mat",
+    "Assets/Object/Effects/Model/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.tga": "Assets/MigrationSources/b6eeeb58cfbc/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.tga",
+    "Assets/Object/Effects/Material/attack_Zhan/zhan_1.mat": "Assets/MigrationSources/76d7a7ca1c33/zhan_1.mat",
+    "Assets/Textures/Effects_Tex/xcq_02.png": "Assets/MigrationSources/80636f4e5d5e/xcq_02.png",
+    "Assets/Textures/Effects_Tex/Atex/front/A_front_40.png": "Assets/MigrationSources/80636f4e5d5e/xcq_02.png",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_8.mat": "Assets/MigrationSources/24c82c9a25e6/xcq_8.mat",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_4.mat": "Assets/MigrationSources/7b5a2bf37c2b/xcq_4.mat",
+    "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_01_3.anim": "Assets/MigrationSources/2e88397d8bbe/stabbow_01_3.anim",
+    "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_05.mat": "Assets/MigrationSources/d963503d4860/ReduceDefense_05.mat",
+    "Assets/Prefabs/Effects/Skill/effect_GuangHuan.prefab": "Assets/Resources/Prefabs/PVE/Effects/effect_GuangHuan.prefab",
+    "Assets/Object/Effects/Animation/Effects_StabBow/Effects_StabBow_01.anim": "Assets/MigrationSources/0c4b0b585039/Effects_StabBow_01.anim",
+    "Assets/Object/Effects/Material/attack_Kanji/Kanji_7.mat": "Assets/MigrationSources/4dcd6f1e2964/Kanji_7.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_47.png": "Assets/MigrationSources/17112ec26777/xcq_tex_47.png",
+    "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_06.mat": "Assets/MigrationSources/ed09d55beb16/Effects_StabBow_06.mat",
+    "Assets/Object/Effects/Model/xcq_shizi.FBX": "Assets/MigrationSources/a79f4820f96b/xcq_shizi.FBX",
+    "Assets/Prefabs/Effects/Skill/effect_ChuanSong.prefab": "Assets/Resources/Prefabs/PVE/Single/build_chuansongmen.prefab",
+    "Assets/Object/Effects/Material/attack_Kanji/Kanji_3.mat": "Assets/MigrationSources/80e47ea6a631/Kanji_3.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_35.png": "Assets/MigrationSources/ce6ce492d1e3/xcq_tex_35.png",
+    "Assets/Object/Effects/Animation/Purge/Purge_01.anim": "Assets/MigrationSources/af93c5d1efbd/Purge_01.anim",
+    "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_03.anim": "Assets/MigrationSources/81290276ab17/stabbow_03.anim",
+    "Assets/Prefabs/Effects/Skill/Effects_AuraDefense.prefab": "Assets/MigrationSources/36feb82c2c2d/effects_auradefense.prefab",
+    "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_01.mat": "Assets/MigrationSources/6e58f7be7798/Nengliangqiu2_01.mat",
+    "Assets/Object/Effects/Animation/attack_zhan/attack_z_03.anim": "Assets/MigrationSources/212b7af067f1/attack_z_03.anim",
+    "Assets/Prefabs/Effects/Skill/effect_chuansongdian 1.prefab": "Assets/Resources/Prefabs/PVE/Effects/effect_chuansongdian 1.prefab",
+    "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_03.mat": "Assets/MigrationSources/7cf43bbd2dd4/Nengliangqiu_03.mat",
+    "Assets/Prefabs/Effects/Skill/Effects_RecoverLife.prefab": "Assets/MigrationSources/a54258bb3694/effects_recoverlife.prefab",
+    "Assets/Object/Effects/Animation/attack_daji/attack_D_3.anim": "Assets/MigrationSources/1287392b5a6e/attack_D_3.anim",
+    "Assets/Object/Effects/Model/cxq_mianpian00.FBX": "Assets/MigrationSources/a0164bdeed4c/cxq_mianpian00.FBX",
+    "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_02.anim": "Assets/MigrationSources/598db254dca2/AuraDefense_02.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_13.jpg": "Assets/MigrationSources/71d2e6939bb4/xcq_tex_13.jpg",
+    "Assets/Prefabs/jlchengqiang/men.fbx": "Assets/Prefabs/men.fbx",
+    "Assets/Object/Effects/Model/Effects_StabBow/plan_01.FBX": "Assets/MigrationSources/74a6ffdd2ebc/plan_01.FBX",
+    "Assets/Prefabs/jlchengqiang/talouxx.fbx": "Assets/Prefabs/talouxx.fbx",
+    "Assets/Textures/Effects_Tex/xcq_tex_03.png": "Assets/MigrationSources/00a8b32ee5c0/xcq_tex_10.png",
+    "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_02.anim": "Assets/MigrationSources/ca0686154bda/attack_L_02.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_40.png": "Assets/MigrationSources/ccbb26eba00f/xcq_tex_40.png",
+    "Assets/Textures/Effects_Tex/xcq_tex_41.png": "Assets/MigrationSources/1b89db08799a/xcq_tex_41.png",
+    "Assets/Object/Effects/Animation/ReduceDefense/ReduceDefense_01.anim": "Assets/MigrationSources/5c3ed90194c1/ReduceDefense_01.anim",
+    "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_04.anim": "Assets/MigrationSources/f731829e29d7/attack_L_04.anim",
+    "Assets/Object/Effects/Model/xcq_luoxuan.FBX": "Assets/MigrationSources/baf69d396b08/xcq_luoxuan.FBX",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_7.mat": "Assets/MigrationSources/cde686524876/xcq_7.mat",
+    "Assets/Object/Effects/Material/effect_zdks/zdks_03.mat": "Assets/MigrationSources/af6ca0a7b7dc/zdks_03.mat",
+    "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_02.mat": "Assets/MigrationSources/1dd3fdacb4e0/Nengliangqiu_02.mat",
+    "Assets/Textures/Effects_Tex/\u672a\u6807\u9898-1_03.png": "Assets/Textures/Effects_Tex/rwwc_03.png",
+    "Assets/Object/Effects/Material/RecoverLife/RecoverLife_06.mat": "Assets/MigrationSources/926072a694f3/RecoverLife_06.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_37.png": "Assets/MigrationSources/6428135dfde2/xcq_tex_37.png",
+    "Assets/Object/Effects/Material/attack_Zhan/zhan_6.mat": "Assets/MigrationSources/0dfa16409da4/zhan_6.mat",
+    "Assets/Object/Effects/Material/Purge/Purge_02.mat": "Assets/MigrationSources/b34ed9404c6b/Purge_02.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_42_00000.png": "Assets/MigrationSources/af97d4055231/xcq_tex_42_00000.png",
+    "Assets/Object/Effects/Animation/attack_Baodian/Baodian_02.anim": "Assets/MigrationSources/2aa27f9ccfd4/Baodian_02.anim",
+    "Assets/Object/Effects/Material/RecoverLife/RecoverLife_03.mat": "Assets/MigrationSources/c7b5e59c8d5f/RecoverLife_03.mat",
+    "Assets/Object/Effects/Material/PurifyLight/PurifyLight_03.mat": "Assets/MigrationSources/8fc831b38787/PurifyLight_03.mat",
+    "Assets/Prefabs/Effects/Skill/effect_daji.prefab": "Assets/MigrationSources/151cd285ef48/effect_daji.prefab",
+    "Assets/Object/Effects/Model/Effects_StabBow/arrow.FBX": "Assets/MigrationSources/ff64856595fe/arrow.FBX",
+    "Assets/Object/Effects/Material/PurifyLight/PurifyLight_09.mat": "Assets/MigrationSources/430256eaa92b/PurifyLight_09.mat",
+    "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_06.mat": "Assets/MigrationSources/ee4aeb66de90/Nengliangqiu_06.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_55.png": "Assets/MigrationSources/91cd29d3c16f/xcq_tex_55.png",
+    "Assets/Object/Effects/Animation/effect_zhaohuan/fa_03.anim": "Assets/Object/Effects/Animation/fa/fa_03.anim",
+    "Assets/Object/Effects/Material/attack_Kanji/Kanji_4.mat": "Assets/MigrationSources/968aaf1aceb1/Kanji_4.mat",
+    "Assets/Prefabs/Effects/Skill/Effects_ReduceAttack.prefab": "Assets/MigrationSources/729e9a638e26/effects_reduceattack.prefab",
+    "Assets/Textures/Effects_Tex/xcq_tex_11.jpg": "Assets/MigrationSources/0b7a34bf6221/xcq_tex_11.jpg",
+    "Assets/Textures/Effects_Tex/xcq_TEX_81.tga": "Assets/MigrationSources/3a6b8f241c4f/QY_TEX_47.tga",
+    "Assets/Object/Effects/Animation/attack_kanji/attack_k_03.anim": "Assets/MigrationSources/45b503a9dc9b/attack_k_03.anim",
+    "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_08.mat": "Assets/MigrationSources/0ade80fc4091/ToxinAttack_08.mat",
+    "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_05.mat": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_02.mat",
+    "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_04.anim": "Assets/MigrationSources/4fe06ade8a75/RecoverLife_04.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_49.png": "Assets/MigrationSources/d3296735adcf/xcq_tex_49.png",
+    "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_02.anim": "Assets/MigrationSources/edaeaba0b0d0/RecoverLife_02.anim",
+    "Assets/Textures/QY_Effects_Tex/QY_TEX_119.png": "Assets/Textures/Effects_Tex/QY_TEX_119.png",
+    "Assets/Object/Effects/Animation/attack_kanji/attack_k_04.anim": "Assets/MigrationSources/e6b2af3172e7/attack_k_04.anim",
+    "Assets/Prefabs/Effects/Skill/effect_cisha.prefab": "Assets/MigrationSources/bca3f9e93743/effect_cisha.prefab",
+    "Assets/Textures/Effects_Tex/xcq_04.png": "Assets/MigrationSources/274b43226484/xcq_04.png",
+    "Assets/Textures/Effects_Tex/Atex/wepon/A_weapon_27.png": "Assets/MigrationSources/274b43226484/xcq_04.png",
+    "Assets/Prefabs/Effects/Skill/Effects_Purge.prefab": "Assets/MigrationSources/539d9f246e0b/effects_purge.prefab",
+    "Assets/Object/Effects/Material/Purge/Purge_05.mat": "Assets/MigrationSources/393966651817/Purge_05.mat",
+    "Assets/Prefabs/Effects/Skill/Effects_Torpor.prefab": "Assets/MigrationSources/567c3ba86090/effects_torpor.prefab",
+    "Assets/Prefabs/Effects/Skill/Effects_StabBow.prefab": "Assets/MigrationSources/c0af38f2b26e/effects_stabbow.prefab",
+    "Assets/Object/Effects/Material/attack_Luabzhan/Luanzhan_01.mat": "Assets/MigrationSources/44dd9398525e/Luanzhan_01.mat",
+    "Assets/Object/Effects/Material/Purge/Purge_03.mat": "Assets/MigrationSources/0c6ce93a36ab/Purge_03.mat",
+    "Assets/Object/Effects/Model/Materials/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.mat": "Assets/MigrationSources/7f0a18da1c27/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.mat",
+    "Assets/Object/Effects/Material/Effects_EntanglingRoots/EarthDust.mat": "Assets/MigrationSources/c7bf19545c90/EarthDust.mat",
+    "Assets/Prefabs/Effects/Skill/Effects_MagicBow.prefab": "Assets/MigrationSources/85cd653ff9af/effects_magicbow.prefab",
+    "Assets/Prefabs/Effects/Skill/Effects_MagicAttack1..prefab": "Assets/MigrationSources/741cbda7f1fd/effects_magicattack1.prefab",
+    "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_03.mat": "Assets/MigrationSources/477ef5d10f54/Effects_StabBow_03.mat",
+    "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_01.mat": "Assets/MigrationSources/b6d440c2bb61/Nengliangqiu_01.mat",
+    "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_06.anim": "Assets/MigrationSources/9af58434f9d0/PurifyLight_06.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_32.png": "Assets/MigrationSources/acae9e35a170/xcq_tex_32.png",
+    "Assets/Object/Effects/Material/Effects_BlindingAttack/Blin_02.mat": "Assets/MigrationSources/e8e8e69b78be/Blin_02.mat",
+    "Assets/Object/Effects/Animation/attack_ciji/attack_2.anim": "Assets/MigrationSources/25eb2199d784/attack_2.anim",
+    "Assets/Prefabs/Effects/Skill/Effects_MagicAttack2.prefab": "Assets/MigrationSources/f1832a0c0f4e/effects_magicattack2.prefab",
+    "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_04.mat": "Assets/MigrationSources/eb0918b8a0ca/Effects_StabBow_04.mat",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_1.mat": "Assets/MigrationSources/02f9d58e9050/xcq_1.mat",
+    "Assets/Textures/Effects_Tex/Atex/cable/A_cable_12.png": "Assets/MigrationSources/22904f4a5f3f/A_cable_12.png",
+    "Assets/Object/Effects/Animation/attack_kanji/attack_k_02.anim": "Assets/MigrationSources/e08a9d3489a7/attack_k_02.anim",
+    "Assets/Prefabs/Effects/Skill/effect_zdks.prefab": "Assets/MigrationSources/95570f4ed1c9/effect_zdks.prefab",
+    "Assets/Object/Effects/Animation/ZDKS/zdks_02.anim": "Assets/MigrationSources/30041611b31d/zdks_02.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_09.png": "Assets/MigrationSources/1e3011a80f18/xcq_tex_09.png",
+    "Assets/Object/Effects/Material/attack_zhuaji/zhua_2.mat": "Assets/MigrationSources/b074a3e8a92b/zhua_2.mat",
+    "Assets/Object/Effects/Animation/attack_zhan/attack_z_02.anim": "Assets/MigrationSources/14c182a4e079/attack_z_02.anim",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_6.mat": "Assets/MigrationSources/edb181bbbe88/xcq_6.mat",
+    "Assets/Object/Effects/Animation/attack_ciji/attack_4.anim": "Assets/MigrationSources/8a72c7c7c10c/attack_4.anim",
+    "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_03.anim": "Assets/MigrationSources/ab25b52a5fa6/PurifyLight_03.anim",
+    "Assets/Object/Effects/Material/attack_Kanji/Kanji_5.mat": "Assets/MigrationSources/2a0e81068f4c/Kanji_5.mat",
+    "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_07.mat": "Assets/MigrationSources/06921d9f7a81/ToxinAttack_07.mat",
+    "Assets/Object/Effects/Material/AuraDefense/AuraDefense_01.mat": "Assets/MigrationSources/54a66dada677/AuraDefense_01.mat",
+    "Assets/Object/Effects/Material/attack_Daji/xcq_3.mat": "Assets/MigrationSources/6c72f6e0994b/xcq_3.mat",
+    "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_05.anim": "Assets/MigrationSources/fc4d3fa81b06/PurifyLight_05.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_69.png": "Assets/MigrationSources/1c2fdc923dac/xcq_tex_69.png",
+    "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_05.mat": "Assets/MigrationSources/d3e7e33d9110/MagicAttack2_05.mat",
+    "Assets/Object/Effects/Material/effect_JingLingLong/002.mat": "Assets/MigrationSources/a9974ad94f72/002.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_18.tga": "Assets/MigrationSources/bb2389fa1f22/xcq_tex_18.tga",
+    "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_02.mat": "Assets/MigrationSources/e3aa28b29efa/ReduceDefense_02.mat",
+    "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_02.anim": "Assets/MigrationSources/4935fed122b6/PurifyLight_02.anim",
+    "Assets/Prefabs/jlchengqiang/qiang.fbx": "Assets/Prefabs/qiang.fbx",
+    "Assets/Object/Effects/Material/effect_zdks/zdks_05.mat": "Assets/MigrationSources/f8e0d84f7b80/zdks_05.mat",
+    "Assets/Textures/Effects_Tex/xcq_tex_65.png": "Assets/MigrationSources/b144973e96c5/xcq_tex_65.png",
+    "Assets/Textures/Effects_Tex/hero/EarthBlast.png": "Assets/MigrationSources/134ac7b5ed57/EarthBlast.png",
+    "Assets/Textures/Effects_Tex/jt_002.tga": "Assets/Textures/Effects_Tex/wl_aflow_04_3.tga",
+    "Assets/Object/Effects/Material/attack_Cisha/attack_7.mat": "Assets/MigrationSources/48dee47759c3/attack_7.mat",
+    "Assets/Object/Effects/Animation/attack_zhan/attack_z_01.anim": "Assets/MigrationSources/85ca62d23062/attack_z_01.anim",
+    "Assets/Textures/Effects_Tex/xcq_tex_01.png": "Assets/MigrationSources/c18acf2208a2/xcq_tex_05.png",
+    "Assets/Object/Effects/Material/attack_Zhan/zhan_2.mat": "Assets/MigrationSources/54966cb88aec/zhan_2.mat",
+    "Assets/Object/Effects/Material/PurifyLight/PurifyLight_05.mat": "Assets/MigrationSources/7365eb4bd89f/PurifyLight_05.mat",
+    "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_00.mat": "Assets/Object/Effects/Material/fazhen/A16.mat",
+    "Assets/Object/Effects/Animation/attack_Baodian/Baodian_03.anim": "Assets/MigrationSources/12900db2cb60/Baodian_03.anim",
+    "Assets/Textures/Effects_Tex/zhandou_02.png": "Assets/MigrationSources/dfd7a6925875/zhandou_02.png",
+    "Assets/Object/Effects/Material/attack_Kanji/Kanji_1.mat": "Assets/MigrationSources/a923f0741b4a/Kanji_1.mat",
+    "Assets/Object/Effects/Material/RecoverLife/RecoverLife_04.mat": "Assets/MigrationSources/6067b4d5ddb5/RecoverLife_04.mat",
+    "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_02_1.anim": "Assets/MigrationSources/0d17cf3a8cd0/stabbow_02_1.anim",
+    "Assets/Object/Effects/Animation/attack_zhuao/zhao_02.anim": "Assets/MigrationSources/430338c52038/zhao_02.anim",
+    "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_01.mat": "Assets/MigrationSources/7d1bb5ef8810/ReduceDefense_01.mat",
+    "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_06.mat": "Assets/MigrationSources/07bd0d56ae17/ToxinAttack_06.mat",
+    "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_02.mat": "Assets/MigrationSources/e5275a04512b/Nengliangqiu2_02.mat",
+    "Assets/Object/Effects/Material/attack_Cisha/attack_6.mat": "Assets/MigrationSources/0f0fe69b6779/attack_6.mat",
+    "Assets/Object/Effects/Animation/ReduceAttack/ReduceAttack_01.anim": "Assets/MigrationSources/04942bec54e3/ReduceAttack_01.anim",
+    "Assets/Object/Effects/Material/attack_Cisha/attack_5.mat": "Assets/MigrationSources/48fe952f967e/attack_5.mat"
+  },
+  "groups": [
+    {
+      "guid": "027cc94c1d3eb4f4f9ed392532e4c877",
+      "canonical": "Assets/MigrationSources/c3d4152500c9/Purge_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Purge/Purge_04.mat",
+          "sha256": "0c62decafecb9fcfc8f8ce6af6e0d6ddc96fd2eb2dd06b39849d794222945bb2",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "02c7fb2eb85a93641b23c4dbde7e5707",
+      "canonical": "Assets/MigrationSources/a2cb314bd1b4/xcq_tex_58.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_58.png",
+          "sha256": "4da736ad191e8b58494ee6c18f5c9778980269a708c624b868e2b9c71151a1ea",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "03524ff29ccfe224e88debeb205b76c5",
+      "canonical": "Assets/Object/Effects/Animation/effect_zhaohuan/zhaohuan_07.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/effect_zhaohuanhuoyuansu/zhaohuan_03.anim",
+          "sha256": "483b2d4655e10ffef28f4632b79372d4a8bc80c6412eace3cad38a8a09ca9656",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "04fbba42c2f42f64c8b61608bafe2d11",
+      "canonical": "Assets/MigrationSources/e2dee2cc4837/MagicAttack2_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_02.mat",
+          "sha256": "df0feb178f78604767ad8a40e34b0ed41f20cb117054c73db7947073ae2dcc96",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "05105b0090daa6f4b85ce78b3e4226d8",
+      "canonical": "Assets/MigrationSources/4fcf84a006bf/Kanji_2.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Kanji/Kanji_2.mat",
+          "sha256": "f5d4ee7f3fe2a71e41617e0a33967e2d5cffb418f6a3b64370b92f8f27fefc57",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "056cd2cea27bc684192de604338723e5",
+      "canonical": "Assets/MigrationSources/f1befe14134e/xcq_tex_43.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_43.png",
+          "sha256": "04903dd4b4e0b10de9f0e29357eaff63baae7f6540c94ecab3a1b8b959d272ec",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "0699141a6dd10e54890f81010318b607",
+      "canonical": "Assets/MigrationSources/47293de5e2b3/zhandou_01.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/zhandou_01.png",
+          "sha256": "26ab98e1f8fce17c95150aafc37e9f193b07ed2885f320021b296e7e2f9ee31f",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "06a0b5c44245899459bfaf876979b127",
+      "canonical": "Assets/MigrationSources/c9b44420d880/RecoverLife_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_02.mat",
+          "sha256": "040b4549a7669d9ddcc8b1b5a307dc8304029858220c1f9f2fe8297c4e0827b2",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "06aadee147da8a543b9d83111411bf81",
+      "canonical": "Assets/MigrationSources/d2960a872ad1/xcq_tex_16.jpg",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_16.jpg",
+          "sha256": "0fe609e8a47729579c1c198199b0f8f76a7c89e4dd90bcf83922fc86cb3bce40",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "06e6657a171affc48b617b7448f14dc7",
+      "canonical": "Assets/MigrationSources/51af390b3269/effect_kanji.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_kanji.prefab",
+          "sha256": "836a0b132d7e00c211feff06e8ce6890569299fcebd8a1a7300c1b12fc74b55c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "0a402e2b04e92dd44bd63c92eaf3a868",
+      "canonical": "Assets/MigrationSources/897dba542d79/xcq_01.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_01.png",
+          "sha256": "4321ed7f63aed5d48e7c1ba57e69ec3bdc9ca5762ae789b10e9299177bfd651d",
+          "identical_bytes": true
+        },
+        {
+          "path": "Assets/Textures/Effects_Tex/Btex/hero/wl_ch_01.png",
+          "sha256": "4321ed7f63aed5d48e7c1ba57e69ec3bdc9ca5762ae789b10e9299177bfd651d",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "0af429e5ad523a945894f56eee664b1f",
+      "canonical": "Assets/MigrationSources/8a22d9d673c1/AuraDefense_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/AuraDefense/AuraDefense_05.mat",
+          "sha256": "e02596f1f4cd0a98b2fcac141449d1039a0e061b89ad35d7922bf97818c1fc63",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "0b67799bc31e08e4aab746112f4e5760",
+      "canonical": "Assets/MigrationSources/6c78918c43af/004.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_JingLingLong/004.mat",
+          "sha256": "837ba17e8d1a4a47d74ba27dd0f724f27c95ab0478b5c2d50f1be1dc54b9bac3",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "0dd44c599c0177c45b24aa916dea7394",
+      "canonical": "Assets/MigrationSources/69eaa006d41e/001.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_JingLingLong/001.mat",
+          "sha256": "416f7afed4a4997e2f238b9c698a813d4883d4a92024a540de7a52bce8914a11",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "0fc6af7c7a786bc44b7d2fc32e3913c6",
+      "canonical": "Assets/Object/Effects/Material/effect_ChuanSongdian/chuansongdian_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_01.mat",
+          "sha256": "1842c2cdabef222c8bef87ef98e923e2438586c43f91958c70cab13e57127d6d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "0fe71f6a32c78c948be08f6ed6e3235a",
+      "canonical": "Assets/MigrationSources/404ac5e62398/Roots_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_EntanglingRoots/Roots_01.anim",
+          "sha256": "a11e190204fceea244a5695a12ce8206ca8c4ac04522b61579d720489e11ce0e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "120c9ca3d403ab440850a1cc398cd905",
+      "canonical": "Assets/Object/Effects/Animation/effect_zhaohuan/zhaohuan_00.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/effect_zhaohuanhuoyuansu/zhaohuan_00.anim",
+          "sha256": "8bd246fffb1950688a018ccbcf2ca9dc1b68a730b4c51a47b4c3cfe3af6d5bd3",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "12c82517cd7ae9b48b12b8d00843dc4c",
+      "canonical": "Assets/wangling_yz.tga",
+      "versions": [
+        {
+          "path": "Assets/Textures/Act_tex/wangling_yz.tga",
+          "sha256": "e6418b93dac0e7b3228865cee714b6bac66400dbd5951b5f221d5f7c79e5e2cd",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "1353cc6faf4edfa458a938574c0337ce",
+      "canonical": "Assets/MigrationSources/edd2bbec85d6/xcq_tex_103.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_103.png",
+          "sha256": "590ab25cc3c84e9e91e872e8ffbc062cf3160694ab65535c7370517bcedd1a9c",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "1382400c50abf3e4998dde420b36f6c0",
+      "canonical": "Assets/MigrationSources/668c9cff5708/Kanji_6.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Kanji/Kanji_6.mat",
+          "sha256": "4e634aa67857ec9199c96566d89250671eb66085555b61d31bb56dbf426eb03a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "13f1f4b2ce717d84f8a7e707d4056bf6",
+      "canonical": "Assets/MigrationSources/6478fb7d0f0d/ReduceAttack_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/ReduceAttack/ReduceAttack_02.anim",
+          "sha256": "eda36f21a0bf94f114b402a051714c1959374c3fee707d998b7b40e2282a2abc",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "14bbf637c41ba0b45a0d34a3585cfa89",
+      "canonical": "Assets/MigrationSources/031bf6cdb4bf/attack_L_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_01.anim",
+          "sha256": "3239d59a587e0f0811faa57e556615f89e46291e931d9813766da30b5075b9fc",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "15e73d3215d334e42856f4d4c613272f",
+      "canonical": "Assets/MigrationSources/7bed407b3339/effect_JingLingLong.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_JingLingLong.prefab",
+          "sha256": "af5c256430f2579e476ae1bd0cfd5cc9a61f976ac6157b3ca9ec38cd9a1882f1",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "176354237e821354c9d14bfd706b09f5",
+      "canonical": "Assets/MigrationSources/97ad19f14b2c/attack_D_5.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_daji/attack_D_5.anim",
+          "sha256": "8ad1dc39733a3d1421a87a622ca649e1be0e69f13691f3517c692565f00a3269",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "18a56e10a434105489d759bc182e1dc8",
+      "canonical": "Assets/MigrationSources/fb17d1fe0853/effects_purifylight.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_PurifyLight.prefab",
+          "sha256": "89c24194642c284fc17647c53f89fbf94efc031514f44143c19d943383c769fb",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "196d4f4a65ab0db4c8d5c4adb4ea7bc5",
+      "canonical": "Assets/MigrationSources/3f3e278f7b2f/A_flow_12_01.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/Atex/flow/A_flow_12_01.png",
+          "sha256": "1df6402d8780e95a2f87fddfd64fede7a1959534a71d8fc83ea03eca819b7b53",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "1b0da3602c378ee49a30b8641f7027d7",
+      "canonical": "Assets/MigrationSources/abf52dbccd7e/xcq_tex_60.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_60.png",
+          "sha256": "a563be0b8f2320162b1f9f2d557c207eec9214a185bf00496fad8e192acb1b47",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "1c2c302192c282b43a76d232896daa96",
+      "canonical": "Assets/Object/Effects/Animation/effect_zhaohuan/zhaohuan_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/effect_zhaohuanhuoyuansu/zhaohuan_01.anim",
+          "sha256": "c4838dbdb369d6e55862007ad42e69850d0a2321b5cccd329651105fb01b9020",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "1ca085d5c90096746b7de1af8c014c68",
+      "canonical": "Assets/Object/Effects/Material/effect_yanjiumofa/effect_yanjiumofa_move.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_yanjiumofa_move.prefab",
+          "sha256": "65dcd5335ddb2a7c65a6ff16cc4f0b7c59f98bf192f655bf0897a452e3a6b1ee",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "1e74636118bdab64c8444d0d2705c0c1",
+      "canonical": "Assets/MigrationSources/50bbf154a3fc/Purge_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Purge/Purge_02.anim",
+          "sha256": "e43d553b69bd894f0c53a0f00c41cd44c1b8efc608f075ba36d836c0eb5f932d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "1f5b97e086a8a9644a685c29b83b65f7",
+      "canonical": "Assets/MigrationSources/d9e63466c250/attack_L_06.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_06.anim",
+          "sha256": "74f8646f259342a6a777ba78c7f5be5b16b95c4cef81b2af4eff7bef17411256",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "205d13a68f428ec4e8eb305acd402245",
+      "canonical": "Assets/MigrationSources/bee0a91037c0/attack_L_05.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_05.anim",
+          "sha256": "f4f0a2da33e5debf71f3fd4913087ccb60dba8d8b06092aa4bb0caeb13ad4a63",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "20a1de85480b64a44b486226aa197bbb",
+      "canonical": "Assets/MigrationSources/8fbbec27258a/PurifyLight_04.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_04.anim",
+          "sha256": "a9df9abf3ee29a4120e1283b3ca3ef2d553005542a07597247f2d77961112c8c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "20bf0eef5531bdf4db2dc1003643ea5e",
+      "canonical": "Assets/MigrationSources/a86e0ef6aba8/effects_magicattacked_1.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_MagicAttacked_1.prefab",
+          "sha256": "c716763559310beee4a393604bf630d6f45c1ddd725beac4e20dc0d133f6825d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "21ba9f617cc3b2946bf1da21123fc19a",
+      "canonical": "Assets/MigrationSources/5e1f7a8999f2/xcq_tex_54.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_54.png",
+          "sha256": "1b75791365d716f9e80bde89e5a025c7b881d6308e3c33b0701f3b88c6c21dfd",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "233396d434b94db4bb86f7e30a785593",
+      "canonical": "Assets/MigrationSources/56f2ddc7bd15/attack_k_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_kanji/attack_k_01.anim",
+          "sha256": "6ff6a50d9b4b844a7ca29f6475b88e900e53982b092488beef558c31dbb1cf02",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "23e97f4ed49bdde46a4ba2fbcd8dcfe3",
+      "canonical": "Assets/MigrationSources/5d8b3037e240/PurifyLight_10.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/PurifyLight/PurifyLight_10.mat",
+          "sha256": "7e4deed9dfeab66eddf9001353a6a0e22a8078a5d8429855ae1b05d3edd225cf",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "247ba97db210eb54cab7f8fe0a056b1e",
+      "canonical": "Assets/MigrationSources/c81aab6a76e5/MagicAttack2_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_03.mat",
+          "sha256": "1df2f703b0b85e38394e812a53c48f4ff4ed47bbd7f13b3a5cce818d3b6c4cb6",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "24c61a3f106ebcb4c91929aaf500da0c",
+      "canonical": "Assets/MigrationSources/ba442b6ae7c3/AuraDefense_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_03.anim",
+          "sha256": "994aa963fcb85f3cc0a7b240e6e7790db2159915d3927b77ed65dae1e092995f",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "2654c29f06a57e243afb99bce3390408",
+      "canonical": "Assets/MigrationSources/be94cd02549d/EarthBlast.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_EntanglingRoots/EarthBlast.mat",
+          "sha256": "edc4cd26d7817ba8d12774dd243d3c287ebdfbc0a92ce81d216e15f429699fb6",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "26f1462d6d220b04db8cda5863376e99",
+      "canonical": "Assets/MigrationSources/84c9755ddee7/xcq_tex_10.jpg",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_10.jpg",
+          "sha256": "c874e53d43e7ca150b1723886f0c48c5b6e3f8ddfd2c3ad1222b5567e12856d6",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "26f18eded585f3245bdf56a6851fcbd8",
+      "canonical": "Assets/MigrationSources/10a486fa78ac/xcq_10.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_10.mat",
+          "sha256": "71116e8e6aea8d09ca46d5ce4c1d2667aea7faa921c4e9435bb4d888d6594382",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "2bac26b8ca40b824cb95d42bbdb3413e",
+      "canonical": "Assets/MigrationSources/353fa3b5c152/Nengliangqiu2_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_03.mat",
+          "sha256": "4d46bcea16de0d505ca478ee7b2b99860c974961698ea529dbba695d257b787c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "2caed783d276830459cafaee3ea7d168",
+      "canonical": "Assets/MigrationSources/689d5ec26724/ReduceDefense_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/ReduceDefense/ReduceDefense_03.anim",
+          "sha256": "b291f34b6234ba096e09b3e29dcbfa9bc9db5e2ce79586069424ddb22cca2623",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "2cda58591e5742941925cd7854ae9b2d",
+      "canonical": "Assets/MigrationSources/3043b3278aa2/Nengliangqiu2_06.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_06.mat",
+          "sha256": "4203778174d4440356332e01a83c6bb542a8748a2445a59da88cd6b3e90366f0",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "2d971295c2296ba4c81becb5bd2d1a95",
+      "canonical": "Assets/MigrationSources/b9a069ecf372/effect_bimeng.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_bimeng.prefab",
+          "sha256": "6e28b0d3a08df05f717e6de6e529fa05c79d99a9a7a7583ed026352a09d01ecd",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "2dae9429486007d49929a0eeb0c93b11",
+      "canonical": "Assets/MigrationSources/7cd06698a56b/zdks_07.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zdks/zdks_07.mat",
+          "sha256": "4657a318a5ff9e0cfd1f2fa73a7744dd45a3a2b36db36ad613a8dda505ed3c3b",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "3134d8c0b0a908b43a124db152195e84",
+      "canonical": "Assets/MigrationSources/f5f8226611ae/attack_k_05.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_kanji/attack_k_05.anim",
+          "sha256": "ee366e74dc653afd72e8800a7df342e3b96d4bdac4581a44a4043222ca013816",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "316f58bdf8c4f164a82eb4fb647f13b6",
+      "canonical": "Assets/MigrationSources/98c3441dc01a/xcq_tex_48.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_48.png",
+          "sha256": "95d15ebe1a8ea2d43161f537f4e2765a5ac15af6483b996627c14485538717c1",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "32b8a5e11138a8740ad644578037947e",
+      "canonical": "Assets/MigrationSources/7b4709b25f47/RecoverLife_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_03.anim",
+          "sha256": "78f8b757af5918374e0e85a51118d35bad4b2bbf051d995f8afd168c99b9ed4d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "32cc72862dc7a9a42a2b1fc42067d10b",
+      "canonical": "Assets/MigrationSources/d051b21f51d7/Blin_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_BlindingAttack/Blin_01.mat",
+          "sha256": "728134528d86b8b72bd8369312b4a9d2e6d7db97d9ed6ea479f8b0a8eddf4576",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "3469e29f3fc66f049b157f3edd877b7c",
+      "canonical": "Assets/MigrationSources/b323c723c011/Luanzhan_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Luabzhan/Luanzhan_02.mat",
+          "sha256": "bed343ae4ad63bbc63638f47536456037223e4115c5adfd834e62990636567f6",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "347c021080cec80499d26d80f2a96f7c",
+      "canonical": "Assets/MigrationSources/bf4ce4e8aceb/PurifyLight_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_01.anim",
+          "sha256": "c51d101dd973e4a582538a7abc73c87432d63c1cac89a35a96cf45132833ed44",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "34d5f78db7084314f90673bb72a02ba5",
+      "canonical": "Assets/MigrationSources/4b0c51ad8f06/Nengliangqiu2_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Nengliangqiu_2/Nengliangqiu2_01.anim",
+          "sha256": "5d437fe1b47d8cad8bf57a24cc091a227cb19723b52af5659da64b6aac6b4e1d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "380bc84ccb2579542803da9a6cf2cd90",
+      "canonical": "Assets/MigrationSources/3ca990d7ccd3/ToxinAttack_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_05.mat",
+          "sha256": "feb3874f6d1f0b4bf716fcf6c5b96f84c320e331eed4042f2b1d4f235757d03e",
+          "identical_bytes": false
+        },
+        {
+          "path": "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_05.mat",
+          "sha256": "3b90bcb9caec2950459a113dce70505341dc2b9491ec6dfb67b8f9e07280bf57",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "3862866fbc907c947850aa4c4fcf282d",
+      "canonical": "Assets/MigrationSources/46226cbf1ab5/Effects_StabBow_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_02.mat",
+          "sha256": "126df404a9994dd49418aa06f8ac5d9198686b9900f40be6f6c952593e142830",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "38c678e4d284e6f43ab6b0824e7a2db5",
+      "canonical": "Assets/Textures/Effects_Tex/xcq_tex_30.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_31.png",
+          "sha256": "595693bc03ee06db8080d83c069444577b6b1b848d0f88f3a85b66d0ba00db50",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "38e122a7ae9d5ec4d9b92ad348045bea",
+      "canonical": "Assets/MigrationSources/e326b9e1a256/zhan_3.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Zhan/zhan_3.mat",
+          "sha256": "39601e6761620593f0cb4a781ff4bd960b3f3a4d7a21b6ba79ff378408556b6b",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "392171bde7ea99a41b7d88e741fcf977",
+      "canonical": "Assets/MigrationSources/97c3dfedc273/A_start_16.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/Atex/start/A_start_16.png",
+          "sha256": "2c38d7c3444438b8b494192cdd555d28e4e4f18885fd7f1c58963210bbf4d4e2",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "3a467edbcbd191a4f8118863dcb2bb69",
+      "canonical": "Assets/MigrationSources/224b9fc67a46/RootTexture.jpg",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/Effects_EntanglingRoots/RootTexture.jpg",
+          "sha256": "42fc9556b4b7c71e395d062fabcf60b9532b2f5923e94cfd6a1b519d84994c40",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "3d7bf35a86d41d143bb882502c326de5",
+      "canonical": "Assets/MigrationSources/ff1aed55a382/A_ball_21.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/Atex/ball/A_ball_21.png",
+          "sha256": "c41b79bf810f0aeeed60d3215b8696584cef17bde87440dcd0d179990e55c002",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "3e8944c0d22f2594cb3ac38ea015af5b",
+      "canonical": "Assets/MigrationSources/789258e33b5d/AuraDefense_04.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_04.anim",
+          "sha256": "bdc424c56cac5254a4e2bccac203a6a2bf575e6800c8862a68ec123c8d8ed8e8",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "3f9dd1df2f7c98640ae50c08d44fbf38",
+      "canonical": "Assets/MigrationSources/f64376aa4864/Nengliangqiu2_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Nengliangqiu_2/Nengliangqiu2_02.anim",
+          "sha256": "cac2e2b663421e48255d5bec171b76f5555bf2b2b0ab1fac87d196f452759b22",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "3fcf3540c5116d648a22b89881dc9651",
+      "canonical": "Assets/MigrationSources/5a3f5626013d/Effects_StabBow_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_05.mat",
+          "sha256": "fc0cd6eb31b35dde41a903f75df386ff4dfa6d099c461535999a781e7f249eed",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "42844a2ae25925844b1414530d5a7d3f",
+      "canonical": "Assets/MigrationSources/158d0e6d63f5/Torpor_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_Torpor/Torpor_02.mat",
+          "sha256": "e1773d74b68f20efdee6f5f11bb16ceead3b554b631334af20c64ef42b0de251",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "44b1e05521750c444b6cd8b82a75e0ea",
+      "canonical": "Assets/MigrationSources/4f630cddae32/dynpai.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/dynpai.FBX",
+          "sha256": "c4d3261975b5f5f722d45bfbf401073d2b7e894c11f6811585f695324864628f",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "450ca7ea0ef67c84b9c8c63ed20f9f8c",
+      "canonical": "Assets/MigrationSources/db7f4c11c265/stabbow_01_2.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_01_2.anim",
+          "sha256": "178beb1805eeabbfae772605da6a1d5f477c1c37e625aee0b160e687253a2f5b",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "453426786430d2e4bbc633df26af9706",
+      "canonical": "Assets/MigrationSources/dc68bd6d5dd2/stabbow_02_3.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_02_3.anim",
+          "sha256": "7dc83003ffd4189e507cecdb6a298988600db0b838b94e81a53b6be6ca27bff9",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "467dda5bbf64b8b42b458a65668721c3",
+      "canonical": "Assets/MigrationSources/3748a17871be/ToxinAttack_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_04.mat",
+          "sha256": "36030a3c87cfb57baf83b9cd505deb77969ed05ab370c84933304adad5d7be2e",
+          "identical_bytes": false
+        },
+        {
+          "path": "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_04.mat",
+          "sha256": "e4cc3186e1c28208d229f35d058238e0475352da5745bfd1af1bb4aac542f1b1",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "482b99e7d9b3ddc4ab6b94581dc9d6dd",
+      "canonical": "Assets/MigrationSources/fbab1a3539c4/xcq_tex_59.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_59.png",
+          "sha256": "5aff487e16bf45235a6affa6867c67f5198527257ca5cc972ce8daf26f76e88f",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "484352d7275066d4493fbf05fab4e77e",
+      "canonical": "Assets/MigrationSources/8e5846a34ac6/xcq_TEX_127.tga",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_TEX_127.tga",
+          "sha256": "5fcc3fcf1dbf44c89f38ebc88eb127890415f694b2ee9f49edddf66d9d13a3d7",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "48e4da4c649595e49ae46faaf2fd0669",
+      "canonical": "Assets/MigrationSources/dd7463e40e2e/Purge_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Purge/Purge_01.mat",
+          "sha256": "8b5de50e67793ee217b172255f55a8be04cfbd85dbe9ec35cae062c865dcc6c1",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "48eaa292974da9045b7bbdc13979f280",
+      "canonical": "Assets/MigrationSources/d98505a7b758/AuraDefense_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/AuraDefense/AuraDefense_04.mat",
+          "sha256": "5d8a03b5f224d1a1a5bcd455745bbc2bc60ec10b0c89ffd882ea23fe5e0eeac5",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "48ed211eefb9af44dabd211eec34cc80",
+      "canonical": "Assets/MigrationSources/41e588b3ee58/Nengliangqiu_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Nengliangqiu_1/Nengliangqiu_02.anim",
+          "sha256": "be0dd00c598fdd8de514df8d3a54197f4bf8cf46f8c1d21e32d9fcbd4c3cdd6b",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "4b3ab272f8589044d8bc8752e8156670",
+      "canonical": "Assets/MigrationSources/8cc98084cbf5/MagicAttack1_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_01.mat",
+          "sha256": "72631432c782816c02f90bbed3c1392119331e28926dc1f9d76d650bfa23a4c4",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "4bb34c1c2ea4066428dc560367cf4dfd",
+      "canonical": "Assets/MigrationSources/22ff9317cb49/effects_magicattacked_2.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_MagicAttacked_2.prefab",
+          "sha256": "ba90e91f04a2461cf75184e0dd47ff38e2ef02df0f4230a06da9a76969910abb",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "4c55135b646eea44c94e407faa6b355f",
+      "canonical": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_00.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_03.mat",
+          "sha256": "aea70dda9a867b4531d7bde34173b4e859c2f68e7d8396fa7bee5f9f791b1864",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "4da96c88fe51843489376ed2dd6546ce",
+      "canonical": "Assets/MigrationSources/31469c4f6f8e/xcq_tex_36.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_36.png",
+          "sha256": "73f45509f8277ca0aef8ebb0f2ebe7e5da53ae589280b9f4555fc89acffe7789",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "4daf76b7c3100844b9e8db0eb5ba49ce",
+      "canonical": "Assets/MigrationSources/5a739ed33ea5/attack_L_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_03.anim",
+          "sha256": "9cf64ab73ce335a836afa06affd832be6424b7ab482932bb25b6f49455790b72",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "4e0d0d98d7bb200439a39b646c028f19",
+      "canonical": "Assets/MigrationSources/9d0bd2203b4c/zhandou_03.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/zhandou_03.png",
+          "sha256": "380611991f1f479e0731e24b497cfba886b923bf0f6600e737eb7ca8c7df0000",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "4e3e45610b5f2344193f284c61b005ac",
+      "canonical": "Assets/MigrationSources/77763a98fe2a/attack_z_04.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_zhan/attack_z_04.anim",
+          "sha256": "8823c4f4b568dfe6897945e7e287094267f28a928d1963eaedbf9af4a58f6022",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "4f182761b74d3ac41b226bef19f2cf8a",
+      "canonical": "Assets/MigrationSources/d52df3479818/MagicAttack2_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_04.mat",
+          "sha256": "b2818269485facd6ed9427c8488d9984cb970ec479500505f12b49c936877023",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "50f2b607dbaefd94b838e00401cbdae8",
+      "canonical": "Assets/MigrationSources/2d1aecc088e5/AuraDefense_05.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_05.anim",
+          "sha256": "361d8b91b33a43b529039611bf91c1b38d20be1396a5af5a8412c1f3a522db80",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "50f5be61e917228458f9c7d058e6e345",
+      "canonical": "Assets/MigrationSources/d363fa022305/effects_entanglingroots.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_EntanglingRoots.prefab",
+          "sha256": "166d38c7332b94c1dba645bd5863f438e1d4ac77a012850500a16960491ef30d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "542fe0e8726f14a4cb37b0ec77b117ad",
+      "canonical": "Assets/MigrationSources/9892798eab75/ToxinAttack_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_01.mat",
+          "sha256": "d358fc88a0b452c73e0e614bf7bece79f1653eef35d525855353d77067079912",
+          "identical_bytes": false
+        },
+        {
+          "path": "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_01.mat",
+          "sha256": "974e47879545bcf3ea66ae31769da9c1f822b1431bd6337116c93653dc59f724",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "544f4e1063866434282d7c4643cf66a7",
+      "canonical": "Assets/MigrationSources/444ad22238ca/Nengliangqiu2_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_04.mat",
+          "sha256": "fdc6c72e89a844f98ceb3ea67e64d04f7b711138a94dd859752ccb81c9f6cfe1",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "56a23f81ed891444fa23e8bd2a68e2bd",
+      "canonical": "Assets/MigrationSources/6170d4c8558a/attack_D_6.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_daji/attack_D_6.anim",
+          "sha256": "99cc5511006b854d26c9581054b25780f2a53731b4ccc947cbcecc49eed9e0d3",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "56b67cdb3d864a84aad5f3f0c0f6cb20",
+      "canonical": "Assets/MigrationSources/f00b6cb4ec57/MagicAttack1_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_02.mat",
+          "sha256": "f15de0b0141feb92cfab03780ca7ecd8a2966dd999bbe5432c98d594ceda847c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5720ff40502cc7a49afcec27d6c50724",
+      "canonical": "Assets/MigrationSources/b1530733e7ff/003.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_JingLingLong/003.mat",
+          "sha256": "5299c68589b59f09cb30a143ce3021b4197cbf542c3d3b6ff1f35b263fc9a897",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "578d876d01185a541a99d08192a253a2",
+      "canonical": "Assets/MigrationSources/f730c4c4f778/zhua_4.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_zhuaji/zhua_4.mat",
+          "sha256": "6335b7974318e997f7c070d517f9b587c19fc926b584b06624152517f13cac65",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "579c2d5e95f45184dbe9c1e5b75f5a87",
+      "canonical": "Assets/MigrationSources/3ad8e76784be/xcq_TEX_39.tga",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_TEX_39.tga",
+          "sha256": "332e6fb5b3cf6c4cfbc0d48745c2a5775b02860e608c4cfe54d6fd5e558895b3",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "581c5d0a6e10c7843b6e0c2fd014348a",
+      "canonical": "Assets/MigrationSources/6b62c673bc3c/xcq_tex_30\u201401.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_30\u201401.png",
+          "sha256": "b45f55f4f0fc189067b6ebe4f3839153ba2c5e2428e92e8ccb55b3341f1eac13",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "588c2eea8ac20e240af0aad27e18ac6c",
+      "canonical": "Assets/MigrationSources/ac5b3ae2a34f/RecoverLife_07.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_07.mat",
+          "sha256": "cb516a757254be58feef82cc9106e33860ef1a22e2b88f35b792a168e8dafe08",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "58b7e9f0dc117ec4f884814fc7741ebb",
+      "canonical": "Assets/MigrationSources/37231d8860c6/zhao_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_zhuao/zhao_01.anim",
+          "sha256": "c10b8726d925323285a0908e911fa71bf80acdcb9dccedf417e9e6c09b2d9e7c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "591d40e90eb2e474ca1a03029c74ac81",
+      "canonical": "Assets/MigrationSources/071f945e225c/MagicAttack1_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_04.mat",
+          "sha256": "d22ff80e154829253209fcb738fd5a3cd6cc22a4c85ecbd2ea771c3950a7ca69",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "592be81dc7cb4c44499c5c82b1f05b4e",
+      "canonical": "Assets/MigrationSources/843b28b6aca3/RecoverLife_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_01.anim",
+          "sha256": "0bba5e7f6fb3c625141c6541e75a55c22a5048f3f05abd829f8bce9ef8c4af22",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "59b9f9034263b5744bb8e0e7a7b4567e",
+      "canonical": "Assets/MigrationSources/c39b9f462c5c/Roots.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/Effects_EntanglingRoots/Roots.FBX",
+          "sha256": "2466785df4385b5ad552b5c3f6c48e871ad05419d6a92654224a6a0726b69832",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "5ab3002acc4cb9543930b017b02104f7",
+      "canonical": "Assets/MigrationSources/c5473c1b1e32/xcq_5.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_5.mat",
+          "sha256": "2f7e4d563dc4f80316c6bb4512cb0a869521a64a690c95c845d86f54d768e6cb",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5aefe8312554db34c939dd8104d37c1c",
+      "canonical": "Assets/MigrationSources/73017a4fbb38/effect_zhanji.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_zhanji.prefab",
+          "sha256": "7caf9cd1a9878df5253aab55b9f7ef49199ebcf429b13bc0bdf7df486c9b5d6d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5b58fdc5840d8d649ac3dd2ccc0ac9ff",
+      "canonical": "Assets/MigrationSources/3a208a185c6d/xcq_2.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_2.mat",
+          "sha256": "0ca8da474e3da1c47b70deea30c70895c9c877fb3ebd633158e073efb2d2227d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5baee7038fb1d284ba718688b0e6dc73",
+      "canonical": "Assets/MigrationSources/e688535af561/PurifyLight_08.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/PurifyLight/PurifyLight_08.mat",
+          "sha256": "43768fcab2f078b1583bffd38aa5aabc0250a03f4ce0608b00b0da55f8167967",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5bcee0daefe170640a50e0632454dcd0",
+      "canonical": "Assets/MigrationSources/666379b50f71/RecoverLife_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_05.mat",
+          "sha256": "196495f3b6cb24f2b4e2374aa845fc250a37ebfbb89b6cdf8b819f07815b8102",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5c1cfd38d4aa3414b9510b5f08355317",
+      "canonical": "Assets/MigrationSources/847e9dc76533/attack_1.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_ciji/attack_1.anim",
+          "sha256": "907faae5774375ab5ea7d70b7bb2fd2c78aad510dad01d0aef6ce24692003345",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5cf842fec3184964ea6d82b927a6b3c6",
+      "canonical": "Assets/MigrationSources/dc3586f4556f/xcq_daoguang.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/xcq_daoguang.FBX",
+          "sha256": "3f581468bcf0bced643bc583945fc20a932a53db42f6a53869803344528da196",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "5d443eaa2002a234ab86a80ea873f66c",
+      "canonical": "Assets/MigrationSources/2a9d1cdbd176/Baodian_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_Baodian/Baodian_01.anim",
+          "sha256": "e1701573cd0be82f586bc7c8d76e29d6a8c90a5fff609c3c3dbaf1d4bdca4fb7",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5d749f29c4a5fd74f85a0a5f20b7d4e1",
+      "canonical": "Assets/MigrationSources/1edd1dd85ebd/attack_k_06.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_kanji/attack_k_06.anim",
+          "sha256": "4b0eb99f9ff8bfa4cf97e79c95bf5caccb1ed3565a41e06bbd106768bc8ce1ad",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5dd05506b917ea844b719b8557e74bb1",
+      "canonical": "Assets/MigrationSources/3bc0ffee1fd3/xcq_tex_53.tga",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_53.tga",
+          "sha256": "85ff9c105a2b1bad4622886f1feca8a81bf115a21eb85c65f5f9ed6593d03312",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "5e41206eaf4b78540b151e2cd0b09f46",
+      "canonical": "Assets/MigrationSources/75a2107f957c/xcq_tex_101.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_101.png",
+          "sha256": "3a3d085db304d2137c6c4ff25852181fd97203c4dc9b5672036f0c9db47e6f86",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "5e87f6754067d8240b31b14b955d8ee1",
+      "canonical": "Assets/MigrationSources/23c84b9bab8b/stabbow_02_2.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_02_2.anim",
+          "sha256": "c1d812e86df0a2a879286cae931d05e6d8b26616917f194a1eab48326ae9179e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "5ef48ba034c14cb4394d2d16c4c017be",
+      "canonical": "Assets/MigrationSources/2249aa065a33/attack_D_4.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_daji/attack_D_4.anim",
+          "sha256": "7bdd7041798254c48d2ff3383563e59c2b088427854e67fc309f6c854b10facf",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "60d240ab65b7749479fbb6b98327f03e",
+      "canonical": "Assets/MigrationSources/e7a8a207c69a/AuraDefense_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/AuraDefense/AuraDefense_03.mat",
+          "sha256": "8cc2f64ef5e9fbc58c30ce22b293bbd0d1678d486feda3eedfa3bd0d39f67d04",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "61a421c5e5e631e4fada090a2ec392c4",
+      "canonical": "Assets/MigrationSources/b581b606fbbe/xcq_tex_29.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_29.png",
+          "sha256": "4fac4954ffd02985a8b22bff2b316f8493b999e2ff2d1f163b84e19562ae1dcb",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "620c817bbc220e44ab3dbc0d26d3bf4b",
+      "canonical": "Assets/MigrationSources/b114dd2293f7/xcq_tex_33.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_33.png",
+          "sha256": "ea3caa476103b9703bd758e7d0db573dd325aacc7f7c48be8e86ce15ce18fc7b",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "651323faa77d72643ba340263a18a4ed",
+      "canonical": "Assets/MigrationSources/665dd880cb49/ReduceDefense_05.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/ReduceDefense/ReduceDefense_05.anim",
+          "sha256": "8ce021d81e42d4ab78ab96605cdccf64b6f63cf9b1f0fac58cf6ad01319add5b",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "65a3cddbc022d8a46b30fd40adc10eb7",
+      "canonical": "Assets/MigrationSources/943a4d61d234/xcq_daohen01.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/xcq_daohen01.FBX",
+          "sha256": "231ddc674da62364c5ed4448691630fb9846caaf8154cff8bc281e47598b76f9",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "65d2669783cdb3b4387c38acd191f483",
+      "canonical": "Assets/MigrationSources/64487edae23b/Torpor_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_Torpor/Torpor_01.mat",
+          "sha256": "28324f7a2dba8fe3fd88eb0c6a14408f4eedc532c0d4204f037afb9a82830fa3",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "668f35d1594255c489a9ed4d8794af64",
+      "canonical": "Assets/MigrationSources/c378b1b51de4/effects_reducedefense.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_ReduceDefense.prefab",
+          "sha256": "35f10bd537ebc93a008812231c9d67cd904041f034dcdf0487cb89f150002cd3",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "66d5e2c08f7448b42ab766843bd0ac27",
+      "canonical": "Assets/MigrationSources/9dcdbd575037/ToxinAttack_09.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_09.mat",
+          "sha256": "621eb53320fc51f7fe98af9bd33799cb46e25cd1ef75b8719d3c35951e3cbb83",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "69075e3f0be7c324493106af29b59ad1",
+      "canonical": "Assets/MigrationSources/07592f6e2cc6/xcq_tex_07.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_07.png",
+          "sha256": "239f399b21c1f4616d4e99fc4d04c3fca0865322a08fa49a0505dffeeb3483a5",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "69171111ae648424296000c46b7a8ac3",
+      "canonical": "Assets/MigrationSources/a7bf1e8576e1/xcq_11.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_11.mat",
+          "sha256": "1c9203733ac8b00bbba08b57105ba46e70c758f13b9d7359c271c0d64a110359",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "6a65efbb9beb4dd46a9fc5431031f371",
+      "canonical": "Assets/MigrationSources/f07d8afad03b/MagicAttack2_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_01.mat",
+          "sha256": "092b2ac471a8cf5cad96c533ea31d7da170b187df570de78384a6b37c3d40483",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "6b16753d40a9524449b95bd4da0fc277",
+      "canonical": "Assets/MigrationSources/ba7388fcc2e5/xcq_tex_45.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_45.png",
+          "sha256": "961e247d5b57630c3e5b23b026d93aa4c8b3591a1d9ac529ebd2a567e48a6503",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "6c24ecbeb0122864aba020800119d086",
+      "canonical": "Assets/MigrationSources/8d956de1341c/Nengliangqiu_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Nengliangqiu_1/Nengliangqiu_01.anim",
+          "sha256": "df7b43019657b2cb0dfc1c1324c7f9d984179833fa831ff533cadf20c5067112",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "6d744b89d2f03634cb722112ff2736ff",
+      "canonical": "Assets/MigrationSources/9b772f84fb34/wl_aflow_05.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/Btex/wl_aflow_05.png",
+          "sha256": "51563cee3254477401d55dd88f265d748b3562ec38201ace622d8b044d50cae1",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "6e178b95a22d7d545a503a1cd9bffc71",
+      "canonical": "Assets/MigrationSources/1e5d1c613dd5/ReduceDefense_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_04.mat",
+          "sha256": "c35df0a82cdcaaa9346f09b47ebcfc8202a014691d3f5d367cfca80fe1883d3e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "6ebff736959984044a014eb28e7dbfa1",
+      "canonical": "Assets/MigrationSources/f22cc502624d/effect_luanzhan.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_luanzhan.prefab",
+          "sha256": "6bb0427b7322de17012c6da8df81905d1bf059071cfaea7782fbcbaa0860f61c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "71b5e92ed31140749aeac6c344ec5c21",
+      "canonical": "Assets/MigrationSources/4c2c1d19bdb1/zdks_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zdks/zdks_04.mat",
+          "sha256": "f70afd067f560eaba5c4cf063e80968987072c6837cd27de39f27651039f6461",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "726cf4b420b29f2418f3b979ecf0bb36",
+      "canonical": "Assets/MigrationSources/9006eacd427d/Luanzhan_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Luabzhan/Luanzhan_03.mat",
+          "sha256": "f6b8248ce8137062d048ba3e002568b704b3588f5d8d1e44da28cd08f4448f2a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "72797b263ea7abe4fbd073fd7c9c01cb",
+      "canonical": "Assets/MigrationSources/da42cde596f5/xcq_tex_56.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_56.png",
+          "sha256": "3ba3ba07fb0d843345934ae58cd04a1c7b22cf6edc5d957512a68df1f7d1da8d",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "73f1695a0850de54f964944586251da2",
+      "canonical": "Assets/MigrationSources/7f6ca37f4ef5/Nengliangqiu_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_04.mat",
+          "sha256": "ed563bcc7415aa870aa126b0274127687fe4f81421515d2586681295a791a08e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "75407144cb7c3064c8408dbfa93b1a7d",
+      "canonical": "Assets/MigrationSources/ae15fa20e2c5/PurifyLight_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/PurifyLight/PurifyLight_04.mat",
+          "sha256": "52c9b256b4756b3eac10b57313aeb92526857583b4a6e40ecd71a24f521c4cf7",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "76e8a6503b317ab458e8172a7b61e6d2",
+      "canonical": "Assets/MigrationSources/2a028ee48f88/effects_blindingattack.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_BlindingAttack.prefab",
+          "sha256": "1e4e5c3227cef71f50761ac80afc5d248c93b7e6bdb4ced5c34be927a7387a88",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "78c4f66c88bd8134e8b6dd7f9a25230a",
+      "canonical": "Assets/MigrationSources/e0a3297e9fca/MagicAttack1_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-1/MagicAttack1_03.mat",
+          "sha256": "ef821f95dd96727cd80015a4d0d8297051ef2145e33be84864860f9aff67ad62",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "798cb38d9f087f04886675c6640b6177",
+      "canonical": "Assets/MigrationSources/b9bfc841464a/stabbow_01_1.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_01_1.anim",
+          "sha256": "02eb89d38c5a6c6a9d7a166b215d42514aa005202be9a856549d261f0c650953",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "79e651ddd61935d49a3cde433c8f2cb2",
+      "canonical": "Assets/MigrationSources/b05d6069e861/attack_D_2.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_daji/attack_D_2.anim",
+          "sha256": "c699906f7591b408e542d6fb2dc0e16c7c497b1dccb3730adec4418bc627c4ce",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "7ad08378b1d8a2f449bc2237389701f5",
+      "canonical": "Assets/MigrationSources/7b607fd66c6d/zhua_3.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_zhuaji/zhua_3.mat",
+          "sha256": "8beb1e07c42481b65c37ae5f3cddf97d3f30e14d3fb92814bc60cb4d2b73bd48",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "7bd33c1f59950344d81139399929a1cd",
+      "canonical": "Assets/MigrationSources/83f3965b8bde/xcq_tex_24.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_24.png",
+          "sha256": "27aa3fac60b4f4d3e4abd2c0043b47d9c3dc33ec8055b307208159b5a8cf01cf",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "7cc26fa26c8c012409c01333a1900228",
+      "canonical": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_06.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_07.mat",
+          "sha256": "4c709d3c79052f84ece2c007ce26bdc2e533d98f3cff74872886440ca4b12d83",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "7d7df175c2b8b264fbcb2af9b9200e40",
+      "canonical": "Assets/MigrationSources/43b6a4bd0939/zhaohen.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/zhaohen.FBX",
+          "sha256": "a87ac5e6bd4c89cc67e3779e341dd7cc18fbb8d116afad51432aef611213c275",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "7dc4992f4c0bd2a4083b7047f4e4f691",
+      "canonical": "Assets/MigrationSources/dc858fd019d9/RootTexture.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/Effects_EntanglingRoots/Materials/RootTexture.mat",
+          "sha256": "884a81a212032adaf04e81eff1abcd11dee00f0024ce9df6eab5be28a9effe71",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "7f45bcf6826c7ac4cbe6c5dd3f817063",
+      "canonical": "Assets/MigrationSources/e5adb6659997/PurifyLight_07.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_07.anim",
+          "sha256": "9a135516a1987403c66bb58709f7beb54762270f4dd81be946603347931f53f0",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "7f72cbd576ba7f248974e981b6f4f0d2",
+      "canonical": "Assets/MigrationSources/565fe38acadf/zdks_06.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zdks/zdks_06.mat",
+          "sha256": "ea850982d52677f88ff58738cfc953d2e36a8d6bd01ad7682981da7e15287e5c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "7fe61d0ce3d31ee4184d8e5fccbc2450",
+      "canonical": "Assets/MigrationSources/c15ff187a8e0/zhua_1.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_zhuaji/zhua_1.mat",
+          "sha256": "1b6d7dcd61b754bab792d6923d90f4881f7d0a4f1982d8f23b2f08d1a9ce6864",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8084e57d8e9947e47bbeb9c29d8f450f",
+      "canonical": "Assets/MigrationSources/41592ae1d483/zhan_4.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Zhan/zhan_4.mat",
+          "sha256": "31be6675b04cdd4e359d1d55b007eed82f371be339c4c646d8d820eb879c0df9",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "813a123f9e4a8604ba11b34e85474c4c",
+      "canonical": "Assets/MigrationSources/b6eeeb58cfbc/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.tga",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.tga",
+          "sha256": "de5e66435550ef64b20b49bbe49ccc22902c7bcc93db1a3b577caf1d4a2767e7",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "82b445c252cb1e9438b451066cb547f3",
+      "canonical": "Assets/MigrationSources/76d7a7ca1c33/zhan_1.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Zhan/zhan_1.mat",
+          "sha256": "b82df8faee3388d3bf00708a2b97e77804821c542933b2304a10d1bba43ad10a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "83ce6ab82030e484e8cd9cdbbaf57f69",
+      "canonical": "Assets/MigrationSources/80636f4e5d5e/xcq_02.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_02.png",
+          "sha256": "efe5bbe1051ba64f0defcd83a3b4d9fce277e486ca21749db09adfd0a2398cb4",
+          "identical_bytes": true
+        },
+        {
+          "path": "Assets/Textures/Effects_Tex/Atex/front/A_front_40.png",
+          "sha256": "efe5bbe1051ba64f0defcd83a3b4d9fce277e486ca21749db09adfd0a2398cb4",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "84450edd90bdbf94eb5792f4c4b42980",
+      "canonical": "Assets/MigrationSources/24c82c9a25e6/xcq_8.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_8.mat",
+          "sha256": "a015e385ab0a36be857914e60051deac4a1ebb3d41fe1c368ebea20120f4bb84",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "863f93c300231f04893beb3e9e77875b",
+      "canonical": "Assets/MigrationSources/7b5a2bf37c2b/xcq_4.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_4.mat",
+          "sha256": "75b760b9c7ab16ff6ea54265e52c0384f3afb70ce3035af3af1de68216301ea7",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8761a0f83f608714db3cdca96ec82b5c",
+      "canonical": "Assets/MigrationSources/2e88397d8bbe/stabbow_01_3.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_01_3.anim",
+          "sha256": "28cb78ce217764194d944c801efc0c8b2b333b0c584559a3cce3a23798febc80",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8a18213a49478454ea8b5041fbb71d68",
+      "canonical": "Assets/MigrationSources/d963503d4860/ReduceDefense_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_05.mat",
+          "sha256": "c6d0b3bc9c1e422493afc3f03bdf12ea56ba956d20456247df12df84f76c1234",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8acc373e28fce6f41adfd6e956079b93",
+      "canonical": "Assets/Resources/Prefabs/PVE/Effects/effect_GuangHuan.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_GuangHuan.prefab",
+          "sha256": "b29b8b62df6167f12991f349d9adeaeaa00d363503a415e8c08322aed7a8921c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8af168eed7b609f4a9995e2adb680038",
+      "canonical": "Assets/MigrationSources/0c4b0b585039/Effects_StabBow_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/Effects_StabBow_01.anim",
+          "sha256": "0cea43cac43cd04fe7f93d2f518e0ee81ff939cd65e506e4ee04644d37278997",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8bb7fd6852acd944bab64b7bf097923a",
+      "canonical": "Assets/MigrationSources/4dcd6f1e2964/Kanji_7.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Kanji/Kanji_7.mat",
+          "sha256": "dc8f4b48fa23f26fb73f97e7eb653495fe237fa2942bc9111f72cbb1e26f85da",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8d06ba6863ec1354ca5369fc5d9fcbbc",
+      "canonical": "Assets/MigrationSources/17112ec26777/xcq_tex_47.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_47.png",
+          "sha256": "0fb8ffceb6ad7f37cbff63fa842b1d606f75f5de153f4d7f16e0a724641317db",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "8ec4604f7e482dc4a90710e7d49b941f",
+      "canonical": "Assets/MigrationSources/ed09d55beb16/Effects_StabBow_06.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_06.mat",
+          "sha256": "764eb894a81896e7dd1a0b45bbd4c8dc48826a59ec9d7577f9138c08ff309d65",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "8fd16607c86a4004e8147e97fa329f10",
+      "canonical": "Assets/MigrationSources/a79f4820f96b/xcq_shizi.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/xcq_shizi.FBX",
+          "sha256": "2e1549c4d7d3a609f8b0a45187f340616e5ce895a3ef75f08ba730d6fdc5b3f7",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "8fd956837985ad84eb76af9abdb79d00",
+      "canonical": "Assets/Resources/Prefabs/PVE/Single/build_chuansongmen.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_ChuanSong.prefab",
+          "sha256": "c72545973c0c42683b9a0d9ae3e02ba262970d4c3e8d20d5adb913ff017c510a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "924ae84f83b9f06428bab3028f3d3f3e",
+      "canonical": "Assets/MigrationSources/80e47ea6a631/Kanji_3.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Kanji/Kanji_3.mat",
+          "sha256": "4c49f65a585b3527214c369c42f18733a06296205ab0002c6ebab035ad6a1e68",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "9356c1240a23b034881c55e6b39f6cdd",
+      "canonical": "Assets/MigrationSources/ce6ce492d1e3/xcq_tex_35.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_35.png",
+          "sha256": "abdc16973391b30804772ed13cf79abe7166c9c8cbf93e9bcb21e5ffc1e30b13",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "94b15570b0f81ad4d9179fec9c24e4d3",
+      "canonical": "Assets/MigrationSources/af93c5d1efbd/Purge_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Purge/Purge_01.anim",
+          "sha256": "564e6afb7a6b89d06b74602fc91196b81d401ce081f449e965f7468b29ae67bf",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "95a0b29af70076c4d9ff9aed3b35f747",
+      "canonical": "Assets/MigrationSources/81290276ab17/stabbow_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_03.anim",
+          "sha256": "dd6963f5f686cdacc1b5ba58951917f47a1a6a2b87a934aeca36418387d194a4",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "95d5fc417859c3f49b1c7e65feb9d6a3",
+      "canonical": "Assets/MigrationSources/36feb82c2c2d/effects_auradefense.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_AuraDefense.prefab",
+          "sha256": "c9018e20507c4d13477ccdcccd533f2d044fe8a6b75cc8ae12924a782ceda4f9",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "97f4a263e0e1ab04091087d55d2dea07",
+      "canonical": "Assets/MigrationSources/6e58f7be7798/Nengliangqiu2_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_01.mat",
+          "sha256": "83d5384501decd22600da896b868467627b9916db0851fe6d7e4cd8919a41a8e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "984c515b3ec2a0e429c4784b6ee8206e",
+      "canonical": "Assets/MigrationSources/212b7af067f1/attack_z_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_zhan/attack_z_03.anim",
+          "sha256": "c5125aeba5296adc09d40a86f307d7fc7fedba4d482e41a073ff833d128f0e9b",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "987f73c05c073fc4ab5e9d3e00c69a75",
+      "canonical": "Assets/Resources/Prefabs/PVE/Effects/effect_chuansongdian 1.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_chuansongdian 1.prefab",
+          "sha256": "001b0c2ceb558183ee21fd9a8fbcb68e9d15711f059af8b1b1dfa366370e5f67",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "98bf4187e170d4b43bd4b780ad09d6f4",
+      "canonical": "Assets/MigrationSources/7cf43bbd2dd4/Nengliangqiu_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_03.mat",
+          "sha256": "176c15adeb76ead7d9c05f0d139339c68ba7dadb496effef9e7591b071dc88b7",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "9acce3c81082f3a4e901dae26a57912a",
+      "canonical": "Assets/MigrationSources/a54258bb3694/effects_recoverlife.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_RecoverLife.prefab",
+          "sha256": "b66cc5b80164780783615485d3fd2b61c716aaad3b404cea7a72e684610cdd7d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "9d7f787f69dbf614caa414d7775c2c81",
+      "canonical": "Assets/MigrationSources/1287392b5a6e/attack_D_3.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_daji/attack_D_3.anim",
+          "sha256": "20898f340516336f98c05825a1af09a30b1c49b759630495d019e57c356c2611",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "9dd37542ec0e51445a4bdc344be6c573",
+      "canonical": "Assets/MigrationSources/a0164bdeed4c/cxq_mianpian00.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/cxq_mianpian00.FBX",
+          "sha256": "a79ede088ea7ab0c1e623319a57cbed970077a013b800b2ae128431051ec49c8",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "9e520488e00a94b4f9dd286ea052bfee",
+      "canonical": "Assets/MigrationSources/598db254dca2/AuraDefense_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/AuraDefense/AuraDefense_02.anim",
+          "sha256": "d0b30dc26351e343cd5076f65b779277bdefef64492333044ea7036d11757d4d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "a20c427537bd50b4fb066afb9ef63585",
+      "canonical": "Assets/MigrationSources/71d2e6939bb4/xcq_tex_13.jpg",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_13.jpg",
+          "sha256": "8f6fe901d9eac34f854b1f97756e4d1ff16fda1cf05cf6c7086e893ba80ea52b",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "a33a222faf25d7b4ebb4b2a79da57200",
+      "canonical": "Assets/Prefabs/men.fbx",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/jlchengqiang/men.fbx",
+          "sha256": "1929492e0ea99546859f798bc4dce3119b30d43a268e08cc7bec90e2f741b955",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "a3d70d4f9fe33264f995da251e14d55c",
+      "canonical": "Assets/MigrationSources/74a6ffdd2ebc/plan_01.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/Effects_StabBow/plan_01.FBX",
+          "sha256": "f6cd7f4bbfaa7b7bc85b1f87ae0315b1ac2ed1ce75b19d51e635eb7f834d60e2",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "a74880aefa6476046989b89f48dce688",
+      "canonical": "Assets/Prefabs/talouxx.fbx",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/jlchengqiang/talouxx.fbx",
+          "sha256": "160c5ce0af66f97c668e8288916bbe86db25e1169e9142d90d5598b3533e706e",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "a78976e698e57fe43903b061448aedc1",
+      "canonical": "Assets/MigrationSources/00a8b32ee5c0/xcq_tex_10.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_03.png",
+          "sha256": "025f3bd2d12dd35edaa4d24087af47839d54c68b3b31d5ae0f5baefa1647f724",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "a7ae712cd9759df439aeb79769ba9513",
+      "canonical": "Assets/MigrationSources/ca0686154bda/attack_L_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_02.anim",
+          "sha256": "e792da559bd411dd96d2f788c95c7e17894ff59db2124f7f8ad2f4381e14fb71",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "a82826f1596be574eabbd2093a858419",
+      "canonical": "Assets/MigrationSources/ccbb26eba00f/xcq_tex_40.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_40.png",
+          "sha256": "754b1fd95cae57b1640ec33a3f40e05cf7c588763623fca175bfdd95c0a2e2cd",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "a8d3adfeb93ae284e9b9cb445f2df1fc",
+      "canonical": "Assets/MigrationSources/1b89db08799a/xcq_tex_41.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_41.png",
+          "sha256": "8aac17d491c6135806e5b489b95aad664b11103585ccce552e2c94a497379718",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "a8fb11a5a814c1340a59c129a2522378",
+      "canonical": "Assets/MigrationSources/5c3ed90194c1/ReduceDefense_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/ReduceDefense/ReduceDefense_01.anim",
+          "sha256": "2eb5fe2462b73f5259fb86724e192b59f89874f9ae144f00014175c5a3037949",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "a99e261e72e33a94095c3e8c18f8087c",
+      "canonical": "Assets/MigrationSources/f731829e29d7/attack_L_04.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_luanzhan/attack_L_04.anim",
+          "sha256": "17406acb9ef628dadbecd41fcdceba72cca4d42196d818cfae9a15dcb8158b0a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "aac413f078200a34a8e0aa8b9acad22b",
+      "canonical": "Assets/MigrationSources/baf69d396b08/xcq_luoxuan.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/xcq_luoxuan.FBX",
+          "sha256": "88e716a8fd17db67cb88df911e816413e3a2741ead50e9a64c5fbf0239e9a34f",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "aad8d0dd5f1a382499e11ac22a6f9246",
+      "canonical": "Assets/MigrationSources/cde686524876/xcq_7.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_7.mat",
+          "sha256": "d39f907e538110a1bd64ef48a584c2592f3b7a15306f863f99b2743ad0a3ca3d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ab04750cdd0006640b0980483f37c456",
+      "canonical": "Assets/MigrationSources/af6ca0a7b7dc/zdks_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zdks/zdks_03.mat",
+          "sha256": "47ceee270be284aaf7d7cfb2d188e512edbd6bb8e33006d86ead37bc71857d87",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ab9d7797d75b60a4bbe692f8ce927a3c",
+      "canonical": "Assets/MigrationSources/1dd3fdacb4e0/Nengliangqiu_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_02.mat",
+          "sha256": "9479bdd4be46e5b4206f2760cca4b442070455e3e5957f724d5aec9f5b46e133",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ac5007383da36b44da73dae613f4de04",
+      "canonical": "Assets/Textures/Effects_Tex/rwwc_03.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/\u672a\u6807\u9898-1_03.png",
+          "sha256": "843e1ad20ec549e74331a000a4b4162da45d79767ab37da53fa0860d90e57165",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "ae5289c8eb8e4df4c94aa821cd2066cb",
+      "canonical": "Assets/MigrationSources/926072a694f3/RecoverLife_06.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_06.mat",
+          "sha256": "3cdf6d78b9d5fd4fc8defcee671daf3c2fe9a6a2f2d3c8bd95e83f5b5dcf6bec",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ae900f7b7b690b6428b09ec5eb4d0d46",
+      "canonical": "Assets/MigrationSources/6428135dfde2/xcq_tex_37.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_37.png",
+          "sha256": "ff51a97b5a2f0f662e1c5d07a88036825d251de936674b5ddc75688637fa8a6b",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "af67d90b81c720542baaa16fa80623de",
+      "canonical": "Assets/MigrationSources/0dfa16409da4/zhan_6.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Zhan/zhan_6.mat",
+          "sha256": "66a23044f28675b5da8c2ff85fb5210b4e9d20048bc5ca54a9e192681d87993f",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "af923c866d36daa43abff6a635b1a78a",
+      "canonical": "Assets/MigrationSources/b34ed9404c6b/Purge_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Purge/Purge_02.mat",
+          "sha256": "b5a179af80e88e0085a434b9268edfcdf85462185981893b2ddeaca05cf69ece",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b12b3691ade474342825825fc5d89906",
+      "canonical": "Assets/MigrationSources/af97d4055231/xcq_tex_42_00000.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_42_00000.png",
+          "sha256": "34ad4556081b6524e708c617398e94e49897fefc174df14aa916a8180d0a26d8",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "b302f9c24a879cb48a2a088a1bb9d65d",
+      "canonical": "Assets/MigrationSources/2aa27f9ccfd4/Baodian_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_Baodian/Baodian_02.anim",
+          "sha256": "0f3fa7e72fb6265219fe93cc20ba7daff2c2cacbb51fa78d022ed9dd9d60a804",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b30755085c8483e459e6c496722ee686",
+      "canonical": "Assets/MigrationSources/c7b5e59c8d5f/RecoverLife_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_03.mat",
+          "sha256": "cbefd9d54a79efdf811f57e6d90a84553ca633bfdfcae3578fc09dc2c8440d98",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b373e8a32a1d1124faaca290c84d8890",
+      "canonical": "Assets/MigrationSources/8fc831b38787/PurifyLight_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/PurifyLight/PurifyLight_03.mat",
+          "sha256": "09856b140b6ccd27b7ca60570ee4c44889cfe0b29e8e5dfba711ad043a21069a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b5a7b5775ef58644488cd1c186b64636",
+      "canonical": "Assets/MigrationSources/151cd285ef48/effect_daji.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_daji.prefab",
+          "sha256": "61ac07e7fb09915b7e10b2449851564b0fd82b6ab5714a8d23aa39c1e0932cc4",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b61373ca3f5d5504da027d279e7fab17",
+      "canonical": "Assets/MigrationSources/ff64856595fe/arrow.FBX",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/Effects_StabBow/arrow.FBX",
+          "sha256": "5614ea3371998c3cfc1840215d1e032f85c0327bdc43f096e19af959b707c694",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "b7aa057dc7dfc5c4e845201994429486",
+      "canonical": "Assets/MigrationSources/430256eaa92b/PurifyLight_09.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/PurifyLight/PurifyLight_09.mat",
+          "sha256": "43953e25897dcda4d05a656a96822e17f130697e268a982694b71aebe46d8e3e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b84c3eb1ede63bc4a96fc31a62553a69",
+      "canonical": "Assets/MigrationSources/ee4aeb66de90/Nengliangqiu_06.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_06.mat",
+          "sha256": "5779063bfdcd14a8d1fa9c825479bd37021274df166ff8eeb677b4ff57def981",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b864096bac9a47d449a680b31c14f848",
+      "canonical": "Assets/MigrationSources/91cd29d3c16f/xcq_tex_55.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_55.png",
+          "sha256": "d316787a0f060e7fc1696fac55b0c2447ad2f2facd891482e4bb2c92fb6d6ad4",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "b8b58b440d91b1b469a1706f96c1d704",
+      "canonical": "Assets/Object/Effects/Animation/fa/fa_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/effect_zhaohuan/fa_03.anim",
+          "sha256": "fa7c84a588be5db41d158ad13608a34afa7c7386b8021c0e635f2fb78595d8d7",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "b8c1e31444298754393661e04c315ab7",
+      "canonical": "Assets/MigrationSources/968aaf1aceb1/Kanji_4.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Kanji/Kanji_4.mat",
+          "sha256": "bc820fc1e3d7e1e53a1d77b815387918becdb44234d8278bd46cbbbd13f0d7df",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ba34f95991baf2749a085d2917a5af3c",
+      "canonical": "Assets/MigrationSources/729e9a638e26/effects_reduceattack.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_ReduceAttack.prefab",
+          "sha256": "c82a39cec2d84c27b240038c377450c9d8120a813c8c88d3b18472fe1ae06bd6",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "bc36015c725536a43ab974ee2097b102",
+      "canonical": "Assets/MigrationSources/0b7a34bf6221/xcq_tex_11.jpg",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_11.jpg",
+          "sha256": "06dca1caf47a28de64a00b88fd067bbd81a8c7d6183d776f4d2da5a897883831",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "bdc2d5be8ed7e1d47b6e6d07d1d244f7",
+      "canonical": "Assets/MigrationSources/3a6b8f241c4f/QY_TEX_47.tga",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_TEX_81.tga",
+          "sha256": "5fa07c1cb7ff0d10c2cc6b3b8c7dc62089abd16ddbf222669a23e2f6a46d8f06",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "be8555f10bf09a047ab4d6764abe9341",
+      "canonical": "Assets/MigrationSources/45b503a9dc9b/attack_k_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_kanji/attack_k_03.anim",
+          "sha256": "ec4fad07518a303fe00288f285c018961b8bb1c954b7e005dd09f429ff8036bc",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c08e3f46221a7ba438e73ad8abcf9824",
+      "canonical": "Assets/MigrationSources/0ade80fc4091/ToxinAttack_08.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_08.mat",
+          "sha256": "bec7fbaa27e5b39d1546950a28d1c8c41133536c4e354424f8a45d00331f18ce",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c0cb3192e722a4e4d8ebe93ff510024f",
+      "canonical": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_05.mat",
+          "sha256": "d60caf5924d3af0858ce6bd4cbf3d34e0a0a0f04ba245f38d949bbe0a7b06925",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c11291ff591b85a489de828009abbdef",
+      "canonical": "Assets/MigrationSources/4fe06ade8a75/RecoverLife_04.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_04.anim",
+          "sha256": "a0ecafdf77d1acd624dc1eea110015885f9f0ed1566783fc51267d73586f7c5a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c1af1c8af29121f469a8dab24de23bca",
+      "canonical": "Assets/MigrationSources/d3296735adcf/xcq_tex_49.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_49.png",
+          "sha256": "410ff999c90ca0f1c2cf61f89e572471d0ab5decb03ccded27d2ea2c0bdf82fa",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "c1cd0b738d6166a4396ec9e1c8de82d9",
+      "canonical": "Assets/MigrationSources/edaeaba0b0d0/RecoverLife_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/RecoverLife/RecoverLife_02.anim",
+          "sha256": "80ad6bcd14735f54dd78f5b79f28f3b1b32fbd7fc203d2db519cd4b1df00d113",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c2173069db94caa4ba67999a5bfbbddb",
+      "canonical": "Assets/Textures/Effects_Tex/QY_TEX_119.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/QY_Effects_Tex/QY_TEX_119.png",
+          "sha256": "8054d4920bfd76c8602474e5b74c51aaca342cdccd3aef76095af5612639a297",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "c23b418edf167624da4837ae7dd12ed2",
+      "canonical": "Assets/MigrationSources/e6b2af3172e7/attack_k_04.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_kanji/attack_k_04.anim",
+          "sha256": "f3f462c4d475bcc7b63d43d6ea3f46beb17f164cff8bdd68e15d2582d0a5340e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c398875e4817133498a2ecc50a28e7b5",
+      "canonical": "Assets/MigrationSources/bca3f9e93743/effect_cisha.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_cisha.prefab",
+          "sha256": "b4ced2368018aaba6b1055140f7e9f733faa93bd5b430f74773fde32761233d4",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c4384a5c433546b4682b5834f424f6b8",
+      "canonical": "Assets/MigrationSources/274b43226484/xcq_04.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_04.png",
+          "sha256": "2ef2018b2403a7fc800e9ef9da3335c63821483816b87096f2cb3dd0fe148826",
+          "identical_bytes": true
+        },
+        {
+          "path": "Assets/Textures/Effects_Tex/Atex/wepon/A_weapon_27.png",
+          "sha256": "2ef2018b2403a7fc800e9ef9da3335c63821483816b87096f2cb3dd0fe148826",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "c4a848a2697fdf546af2116f2ba5bccb",
+      "canonical": "Assets/MigrationSources/539d9f246e0b/effects_purge.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_Purge.prefab",
+          "sha256": "dec10fcea201e08f3fb2bd7fcfff91ee877864d3b4b95483fe07ac0d04768d87",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c607de11fa9c77c4bba3f0f98bfa0372",
+      "canonical": "Assets/MigrationSources/393966651817/Purge_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Purge/Purge_05.mat",
+          "sha256": "da89be1601c3dc7fb7abee00d1067deed8be7be318203ba49eb201cac817448e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c6cae7cb7d111ad4ca674492f53b4f23",
+      "canonical": "Assets/MigrationSources/567c3ba86090/effects_torpor.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_Torpor.prefab",
+          "sha256": "42bdf23355630f8305a245c08d3ef0f9be402358b7385ffe8f0a72053ec7afda",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "c7482e611f5126045a2968f5564c8d38",
+      "canonical": "Assets/MigrationSources/c0af38f2b26e/effects_stabbow.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_StabBow.prefab",
+          "sha256": "46bfbf297ff28d98e181eeae2ae1f7515bf4efb52f28fe65c9d4f2858112d912",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ca02c8b30a05b8945a7e598f2f565ac4",
+      "canonical": "Assets/MigrationSources/44dd9398525e/Luanzhan_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Luabzhan/Luanzhan_01.mat",
+          "sha256": "62d12d549f38e6252cb0e3873b4d84ba39da33c4610a6a299d8d26cc50fe72b3",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ca15af7d2e211fc4482c1f7d1daa5407",
+      "canonical": "Assets/MigrationSources/0c6ce93a36ab/Purge_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Purge/Purge_03.mat",
+          "sha256": "1c13dfc4031d8d4e2f29c25e4d1790e2ea8d594179b482b844f210dd8d6e7e57",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ca8204a3fc8a8674e89167db11850121",
+      "canonical": "Assets/MigrationSources/7f0a18da1c27/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Model/Materials/LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0.mat",
+          "sha256": "7b9758ae9ea3fd4ff8ccd4d39cbd22b9c868d5b330afcfe8349beb2df8fd47ac",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "cad8ad8cbc7169146964aa9a83b3092d",
+      "canonical": "Assets/MigrationSources/c7bf19545c90/EarthDust.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_EntanglingRoots/EarthDust.mat",
+          "sha256": "5842d1767947a45b68ea809d1f7a8dddd94f827ee87ca9098789b596ec66ea9c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "cb78107cf90bbbf42aaf8b89dc8dd683",
+      "canonical": "Assets/MigrationSources/85cd653ff9af/effects_magicbow.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_MagicBow.prefab",
+          "sha256": "e03463cac89b52a1ab38eb404c4077b754d39c9b0dc74fdfff9ac27a88df64d7",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "cc76bae3efa0e69479cddb4ca03c03cf",
+      "canonical": "Assets/MigrationSources/741cbda7f1fd/effects_magicattack1.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_MagicAttack1..prefab",
+          "sha256": "80431401af376542886075dc95ad40f79b80444cbbb089bd34cffbcc280d830c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d08b178d36cd2a94bbdc6bb4d45084cb",
+      "canonical": "Assets/MigrationSources/477ef5d10f54/Effects_StabBow_03.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_03.mat",
+          "sha256": "90886e3ea4e2b030b9afbcf698bb6935c25f4274c6fbe3a76d80c0ce8ffd0cd1",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d0d61dff58008644a8c1bf2f47fd746b",
+      "canonical": "Assets/MigrationSources/b6d440c2bb61/Nengliangqiu_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_1/Nengliangqiu_01.mat",
+          "sha256": "9a3a1c6871d4e049857fef35c7130835df25017b21e94fac9613e98d36f3a8eb",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d114ad29dc4fc9842ab1b70eaa89d9f5",
+      "canonical": "Assets/MigrationSources/9af58434f9d0/PurifyLight_06.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_06.anim",
+          "sha256": "ad412734b18f26fee8b3ff6d44af8ebfc67a4c8fc3aa5de7994b5f7afc68a615",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d2090322e1703194ebcbea56b6b480ec",
+      "canonical": "Assets/MigrationSources/acae9e35a170/xcq_tex_32.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_32.png",
+          "sha256": "d1c79ee27347f071107ff32977d7f237da080e6557778798dae28cb42b2635f2",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "d2b98b292d3fe9e4b83566a3e1474e71",
+      "canonical": "Assets/MigrationSources/e8e8e69b78be/Blin_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_BlindingAttack/Blin_02.mat",
+          "sha256": "92bab91fa954f7fb953433859a490f2f8ab304903fe4c4ef7ea2ac54c044f47e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d3decbea6a8fb294f82aacaf37ca3677",
+      "canonical": "Assets/MigrationSources/25eb2199d784/attack_2.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_ciji/attack_2.anim",
+          "sha256": "91a0f15cdf31149cdc2478a6df8648c89512272b0de92364803d326489d4dffa",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d56cbf689400d58498f799e996f75533",
+      "canonical": "Assets/MigrationSources/f1832a0c0f4e/effects_magicattack2.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/Effects_MagicAttack2.prefab",
+          "sha256": "a9f2404a9462360b6203b8586a0865fcc530824f18d0cde869fdae297c5dec9a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d57495d35ea97964bbde73561477aed8",
+      "canonical": "Assets/MigrationSources/eb0918b8a0ca/Effects_StabBow_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_04.mat",
+          "sha256": "51d5434bb93939fb8eed4a6aecb4208719408bc2b84b86bfa9124c79fc089c89",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d581c4daf445012468551e69d4b6357a",
+      "canonical": "Assets/MigrationSources/02f9d58e9050/xcq_1.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_1.mat",
+          "sha256": "c4a83efd05596f1c61c4163a091b9d6ced06698cb0ad1a54f7277b408832e9f2",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d6317dc2622c78c4a96a90a901455223",
+      "canonical": "Assets/MigrationSources/22904f4a5f3f/A_cable_12.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/Atex/cable/A_cable_12.png",
+          "sha256": "4450dd6c54f553b1c8b4b495000c85c47bfa9019b42ac41e3e07923b7359ba64",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "d71fb22488e45344b9e7e204926a692f",
+      "canonical": "Assets/MigrationSources/e08a9d3489a7/attack_k_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_kanji/attack_k_02.anim",
+          "sha256": "4182e3e25d06b129ea556a429ae5233997b730713001a152c2ba7e328ccfdbbc",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d7336d60d2ed2834bb48db5117cd93ba",
+      "canonical": "Assets/MigrationSources/95570f4ed1c9/effect_zdks.prefab",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/Effects/Skill/effect_zdks.prefab",
+          "sha256": "0b82b099057456908a95288435505f4d8eced26c573668e62a593d54a1879a65",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d75be1e1e15f42a4c98f7d8a4d2d2be3",
+      "canonical": "Assets/MigrationSources/30041611b31d/zdks_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/ZDKS/zdks_02.anim",
+          "sha256": "31b999446b48d7684e5eaec1abc7ba3726be183b6a0e45e5e366f95021985f58",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d76eeba8d0b1ec24693b43f31be79ecb",
+      "canonical": "Assets/MigrationSources/1e3011a80f18/xcq_tex_09.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_09.png",
+          "sha256": "a016734f18efc8f862e510c6cc410701f9176da8cb995874b059f4836efbc3a9",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "d816abfe901348c4589b715d735dce87",
+      "canonical": "Assets/MigrationSources/b074a3e8a92b/zhua_2.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_zhuaji/zhua_2.mat",
+          "sha256": "db3401d27860450df206e7489747392d2bb0fbfbeac22c78c6ed96169c43addb",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "d9e3c2fb0691b8f409d1d9f8aaf5b071",
+      "canonical": "Assets/MigrationSources/14c182a4e079/attack_z_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_zhan/attack_z_02.anim",
+          "sha256": "e06d2f67e947d399a58dd4089edf4b31980d960df1aa0b6bd709819c9ea9212d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "dc28a156851fbb24eac977afc7a53b91",
+      "canonical": "Assets/MigrationSources/edb181bbbe88/xcq_6.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_6.mat",
+          "sha256": "d6fb94b36df6d71c8a19f655e744b425ae00bf1db001f3d3e1938e077acd7d0c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "dc8c0e5a4a63c9b4c891f8cf118f6909",
+      "canonical": "Assets/MigrationSources/8a72c7c7c10c/attack_4.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_ciji/attack_4.anim",
+          "sha256": "bf5c4b8d8613cc1a6c948053c9eff94774c85c6b80415f74a31031c0413902a1",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "dd4723c0158fdf743876da426d2c65fe",
+      "canonical": "Assets/MigrationSources/ab25b52a5fa6/PurifyLight_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_03.anim",
+          "sha256": "a56966de9be63d11cf45c16334afdb8565c718ab8a8e8dfd73e7aaa195c3457b",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "df16ce348fe660d48a06ab708f1b9e82",
+      "canonical": "Assets/MigrationSources/2a0e81068f4c/Kanji_5.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Kanji/Kanji_5.mat",
+          "sha256": "a46a77eb50a46d21e47f8669a723de647c669471f09303ee52729856370a9676",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e2aa72dc8037f6d448006bdd4b3a8274",
+      "canonical": "Assets/MigrationSources/06921d9f7a81/ToxinAttack_07.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_07.mat",
+          "sha256": "7746d01e3ee2717882f5030d13b1e7781f99292e55737e885ee547de89a72f4c",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e43ea4ccb8285b34c8e72aa396b61666",
+      "canonical": "Assets/MigrationSources/54a66dada677/AuraDefense_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/AuraDefense/AuraDefense_01.mat",
+          "sha256": "3c873f49517341c5331fd2e74f9b8d45f961cafa880d70b35c4b064cd6846d44",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e5bd81dfc5ce9b34fbe68cc750b3ed90",
+      "canonical": "Assets/MigrationSources/6c72f6e0994b/xcq_3.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Daji/xcq_3.mat",
+          "sha256": "f94cd6981286c323cf18c9c24a4df9c407054ebb190c8eee3ecc661fcf6c6dd4",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e5d23ed03d4fc6441b56a1f04b70efc6",
+      "canonical": "Assets/MigrationSources/fc4d3fa81b06/PurifyLight_05.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_05.anim",
+          "sha256": "ffcbbe1ee47a4ea0186d94dd521d1a2df28ada5b31bd24579948346da1c4911d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e5f72b145bb0dce448bfe07d8da1cbea",
+      "canonical": "Assets/MigrationSources/1c2fdc923dac/xcq_tex_69.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_69.png",
+          "sha256": "86b9e5e15d5c8c69436a3ce6b9a881172c834ec0b0418ad73f40eac6056017e1",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "e723fa724dca8574d8f2e15c046a450f",
+      "canonical": "Assets/MigrationSources/d3e7e33d9110/MagicAttack2_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/MagicAttack-2/MagicAttack2_05.mat",
+          "sha256": "5cb65c089bf6d27770c41cd19ac88fb0acdea32daad83b41beab4ef75b041c33",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e793c7be4e9c2bd469992eef6fe9b981",
+      "canonical": "Assets/MigrationSources/a9974ad94f72/002.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_JingLingLong/002.mat",
+          "sha256": "e9b69098ecddedb39a35dc5dbe5a3d7d5dc6f990bc3b613abefdd5f48d684b13",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e8153273d57377341bf6317469dcf3b4",
+      "canonical": "Assets/MigrationSources/bb2389fa1f22/xcq_tex_18.tga",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_18.tga",
+          "sha256": "6feb2c201237f58c1f2a266bdcd63ce78db9509e14aff255f05191bed7db73c0",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "e93ec1ad149c3a8438c3585dede20582",
+      "canonical": "Assets/MigrationSources/e3aa28b29efa/ReduceDefense_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_02.mat",
+          "sha256": "054c11d517e09ccd8aa658788c02cf9e38f31b0fdc1e9907380caa9a6528fc5f",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "e98183c9551163744be375ee23d0256e",
+      "canonical": "Assets/MigrationSources/4935fed122b6/PurifyLight_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/PurifyLight/PurifyLight_02.anim",
+          "sha256": "5d3ed6e58c1bb6b0a03ad9efd9fa5e8a5adbe7247ebdba5dd8c68d7bd343439d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "eaffcb58ae8303e41a76aba019e16643",
+      "canonical": "Assets/Prefabs/qiang.fbx",
+      "versions": [
+        {
+          "path": "Assets/Prefabs/jlchengqiang/qiang.fbx",
+          "sha256": "cfee6266be841b370cbd5bf2b56817a4b180af93ad159e1799830c3d50944e2e",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "ecbb61aaacfbfaf41b57b72288efd409",
+      "canonical": "Assets/MigrationSources/f8e0d84f7b80/zdks_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zdks/zdks_05.mat",
+          "sha256": "7041c35a915568fc68544776cb4459c5540825fdfe361760a5f3a7587b010bf3",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ed81aa409cb59a245a0955f8880f3f8d",
+      "canonical": "Assets/MigrationSources/b144973e96c5/xcq_tex_65.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_65.png",
+          "sha256": "ae50a8e440b64920eba03e257ad33b39396f8dda35860451325731dd33cdf7f9",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "ede73dc618149834db2070665ff8ba50",
+      "canonical": "Assets/MigrationSources/134ac7b5ed57/EarthBlast.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/hero/EarthBlast.png",
+          "sha256": "3b8e7de68956d9ac00d99ca6fefedbc4afcd64426cd24eca514f28115af28308",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "edef0f1f90872a243a738e729e0cbaf4",
+      "canonical": "Assets/Textures/Effects_Tex/wl_aflow_04_3.tga",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/jt_002.tga",
+          "sha256": "b39d8497613660ab98ebcdce9c1035be86679bdfeb06b1ac6d4f4956a472b08b",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "eebf6a8f58cfe844796a3ffc5af98f04",
+      "canonical": "Assets/MigrationSources/48dee47759c3/attack_7.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Cisha/attack_7.mat",
+          "sha256": "de41717357aad278769ece19daed02899e82d67149c7aa81fe379da73d1bff51",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "ef48c50d226f1df43a0463ab809edd40",
+      "canonical": "Assets/MigrationSources/85ca62d23062/attack_z_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_zhan/attack_z_01.anim",
+          "sha256": "362555729a789396022c2ea82e9401726febe1a45013d2958d4af2cb962574d0",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f1026f4849efc614ea578d83f908c8ab",
+      "canonical": "Assets/MigrationSources/c18acf2208a2/xcq_tex_05.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/xcq_tex_01.png",
+          "sha256": "b933e21f8c416d684854bead94c610fad8fd2ffe78efd02afc561391a953b2b0",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f29aefcddff471540b2b14c1f3ead9b8",
+      "canonical": "Assets/MigrationSources/54966cb88aec/zhan_2.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Zhan/zhan_2.mat",
+          "sha256": "66c41877434312f1add96b17e8cdf3bef1e50c8710bc1778b77373ce88250ccd",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f31cc6248ee9aef4eb0f70de1e718fbd",
+      "canonical": "Assets/MigrationSources/7365eb4bd89f/PurifyLight_05.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/PurifyLight/PurifyLight_05.mat",
+          "sha256": "bc45e42cdb7e4f5e873f1e476073f4516d285be2ebda4eaf1fa72a675adcbd0a",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f463e63665759324a9e5df66a85f99d6",
+      "canonical": "Assets/Object/Effects/Material/fazhen/A16.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_00.mat",
+          "sha256": "a7cc09556100dd831ceb555b3eec96ccd380a595739bbb825163f60883470624",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f54b504b21218b54ca54e151c5de32e6",
+      "canonical": "Assets/MigrationSources/12900db2cb60/Baodian_03.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_Baodian/Baodian_03.anim",
+          "sha256": "b4a6333bbdbf8bcfe1c9c97a5ec3e10e678eb02743cd9d9f6fcbf6dd0a6c62a0",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f83944b07108b2f479201ded99bdf041",
+      "canonical": "Assets/MigrationSources/dfd7a6925875/zhandou_02.png",
+      "versions": [
+        {
+          "path": "Assets/Textures/Effects_Tex/zhandou_02.png",
+          "sha256": "3e7c41527c7ee13b0662315116044252a3e1a34b13e95a6a32479a1550c71054",
+          "identical_bytes": true
+        }
+      ]
+    },
+    {
+      "guid": "f8738cc5d7f093d44b7ecaaf8f70daf7",
+      "canonical": "Assets/MigrationSources/a923f0741b4a/Kanji_1.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Kanji/Kanji_1.mat",
+          "sha256": "9abc50ae4d6c5ce7b6c3954cc6c6f57fd0688c6243053ff53fa71834667a422d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f8f61cb363858914bac2ad11b55f8b3d",
+      "canonical": "Assets/MigrationSources/6067b4d5ddb5/RecoverLife_04.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_04.mat",
+          "sha256": "192c5567b3d8971b21cf5fcd3de80a608ba9945baeb0774db6be37ab254aab87",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f995b149ee8d6694e8017d79a80cf374",
+      "canonical": "Assets/MigrationSources/0d17cf3a8cd0/stabbow_02_1.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/Effects_StabBow/stabbow_02_1.anim",
+          "sha256": "9c201e6a687df7526957cadea6b173caa23b0213365cc59df33e2a6f60c8265e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "f9cfe15a5852d75469efe4f4f6d93c85",
+      "canonical": "Assets/MigrationSources/430338c52038/zhao_02.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/attack_zhuao/zhao_02.anim",
+          "sha256": "d58ab6727991504ba62cc2180d96c1a0426d15d608f584a86a837e86b5c0f653",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "fa9ee3bb70bd90f44a6c7b44866bb94b",
+      "canonical": "Assets/MigrationSources/7d1bb5ef8810/ReduceDefense_01.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/ReduceDefense/ReduceDefense_01.mat",
+          "sha256": "1a3c2c1611cfac2a72783d8ee72503359d4ce456b7e1113572087bb289b08d0d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "fbcefc70770fc2545be19275172de729",
+      "canonical": "Assets/MigrationSources/07bd0d56ae17/ToxinAttack_06.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Effects_ReduceAttack/ToxinAttack_06.mat",
+          "sha256": "45135c63d0e62ac3beae3d4ece642b367358e035fc20599e4f790a3661b78e1e",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "fc72efa0c01255b46b882c2ee834ae08",
+      "canonical": "Assets/MigrationSources/e5275a04512b/Nengliangqiu2_02.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/Nengliangqiu_2/Nengliangqiu2_02.mat",
+          "sha256": "b09ff53c294fcfc611d0e0fea85a6e9fe92b7ec7e2731d2c299aaec9a0f68e56",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "fd3299073f952574abea31184008e653",
+      "canonical": "Assets/MigrationSources/0f0fe69b6779/attack_6.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Cisha/attack_6.mat",
+          "sha256": "074c55e600f453a98e2e5b3c89873a527caa142ccce6b428a9838c3303f8580d",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "fd69c371630f4d24dac47cb0d0926893",
+      "canonical": "Assets/MigrationSources/04942bec54e3/ReduceAttack_01.anim",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Animation/ReduceAttack/ReduceAttack_01.anim",
+          "sha256": "e22ade6cc4d03926b5f68e7c967e20df808d1106f242a6e79eef6a14c99278b7",
+          "identical_bytes": false
+        }
+      ]
+    },
+    {
+      "guid": "fe5e1a6bd263aac4d9c0cffa126758bd",
+      "canonical": "Assets/MigrationSources/48fe952f967e/attack_5.mat",
+      "versions": [
+        {
+          "path": "Assets/Object/Effects/Material/attack_Cisha/attack_5.mat",
+          "sha256": "11d83a0704d976a404422e7cc3aaded6ffcef8e4b1f1507cc32ec9a278fca000",
+          "identical_bytes": false
+        }
+      ]
+    }
+  ],
+  "variant_fidelity_review_complete": false
+}

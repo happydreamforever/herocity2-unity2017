@@ -1,0 +1,132 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/win64-release-battle-variants-20261112/player.log",
+  "exception_count": 6,
+  "exception_types": [
+    "NullReferenceException",
+    "System.NullReferenceException"
+  ],
+  "exceptions": [
+    {
+      "type": "System.NullReferenceException",
+      "line": 2517,
+      "stack": [
+        "at ReceiveMessageOfFight.OnGroupAttackMessage (MessageBody messageBody) [0x0002a] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00014] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00021] in <9253a8b0cca24e39b33ede3707a8892f>:0 ,45152"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 2590,
+      "stack": [
+        "at ReceiveMessageOfFight.OnGroupAttackMessage (MessageBody messageBody) [0x0002a] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00014] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00021] in <9253a8b0cca24e39b33ede3707a8892f>:0 ,45152"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 2915,
+      "stack": [
+        "at TheSiegeOfBattle.ArrowTowerAttack (System.Int32 groupId, System.Int32 attackedGroupId, System.String destGroupId) [0x0002c] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at TheSiegeOfBattle.ReveObjectInfo (System.Int32 groupId, System.String destGroupId) [0x00075] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at AttackToFight.ArmyMoveAndAttack (System.Int32 attackGroupId, System.String destGroupId, System.Int32 startX, System.Int32 startY, System.Int32 endX, System.Int32 endY, System.String skillId, System.String armyMovePath) [0x000a3] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at ReceiveMessageOfFight.OnGroupAttackMessage (MessageBody messageBody) [0x0008d] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00014] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00021] in <9253a8b0cca24e39b33ede3707a8892f>:0 ,45152"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 2953,
+      "stack": [
+        "at TheSiegeOfBattle.ArrowTowerAttack (System.Int32 groupId, System.Int32 attackedGroupId, System.String destGroupId) [0x0002c] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at TheSiegeOfBattle.ReveObjectInfo (System.Int32 groupId, System.String destGroupId) [0x00075] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at AttackToFight.ArmyMoveAndAttack (System.Int32 attackGroupId, System.String destGroupId, System.Int32 startX, System.Int32 startY, System.Int32 endX, System.Int32 endY, System.String skillId, System.String armyMovePath) [0x000a3] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at ReceiveMessageOfFight.OnGroupAttackMessage (MessageBody messageBody) [0x0008d] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00014] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00021] in <9253a8b0cca24e39b33ede3707a8892f>:0 ,45152"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "NullReferenceException",
+      "line": 2967,
+      "stack": [
+        "at TheSiegeOfBattle+<CityWallOfCollapse>c__AnonStorey0.<>m__0 () [0x00016] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at UnityTimer+<Delay>c__Iterator0.MoveNext () [0x00046] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00027] in <f1f04000b5024d6aa4b9870c3122a23f>:0"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 3046,
+      "stack": [
+        "at TheSiegeOfBattle.ArrowTowerAttack (System.Int32 groupId, System.Int32 attackedGroupId, System.String destGroupId) [0x0002c] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at TheSiegeOfBattle.ReveObjectInfo (System.Int32 groupId, System.String destGroupId) [0x00075] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at AttackToFight.ArmyMoveAndAttack (System.Int32 attackGroupId, System.String destGroupId, System.Int32 startX, System.Int32 startY, System.Int32 endX, System.Int32 endY, System.String skillId, System.String armyMovePath) [0x000a3] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at ReceiveMessageOfFight.OnGroupAttackMessage (MessageBody messageBody) [0x0008d] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00014] in <9253a8b0cca24e39b33ede3707a8892f>:0",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00021] in <9253a8b0cca24e39b33ede3707a8892f>:0 ,45152"
+      ],
+      "after_application_quit": false
+    }
+  ],
+  "logged_error_count": 0,
+  "logged_errors": [],
+  "native_error_count": 0,
+  "native_errors": [],
+  "severity_error_count": 6,
+  "severity_errors": [
+    {
+      "type": "Error",
+      "sequence": 1,
+      "fingerprint": "3fe7035e6db500d7",
+      "line": 2513,
+      "after_application_quit": false
+    },
+    {
+      "type": "Error",
+      "sequence": 2,
+      "fingerprint": "3fe7035e6db500d7",
+      "line": 2586,
+      "after_application_quit": false
+    },
+    {
+      "type": "Error",
+      "sequence": 3,
+      "fingerprint": "3fe7035e6db500d7",
+      "line": 2911,
+      "after_application_quit": false
+    },
+    {
+      "type": "Error",
+      "sequence": 4,
+      "fingerprint": "3fe7035e6db500d7",
+      "line": 2949,
+      "after_application_quit": false
+    },
+    {
+      "type": "Exception",
+      "sequence": 5,
+      "fingerprint": "c9dd3fe403c01fe5",
+      "line": 2963,
+      "after_application_quit": false
+    },
+    {
+      "type": "Error",
+      "sequence": 6,
+      "fingerprint": "3fe7035e6db500d7",
+      "line": 3042,
+      "after_application_quit": false
+    }
+  ],
+  "severity_capture_enabled": true,
+  "runtime_error_count": 6,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

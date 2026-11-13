@@ -1,0 +1,70 @@
+{
+  "table": "Assets/Resources/MigrationBattleLightmaps.json",
+  "maps": 7,
+  "binding_count": 495,
+  "rows": [
+    {
+      "bundle": "MapOfFight/116C127EEBFB96E69D92EA52BD7E2AF.assetBundle",
+      "original_sha256": "a14c9e9634ab9d657bd1068215c64574f5c2af50b5eeec4cafbf31bfe711fcd9",
+      "rebuilt_sha256": "90d1b136c937f13dfe2917cd103a8388b2ad81ee86c4d5909fe1e4112326f885",
+      "renderer_count": 123,
+      "lost_lightmap_bindings": 123,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/3B3AC814F56D6A4A8CB5B2B13344A.assetBundle",
+      "original_sha256": "483444e9ecd0f614219c7e2ba9de4d4825992bf4776b9730b5f1d998f76e52ea",
+      "rebuilt_sha256": "2a59f327a6bf694d740bad299cfe0a29d2f143e3f138b7f9203cbef342f4a6ae",
+      "renderer_count": 50,
+      "lost_lightmap_bindings": 50,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/5387112A63EF52CCE61C41E556AF9.assetBundle",
+      "original_sha256": "5364b79c0cb7220b2e3a2c9a0cb51b0389ee01ca9d517598d20c70a3ae8be25c",
+      "rebuilt_sha256": "fef1e281cdceb21b0c5e5fbd9163c70325dba6358b494119a845b8ba2877600d",
+      "renderer_count": 50,
+      "lost_lightmap_bindings": 50,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/797FEA95C49323EAB7E3FE653CDB9B63.assetBundle",
+      "original_sha256": "a81119bab5303eefe6ca72469b47d86b3672b3a32a7d14bd68c12cd0755688fc",
+      "rebuilt_sha256": "28af2a3e57b8a42f31b894ce3e62e67ea3797a0e4001e349b708556aa7694dde",
+      "renderer_count": 55,
+      "lost_lightmap_bindings": 55,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/8E74143E29BDC5FC749773FE668EA0.assetBundle",
+      "original_sha256": "ecb344f5104005ebe70e344f2df76bbe57f418f53aec5d67d0191ca53cf7e626",
+      "rebuilt_sha256": "b40b138dbcd1671ea23a5a019d8bd63d323227865e72f9e1dd38898e75b059c2",
+      "renderer_count": 74,
+      "lost_lightmap_bindings": 74,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/8F1957779B11DBCF268229E132771D.assetBundle",
+      "original_sha256": "3b92ea1f9bcb5e2b413072778ec60bf857ab4568b395514b1323719bcb2838e8",
+      "rebuilt_sha256": "b3bb173d61c524f394aa762cf4170172bf58fc2a5322d9adc6f671640a3d78a8",
+      "renderer_count": 79,
+      "lost_lightmap_bindings": 79,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/EFD2C31B9859AC813BF5EDE3A1B4F640.assetBundle",
+      "original_sha256": "da2ada73d670d8782c174d8ce4906bee89c8bfcafbf8da90a4e8b4637984cfbf",
+      "rebuilt_sha256": "0ed947f1c48eee6442db0b02f72c516572bb1ee19361f98ea34a62087d367d09",
+      "renderer_count": 76,
+      "lost_lightmap_bindings": 64,
+      "hierarchy_verified": true
+    }
+  ],
+  "runtime_visual_verification": "pending",
+  "all_original_payload_hashes_match_manifest": true,
+  "native_audits": [
+    "Verification/battle-lightmap-bindings-StandaloneLinux64.json",
+    "Verification/battle-lightmap-bindings-StandaloneWindows64.json"
+  ],
+  "authoritative_table_byte_identical_to_built_table": true
+}

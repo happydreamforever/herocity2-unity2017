@@ -1,0 +1,69 @@
+{
+  "original_session": "/home/dev/codes/coh/migration-runtime/original-city-exact-final-20261110",
+  "windows_session": "/home/dev/codes/coh/migration-runtime/win64-development-wm-20261110",
+  "original_role_id": 3,
+  "windows_role_id": 2,
+  "map": 181003,
+  "encounter": 410201,
+  "original_battle_preparation_observed": true,
+  "original_player_stacks": [
+    19,
+    56,
+    56
+  ],
+  "original_enemy_stacks": [
+    20,
+    10
+  ],
+  "windows_battle_preparation_observed": true,
+  "combat_visual_comparison_complete": false,
+  "normal_ui_only": true,
+  "windows_player_stacks": [
+    20,
+    35,
+    54
+  ],
+  "windows_enemy_stacks": [
+    20,
+    10
+  ],
+  "original_textured_lava_terrain_observed": true,
+  "original_battle_models_observed": true,
+  "original_victory_observed": true,
+  "original_title_xp": 110,
+  "original_hero_xp": 250,
+  "original_casualties": {
+    "centaur": 6,
+    "ice_dragon": 3
+  },
+  "original_combat_frames": [
+    "original-ghost-battle-frame.png",
+    "screen-092.png",
+    "original-ghost-manual-ready.png"
+  ],
+  "rosters_differ_because_existing_characters_have_different_prior_losses": true,
+  "windows_textured_lava_terrain_observed": true,
+  "windows_battle_models_and_attack_effects_observed": true,
+  "windows_victory_observed": true,
+  "windows_title_xp": 110,
+  "windows_hero_xp": 250,
+  "windows_casualties": {
+    "centaur": 1,
+    "ice_dragon": 2
+  },
+  "windows_combat_frames": [
+    "screen-098.png",
+    "screen-101.png",
+    "win64-ghost-battle-current.png"
+  ],
+  "windows_runtime_error_count": 0,
+  "visual_brightness_difference_open": true,
+  "brightness_root_cause": "Original baked renderer indices are discarded by the Unity 2017 prefab importer; exact source bindings recovered for all 7 battle maps.",
+  "original_baseline_exception_count": 2,
+  "original_baseline_exception_callsites": [
+    "ReceiveMessageOfFight.OnFightRound",
+    "ReceiveMessageOfFight.OnGroupTurnMessage"
+  ],
+  "original_baseline_exception_report": "Verification/runtime-errors-original-combat-final-20261110.json",
+  "original_error_free_run": false
+}

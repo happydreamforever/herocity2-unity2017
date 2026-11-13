@@ -1,0 +1,40 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-native-fixed-20261110",
+  "account": "mmig1109b",
+  "role_id": 3,
+  "map": 181003,
+  "encounter": 410202,
+  "normal_ui_only": true,
+  "battle_entry": true,
+  "manual_move_observed": true,
+  "auto_battle_toggle_observed": true,
+  "textured_terrain_observed": true,
+  "terrain_shader": "T4M 4 Textures",
+  "terrain_passes": 6,
+  "victory_observed": true,
+  "title_experience": 110,
+  "hero_experience": 250,
+  "enemy_stacks_defeated": [
+    10,
+    10
+  ],
+  "lost_units": {
+    "centaur": 14,
+    "ice_dragon": 1
+  },
+  "returned_to_map": true,
+  "map_progress": "1/9",
+  "runtime_errors": 0,
+  "native_upload_errors": 0,
+  "severity_capture_enabled": true,
+  "screenshots": [
+    "native-fixed-battle-frame.png",
+    "native-fixed-manual-move.png",
+    "native-fixed-auto-battle.png",
+    "native-fixed-battle-progress.png",
+    "native-fixed-battle-map-stable.png"
+  ],
+  "audit": "Verification/runtime-errors-native-fixed-battle-return-20261110.json",
+  "scope": "One cold third-map battle load and map return. Earlier failed runs remain failed; this does not prove all upload races impossible.",
+  "passed": true
+}

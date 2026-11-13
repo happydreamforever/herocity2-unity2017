@@ -1,0 +1,46 @@
+{
+  "status": "finished",
+  "project": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110",
+  "target": "StandaloneWindows64",
+  "launcher_pid": 3341111,
+  "steps": [
+    {
+      "method": "HeroCity2017Recovery.RestoreHierarchyShaders",
+      "pid": 3341118,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-hierarchy-properties-StandaloneWindows64-20261112-process-0.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017HierarchyAudit.Run",
+      "pid": 3346113,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-hierarchy-properties-StandaloneWindows64-20261112-process-1.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Audit.RecheckAssets",
+      "pid": 3347754,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-hierarchy-properties-StandaloneWindows64-20261112-process-2.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017SceneAudit.Run",
+      "pid": 3354657,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-hierarchy-properties-StandaloneWindows64-20261112-process-3.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentHierarchyRepair",
+      "pid": 3368412,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-hierarchy-properties-StandaloneWindows64-20261112-process-4.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchReleasePlayerOnly",
+      "pid": 3392621,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-hierarchy-properties-StandaloneWindows64-20261112-process-5.log",
+      "exit_code": 0
+    }
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 2648.6
+}

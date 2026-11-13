@@ -1,0 +1,632 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: Gift
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: b9300c982006d8c46988cd6021b4fcd1, type: 2}
+  sprites:
+  - name: hero_libao_number3
+    outer:
+      serializedVersion: 2
+      x: 416
+      y: 438
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 416
+      y: 438
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_duihuanCD-over_02
+    outer:
+      serializedVersion: 2
+      x: 259
+      y: 167
+      width: 149
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 259
+      y: 167
+      width: 149
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: .00671140943
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_wupinkuang_10
+    outer:
+      serializedVersion: 2
+      x: 353
+      y: 420
+      width: 42
+      height: 42
+    inner:
+      serializedVersion: 2
+      x: 353
+      y: 420
+      width: 42
+      height: 42
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_number6
+    outer:
+      serializedVersion: 2
+      x: 435
+      y: 438
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 435
+      y: 438
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_duihuanCD-up_03
+    outer:
+      serializedVersion: 2
+      x: 259
+      y: 367
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 259
+      y: 367
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_huiyuanlibao-up_06
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 317
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 317
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_meiridenglulibao-over_07
+    outer:
+      serializedVersion: 2
+      x: 259
+      y: 317
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 259
+      y: 317
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_number1
+    outer:
+      serializedVersion: 2
+      x: 57
+      y: 213
+      width: 16
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 57
+      y: 213
+      width: 16
+      height: 24
+    rotated: 0
+    paddingLeft: .25
+    paddingRight: .25
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_zaixianlibao-up_13
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 267
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 267
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_number2
+    outer:
+      serializedVersion: 2
+      x: 396
+      y: 438
+      width: 19
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 396
+      y: 438
+      width: 19
+      height: 24
+    rotated: 0
+    paddingLeft: .157894731
+    paddingRight: .105263159
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_yilingqu_11
+    outer:
+      serializedVersion: 2
+      x: 180
+      y: 427
+      width: 85
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 180
+      y: 427
+      width: 85
+      height: 36
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_huiyuanlibao-over_05
+    outer:
+      serializedVersion: 2
+      x: 259
+      y: 267
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 259
+      y: 267
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_number5
+    outer:
+      serializedVersion: 2
+      x: 454
+      y: 438
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 454
+      y: 438
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_libao_number4
+    outer:
+      serializedVersion: 2
+      x: 473
+      y: 438
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 473
+      y: 438
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_weilingqu_09
+    outer:
+      serializedVersion: 2
+      x: 266
+      y: 427
+      width: 84
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 266
+      y: 427
+      width: 84
+      height: 36
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_dikuang_01
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 238
+      width: 92
+      height: 73
+    inner:
+      serializedVersion: 2
+      x: 16
+      y: 254
+      width: 60
+      height: 41
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_zaixianlibao-over_12
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 217
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 217
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_meiridenglulibao-up_08
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 167
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 167
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_number7
+    outer:
+      serializedVersion: 2
+      x: 492
+      y: 438
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 492
+      y: 438
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .222222224
+    paddingRight: .111111112
+    paddingTop: .125
+    paddingBottom: .125
+  - name: xiaoxian
+    outer:
+      serializedVersion: 2
+      x: 180
+      y: 424
+      width: 64
+      height: 2
+    inner:
+      serializedVersion: 2
+      x: 227
+      y: 424
+      width: 4
+      height: 2
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_dibu_13
+    outer:
+      serializedVersion: 2
+      x: 180
+      y: 464
+      width: 172
+      height: 48
+    inner:
+      serializedVersion: 2
+      x: 180
+      y: 464
+      width: 172
+      height: 48
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_dibu_00
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 417
+      width: 179
+      height: 95
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 467
+      width: 179
+      height: 15
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_number8
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 213
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 213
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_libao_number9
+    outer:
+      serializedVersion: 2
+      x: 19
+      y: 213
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 19
+      y: 213
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_libao_number0
+    outer:
+      serializedVersion: 2
+      x: 38
+      y: 213
+      width: 18
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 38
+      y: 213
+      width: 18
+      height: 24
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .166666672
+    paddingTop: .125
+    paddingBottom: .125
+  - name: hero_dengjilibao-over_15
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 117
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 117
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_dengjilibao-up_16
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 67
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 67
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_23
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 17
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 17
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_24
+    outer:
+      serializedVersion: 2
+      x: 259
+      y: 217
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 259
+      y: 217
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_libao_22
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 312
+      width: 107
+      height: 104
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 312
+      width: 107
+      height: 104
+    rotated: 0
+    paddingLeft: .0093457941
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: .0192307699
+  - name: hero_duihuanlibao-17
+    outer:
+      serializedVersion: 2
+      x: 353
+      y: 463
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 353
+      y: 463
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_duihuanlibao-18
+    outer:
+      serializedVersion: 2
+      x: 108
+      y: 367
+      width: 150
+      height: 49
+    inner:
+      serializedVersion: 2
+      x: 108
+      y: 367
+      width: 150
+      height: 49
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-12",
+  "complete": false,
+  "unity": "2017.4.40f1",
+  "scripting_runtime": "Mono .NET 4.6 equivalent",
+  "final_lightmap_fix": {
+    "maps": 7,
+    "bindings": 495,
+    "native_audits_passed": true,
+    "shipped_payload_hashes_verified": true,
+    "evidence": "Migration/battle-lightmap-binding-recovery.json",
+    "live_visual_verification": {
+      "passed": true,
+      "session": "/home/dev/codes/coh/migration-runtime/win64-release-battle-variants-20261112",
+      "map": "herocity2_fightscene_caodi",
+      "bindings": 64,
+      "capture": "final-capital-terrain-check.png",
+      "scope": "Terrain, static scenery, siege wall, models and effects visible; zero-error acceptance not passed."
+    }
+  },
+  "final_builds": {
+    "linux_development": "passed",
+    "linux_release": "passed",
+    "windows_development": "passed",
+    "windows_release": "passed",
+    "bundles_per_player": 493,
+    "catalog_entries_per_player": 434,
+    "state": "All four final players built successfully and independently passed bundle/catalog/lightmap shader checks.",
+    "linux_catalog": "2017.4.2507.71506",
+    "windows_catalog": "2017.4.2507.71484"
+  },
+  "prior_observed_runtime_regressions": [
+    "Verification/native-battle-upload-regression-20261110.json",
+    "Verification/role-timer-lifecycle-regression-20261110.json",
+    "Verification/release-audio-regression-20261110.json",
+    "Verification/network-drop-recovery-20261110.json"
+  ],
+  "windows_release_runtime": {
+    "session": "/home/dev/codes/coh/migration-runtime/win64-release-lightmaps-20261112",
+    "startup_passed": true,
+    "normal_login_city_passed": true,
+    "restored_role_id": 2,
+    "restored_resources": [
+      59104,
+      49800,
+      49735,
+      47856
+    ],
+    "cache_matches": 434,
+    "private_audio_nonzero": true,
+    "error_count_through_city": 0,
+    "combat": "Victory/rewards/progress observed; FAILED visual/error gates (black static map and two early callback errors)",
+    "shutdown": "pending",
+    "post_debug_overlay_drag_city_background": "black; compare with original before attribution",
+    "world_map_passed": true,
+    "tutorial_maps_1_2_finished": true,
+    "movement_fog_and_saved_2_of_9_progress_observed": true,
+    "controlled_render_pause_seconds": 77,
+    "errors_after_render_pause": 0
+  },
+  "original_comparison": {
+    "session": "/home/dev/codes/coh/migration-runtime/original-wangling-saved-route-20261112",
+    "encounter": 410203,
+    "battle": "herocity2_fightscene_wangling",
+    "terrain_lighting_visible": true,
+    "normal_UI_only": true,
+    "report": "Verification/original-wangling-reference-20261112.json"
+  },
+  "protected_input_recheck": {
+    "passed": true,
+    "hashes": 15086,
+    "report": "Verification/protected-input-check-final-20261112.txt"
+  },
+  "limitations": [
+    "Windows runtime testing uses Wine/software graphics on Linux; native Windows GPU performance is not measured.",
+    "Six optional source/example findings and 34 unreachable missing GUIDs remain documented.",
+    "Core migration scenarios are tested; exhaustive endgame content is outside this acceptance scope.",
+    "Original effect_constraint constraint_02 material has a null shader in the shipped bundle; preserved and recorded, rather than assigned an invented shader."
+  ],
+  "last_successful_player_build_scope": "Retained lightmaps and initial round/turn queue; full notification queue and shipped siege graph recovery awaiting validation",
+  "shader_variant_checks": {
+    "StandaloneLinux64": "Verification/lightmap-variants-StandaloneLinux64-release-20261112.json",
+    "StandaloneWindows64": "Verification/lightmap-variants-StandaloneWindows64-release-20261112.json"
+  },
+  "final_windows_runtime": {
+    "session": "/home/dev/codes/coh/migration-runtime/win64-release-battle-variants-20261112",
+    "normal_login_city_passed": true,
+    "resources_restored": [
+      59104,
+      49800,
+      49735,
+      47856
+    ],
+    "cache_matches": 434,
+    "catalog_version": "2017.4.2507.62987",
+    "private_city_audio_rms": 839.785,
+    "diagnostic_drag_background_retained": true,
+    "world_map_passed": true,
+    "combat": "Lit siege battlefield and victory observed; failed error gate. Expanding loading queue and recovering shipped siege wall graphs."
+  },
+  "final_artifact_report": "Verification/final-artifacts-20261112.json",
+  "siege_repair": {
+    "graphs": 6,
+    "hierarchy_nodes": 854,
+    "recipe": "Migration/siege-wall-graph-recovery.json",
+    "native_audit": {
+      "passed": true,
+      "graphs_per_platform": 6,
+      "nodes_per_platform": 854,
+      "runtime_lookups_per_platform": 40
+    },
+    "players": "All four players passed builds and content checks; code/wall regressions under live testing.",
+    "hierarchy_count_clarification": "Main graph counts agree; child name/state differences broke runtime lookups. Full serialized object counts include unreachable objects.",
+    "development_builds": "Both platforms passed",
+    "linux_catalog": "2017.4.2507.67624",
+    "windows_catalog": "2017.4.2507.67917",
+    "built_linux_hierarchy": {
+      "report": "Verification/siege-built-hierarchies-linux-development-20261112.json",
+      "checked": 11,
+      "differences": 0,
+      "errors": 0
+    },
+    "runtime": "Verification/siege-repaired-runtime-win64-20261112.json"
+  },
+  "city_pan_repair": {
+    "source": "Assets/Scripts/City/CityControl.cs",
+    "details": "Migration/city-pan-bounds-repair.json",
+    "runtime_retest": "PASS Linux vertical/horizontal and Windows vertical gestures; city remains visible."
+  },
+  "full_main_hierarchy_audit": {
+    "checked": 259,
+    "differences": 21,
+    "parse_errors": 0,
+    "known_wall_repairs": 6,
+    "additional_reviewed_recoveries": 15,
+    "review": "Migration/hierarchy-graph-recovery-review.json",
+    "state": "PASS on both final targets: 259 original main GameObject graphs, zero child-name/active-state differences and zero parse errors.",
+    "final_differences": 0,
+    "reports": [
+      "Verification/final-main-hierarchies-linux-20261112.json",
+      "Verification/final-main-hierarchies-win64-20261112.json"
+    ]
+  },
+  "repaired_runtime_evidence": {
+    "windows_full_siege": "Verification/siege-repaired-runtime-win64-20261112.json",
+    "linux_completion_lighting": "Verification/linux-completion-and-lighting-retest-20261112.json"
+  },
+  "final_release_smoke_state": "Both final players started and upgraded 434 cached bundles to their matching final catalog; normal login/persistence/close under observation."
+}

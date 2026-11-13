@@ -1,0 +1,4121 @@
+{
+  "rows": [
+    {
+      "output": "Effects/19B52CF3676BFC22A479B78938996DE4.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/bca3f9e93743/effect_cisha.prefab"
+      ],
+      "affected_guids": [
+        "c398875e4817133498a2ecc50a28e7b5",
+        "dc8c0e5a4a63c9b4c891f8cf118f6909"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "attack_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "attack_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "attack_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 42,
+      "main_file_id": 19
+    },
+    {
+      "output": "Effects/22B28ABBBFF22C723DA57AD68B4252FD.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/d363fa022305/effects_entanglingroots.prefab"
+      ],
+      "affected_guids": [
+        "50f5be61e917228458f9c7d058e6e345"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "EarthBlast",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "EarthDust",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 4,
+          "name": "RootTexture",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 212,
+      "main_file_id": 102
+    },
+    {
+      "output": "Effects/25A49EFE56174AB6BAE631D73ADBD5.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/95570f4ed1c9/effect_zdks.prefab"
+      ],
+      "affected_guids": [
+        "d7336d60d2ed2834bb48db5117cd93ba",
+        "d75be1e1e15f42a4c98f7d8a4d2d2be3"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "zdks_03",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "zdks_04",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "zdks_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "zdks_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "zdks_07",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        }
+      ],
+      "objects": 46,
+      "main_file_id": 23
+    },
+    {
+      "output": "Effects/34C4DF6484274F1A1FC3387E449E1AEA.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/36feb82c2c2d/effects_auradefense.prefab"
+      ],
+      "affected_guids": [
+        "3e8944c0d22f2594cb3ac38ea015af5b",
+        "50f2b607dbaefd94b838e00401cbdae8",
+        "95d5fc417859c3f49b1c7e65feb9d6a3",
+        "9e520488e00a94b4f9dd286ea052bfee"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "AuraDefense_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "AuraDefense_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "AuraDefense_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "AuraDefense_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 71,
+      "main_file_id": 33
+    },
+    {
+      "output": "Effects/3F5AB8C63ADA49FCF8D749A1C2926B41.assetBundle",
+      "previous_sources": [
+        "Assets/Prefabs/Effects/Skill/Effect_ToxinAttack.prefab"
+      ],
+      "affected_guids": [
+        "380bc84ccb2579542803da9a6cf2cd90",
+        "467dda5bbf64b8b42b458a65668721c3",
+        "542fe0e8726f14a4cb37b0ec77b117ad"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "ToxinAttack_01",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "ToxinAttack_02",
+          "shader_name": "Particles/Additive",
+          "source_candidates": []
+        },
+        {
+          "file_id": 4,
+          "name": "ToxinAttack_03",
+          "shader_name": "Particles/Additive",
+          "source_candidates": []
+        },
+        {
+          "file_id": 5,
+          "name": "ToxinAttack_04",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        },
+        {
+          "file_id": 6,
+          "name": "ToxinAttack_05",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        }
+      ],
+      "objects": 34,
+      "main_file_id": 18
+    },
+    {
+      "output": "Effects/489980D4445B135E865DB9C0787664.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/22ff9317cb49/effects_magicattacked_2.prefab"
+      ],
+      "affected_guids": [
+        "4bb34c1c2ea4066428dc560367cf4dfd"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Nengliangqiu2_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Nengliangqiu2_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Nengliangqiu2_03",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Nengliangqiu2_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Nengliangqiu2_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 45,
+      "main_file_id": 23
+    },
+    {
+      "output": "Effects/4CADAF9991B3A2FCF79D39C1E177943.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/7bed407b3339/effect_JingLingLong.prefab"
+      ],
+      "affected_guids": [
+        "15e73d3215d334e42856f4d4c613272f"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "001",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "002",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "003",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "004",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        }
+      ],
+      "objects": 29,
+      "main_file_id": 16
+    },
+    {
+      "output": "Effects/4D896697E4498B1194361C4614B7CF.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/c378b1b51de4/effects_reducedefense.prefab"
+      ],
+      "affected_guids": [
+        "2caed783d276830459cafaee3ea7d168",
+        "651323faa77d72643ba340263a18a4ed",
+        "668f35d1594255c489a9ed4d8794af64",
+        "a8fb11a5a814c1340a59c129a2522378"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "ReduceDefense_01",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "ReduceDefense_02",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "ReduceDefense_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "ReduceDefense_05",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        }
+      ],
+      "objects": 56,
+      "main_file_id": 26
+    },
+    {
+      "output": "Effects/4FEA108CC8936A102EAF6F43B1CABDDA.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/729e9a638e26/effects_reduceattack.prefab"
+      ],
+      "affected_guids": [
+        "380bc84ccb2579542803da9a6cf2cd90",
+        "467dda5bbf64b8b42b458a65668721c3",
+        "542fe0e8726f14a4cb37b0ec77b117ad",
+        "ba34f95991baf2749a085d2917a5af3c",
+        "fd69c371630f4d24dac47cb0d0926893"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "ToxinAttack_06",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "ToxinAttack_07",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "ToxinAttack_08",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "ToxinAttack_09",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "ToxinAttack_01",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        },
+        {
+          "file_id": 7,
+          "name": "ToxinAttack_04",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        },
+        {
+          "file_id": 8,
+          "name": "ToxinAttack_05",
+          "shader_name": "Particles/Alpha Blended",
+          "source_candidates": []
+        }
+      ],
+      "objects": 55,
+      "main_file_id": 27
+    },
+    {
+      "output": "Effects/57BF8BEB02A427AFF5A69E7DE6D343D.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/f1832a0c0f4e/effects_magicattack2.prefab"
+      ],
+      "affected_guids": [
+        "d56cbf689400d58498f799e996f75533"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "MagicAttack2_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "MagicAttack2_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "MagicAttack2_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "MagicAttack2_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "MagicAttack2_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 33,
+      "main_file_id": 18
+    },
+    {
+      "output": "Effects/615C808EA360479E35B155C53902935.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/539d9f246e0b/effects_purge.prefab"
+      ],
+      "affected_guids": [
+        "1e74636118bdab64c8444d0d2705c0c1",
+        "94b15570b0f81ad4d9179fec9c24e4d3",
+        "c4a848a2697fdf546af2116f2ba5bccb"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Purge_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Purge_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Purge_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Purge_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Purge_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 52,
+      "main_file_id": 25
+    },
+    {
+      "output": "Effects/7451BFCF32DAD617FA6829C4BAA8A7.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/f22cc502624d/effect_luanzhan.prefab"
+      ],
+      "affected_guids": [
+        "14bbf637c41ba0b45a0d34a3585cfa89",
+        "205d13a68f428ec4e8eb305acd402245",
+        "233396d434b94db4bb86f7e30a785593",
+        "3134d8c0b0a908b43a124db152195e84",
+        "4daf76b7c3100844b9e8db0eb5ba49ce",
+        "5d443eaa2002a234ab86a80ea873f66c",
+        "6ebff736959984044a014eb28e7dbfa1",
+        "984c515b3ec2a0e429c4784b6ee8206e",
+        "a99e261e72e33a94095c3e8c18f8087c",
+        "b302f9c24a879cb48a2a088a1bb9d65d",
+        "be8555f10bf09a047ab4d6764abe9341",
+        "c23b418edf167624da4837ae7dd12ed2",
+        "d71fb22488e45344b9e7e204926a692f",
+        "ef48c50d226f1df43a0463ab809edd40",
+        "f54b504b21218b54ca54e151c5de32e6"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Kanji_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Kanji_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Kanji_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Kanji_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Kanji_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "Kanji_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "Kanji_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 9,
+          "name": "Luanzhan_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 10,
+          "name": "Luanzhan_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 11,
+          "name": "Luanzhan_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 163,
+      "main_file_id": 70
+    },
+    {
+      "output": "Effects/7455F91763B48127BF0225566EA29AB.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/51af390b3269/effect_kanji.prefab"
+      ],
+      "affected_guids": [
+        "06e6657a171affc48b617b7448f14dc7",
+        "233396d434b94db4bb86f7e30a785593",
+        "3134d8c0b0a908b43a124db152195e84",
+        "be8555f10bf09a047ab4d6764abe9341",
+        "c23b418edf167624da4837ae7dd12ed2",
+        "d71fb22488e45344b9e7e204926a692f"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Kanji_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Kanji_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Kanji_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Kanji_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Kanji_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "Kanji_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "Kanji_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 76,
+      "main_file_id": 36
+    },
+    {
+      "output": "Effects/76308BC3ECB3BF8DBA456C6293168C.assetBundle",
+      "previous_sources": [
+        "Assets/Prefabs/Effects/Skill/Effects_AuraAttack.prefab"
+      ],
+      "affected_guids": [
+        "50f2b607dbaefd94b838e00401cbdae8",
+        "9e520488e00a94b4f9dd286ea052bfee"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "AuraAttack_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "AuraAttack_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "AuraAttack_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "AuraAttack_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "AuraAttack_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "LineageWeaponsTex.utx-Knights_sword.Knights_sword_t00_wp(Texture)_0",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 90,
+      "main_file_id": 44
+    },
+    {
+      "output": "Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/85cd653ff9af/effects_magicbow.prefab"
+      ],
+      "affected_guids": [
+        "3862866fbc907c947850aa4c4fcf282d",
+        "3fcf3540c5116d648a22b89881dc9651",
+        "450ca7ea0ef67c84b9c8c63ed20f9f8c",
+        "453426786430d2e4bbc633df26af9706",
+        "5e87f6754067d8240b31b14b955d8ee1",
+        "798cb38d9f087f04886675c6640b6177",
+        "8761a0f83f608714db3cdca96ec82b5c",
+        "8af168eed7b609f4a9995e2adb680038",
+        "8ec4604f7e482dc4a90710e7d49b941f",
+        "cb78107cf90bbbf42aaf8b89dc8dd683",
+        "d08b178d36cd2a94bbdc6bb4d45084cb",
+        "d57495d35ea97964bbde73561477aed8",
+        "f995b149ee8d6694e8017d79a80cf374"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Effects_StabBow_02",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "Effects_StabBow_03",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 4,
+          "name": "Effects_StabBow_04",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 5,
+          "name": "Effects_StabBow_05",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 6,
+          "name": "Effects_StabBow_06",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 83,
+      "main_file_id": 32
+    },
+    {
+      "output": "Effects/92C598B11F4BA7243AAFD7347E2C63.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/567c3ba86090/effects_torpor.prefab"
+      ],
+      "affected_guids": [
+        "c6cae7cb7d111ad4ca674492f53b4f23"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Torpor_01",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "Torpor_02",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 13,
+      "main_file_id": 6
+    },
+    {
+      "output": "Effects/9330A89F6A735623D9C88B3D1CCA46F.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/a86e0ef6aba8/effects_magicattacked_1.prefab"
+      ],
+      "affected_guids": [
+        "20bf0eef5531bdf4db2dc1003643ea5e"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Nengliangqiu_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Nengliangqiu_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Nengliangqiu_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Nengliangqiu_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Nengliangqiu_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 44,
+      "main_file_id": 22
+    },
+    {
+      "output": "Effects/9FE75CD34189B9DE5BC4B6D4567C281.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/73017a4fbb38/effect_zhanji.prefab"
+      ],
+      "affected_guids": [
+        "4e3e45610b5f2344193f284c61b005ac",
+        "5aefe8312554db34c939dd8104d37c1c",
+        "984c515b3ec2a0e429c4784b6ee8206e",
+        "d9e3c2fb0691b8f409d1d9f8aaf5b071",
+        "ef48c50d226f1df43a0463ab809edd40"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "zhan_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "zhan_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "zhan_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "zhan_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "zhan_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 70,
+      "main_file_id": 31
+    },
+    {
+      "output": "Effects/A1B09D931B767EEC40C92EADD696A17.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/2a028ee48f88/effects_blindingattack.prefab"
+      ],
+      "affected_guids": [
+        "76e8a6503b317ab458e8172a7b61e6d2"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Blin_01",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "Blin_02",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 13,
+      "main_file_id": 6
+    },
+    {
+      "output": "Effects/A8984F425B722D8FDFD85BC199876D9.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/741cbda7f1fd/effects_magicattack1.prefab"
+      ],
+      "affected_guids": [
+        "cc76bae3efa0e69479cddb4ca03c03cf"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "MagicAttack1_01",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "MagicAttack1_02",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "MagicAttack1_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "MagicAttack1_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 28,
+      "main_file_id": 16
+    },
+    {
+      "output": "Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+      "previous_sources": [
+        "Assets/Prefabs/Effects/Skill/effect_zhaohuanhuoyuansu.prefab"
+      ],
+      "affected_guids": [
+        "03524ff29ccfe224e88debeb205b76c5",
+        "120c9ca3d403ab440850a1cc398cd905",
+        "1c2c302192c282b43a76d232896daa96",
+        "4c55135b646eea44c94e407faa6b355f",
+        "7cc26fa26c8c012409c01333a1900228",
+        "b8b58b440d91b1b469a1706f96c1d704",
+        "c0cb3192e722a4e4d8ebe93ff510024f",
+        "f463e63665759324a9e5df66a85f99d6"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "zh_00",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "zh_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "zh_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "zh_07",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "zh_08",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 82,
+      "main_file_id": 36
+    },
+    {
+      "output": "Effects/B313F5C630F0D2418E7393C5279B368C.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/fb17d1fe0853/effects_purifylight.prefab"
+      ],
+      "affected_guids": [
+        "18a56e10a434105489d759bc182e1dc8",
+        "347c021080cec80499d26d80f2a96f7c",
+        "7f45bcf6826c7ac4cbe6c5dd3f817063",
+        "d114ad29dc4fc9842ab1b70eaa89d9f5",
+        "dd4723c0158fdf743876da426d2c65fe",
+        "e5d23ed03d4fc6441b56a1f04b70efc6"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "PurifyLight_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "PurifyLight_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "PurifyLight_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "PurifyLight_08",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "PurifyLight_09",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "PurifyLight_10",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 79,
+      "main_file_id": 35
+    },
+    {
+      "output": "Effects/D7CBD44CE364528BB4A4C08B838B17C2.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/151cd285ef48/effect_daji.prefab"
+      ],
+      "affected_guids": [
+        "56a23f81ed891444fa23e8bd2a68e2bd",
+        "b5a7b5775ef58644488cd1c186b64636",
+        "d3decbea6a8fb294f82aacaf37ca3677"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "xcq_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "xcq_10",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "xcq_11",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "xcq_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "xcq_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "xcq_4",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "xcq_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 9,
+          "name": "xcq_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 10,
+          "name": "xcq_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 11,
+          "name": "xcq_8",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 94,
+      "main_file_id": 46
+    },
+    {
+      "output": "Effects/E6FAF013ADE686E6687532373D84778.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/b9a069ecf372/effect_bimeng.prefab"
+      ],
+      "affected_guids": [
+        "2d971295c2296ba4c81becb5bd2d1a95",
+        "58b7e9f0dc117ec4f884814fc7741ebb"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "zhua_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "zhua_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "zhua_3",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "zhua_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 40,
+      "main_file_id": 20
+    },
+    {
+      "output": "Effects/E8213BE5DA69F6CCEC3FAED798C22CE0.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/a54258bb3694/effects_recoverlife.prefab"
+      ],
+      "affected_guids": [
+        "0fc6af7c7a786bc44b7d2fc32e3913c6",
+        "592be81dc7cb4c44499c5c82b1f05b4e",
+        "9acce3c81082f3a4e901dae26a57912a",
+        "c11291ff591b85a489de828009abbdef"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "RecoverLife_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "RecoverLife_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "RecoverLife_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "RecoverLife_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "RecoverLife_06",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "RecoverLife_07",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "chuansongdian_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 78,
+      "main_file_id": 36
+    },
+    {
+      "output": "Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/c0af38f2b26e/effects_stabbow.prefab"
+      ],
+      "affected_guids": [
+        "3862866fbc907c947850aa4c4fcf282d",
+        "3fcf3540c5116d648a22b89881dc9651",
+        "450ca7ea0ef67c84b9c8c63ed20f9f8c",
+        "453426786430d2e4bbc633df26af9706",
+        "5e87f6754067d8240b31b14b955d8ee1",
+        "798cb38d9f087f04886675c6640b6177",
+        "8761a0f83f608714db3cdca96ec82b5c",
+        "8af168eed7b609f4a9995e2adb680038",
+        "8ec4604f7e482dc4a90710e7d49b941f",
+        "c7482e611f5126045a2968f5564c8d38",
+        "d08b178d36cd2a94bbdc6bb4d45084cb",
+        "d57495d35ea97964bbde73561477aed8",
+        "f995b149ee8d6694e8017d79a80cf374"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Effects_StabBow_02",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "Effects_StabBow_03",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 4,
+          "name": "Effects_StabBow_04",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 5,
+          "name": "Effects_StabBow_05",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 6,
+          "name": "Effects_StabBow_06",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 83,
+      "main_file_id": 32
+    },
+    {
+      "output": "Effects/effect_cisha.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/bca3f9e93743/effect_cisha.prefab"
+      ],
+      "affected_guids": [
+        "c398875e4817133498a2ecc50a28e7b5",
+        "dc8c0e5a4a63c9b4c891f8cf118f6909"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "attack_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "attack_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "attack_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 42,
+      "main_file_id": 19
+    },
+    {
+      "output": "Effects/effect_daji.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/151cd285ef48/effect_daji.prefab"
+      ],
+      "affected_guids": [
+        "56a23f81ed891444fa23e8bd2a68e2bd",
+        "b5a7b5775ef58644488cd1c186b64636",
+        "d3decbea6a8fb294f82aacaf37ca3677"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "xcq_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "xcq_10",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "xcq_11",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "xcq_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "xcq_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "xcq_4",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "xcq_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 9,
+          "name": "xcq_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 10,
+          "name": "xcq_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 11,
+          "name": "xcq_8",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 94,
+      "main_file_id": 46
+    },
+    {
+      "output": "Effects/effect_kanji.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/51af390b3269/effect_kanji.prefab"
+      ],
+      "affected_guids": [
+        "06e6657a171affc48b617b7448f14dc7",
+        "233396d434b94db4bb86f7e30a785593",
+        "3134d8c0b0a908b43a124db152195e84",
+        "be8555f10bf09a047ab4d6764abe9341",
+        "c23b418edf167624da4837ae7dd12ed2",
+        "d71fb22488e45344b9e7e204926a692f"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Kanji_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Kanji_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Kanji_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Kanji_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Kanji_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "Kanji_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "Kanji_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 76,
+      "main_file_id": 36
+    },
+    {
+      "output": "Effects/effect_luanzhan.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/f22cc502624d/effect_luanzhan.prefab"
+      ],
+      "affected_guids": [
+        "14bbf637c41ba0b45a0d34a3585cfa89",
+        "205d13a68f428ec4e8eb305acd402245",
+        "233396d434b94db4bb86f7e30a785593",
+        "3134d8c0b0a908b43a124db152195e84",
+        "4daf76b7c3100844b9e8db0eb5ba49ce",
+        "5d443eaa2002a234ab86a80ea873f66c",
+        "6ebff736959984044a014eb28e7dbfa1",
+        "984c515b3ec2a0e429c4784b6ee8206e",
+        "a99e261e72e33a94095c3e8c18f8087c",
+        "b302f9c24a879cb48a2a088a1bb9d65d",
+        "be8555f10bf09a047ab4d6764abe9341",
+        "c23b418edf167624da4837ae7dd12ed2",
+        "d71fb22488e45344b9e7e204926a692f",
+        "ef48c50d226f1df43a0463ab809edd40",
+        "f54b504b21218b54ca54e151c5de32e6"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Kanji_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Kanji_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Kanji_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Kanji_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Kanji_5",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "Kanji_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "Kanji_7",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 9,
+          "name": "Luanzhan_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 10,
+          "name": "Luanzhan_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 11,
+          "name": "Luanzhan_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 163,
+      "main_file_id": 70
+    },
+    {
+      "output": "Effects/effect_toxinattack.assetBundle",
+      "previous_sources": [
+        "Assets/Prefabs/Effects/Skill/Effect_ToxinAttack.prefab"
+      ],
+      "affected_guids": [
+        "380bc84ccb2579542803da9a6cf2cd90",
+        "467dda5bbf64b8b42b458a65668721c3",
+        "542fe0e8726f14a4cb37b0ec77b117ad"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "ToxinAttack_01",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "ToxinAttack_02",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 4,
+          "name": "ToxinAttack_03",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 5,
+          "name": "ToxinAttack_04",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 6,
+          "name": "ToxinAttack_05",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 33,
+      "main_file_id": 17
+    },
+    {
+      "output": "Effects/effect_zdks.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/95570f4ed1c9/effect_zdks.prefab"
+      ],
+      "affected_guids": [
+        "d7336d60d2ed2834bb48db5117cd93ba",
+        "d75be1e1e15f42a4c98f7d8a4d2d2be3"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "zdks_03",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "zdks_04",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "zdks_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "zdks_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "zdks_07",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        }
+      ],
+      "objects": 46,
+      "main_file_id": 23
+    },
+    {
+      "output": "Effects/effect_zhanji.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/73017a4fbb38/effect_zhanji.prefab"
+      ],
+      "affected_guids": [
+        "4e3e45610b5f2344193f284c61b005ac",
+        "5aefe8312554db34c939dd8104d37c1c",
+        "984c515b3ec2a0e429c4784b6ee8206e",
+        "d9e3c2fb0691b8f409d1d9f8aaf5b071",
+        "ef48c50d226f1df43a0463ab809edd40"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "zhan_1",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "zhan_2",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "zhan_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "zhan_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "zhan_6",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 70,
+      "main_file_id": 31
+    },
+    {
+      "output": "Effects/effects_auraattack.assetBundle",
+      "previous_sources": [
+        "Assets/Prefabs/Effects/Skill/Effects_AuraAttack.prefab"
+      ],
+      "affected_guids": [
+        "50f2b607dbaefd94b838e00401cbdae8",
+        "9e520488e00a94b4f9dd286ea052bfee"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "AuraAttack_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "AuraAttack_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "AuraAttack_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "AuraAttack_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "AuraAttack_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "LineageWeaponsTex.utx-Knights_sword.Knights_sword_t00_wp(Texture)_0",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 89,
+      "main_file_id": 43
+    },
+    {
+      "output": "Effects/effects_auradefense.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/36feb82c2c2d/effects_auradefense.prefab"
+      ],
+      "affected_guids": [
+        "3e8944c0d22f2594cb3ac38ea015af5b",
+        "50f2b607dbaefd94b838e00401cbdae8",
+        "95d5fc417859c3f49b1c7e65feb9d6a3",
+        "9e520488e00a94b4f9dd286ea052bfee"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "AuraDefense_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "AuraDefense_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "AuraDefense_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "AuraDefense_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "LineageWeaponsTex.utx-shield_of_barkasilenos.shield_of_barkasilenos_t00_sh(Texture)_0",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 71,
+      "main_file_id": 33
+    },
+    {
+      "output": "Effects/effects_blindingattack.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/2a028ee48f88/effects_blindingattack.prefab"
+      ],
+      "affected_guids": [
+        "76e8a6503b317ab458e8172a7b61e6d2"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Blin_01",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Blin_02",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        }
+      ],
+      "objects": 16,
+      "main_file_id": 9
+    },
+    {
+      "output": "Effects/effects_entanglingroots.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/d363fa022305/effects_entanglingroots.prefab"
+      ],
+      "affected_guids": [
+        "50f5be61e917228458f9c7d058e6e345"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "EarthBlast",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "EarthDust",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "RootTexture",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 213,
+      "main_file_id": 103
+    },
+    {
+      "output": "Effects/effects_magicattack1.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/741cbda7f1fd/effects_magicattack1.prefab"
+      ],
+      "affected_guids": [
+        "cc76bae3efa0e69479cddb4ca03c03cf"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "MagicAttack1_01",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "MagicAttack1_02",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "MagicAttack1_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "MagicAttack1_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 28,
+      "main_file_id": 16
+    },
+    {
+      "output": "Effects/effects_magicattack2.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/f1832a0c0f4e/effects_magicattack2.prefab"
+      ],
+      "affected_guids": [
+        "d56cbf689400d58498f799e996f75533"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "MagicAttack2_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "MagicAttack2_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "MagicAttack2_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "MagicAttack2_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "MagicAttack2_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 33,
+      "main_file_id": 18
+    },
+    {
+      "output": "Effects/effects_magicattacked_1.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/a86e0ef6aba8/effects_magicattacked_1.prefab"
+      ],
+      "affected_guids": [
+        "20bf0eef5531bdf4db2dc1003643ea5e"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Nengliangqiu_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Nengliangqiu_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Nengliangqiu_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Nengliangqiu_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Nengliangqiu_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 44,
+      "main_file_id": 22
+    },
+    {
+      "output": "Effects/effects_magicattacked_2.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/22ff9317cb49/effects_magicattacked_2.prefab"
+      ],
+      "affected_guids": [
+        "4bb34c1c2ea4066428dc560367cf4dfd"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Nengliangqiu2_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Nengliangqiu2_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Nengliangqiu2_03",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Nengliangqiu2_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Nengliangqiu2_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 45,
+      "main_file_id": 23
+    },
+    {
+      "output": "Effects/effects_magicbow.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/85cd653ff9af/effects_magicbow.prefab"
+      ],
+      "affected_guids": [
+        "3862866fbc907c947850aa4c4fcf282d",
+        "3fcf3540c5116d648a22b89881dc9651",
+        "450ca7ea0ef67c84b9c8c63ed20f9f8c",
+        "453426786430d2e4bbc633df26af9706",
+        "5e87f6754067d8240b31b14b955d8ee1",
+        "798cb38d9f087f04886675c6640b6177",
+        "8761a0f83f608714db3cdca96ec82b5c",
+        "8af168eed7b609f4a9995e2adb680038",
+        "8ec4604f7e482dc4a90710e7d49b941f",
+        "cb78107cf90bbbf42aaf8b89dc8dd683",
+        "d08b178d36cd2a94bbdc6bb4d45084cb",
+        "d57495d35ea97964bbde73561477aed8",
+        "f995b149ee8d6694e8017d79a80cf374"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Effects_StabBow_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Effects_StabBow_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Effects_StabBow_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Effects_StabBow_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Effects_StabBow_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 94,
+      "main_file_id": 39
+    },
+    {
+      "output": "Effects/effects_purge.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/539d9f246e0b/effects_purge.prefab"
+      ],
+      "affected_guids": [
+        "1e74636118bdab64c8444d0d2705c0c1",
+        "94b15570b0f81ad4d9179fec9c24e4d3",
+        "c4a848a2697fdf546af2116f2ba5bccb"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Purge_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Purge_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Purge_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Purge_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Purge_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 52,
+      "main_file_id": 25
+    },
+    {
+      "output": "Effects/effects_purifylight.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/fb17d1fe0853/effects_purifylight.prefab"
+      ],
+      "affected_guids": [
+        "18a56e10a434105489d759bc182e1dc8",
+        "347c021080cec80499d26d80f2a96f7c",
+        "7f45bcf6826c7ac4cbe6c5dd3f817063",
+        "d114ad29dc4fc9842ab1b70eaa89d9f5",
+        "dd4723c0158fdf743876da426d2c65fe",
+        "e5d23ed03d4fc6441b56a1f04b70efc6"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Purge_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "PurifyLight_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "PurifyLight_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "PurifyLight_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "PurifyLight_08",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "PurifyLight_09",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "PurifyLight_10",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 84,
+      "main_file_id": 38
+    },
+    {
+      "output": "Effects/effects_recoverlife.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/a54258bb3694/effects_recoverlife.prefab"
+      ],
+      "affected_guids": [
+        "0fc6af7c7a786bc44b7d2fc32e3913c6",
+        "592be81dc7cb4c44499c5c82b1f05b4e",
+        "9acce3c81082f3a4e901dae26a57912a",
+        "c11291ff591b85a489de828009abbdef"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "RecoverLife_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "RecoverLife_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "RecoverLife_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "RecoverLife_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "RecoverLife_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "RecoverLife_06",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "RecoverLife_07",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 79,
+      "main_file_id": 37
+    },
+    {
+      "output": "Effects/effects_reduceattack.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/729e9a638e26/effects_reduceattack.prefab"
+      ],
+      "affected_guids": [
+        "380bc84ccb2579542803da9a6cf2cd90",
+        "467dda5bbf64b8b42b458a65668721c3",
+        "542fe0e8726f14a4cb37b0ec77b117ad",
+        "ba34f95991baf2749a085d2917a5af3c",
+        "fd69c371630f4d24dac47cb0d0926893"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "ToxinAttack_01",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 3,
+          "name": "ToxinAttack_04",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 4,
+          "name": "ToxinAttack_05",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 5,
+          "name": "ToxinAttack_06",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 6,
+          "name": "ToxinAttack_07",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 7,
+          "name": "ToxinAttack_08",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 8,
+          "name": "ToxinAttack_09",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        }
+      ],
+      "objects": 57,
+      "main_file_id": 29
+    },
+    {
+      "output": "Effects/effects_reducedefense.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/c378b1b51de4/effects_reducedefense.prefab"
+      ],
+      "affected_guids": [
+        "2caed783d276830459cafaee3ea7d168",
+        "651323faa77d72643ba340263a18a4ed",
+        "668f35d1594255c489a9ed4d8794af64",
+        "a8fb11a5a814c1340a59c129a2522378"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "ReduceDefense_01",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "ReduceDefense_02",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "ReduceDefense_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "ReduceDefense_05",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 57,
+      "main_file_id": 27
+    },
+    {
+      "output": "Effects/effects_stabbow.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/c0af38f2b26e/effects_stabbow.prefab"
+      ],
+      "affected_guids": [
+        "3862866fbc907c947850aa4c4fcf282d",
+        "3fcf3540c5116d648a22b89881dc9651",
+        "450ca7ea0ef67c84b9c8c63ed20f9f8c",
+        "453426786430d2e4bbc633df26af9706",
+        "5e87f6754067d8240b31b14b955d8ee1",
+        "798cb38d9f087f04886675c6640b6177",
+        "8761a0f83f608714db3cdca96ec82b5c",
+        "8af168eed7b609f4a9995e2adb680038",
+        "8ec4604f7e482dc4a90710e7d49b941f",
+        "c7482e611f5126045a2968f5564c8d38",
+        "d08b178d36cd2a94bbdc6bb4d45084cb",
+        "d57495d35ea97964bbde73561477aed8",
+        "f995b149ee8d6694e8017d79a80cf374"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Effects_StabBow_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Effects_StabBow_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 4,
+          "name": "Effects_StabBow_04",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 5,
+          "name": "Effects_StabBow_05",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 6,
+          "name": "Effects_StabBow_06",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 94,
+      "main_file_id": 39
+    },
+    {
+      "output": "Effects/effects_torpor.assetBundle",
+      "previous_sources": [
+        "Assets/MigrationSources/567c3ba86090/effects_torpor.prefab"
+      ],
+      "affected_guids": [
+        "c6cae7cb7d111ad4ca674492f53b4f23"
+      ],
+      "materials": [
+        {
+          "file_id": 2,
+          "name": "Torpor_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 3,
+          "name": "Torpor_02",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        }
+      ],
+      "objects": 16,
+      "main_file_id": 9
+    },
+    {
+      "output": "PVE/Other/5118F41F3A8BA375C63AEE495A2148B.assetBundle",
+      "previous_sources": [
+        "Assets/Object/Effects/Model/banyuan.FBX",
+        "Assets/Object/Effects/Model/danpian.FBX",
+        "Assets/Resources/Prefabs/PVE/Effects/effect_chuansongdian 1.prefab",
+        "Assets/Resources/Prefabs/PVE/Effects/effect_GuangHuan.prefab",
+        "Assets/Resources/Prefabs/PVE/Effects/effect_yanchen.prefab",
+        "Assets/Resources/Prefabs/PVE/Effects/HeroEffect.prefab",
+        "Assets/Resources/Prefabs/PVE/Effects/MonsterEffect.prefab",
+        "Assets/Resources/UI/Atlas/pveMaps/2dSource/ResourceEffect.prefab",
+        "Assets/Resources/Prefabs/PVE/Effects/SourceEffect.prefab",
+        "Assets/Object/Effects/Model/xcq_mianpian02.FBX",
+        "Assets/Prefabs/Effects/Skill/effect_yunwu.prefab",
+        "Assets/Object/Effects/Model/xcq_shizimianpian.FBX"
+      ],
+      "affected_guids": [
+        "0fc6af7c7a786bc44b7d2fc32e3913c6",
+        "8acc373e28fce6f41adfd6e956079b93",
+        "987f73c05c073fc4ab5e9d3e00c69a75"
+      ],
+      "materials": [
+        {
+          "file_id": -1798584108,
+          "name": "guanghuan_02",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": -1642787876,
+          "name": "guanghuan_04",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": -816180867,
+          "name": "guanghuan_03",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": -524359168,
+          "name": "chuansongdian_01",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": -248210901,
+          "name": "chuansongdian_02",
+          "shader_name": "Particles/Additive",
+          "source_candidates": []
+        },
+        {
+          "file_id": 318741767,
+          "name": "HeroEffect",
+          "shader_name": "Unlit/Transparent Colored",
+          "source_candidates": [
+            "Assets/Extends/NGUI/Resources/Shaders/Unlit - Transparent Colored.shader"
+          ]
+        },
+        {
+          "file_id": 375261627,
+          "name": "chuansongdian_06",
+          "shader_name": "Particles/Additive",
+          "source_candidates": []
+        },
+        {
+          "file_id": 857887543,
+          "name": "ResourceEffect",
+          "shader_name": "Unlit/Transparent Colored",
+          "source_candidates": [
+            "Assets/Extends/NGUI/Resources/Shaders/Unlit - Transparent Colored.shader"
+          ]
+        },
+        {
+          "file_id": 1208836496,
+          "name": "MonsterEffect",
+          "shader_name": "Unlit/Transparent Colored",
+          "source_candidates": [
+            "Assets/Extends/NGUI/Resources/Shaders/Unlit - Transparent Colored.shader"
+          ]
+        },
+        {
+          "file_id": 1382103049,
+          "name": "chuansongdian_07",
+          "shader_name": "Particles/Additive",
+          "source_candidates": []
+        },
+        {
+          "file_id": 1473267037,
+          "name": "chuansongdian_04",
+          "shader_name": "Particles/Additive",
+          "source_candidates": []
+        },
+        {
+          "file_id": 1554188111,
+          "name": "01",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        }
+      ],
+      "objects": 144,
+      "main_file_id": 0
+    },
+    {
+      "output": "PVE/Other/8816EF91F9A892D9FBD23048EDF59B34.assetBundle",
+      "previous_sources": [
+        "Assets/Resources/Prefabs/PVE/Single/build_chuansongmen.prefab",
+        "Assets/Resources/UI/Atlas/building/building.prefab",
+        "Assets/Resources/Prefabs/PVE/Single/building_occupy.prefab",
+        "Assets/Resources/UI/Font/FangSontTi.prefab",
+        "Assets/Resources/Prefabs/PVE/Single/MapPath.prefab",
+        "Assets/Resources/UI/Prefab/MonsterTalkPanel.prefab",
+        "Assets/Resources/Prefabs/PVE/Single/NameLabel.prefab",
+        "Assets/Resources/Prefabs/PVE/Single/PickUpPanel.prefab",
+        "Assets/Object/Effects/Model/plan.FBX",
+        "Assets/Objects/Others/MapPath/qizi.FBX",
+        "Assets/Objects/Others/MapPath/qizi2.FBX"
+      ],
+      "affected_guids": [
+        "8fd956837985ad84eb76af9abdb79d00"
+      ],
+      "materials": [
+        {
+          "file_id": -1380031845,
+          "name": "New Material 4",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": -1303567297,
+          "name": "ChuanSong_4",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": -587426387,
+          "name": "ChuanSong_1",
+          "shader_name": "Effect/UVTileAnimation-AdditiveBlend",
+          "source_candidates": [
+            "Assets/Shader/AdditiveBlend-UVTileAnimation.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/AdditiveBlend-UVTileAnimation.shader"
+          ]
+        },
+        {
+          "file_id": -452028453,
+          "name": "ChuanSong_3",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": -309667384,
+          "name": "MapPath",
+          "shader_name": "Effect/Alpha Blended",
+          "source_candidates": [
+            "Assets/Shader/Particle Alpha Blend.shader",
+            "Assets/MigrationRecovered/25588723b8967f4448b7c81f5212e9ab/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/a463714ccf968f541be145e0f31b6ad0/Particle Alpha Blend.shader",
+            "Assets/MigrationDependencies/8ce80b3f78fb5074da745e13ca79efb8/Particle Alpha Blend.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Alpha Blend.shader"
+          ]
+        },
+        {
+          "file_id": -226389432,
+          "name": "ChuanSong_0",
+          "shader_name": "Effect/Additive",
+          "source_candidates": [
+            "Assets/Shader/Particle Add.shader",
+            "Assets/MigrationRecovered/9c0439aa5a1e72d47bd47c244a560b95/Particle Add.shader",
+            "Assets/MigrationDependencies/00f924dc5b42fa149b17746be1f47fd0/Particle Add.shader",
+            "Assets/MigrationDependencies/9a25a2aff7220ec4f8934c034d6da734/Particle Add.shader",
+            "Assets/Resources/Shader/Particle Add.shader",
+            "Assets/Resources/Shader/Mobile Shader/EffectsShader/Particle Add.shader"
+          ]
+        },
+        {
+          "file_id": 1683000275,
+          "name": "Font Material",
+          "shader_name": "external-default",
+          "source_candidates": []
+        },
+        {
+          "file_id": 1759678114,
+          "name": "Font",
+          "shader_name": "external-default",
+          "source_candidates": []
+        }
+      ],
+      "objects": 113,
+      "main_file_id": 0
+    }
+  ],
+  "texture_formats": {
+    "10": 128,
+    "12": 105,
+    "5": 10,
+    "4": 3,
+    "1": 1,
+    "2": 1
+  },
+  "mono_scripts": {
+    "UISprite": 2,
+    "UIPanel": 2,
+    "UIAtlas": 1,
+    "MapPathController": 1,
+    "UIFont": 1,
+    "UILabel": 1
+  },
+  "shaders": {
+    "Effect/Additive": 195,
+    "Particles/Alpha Blended": 9,
+    "external-default": 30,
+    "Effect/Alpha Blended": 34,
+    "Particles/Additive": 6,
+    "Unlit/Transparent Colored": 3,
+    "Effect/UVTileAnimation-AdditiveBlend": 1
+  },
+  "externals": {
+    "resources/unity_builtin_extra": 1,
+    "library/unity default resources": 7
+  }
+}

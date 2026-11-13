@@ -1,0 +1,535 @@
+{
+  "rows": [
+    {
+      "asset": "Assets/MigrationSources/ad82397a14bb/effect_constraint.prefab",
+      "hierarchy": "effect_constraint/liudong",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "40828f40a29d7764699d24af10e4e333",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 9000000,
+        "guid": "71b053c8349d57fda61febe766c0dd39",
+        "type": 2
+      },
+      "evidence": {
+        "action": "restore",
+        "model": "Assets/Object/Effects/Model/xcq_yuanzhu.FBX",
+        "model_sha256": "db644080220ac5987e8e79910c66344c023513e51b98064018aaeef6b6a142dc",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/40/40828f40a29d7764699d24af10e4e333",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/40/.svn/text-base/40828f40a29d7764699d24af10e4e333.svn-base",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Library/metadata/40/40828f40a29d7764699d24af10e4e333",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Library/metadata/40/.svn/text-base/40828f40a29d7764699d24af10e4e333.svn-base"
+        ],
+        "cached_animation_type": 2,
+        "current_animation_type": 1,
+        "asset": "Assets/MigrationRecoveredAvatars/71b053c8349d57fda61febe766c0dd39/xcq_yuanzhuAvatar.asset",
+        "cache_versions": [
+          {
+            "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/40/40828f40a29d7764699d24af10e4e333",
+            "animation_type": 2,
+            "avatars": 1
+          },
+          {
+            "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/40/.svn/text-base/40828f40a29d7764699d24af10e4e333.svn-base",
+            "animation_type": 2,
+            "avatars": 1
+          },
+          {
+            "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Library/metadata/40/40828f40a29d7764699d24af10e4e333",
+            "animation_type": 1,
+            "avatars": 0
+          },
+          {
+            "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Library/metadata/40/.svn/text-base/40828f40a29d7764699d24af10e4e333.svn-base",
+            "animation_type": 1,
+            "avatars": 0
+          }
+        ],
+        "guid": "71b053c8349d57fda61febe766c0dd39",
+        "payload_sha256": "650cde1afa759feaa2d7298d190361b725680987dacd0589d3c8a9f90a06eb3b",
+        "reason": "Recover original avatar from identical model bytes; preserve current importer settings"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Act/Hero/210009.prefab",
+      "hierarchy": "210009",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "cc52a7e89f8f32646b43d7df1f81350b",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/MigrationDependencies/cc52a7e89f8f32646b43d7df1f81350b/210009.FBX",
+        "model_sha256": "c6bbc217fee64f8403ec53674ce0fa522b626ae28917e814273a55aaa0ce501e",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/cc/cc52a7e89f8f32646b43d7df1f81350b",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/cc/.svn/text-base/cc52a7e89f8f32646b43d7df1f81350b.svn-base"
+        ],
+        "animation_type": 1,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Build/wl_guancai01.prefab",
+      "hierarchy": "wl_guancai01",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "efac7b5ae4fee3e4883e79ff2d001655",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Build/wl_guancai01.FBX",
+        "model_sha256": "799c8dc1e2bda4d879e753afe4c360aeec18a055258febebde188a3ef18b6c46",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/ef/efac7b5ae4fee3e4883e79ff2d001655",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/ef/.svn/text-base/efac7b5ae4fee3e4883e79ff2d001655.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Build/wl_wujian01.prefab",
+      "hierarchy": "wl_wujian01",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "e2d0d9c5195777841b5c93712a85c23c",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Build/wl_wujian01.FBX",
+        "model_sha256": "85c0ce6ebc649d9eb452ea12bd97ca9a595959b55a32983966c7dac2ac219ba6",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/e2/e2d0d9c5195777841b5c93712a85c23c",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/e2/.svn/text-base/e2d0d9c5195777841b5c93712a85c23c.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Build/wl_wujian04.prefab",
+      "hierarchy": "wl_wujian04",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "31f5da0d0f28b0a47bc8a34c01a82d77",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Build/wl_wujian04.FBX",
+        "model_sha256": "5b133915832e943b31e550d633438bcdf11eaa999f127b3d28ce6bf83084114b",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/31/31f5da0d0f28b0a47bc8a34c01a82d77",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/31/.svn/text-base/31f5da0d0f28b0a47bc8a34c01a82d77.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Plant/Tree_bajiao_tc_01.prefab",
+      "hierarchy": "Tree_bajiao_tc_01",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "d7c62525c0afcff4989bd2995a136cb6",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "original_bundle": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/MapOfFight/herocity2_fightscene_caodi.assetBundle",
+        "shipped_instances": 6,
+        "reason": "All shipped instances lack Animator/Animation; decorative geometry was already verified empty"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Plant/wl_zhiwu01.prefab",
+      "hierarchy": "wl_zhiwu01",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "0c5426155ca3bfe4e9394b7044074dd7",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Plant/wl_zhiwu01.FBX",
+        "model_sha256": "c51dc858e44476dc58e3c22db75f711ece24e30655afd9b591bf7ea6a56d0738",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/0c/0c5426155ca3bfe4e9394b7044074dd7",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/0c/.svn/text-base/0c5426155ca3bfe4e9394b7044074dd7.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Plant/wl_zhizhuwang01.prefab",
+      "hierarchy": "wl_zhizhuwang01",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "cc0fe4e3374fdf443b6912a02767f7f9",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Plant/wl_zhizhuwang01.FBX",
+        "model_sha256": "936fd3d6cc8852842b345e228b0808fe68167e4807e861f7e2027e310148b099",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/cc/cc0fe4e3374fdf443b6912a02767f7f9",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/cc/.svn/text-base/cc0fe4e3374fdf443b6912a02767f7f9.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/jjc_shitou06_yj.prefab",
+      "hierarchy": "jjc_shitou06_yj",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "1fa3a0b0a0c120d438e16d9812a5730e",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/jjc_shitou06_yj.FBX",
+        "model_sha256": "e3e4517aa4ce1ffe5e5701f91703f73d8a89c425dd7ea45a070575bf85e8c7fd",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/1f/1fa3a0b0a0c120d438e16d9812a5730e",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/1f/.svn/text-base/1fa3a0b0a0c120d438e16d9812a5730e.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/magma_shu04yj.prefab",
+      "hierarchy": "magma_shu04yj",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "c7d1a1896cbb17144b760534aa3fe146",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/magma_shu04yj.FBX",
+        "model_sha256": "c2d55d3548f3bb24da32fca590c9d9a178b96968ea6b8d846672410816d346a1",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/c7/c7d1a1896cbb17144b760534aa3fe146",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/c7/.svn/text-base/c7d1a1896cbb17144b760534aa3fe146.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_kulou02.prefab",
+      "hierarchy": "wl_kulou02",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "d3c10781299453e43b663d99830db3df",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_kulou02.FBX",
+        "model_sha256": "905852d4daef7446cfc9979a64cdea0d111678070ba1dcf1584a5e23c155cd08",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/d3/d3c10781299453e43b663d99830db3df",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/d3/.svn/text-base/d3c10781299453e43b663d99830db3df.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_kulou03.prefab",
+      "hierarchy": "wl_kulou03",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "3abddc5e923b2924b9d9659571e69991",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_kulou03.FBX",
+        "model_sha256": "bd6eec74de5cb3caeeed1c7da8d049a6e7b62c4773d2595896af85b3f66568d1",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/3a/3abddc5e923b2924b9d9659571e69991",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/3a/.svn/text-base/3abddc5e923b2924b9d9659571e69991.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_kushu02.prefab",
+      "hierarchy": "wl_kushu02",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "9c93dbdd0c730ac418de2970529c13e6",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_kushu02.FBX",
+        "model_sha256": "44362dcaaec1b0a420953de29a33b17903b447000e17b545483edba7df17adf1",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/9c/9c93dbdd0c730ac418de2970529c13e6",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/9c/.svn/text-base/9c93dbdd0c730ac418de2970529c13e6.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_mubei01.prefab",
+      "hierarchy": "wl_mubei01",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "a9cdc9f97efbec14e865b4c470e98d21",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_mubei01.FBX",
+        "model_sha256": "1b227ba8b88652a60269f2df8c2e042054c80d5d3ddf8175825f6227f38c1e18",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/a9/a9cdc9f97efbec14e865b4c470e98d21",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/a9/.svn/text-base/a9cdc9f97efbec14e865b4c470e98d21.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_mubei02.prefab",
+      "hierarchy": "wl_mubei02",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "b9eef62c52e9b7a418fcf5144a64027e",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_mubei02.FBX",
+        "model_sha256": "ec98f1c626e7d8677c55db784dd621cccee2f982e8cafbcf7c4cdebc5614ca46",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/b9/b9eef62c52e9b7a418fcf5144a64027e",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/b9/.svn/text-base/b9eef62c52e9b7a418fcf5144a64027e.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_mubei03.prefab",
+      "hierarchy": "wl_mubei03",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "6da3ddb3ee0e91e4db8810a796bf2fb1",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_mubei03.FBX",
+        "model_sha256": "f19158bfea22a0122b21fbd34fa5bd8dfcd2428634923ee0a7a5c06f5cf07e86",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/6d/6da3ddb3ee0e91e4db8810a796bf2fb1",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/6d/.svn/text-base/6da3ddb3ee0e91e4db8810a796bf2fb1.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_stone01.prefab",
+      "hierarchy": "wl_stone01",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "b434c06a1352ed346a00583c4e18f2c9",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_stone01.FBX",
+        "model_sha256": "f97f63e9048ee0bb0ec534dcc34e8834373d903f4cfee8aa20312ec830ab898a",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/b4/b434c06a1352ed346a00583c4e18f2c9",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/b4/.svn/text-base/b434c06a1352ed346a00583c4e18f2c9.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_stone02.prefab",
+      "hierarchy": "wl_stone02",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "ffed7abe1699c4341bc6aa4663f3109c",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_stone02.FBX",
+        "model_sha256": "0cdd13a1ec7e8732f7ff2975717eedc7c45e2a954b4187e8d374178a84530141",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/ff/ffed7abe1699c4341bc6aa4663f3109c",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/ff/.svn/text-base/ffed7abe1699c4341bc6aa4663f3109c.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_stone04.prefab",
+      "hierarchy": "wl_stone04",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "8385236d7d8354a44ba9554e7e74ad7d",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_stone04.FBX",
+        "model_sha256": "16ffe2627d12feb8baaea31d26df604046fd491abd301dc0ef1541c0bc8e047a",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/83/8385236d7d8354a44ba9554e7e74ad7d",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/83/.svn/text-base/8385236d7d8354a44ba9554e7e74ad7d.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Thing/wl_stone05.prefab",
+      "hierarchy": "wl_stone05",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "8cb3a8eda77769941aca1017f675c368",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Maps/Thing/wl_stone05.FBX",
+        "model_sha256": "62cae4a42ef8b5ba5c735b76d38d41da8c406032a5a7dcf74d42984c015f540c",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/8c/8cb3a8eda77769941aca1017f675c368",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/CreareAssetBundle/Library/metadata/8c/.svn/text-base/8cb3a8eda77769941aca1017f675c368.svn-base"
+        ],
+        "animation_type": 0,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    },
+    {
+      "asset": "Assets/Resources/Prefabs/PVE/Effects/effect_chuansongdian 1.prefab",
+      "hierarchy": "effect_chuansongdian 1/fazhen",
+      "component_file_id": 9500000,
+      "old_reference": {
+        "fileID": 9000000,
+        "guid": "032fab006e6434a4aad7e347f286d93b",
+        "type": 3
+      },
+      "replacement": {
+        "fileID": 0
+      },
+      "evidence": {
+        "action": "clear",
+        "model": "Assets/Object/Effects/Model/danpian.FBX",
+        "model_sha256": "74da68c22cf982e9c8c48ba07073733a5d5dbdba61a4993c3954211a4b2ebc94",
+        "cache_sources": [
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Library/metadata/03/032fab006e6434a4aad7e347f286d93b",
+          "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Library/metadata/03/.svn/text-base/032fab006e6434a4aad7e347f286d93b.svn-base"
+        ],
+        "animation_type": 1,
+        "reason": "Exact model bytes and importer mode match original caches; no avatar exists in any cache"
+      }
+    }
+  ],
+  "native_verification_pending": false,
+  "integrity_report": "Verification/model-avatar-repair-integrity.json"
+}

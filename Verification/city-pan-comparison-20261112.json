@@ -1,0 +1,38 @@
+{
+  "original_session": "/home/dev/codes/coh/migration-runtime/original-wangling-saved-route-20261112",
+  "original_before": "reference-city-present.png",
+  "original_after": "reference-city-normal-pan.png",
+  "original_drag": [
+    600,
+    563,
+    600,
+    533
+  ],
+  "original_step_ms": 1500,
+  "original_background_retained": true,
+  "migrated_session": "/home/dev/codes/coh/migration-runtime/linux-release-diagnostic-drag-20261112",
+  "migrated_before": "linux-city-overlay-drag.png",
+  "migrated_after": "linux-city-normal-pan.png",
+  "migrated_drag": [
+    690,
+    600,
+    690,
+    570
+  ],
+  "migrated_step_ms": 250,
+  "migrated_background_retained": false,
+  "status": "Matched 250ms original drag leaves city unchanged; migration ordinary city drag incorrectly pans away. Serialized graph/input lifecycle investigation required.",
+  "matched_timing_reference": {
+    "before": "reference-city-matched-pan-ready.png",
+    "after": "reference-city-pan-matched-250ms.png",
+    "drag": [
+      600,
+      563,
+      600,
+      533
+    ],
+    "step_ms": 250,
+    "background_retained": true,
+    "title_level": 2
+  }
+}

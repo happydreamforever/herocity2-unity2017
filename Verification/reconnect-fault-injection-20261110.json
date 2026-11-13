@@ -1,0 +1,20 @@
+{
+  "baseline_proxy": {
+    "status": "running",
+    "pid": 3481094,
+    "listen_host": "127.0.0.1",
+    "listen_port": 19090,
+    "destination_host": "127.0.0.1",
+    "destination_port": 9090,
+    "connections_accepted": 1,
+    "active_pairs": 1,
+    "drop_requests": 0,
+    "dropped_pairs": 0,
+    "payload_logging": false
+  },
+  "injected_at_unix_seconds": 1794273959.2054203,
+  "action": "SIGUSR1 closes only owned proxy socket pair",
+  "real_gate_restarted": false,
+  "baseline_error_audit": "Verification/runtime-errors-reconnect-baseline-20261110.json",
+  "recovery_observation": "pending"
+}

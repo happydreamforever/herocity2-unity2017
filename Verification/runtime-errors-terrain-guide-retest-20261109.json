@@ -1,0 +1,25 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/linux-smoke-terrain-guide-20261109/player.log",
+  "exception_count": 0,
+  "exception_types": [],
+  "exceptions": [],
+  "logged_error_count": 2,
+  "logged_errors": [
+    {
+      "line": 8006,
+      "stack": [],
+      "after_application_quit": false
+    },
+    {
+      "line": 9599,
+      "stack": [
+        "at System.Net.Sockets.Socket.EndReceive (System.IAsyncResult asyncResult) [0x00012] in <29644300878340d7aabe2467c2459c0d>:0",
+        "at ClientRpc.OnRead (System.IAsyncResult ar) [0x00074] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/NetWork/NetPack/ClientRpc.cs:62"
+      ],
+      "after_application_quit": false
+    }
+  ],
+  "runtime_error_count": 2,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

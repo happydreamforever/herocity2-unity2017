@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "bundle": "PVE/Other/8816EF91F9A892D9FBD23048EDF59B34.assetBundle",
+      "previous_source": "Assets/Resources/UI/Prefab/MonsterTalkPanel.prefab",
+      "selected_source": "Assets/Resources/Prefabs/PVE/Single/monsterTalkPanel.prefab",
+      "selected_source_sha256": "40fdb58d23a4c8a4ae45ae442dbe67d913df48bc24325058cadd67a7c525edd7",
+      "original_root": {
+        "name": "monsterTalkPanel",
+        "components": [
+          "Transform",
+          "UIPanel"
+        ],
+        "layer": 0
+      },
+      "required_child_paths": [
+        "Background",
+        "Text"
+      ]
+    }
+  ],
+  "reason": "Case-sensitive scene lookup requires monsterTalkPanel; runtime accesses Background/Text directly, while UI prototype has a different root name and an extra Offset parent",
+  "rebuilt_validation_pending": false,
+  "runtime_retest_pending": false,
+  "shared_sprite_comparison": {
+    "sprite": "hero_pve_01",
+    "width": 98,
+    "height": 75,
+    "source_PVETip_RGBA_sha256": "a21deac754e405150a61d6cf13d705ea81fe43575e9f7c2d4d06dc4caf1dff17",
+    "alternate_2d_PVE_Other_RGBA_sha256": "a21deac754e405150a61d6cf13d705ea81fe43575e9f7c2d4d06dc4caf1dff17",
+    "pixel_identical": true
+  },
+  "rebuilt_bundle_and_player_verified": true,
+  "unchanged_bundle_hashes_preserved": 492,
+  "independent_player_content_passed": true,
+  "exact_name_audit": {
+    "roots": 377,
+    "component_mismatches": 0,
+    "runtime_name_mismatches": 0
+  },
+  "runtime_retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-bubble-20261109",
+  "previous_exceptions_resolved": true,
+  "bubble_visually_verified": true,
+  "bubble_evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-bubble-20261109/map2-target2-result.png"
+}

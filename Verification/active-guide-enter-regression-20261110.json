@@ -1,0 +1,20 @@
+{
+  "scope_passed": true,
+  "full_run_passed": false,
+  "reason_full_run_not_passed": "Earlier native loading-screen upload error is preserved in runtime-errors-contact-exit-native-20261110.json; corrected player has a separate retest.",
+  "role_id": 3,
+  "normal_creation_and_tutorial_used": true,
+  "manual_role_or_progress_database_edits": false,
+  "guide_at_click": "100009",
+  "flat_enter_collider_depth": 0,
+  "repaired_local_collider_center_z": -22,
+  "actual_pointer_evidence": [
+    "MigrationGuideCollider name=enterFight enabled=True center=(-999.4, -0.6, -0.1) size=(0.4, 0.1, 0.0) localCenter=(0.0, 0.0, -22.0)",
+    "MigrationGuideCollider name=enter enabled=True center=(-999.2, -0.8, -0.1) size=(0.5, 0.2, 0.0) localCenter=(0.0, 0.0, -22.0)",
+    "MigrationPointer scene=3_GameCity uiScene=2_GameCitying guide=100009 position=(838.0, 82.0, 0.0) timeScale=1 hovered=True target=UITips/UICamera/Guide/type2/content/enter collider=enter center=(-999.2, -0.8, -0.1) size=(0.5, 0.2, 0.0) views=13013,13055,13004,17007,13035,13001"
+  ],
+  "before": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-exit-20261110/active-guide-enter-ready.png",
+  "after": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-exit-20261110/active-guide-third-map.png",
+  "third_map_entered": true,
+  "initial_third_map_objectives": "0/9"
+}

@@ -1,0 +1,106 @@
+<!--
+
+<asset ID="13059" Name="MonsterInvadePanel" Need="true" Locked="false" colligation="MonsterInvadePanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="怪物入侵提示框"/>
+参数详细:
+ID资源ID
+	1_GameStart 11000 12000
+  1_GameLoading 12000 13000
+Name:资源名称
+Path:资源路径
+Need:是否需要拉伸
+Locked:是否锁定（改UI锁定过后，其他UI都不能显示，除非改UI注销，锁定效果结束）
+Colligation:绑定的类，目前只能绑定一个类
+isDefault:是否在界面切换后直接显示
+dontDestroy:在切换界面的时候是否注销
+hierarchy：层级互斥系数   基本规则:同级互斥，不同级可并存（注：0级为不受影响级，即既不互斥别人也不被别人互斥）
+loadingContent:loading资源的时候loading界面给玩家提示的内容
+多余条目
+ID="13009" Name="CallOrStarUp" Need="true" Locked="false" colligation="CallOrStarUpPanel" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="兵种"
+-->
+<UIConfig>
+	<scene ID="1_GameStart">
+    <asset ID="11000" Name="loginPanel" Need="true" Locked="false" colligation="LoginControl" isDefault="false" dontDestroy="false" hierarchy="0" loadingContent="登陆"/>
+    <asset ID="11001" Name="SnailPluginsUtils" Need="true" Locked="false" colligation="AccoutRegisterPanelControl" isDefault="false" dontDestroy="false" loadingContent="注册"/>
+    <asset ID="11002" Name="ServerOptionPanel" Need="true" Locked="false" colligation="ServerOption" isDefault="true" dontDestroy="false" loadingContent="选择服务器"/>
+    <asset ID="11003" Name="ActiveUseNamePanel" Need="true" Locked="false" colligation="ActiveuseNameControl" isDefault="false" dontDestroy="false" loadingContent="激活账号"/>
+	</scene>
+	<scene ID="2_GameCitying">
+    <asset ID="13001" Name="cityPanel" Need="true" Locked="true" colligation="CityUIControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="内城"/>
+    <asset ID="13006" Name="CallOrStarUp" Need="true" Locked="false" colligation="CallOrStarUpPanel" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="兵种"/>
+    <asset ID="13007" Name="ArmUnLockPanel" Need="true" Locked="false" colligation="ArmUnLockControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="兵种解锁"/>
+    <asset ID="13008" Name="ArmChoosePanel" Need="true" Locked="false" colligation="ArmChoosePanelControl" isDefault="false" dontDestroy="false"  hierarchy="3" loadingContent="ArmChoosePanel"/>
+    <asset ID="13009" Name="CallOrStarUp" Need="true" Locked="false" colligation="CallOrStarUpPanel" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="兵种"/>
+    <asset ID="13010" Name="ArrangArmy" Need="true" Locked="false" colligation="ArrangArmyControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="配兵"/>
+    <asset ID="13011" Name="armySetUpRecruitPanel" Need="true" Locked="true" colligation="ArmySetUpRecruitControl" isDefault="false" hierarchy="4" dontDestroy="false"  loadingContent="买兵"/>
+    <asset ID="13012" Name="ScientificCenterPanel" Need="false" Locked="false" colligation="ScientifiCenterControl" isDefault="false"  hierarchy="1" dontDestroy="false" loadingContent="科研中心"/>
+    <asset ID="13013" Name="NewWorldMap" Need="false" Locked="false" colligation="NewWorldMapControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="关卡选择"/>
+    <asset ID="13014" Name="MissionPanel" Need="true" Locked="false" colligation="MissionPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="任务"/>
+    <asset ID="13015" Name="PveLevelPanel" Need="true" Locked="false" colligation="PveLevelPanelControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="PveLevelPanel"/>
+    <asset ID="13016" Name="PveWipePanel" Need="true" Locked="false" colligation="PveWipePanelControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="PveWipePanel"/> 
+    <asset ID="13017" Name="KnightPanel" Need="true" Locked="false" colligation="KnightControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="资源征收"/>
+    <asset ID="13018" Name="SportFieldPanel" Need="true" Locked="false" colligation="SportFieldPanel" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="KnightPanel"/>
+    <asset ID="13019" Name="MailBox" Need="true" Locked="false" colligation="MailBoxControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="邮件"/>
+    <asset ID="13020" Name="WriteMailPanel" Need="true" Locked="false" colligation="WriteMailControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="写邮件"/>
+    <asset ID="13023" Name="RankingPanel" Need="true" Locked="false" colligation="NewRankingControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="排行榜"/>
+    <asset ID="13027" Name="PassRewardPanel" Need="true" Locked="false" colligation="PassRewardPanelControl" isDefault="false" dontDestroy="false" hierarchy="0" loadingContent="通关界面"/>
+    <asset ID="13028" Name="AchieveTargetPanel" Need="true" Locked="false" colligation="AchieveTargetPanelControl" isDefault="false" dontDestroy="false" hierarchy="0" loadingContent="达成目标界面"/>
+    <asset ID="13029" Name="ArmInfoPanel" Need="true" Locked="false" colligation="ArmInfoPanel" isDefault="false" dontDestroy="false"  hierarchy="3" loadingContent="兵种信息"/>
+    <asset ID="13031" Name="TowerOfTryInfo" Need="true" Locked="false" colligation="TowerOfTryInfoPanel" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="TowerOfTryInfo"/>
+    <asset ID="13050" Name="CallOfArm" Need="true" Locked="false" colligation="CallOfArmPanel" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="兵种召唤"/>
+    <asset ID="13051" Name="StarOfArm" Need="true" Locked="false" colligation="StarOfArmPanel" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="兵种升星"/>
+    <asset ID="13052" Name="StarUpAfter" Need="true" Locked="false" colligation="StarUpAfterPanel" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="兵种升星后"/>
+    <asset ID="13053" Name="GameSettingPanel" Need="true" Locked="false" colligation="GameSettingControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="游戏设置"/>
+    <asset ID="14000" Name="fightReady" Need="true" Locked="false" colligation="FightReadyControl" isDefault="false" dontDestroy="false" hierarchy="1" loadingContent="战斗准备"/>
+    <asset ID="13024" Name="OccupyArmyBuildingPanel" Need="true" Locked="false" colligation="OccupyArmyBuildingPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="OccupyArmyBuildingPanel"/>
+    <asset ID="13025" Name="OccupyArmyTipPanel" Need="true" Locked="false" colligation="OccupyArmyTipPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="OccupyArmyTipPanel"/>
+    <asset ID="13026" Name="OccupyGoldBuildingPanel" Need="true" Locked="false" colligation="OccupyGoldBuildingPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="OccupyGoldBuildingPanel"/>
+    <asset ID="13035" Name="MoveConfirmPanel" Need="true" Locked="false" colligation="MoveConfirmPanelControl" isDefault="true" dontDestroy="false"  hierarchy="1" loadingContent="MoveConfirmPanel"/>
+    <asset ID="13038" Name="ArrangArmyNumPanel" Need="true" Locked="false" colligation="ArrangArmyNumControl" isDefault="false" dontDestroy="false"  hierarchy="3" loadingContent="配置兵种数量"/>
+    <asset ID="17007" Name="DelayTimeTipsPanel" Need="false" Locked="false" colligation="DelayTimeTipsControl" isDefault="true" dontDestroy="false"  hierarchy="2" loadingContent="延时"/>
+    <asset ID="17011" Name="ArrangArmyPlan" Need="false" Locked="false" colligation="ArrangArmyPlanControl" isDefault="false" dontDestroy="false"  hierarchy="3" loadingContent="ArrangArmyPlan"/>
+    <asset ID="13004" Name="TipPanel" Need="true" Locked="false" colligation="TipPanelControl" isDefault="true" dontDestroy="false" hierarchy="0" loadingContent="tips"/>
+    <asset ID="17009" Name="BuyBoxPanel" Need="true" Locked="true" colligation="BuyBoxControl" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="BuyBoxPanel"/>
+    <asset ID="13034" Name="GMCommand" Need="true" Locked="false" colligation="" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="GM命令"/>
+    <asset ID="13039" Name="GiftPanel" Need="true" Locked="false" colligation="GiftPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="礼包"/>
+    <asset ID="13040" Name="HeroBackpackPanel" Need="true" Locked="false" colligation="HeroBackpackPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="背包"/>
+    <asset ID="17001" Name="ArmyItemCursorIcon" Need="true" Locked="false" colligation="ArmyItemCursorIconControl" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="TIPS"/>
+    <asset ID="15002" Name="fightOverPanel" Need="true" Locked="false" colligation="FightOverControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="战斗结束"/>
+    <asset ID="13054" Name="ShopPanel" Need="true" Locked="false" colligation="ShopPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="商城"/>
+    <asset ID="13055" Name="OpenTowerTipsPanel" Need="true" Locked="false" colligation="OpenTowerTipsPanel" isDefault="true" dontDestroy="false"  hierarchy="1" loadingContent="开启功能引导"/>
+    <asset ID="13056" Name="PVETalkPanel" Need="true" Locked="false" colligation="PVETalkControl" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="剧情对话"/>
+    <asset ID="13057" Name="NewMogicTowerPanel" Need="true" Locked="false" colligation="NewMagicTowerControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="魔法塔"/>
+    <asset ID="13058" Name="WarCollegePanel" Need="true" Locked="false" colligation="WarCollegePanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="战争学院"/>
+    <asset ID="13059" Name="MonsterInvadePanel" Need="true" Locked="false" colligation="MonsterInvadePanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="怪物入侵提示框"/>
+    <asset ID="13060" Name="TheSiegeOfBattle" Need="true" Locked="false" colligation="UITheSiegeOfBattle" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="攻城战"/>
+    <asset ID="13061" Name="VipCardInfoPanel" Need="true" Locked="false" colligation="VipCardInfoPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="VIP卡信息"/>
+    <asset ID="13062" Name="ContractShopPanel" Need="true" Locked="false" colligation="ContractShopPanelControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="契约商城"/>
+    <asset ID="13063" Name="CallArmSucessPanel" Need="true" Locked="false" colligation="CallArmSucessPanelControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="召唤炫耀"/>
+   
+  </scene>
+  <scene ID="4_GameRun">
+    <asset ID="15000" Name="battlePanel" Need="true" Locked="false" colligation="BattleUIControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="战场主UI"/>
+    <asset ID="15001" Name="battleOtherPanel" Need="true" Locked="false" colligation="BatlleOtherControl" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="战场副UI"/>
+    <asset ID="15002" Name="fightOverPanel" Need="true" Locked="false" colligation="FightOverControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="战斗结束"/>
+    <asset ID="15003" Name="ShowSkillNamePanel" Need="true" Locked="false" colligation="ShowSkillName" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="显示技能名字"/>
+    <asset ID="15004" Name="BattleRoundPanel" Need="true" Locked="false" colligation="BattleRoundPanelControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="BattleRoundPanel"/>
+    <asset ID="15005" Name="MagicBook" Need="true" Locked="false" colligation="MagicOfBookControl" isDefault="false" dontDestroy="false"  hierarchy="1" loadingContent="魔法书"/>
+    <asset ID="13007" Name="ArmUnLockPanel" Need="true" Locked="false" colligation="ArmUnLockControl" isDefault="false" dontDestroy="false"  hierarchy="2" loadingContent="兵种解锁"/>
+    <asset ID="13004" Name="TipPanel" Need="true" Locked="false" colligation="TipPanelControl" isDefault="false" dontDestroy="false" hierarchy="0" loadingContent="TipPanel"/>
+   
+  </scene>
+  <scene ID="5_CreactRole">
+    <asset ID="16000" Name="creactRolePanel" Need="true" Locked="false" colligation="CreactRoleControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="创建人物"/>
+  </scene>
+  <scene ID="public">
+    <asset ID="17008" Name="Guide" Need="false" Locked="false" colligation="GuideControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="新手引导"/>
+    <asset ID="17000" Name="DialogBox" Need="true" Locked="true" colligation="DialogBoxControl" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="对话框"/>
+    <asset ID="17002" Name="registerPanel" Need="false" Locked="false" colligation="RegisterControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="提示框1"/>
+    <asset ID="17004" Name="NotificationPanel" Need="false" Locked="false" colligation="NotificationCanvas_Control" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="提示框2"/>
+    <asset ID="17006" Name="MouseIconPanel" Need="false" Locked="false" colligation="MouseIconControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="鼠标效果"/>
+    <asset ID="17010" Name="Loading" Need="true" Locked="true" colligation="" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="断线效果"/>
+    <asset ID="17003" Name="CursorIconPanel" Need="true" Locked="false" colligation="CurosrIconControl" isDefault="true" dontDestroy="false"  hierarchy="0" loadingContent="兵种特效"/>
+    <asset ID="17012" Name="GMCCPanel" Need="true" Locked="false" colligation="GMCCControl" isDefault="true" dontDestroy="false"  hierarchy="1" loadingContent="GMCC"/>
+    <asset ID="13036" Name="ChatSystemPanel" Need="true" Locked="false" colligation="ChatUIControl" isDefault="false" dontDestroy="false"  hierarchy="0" loadingContent="聊天"/>
+    <asset ID="17103" Name="AddicitionPrevention" Need="true" Locked="false" colligation="AddicitionPreventionControl" isDefault="false" dontDestroy="false" hierarchy="0" loadingContent="防沉迷"/>
+  </scene>
+</UIConfig>

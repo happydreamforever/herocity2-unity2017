@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "players": {
+    "StandaloneLinux64/Development": {
+      "passed": true,
+      "bundle_count": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.63039",
+      "battle_maps_with_baked_programs": 7,
+      "content_report": "Verification/player-content-battle-variants-linux-development-20261112.json",
+      "shader_report": "Verification/lightmap-variants-StandaloneLinux64-development-20261112.json"
+    },
+    "StandaloneLinux64/Release": {
+      "passed": true,
+      "bundle_count": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.63039",
+      "battle_maps_with_baked_programs": 7,
+      "content_report": "Verification/player-content-battle-variants-linux-release-20261112.json",
+      "shader_report": "Verification/lightmap-variants-StandaloneLinux64-release-20261112.json"
+    },
+    "StandaloneWindows64/Development": {
+      "passed": true,
+      "bundle_count": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.62987",
+      "battle_maps_with_baked_programs": 7,
+      "content_report": "Verification/player-content-battle-variants-win64-development-20261112.json",
+      "shader_report": "Verification/lightmap-variants-StandaloneWindows64-development-20261112.json"
+    },
+    "StandaloneWindows64/Release": {
+      "passed": true,
+      "bundle_count": 493,
+      "catalog_entries": 434,
+      "catalog_version": "2017.4.2507.62987",
+      "battle_maps_with_baked_programs": 7,
+      "content_report": "Verification/player-content-battle-variants-win64-release-20261112.json",
+      "shader_report": "Verification/lightmap-variants-StandaloneWindows64-release-20261112.json"
+    }
+  }
+}

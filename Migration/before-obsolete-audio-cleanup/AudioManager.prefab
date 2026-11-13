@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b92f7fce65fa1b449a9e248bb53dd1c0, type: 3}
+  m_Name: 
+  mLogin: {fileID: 8300000, guid: 88402f0e29245b34899affe729933a0e, type: 3}
+  mSystem: {fileID: 8300000, guid: 267829a884c8e4344a235d740204b200, type: 3}
+  mCityOfHuman: {fileID: 8300000, guid: 4f8fd887b861cbf48be44ade6ff91900, type: 3}
+  mCityOfSpirit: {fileID: 8300000, guid: df0db95a048a5d64ab9f809500ad9ead, type: 3}
+  mCityOfGhost: {fileID: 8300000, guid: f5a9e99041503194a865dfe10c9f345b, type: 3}
+  mCityOfSavage: {fileID: 8300000, guid: 22fd09a957b60654a992e02794f1c4e1, type: 3}
+  mFight: {fileID: 8300000, guid: 10ba45327811dfb4a86faf02db751da3, type: 3}
+  mField: {fileID: 8300000, guid: 3a756b4d39db2e148b48be66ca8ab633, type: 3}
+  mSucceed: {fileID: 8300000, guid: 32167fd5b63dba94f8238fd71e1e63ba, type: 3}
+  mTransmit: {fileID: 8300000, guid: 0ce73dd957e46c046a27dcc521ae8e03, type: 3}
+  mDefense: {fileID: 8300000, guid: 10549353062cb5743956fefccdbb9616, type: 3}
+  mSkillOne: {fileID: 8300000, guid: d345370d050f4b44cb34319c4bd2af82, type: 3}
+  mSkillTwo: {fileID: 8300000, guid: 5fd7b21f127c5a64394224a4a6f80dd9, type: 3}
+  mSkillThree: {fileID: 8300000, guid: aae062ab54163914dae1db0f86f2843c, type: 3}
+  mSkillFour: {fileID: 8300000, guid: d08b42e9458609f428162a322cccc361, type: 3}
+  mNearAttack: {fileID: 8300000, guid: ba5a9e91f04adbb409934ac5540ae7c8, type: 3}
+  mFarAttack: {fileID: 8300000, guid: 8adf1c50a76cbeb4b893682b33e7f03b, type: 3}
+  mLevelUp: {fileID: 8300000, guid: df5aa44c0a346c04b9473d37730ed524, type: 3}
+  mAttacked: {fileID: 8300000, guid: ec5cc183046ecc24ab3e0b489ffb370e, type: 3}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

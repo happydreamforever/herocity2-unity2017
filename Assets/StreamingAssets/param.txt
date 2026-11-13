@@ -1,0 +1,35 @@
+#######################################################################################
+#客户端启动配置文件param.txt #
+#    debug=true 注册至内测计费库 debug=fase 注册蜗牛通行证. 内外网对应参数如下
+#            内网:registerServerUrl=
+#                 gameId=30
+#                 accessId=16
+#                 accessPassword=2O3I4J21L2K3J
+#                 accessType=1
+#                 seed=A223L1J2H3S0DF98SKLJ
+#######################################################################################
+
+
+# 客户端资源更新路径(空-关闭更新)
+res_path=
+# UC回调地址
+UC_CallBackUrl=http://222.92.116.36/ws/union/billing.do?method=imprestAccountWithUC
+UC_DebugMode=false
+
+# 客户端版本更新路径(空-关闭更新)
+#version_update_path=http://10.104.2.66/HeroCity2/Version/version_ios.json
+version_update_path=
+#config_path=http://10.101.2.103/HeroCity2/CityAsset/StreamingAssetsHeroPC/
+config_path=
+#注册中转服配置
+debug=false
+registerServerUrl=http://115.182.68.119/SnailStatisticTool
+gameId=30
+accessId=105
+accessPassword=PljRrE0jqIS3B
+accessType=9
+seed=AUOkDEokgcvA6
+announceWebSite=http://hero2.woniu.com/m/iframeNews/index.html
+announceWebSitePP=http://hero2.woniu.com/m/iframeNews/index.html
+announceWebSiteUC=http://hero2.woniu.com/m/iframeNews/index.html
+appstorePIds=snailgame101

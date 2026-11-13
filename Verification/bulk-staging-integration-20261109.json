@@ -1,0 +1,1052 @@
+{
+    "unity": "2017.4.40f1",
+    "target": "StandaloneLinux64",
+    "stage": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Bundles/StandaloneLinux64/499c519cf0d94a0cb0bf8f4ede27e9dc",
+    "installed": false,
+    "strategy": "Unique staged roots with embedded dependencies",
+    "resourceCatalogEntries": 0,
+    "resourceCatalogVersion": "",
+    "bundles": [
+        {
+            "output": "CallOfArmy/effect_call.assetBundle",
+            "mainName": "effect_call",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cdc27a1e7e740b35b3779e90f8fb1150b965380c1392665290621be01f2db47a"
+        },
+        {
+            "output": "City/5B39EF7C8C7BCDA5A164FF4FB467861E.assetBundle",
+            "mainName": "HumanGameObject",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fb2d5ca070bc7efbd78335440a5f81042767189fbd465607435157e5e88ebe0b"
+        },
+        {
+            "output": "City/humangameobject.assetBundle",
+            "mainName": "humangameobject",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2708d9754ff05be863965ae033b39cee4254b78df8da4c89732fa25e11205e36"
+        },
+        {
+            "output": "CityWall/84EAE05FA6281FC97CC8447A988B27E.assetBundle",
+            "mainName": "attack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "9e577dd41f0ed4b558561474eb7352e5ecc6b6dfa25deca8a3203c126cdbe0b9"
+        },
+        {
+            "output": "CityWall/C3FD45E4539E797F50F154DF95D3C06D.assetBundle",
+            "mainName": "tsceffect",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fd531e7012a79f66a446aa9e89aa859312afefa39cc4d374a13fc79dfc170ecd"
+        },
+        {
+            "output": "CityWall/E153584B334B1AC68D7AD2FEC12496.assetBundle",
+            "mainName": "jlchengqiang",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "54bfda59550d27f8bb4ca21d752612fcc95cadfdaf9959c0fcb317fa99cdf413"
+        },
+        {
+            "output": "Effects/14898F1DAA30B97416CC391C8AF884A.assetBundle",
+            "mainName": "effects_action",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "894f7a61b34761d35a3025706c282c929a2525578245ac0c495afd7d62eeaf91"
+        },
+        {
+            "output": "Effects/19B52CF3676BFC22A479B78938996DE4.assetBundle",
+            "mainName": "effect_cisha",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d54957ef1757e4bccdb29e20ece4d9de9747da66f8d3ccfd7ac4d4fa824fa3bf"
+        },
+        {
+            "output": "Effects/22B28ABBBFF22C723DA57AD68B4252FD.assetBundle",
+            "mainName": "effects_entanglingroots",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ea14cece3037ffe57ace1baf5579d6b07839c6a78c0c9a4c71fceee942b1d5f4"
+        },
+        {
+            "output": "Effects/25A49EFE56174AB6BAE631D73ADBD5.assetBundle",
+            "mainName": "effect_zdks",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "43e57af2e38bac11c3d4b3dc76e1c1df2fbcc582db96d9e672daefb9ba2101c3"
+        },
+        {
+            "output": "Effects/34C4DF6484274F1A1FC3387E449E1AEA.assetBundle",
+            "mainName": "effects_auradefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f66eda534497597acd563ae0fff0cfbf270fa1a41c22a55c343d53a1fe99b54e"
+        },
+        {
+            "output": "Effects/3F5AB8C63ADA49FCF8D749A1C2926B41.assetBundle",
+            "mainName": "effect_toxinattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1d445ca52ef37a5a9b3fa7a14d1b3a8f7059d44ea4ca0abb98d0c16d0247aede"
+        },
+        {
+            "output": "Effects/489980D4445B135E865DB9C0787664.assetBundle",
+            "mainName": "effects_magicattacked_2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c5b31ecfedd7a14f1a28237c5c29f364c9c2a6005d7f39a05a4f1232759cf5f8"
+        },
+        {
+            "output": "Effects/4CADAF9991B3A2FCF79D39C1E177943.assetBundle",
+            "mainName": "effect_JingLingLong",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c8c41a5e2a42c67249fa219c67f853c8f949ca480a7ae4f91731f6bf1af82205"
+        },
+        {
+            "output": "Effects/4D896697E4498B1194361C4614B7CF.assetBundle",
+            "mainName": "effects_reducedefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "84b7737abf14efa8be804ea87136ef241ce1874362438cadf054fb91ce379599"
+        },
+        {
+            "output": "Effects/4FEA108CC8936A102EAF6F43B1CABDDA.assetBundle",
+            "mainName": "effects_reduceattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "20fd65d1141551e713882196de836d77ed3bb6d586d49557cb8619d883cba32a"
+        },
+        {
+            "output": "Effects/57BF8BEB02A427AFF5A69E7DE6D343D.assetBundle",
+            "mainName": "effects_magicattack2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "260593f2be23b6952ee42d75104e589585f23c8c8f0062941105314a14f63159"
+        },
+        {
+            "output": "Effects/615C808EA360479E35B155C53902935.assetBundle",
+            "mainName": "effects_purge",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3a8ce63146be7fc7289968c3b90fd60e64cb81acd393d7a25cc2aa32ade2a7cd"
+        },
+        {
+            "output": "Effects/7451BFCF32DAD617FA6829C4BAA8A7.assetBundle",
+            "mainName": "effect_luanzhan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "107f324f5145c81a1eaa87d00065ce04d6c92369787cc399cca8e400a5fdee70"
+        },
+        {
+            "output": "Effects/7455F91763B48127BF0225566EA29AB.assetBundle",
+            "mainName": "effect_kanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "36ef471aac3cba64706a8803363bef49a2fddc34beb47abe36d045253f4272e7"
+        },
+        {
+            "output": "Effects/76308BC3ECB3BF8DBA456C6293168C.assetBundle",
+            "mainName": "effects_auraattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "358bf7d91ba8620a4ebbfb20924ff4a739f619eec5662549ec1fd018c022b4af"
+        },
+        {
+            "output": "Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+            "mainName": "effects_magicbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0a69107ed74acbbb72f80a6974146f78c749e9bae15127a8434d4bcf1aa3be9f"
+        },
+        {
+            "output": "Effects/92C598B11F4BA7243AAFD7347E2C63.assetBundle",
+            "mainName": "effects_torpor",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1097c8cf0e37e0548e81d036c25de34d6297e85712559d63725afa1cee01cf47"
+        },
+        {
+            "output": "Effects/9330A89F6A735623D9C88B3D1CCA46F.assetBundle",
+            "mainName": "effects_magicattacked_1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3ee1d96f138baaf5646d66a9f404a55860eff08c9e677bff7e2a01b95f73f0b1"
+        },
+        {
+            "output": "Effects/9FE75CD34189B9DE5BC4B6D4567C281.assetBundle",
+            "mainName": "effect_zhanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "44b40a9ab3edf45f1474ef48387c29f39c422289fe62685b53a6f1c14de979df"
+        },
+        {
+            "output": "Effects/A1B09D931B767EEC40C92EADD696A17.assetBundle",
+            "mainName": "effects_blindingattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "924ca9ad5c512a2eb79d9ecb03f685c4a7559f30a42c1182a04226234232e94c"
+        },
+        {
+            "output": "Effects/A8984F425B722D8FDFD85BC199876D9.assetBundle",
+            "mainName": "effects_magicattack1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "02f64def360b9d7ebc60861bd52e502fd2de0c66906513ee52ad1b9abcf898c5"
+        },
+        {
+            "output": "Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+            "mainName": "effect_zhaohuanhuoyuansu",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d3f2163eb8ed62e56aa9e6e41dba5c8b3755ca8c92931e0be1a0680db5402b70"
+        },
+        {
+            "output": "Effects/B313F5C630F0D2418E7393C5279B368C.assetBundle",
+            "mainName": "effects_purifylight",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f81726601cca6531c3c2dfb3ae81b5678f1f27325e06da4effcdf103c0340d9e"
+        },
+        {
+            "output": "Effects/D7CBD44CE364528BB4A4C08B838B17C2.assetBundle",
+            "mainName": "effect_daji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0284fc5ccf86224683746128cd76465863d031453ca9fd0e99081d04eab9b35f"
+        },
+        {
+            "output": "Effects/E6FAF013ADE686E6687532373D84778.assetBundle",
+            "mainName": "effect_bimeng",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6631bf47c968c2ca01e36c5dbd6aebebdc0d02ccfb81dfe9d833d5ed5f1cb299"
+        },
+        {
+            "output": "Effects/E8213BE5DA69F6CCEC3FAED798C22CE0.assetBundle",
+            "mainName": "effects_recoverlife",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4ee03613df28512942753909fe6daf9e15ba15fe0b1627b490e163e6c43bffef"
+        },
+        {
+            "output": "Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+            "mainName": "effects_stabbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "30821992b7d4af217b9bcbefe7bd05d327e229323229d9bdbf3f708b9a78b572"
+        },
+        {
+            "output": "Effects/effect_cisha.assetBundle",
+            "mainName": "effect_cisha",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "41608bd6d18b22cc68fbf92240d151a60968e3c5ce15709cea1a7a4a7243a500"
+        },
+        {
+            "output": "Effects/effect_daji.assetBundle",
+            "mainName": "effect_daji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e5b35721b154e884b2aac6b3dd4cd0966cc7c60d433c139f606757d777bd01f6"
+        },
+        {
+            "output": "Effects/effect_kanji.assetBundle",
+            "mainName": "effect_kanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1d18e7342bbc28b7cb3b1ed73a5a14a93fad7ca796d60c05928d11baad7bf792"
+        },
+        {
+            "output": "Effects/effect_luanzhan.assetBundle",
+            "mainName": "effect_luanzhan",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "afdce301c46014306886f301b1924cd9b2784d9c72d5abf8e3218d527ab237b4"
+        },
+        {
+            "output": "Effects/effect_toxinattack.assetBundle",
+            "mainName": "effect_toxinattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "48ed52658ea868bdec5436e12f2349244a94811f3f9b9af963c25625774213b8"
+        },
+        {
+            "output": "Effects/effect_zdks.assetBundle",
+            "mainName": "effect_zdks",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f7235741ca22b510fe310de4cf5bda02e3ebd390b232d9688f3ac3d9b0c8b6a0"
+        },
+        {
+            "output": "Effects/effect_zhanji.assetBundle",
+            "mainName": "effect_zhanji",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6ab46e47eb268350d8edd7ea004f328136f2f42ca26db89deb2578989a7998a8"
+        },
+        {
+            "output": "Effects/effects_action.assetBundle",
+            "mainName": "effects_action",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d541b88c315910efa43b5459005df52cb87d36cdb48d69d23600a383e45c3ed1"
+        },
+        {
+            "output": "Effects/effects_auraattack.assetBundle",
+            "mainName": "effects_auraattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "aa0a4db0919584829c33d8386f840ef7bc32c17432bea8047abfc437b49b102c"
+        },
+        {
+            "output": "Effects/effects_auradefense.assetBundle",
+            "mainName": "effects_auradefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "967f1400ebb30f4fb8da16f8b401db1c7c68d99de2601b2426f745ba8d1ad0de"
+        },
+        {
+            "output": "Effects/effects_blindingattack.assetBundle",
+            "mainName": "effects_blindingattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8e6b4b0c9779d666b0d1ff7c5685f78bda6d104d335f2ea6178e61976cb93d76"
+        },
+        {
+            "output": "Effects/effects_entanglingroots.assetBundle",
+            "mainName": "effects_entanglingroots",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "32a95b1de53c74d33493bdaa031014049a8b01fb73399314e6547c03b88be0d3"
+        },
+        {
+            "output": "Effects/effects_magicattack1.assetBundle",
+            "mainName": "effects_magicattack1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e7ff5af65b3ed98fba2fb7a1f0918987989f378b6b4b1610a70639baf4cb5b75"
+        },
+        {
+            "output": "Effects/effects_magicattack2.assetBundle",
+            "mainName": "effects_magicattack2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "35622581b2d6454d3948721682e51621d1658bbd52e25e743d1f2126398a3202"
+        },
+        {
+            "output": "Effects/effects_magicattacked_1.assetBundle",
+            "mainName": "effects_magicattacked_1",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "d39ecdfe62735e48fce54f263b899356b65f03ccca4a40726aee570a512277f1"
+        },
+        {
+            "output": "Effects/effects_magicattacked_2.assetBundle",
+            "mainName": "effects_magicattacked_2",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "beb0fd5d7898001557fe1fe6d2faf71ff4cf429030608539406e0d908e374b0e"
+        },
+        {
+            "output": "Effects/effects_magicbow.assetBundle",
+            "mainName": "effects_magicbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a26dcf626083a8449be72ff9fda2cc862e53598de68d68ae58a68b5a23c08491"
+        },
+        {
+            "output": "Effects/effects_purge.assetBundle",
+            "mainName": "effects_purge",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "598aef306ae6ce7a162583f3005b358e8e803465ee8374bd617f585387aa8189"
+        },
+        {
+            "output": "Effects/effects_purifylight.assetBundle",
+            "mainName": "effects_purifylight",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4f1823b42ba74a6b86525c14b4145067760cdf428af94b795dff9447b0747247"
+        },
+        {
+            "output": "Effects/effects_recoverlife.assetBundle",
+            "mainName": "effects_recoverlife",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "25695f72f64467a6946a99b11a5c2107f93d7272e01ca99ec5ceddcf50b0c75e"
+        },
+        {
+            "output": "Effects/effects_reduceattack.assetBundle",
+            "mainName": "effects_reduceattack",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ea17b8d0b499979b8ccdf9f6d36dc12bfc1e935382c3ead7ebeb0c1c66d89bdb"
+        },
+        {
+            "output": "Effects/effects_reducedefense.assetBundle",
+            "mainName": "effects_reducedefense",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "81da65790f7ccea7a646954eba7b627e59ca53ca4900f4d0b2dbc90ff482b66e"
+        },
+        {
+            "output": "Effects/effects_stabbow.assetBundle",
+            "mainName": "effects_stabbow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1a698151ad0ccc57b7b862c4897fd325941e26d567e6756bd3164fc5630131bd"
+        },
+        {
+            "output": "Effects/effects_torpor.assetBundle",
+            "mainName": "effects_torpor",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "16e57cf85571300cfb40ab8b0e8f3e6acb21b64a4b7155954cbdab762f727811"
+        },
+        {
+            "output": "GuiObjects/A5C2595CE79CD319339048E6DC21B5.assetBundle",
+            "mainName": "fightscene_snow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "427a0a2d275ebdaeb3e893d32171412053b14c4a8b695d201514e0568eb32719"
+        },
+        {
+            "output": "GuiObjects/map001.assetBundle",
+            "mainName": "fightscene_snow",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c054a5188a5a73a37d8de6afc521366e53f4b803a564b3c8cf20d6e6e6d6e576"
+        },
+        {
+            "output": "GuiObjects/msyh.ab",
+            "mainName": "msyh",
+            "mainType": "Font",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "27653d913f362ab0112ba4f535aaf4a5e2f2551eba66f9b5d60f5a66757f33e3"
+        },
+        {
+            "output": "Lightmap/6FBCFA3DBAE09C70B2B17FAEEDB963E0.assetBundle",
+            "mainName": "LightProbes",
+            "mainType": "LightProbes",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "69f9ff908ee2af568d14daf82507f87d0e99045253efb55b5c30cb7236d86362"
+        },
+        {
+            "output": "MagicBook/1E6BAC15F01E2D6C21CA93E6C1EBB7.assetBundle",
+            "mainName": "magicbook",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8c6ab996f37b31aab76ab57c21a4164032fb4a39acfbe083f8a17ed3a1b78188"
+        },
+        {
+            "output": "PVE/HeroMove/9283A0478395E63B4459DB42C0D207D.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 0,
+            "dependencyCount": 0,
+            "sha256": "4d8c0cc872ab737065b64095570038131c528f6b51c3e66d6d917dab0df199ff"
+        },
+        {
+            "output": "PVE/Other/5118F41F3A8BA375C63AEE495A2148B.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 12,
+            "dependencyCount": 0,
+            "sha256": "5d7b4a2ee2bb794dfa8e91ea80acac2db13c519bb346ce3e398fd636d286d5fa"
+        },
+        {
+            "output": "PVE/Other/8816EF91F9A892D9FBD23048EDF59B34.assetBundle",
+            "mainName": "",
+            "mainType": "",
+            "contentCount": 11,
+            "dependencyCount": 0,
+            "sha256": "66468c9607cd5b13412e1f63eb30f2ef904c438df0daee23dde369bdacf31bf3"
+        },
+        {
+            "output": "Role/066B6AA41179BE9D839A963F0A93337.assetBundle",
+            "mainName": "210012",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "071752d9c5be87abaebf7e31751bc5eb49e550d767649cf9aece82143ff54303"
+        },
+        {
+            "output": "Role/132EF5509B2729D591B0CAB7EA29112.assetBundle",
+            "mainName": "230036",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "108f3f1f671bd977e41349b17e36861a387d31ad43b2ef0f6f32709197dcd3d5"
+        },
+        {
+            "output": "Role/1C3A776EE53F38123E14DF89341D252B.assetBundle",
+            "mainName": "229012",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "67e712506aa53bda36e5b254ac6040b72ccafee5cf8d2ad1bb0f3054661030a9"
+        },
+        {
+            "output": "Role/222CE142A21383C2EE109D05E7DF7D.assetBundle",
+            "mainName": "230023",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5f46a5f1ca6cfafd033531d9c2f2a2d531bb359078182e1f2e6ed1cc70ce6d19"
+        },
+        {
+            "output": "Role/25F563B5B14BB843470A6911BFA6B.assetBundle",
+            "mainName": "230007",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "63703bb398877ef52a4dee9d0a9ffe50368d94a640a9f7b6632a685fc9c1d0cc"
+        },
+        {
+            "output": "Role/26EC41B62392E66A8E737A55FF5634A1.assetBundle",
+            "mainName": "230018",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5dcc40a1dd0d194a8db7403644d77f9af4513dd6c3e9533bc6f00e7a85a88132"
+        },
+        {
+            "output": "Role/3BA0A3FCB9D31B35FDACA542BE21879.assetBundle",
+            "mainName": "230026",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "f4f55e1828d8bc334dc2a5386922297b77a134896119ace14093dccc3ce94352"
+        },
+        {
+            "output": "Role/4183D7DA7FF2013EEBA18A578A23D75.assetBundle",
+            "mainName": "240003",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c21a62d6828ccdeae4c34895ed8ac60bd074151db47b4b030b1c245475424c14"
+        },
+        {
+            "output": "Role/463BFEF357BC91A7599542799F86E94.assetBundle",
+            "mainName": "210010",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "55a61cebeabbe18657734d540fcda69b71b19ad21e29b4fe4b9c20ac6a4da1d5"
+        },
+        {
+            "output": "Role/465F17A657E9B82016F7219028DA7E67.assetBundle",
+            "mainName": "230041",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b6457c19004374b108ce4a2ee8198afd3f7595e9c774e6371b62d98094e76b64"
+        },
+        {
+            "output": "Role/476A381CA6C82CB61779DE5283EFE861.assetBundle",
+            "mainName": "230003",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cfcf94798676af9bff1a5638c63971716e76b00363baf5187c0ef5cbcbf781f8"
+        },
+        {
+            "output": "Role/4797C14C938EE39F8F125EDBD8C6D90.assetBundle",
+            "mainName": "230011",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "ce9dfc3c9ba7f3da22ebb1b37287e2fa6ae3eb3bd9ec05d2c25d2ed69f355337"
+        },
+        {
+            "output": "Role/4AD9A026A8DC285FC0BE77E995F8896.assetBundle",
+            "mainName": "230020",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6431ce593e3669662c56e2e5ed342fb33775d5b1954db237d0f60a266f8a8646"
+        },
+        {
+            "output": "Role/4BAB171344EB8DE585C23493851E8F0.assetBundle",
+            "mainName": "210014",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b6dcb274d947bae02e53908186323bef111649edd8b54346ade75b848fe7b70a"
+        },
+        {
+            "output": "Role/4C175182040C96CE6FEBAC8C4AE985D.assetBundle",
+            "mainName": "230029",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "329b0ccb7702c7f9fd4b3f209249236019900704cb8713a3805e9962bfc93158"
+        },
+        {
+            "output": "Role/4D6985964413EC49125315370B7D464.assetBundle",
+            "mainName": "229004",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "73cc6832049abcde61bd7e52d2d2221be5497ef324aeb0f356c3f97c796faf8d"
+        },
+        {
+            "output": "Role/4E1ED4A647EDDC9F2EE8E8CD5861C4.assetBundle",
+            "mainName": "230027",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "92b13b96ddf378443be76a7b3e50f965d4ff9215050865e5b60a3c2df4a8365d"
+        },
+        {
+            "output": "Role/51BC0257141D613A3FB30C8C898279F.assetBundle",
+            "mainName": "229005",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "cb23a88dc9c68bcc7316bfa112c5fcd7ded7f977fd0ecea816b595daaf5952e2"
+        },
+        {
+            "output": "Role/5DE9C4D08AA5FD52A7E2F9E76E2D47C.assetBundle",
+            "mainName": "210011",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "16137073c6a96e08f5176732a5aa56d4bf0deec97496c0747b3da244a4cc14e2"
+        },
+        {
+            "output": "Role/5E25DE2FBABB5094D57741F3B5594AA.assetBundle",
+            "mainName": "230001",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "6de83dfda99652c80c42cc614ee94b36ac2e1d418d7beb3df46846ab9666dc4c"
+        },
+        {
+            "output": "Role/5E5F25ED8334E3BA8B495C5B83D486B.assetBundle",
+            "mainName": "230019",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5bcdb12dd22d6fd39fcc3b970d213ec2c1e941d9b4a2d8233126e8f84a32f2f5"
+        },
+        {
+            "output": "Role/5F1B48F9EB64C72FCA46375B5B836B6F.assetBundle",
+            "mainName": "240001",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c965127deaea6a05c527ef6b02007733fdc8ae548d5c0fda583e3d11e52a60e3"
+        },
+        {
+            "output": "Role/6167732F7D14D94DAA97F0B0DE3851B0.assetBundle",
+            "mainName": "230006",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "95d1667ab61b963e2ef28f2a7764845e7e8ce736b0eb0ac32b97b2c8573aae71"
+        },
+        {
+            "output": "Role/65AC32F9BA37A9FE1F671BE453FDD54.assetBundle",
+            "mainName": "240004",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "351e7dab34720996e0b4b8de0afcff6972f512fd5a3380d32ea827dcbec90222"
+        },
+        {
+            "output": "Role/6BA532F9D3C7B14DD9D2498516E95083.assetBundle",
+            "mainName": "230032",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "433f10e19396d667d1860db84e1d35d9568ba926988e2f616aa93257841151a4"
+        },
+        {
+            "output": "Role/6D2E4EB37D7622CE923179DA47367376.assetBundle",
+            "mainName": "230031",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "dea525352c51e4a11a62eb9252730f3125ce138dd368107e1ec98f20e37a133e"
+        },
+        {
+            "output": "Role/7366D09ADFD52BBADE35F2C4403FFC0.assetBundle",
+            "mainName": "230004",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "708d06aee5b515147ec2a7e0129113719fe48d4e85910873323bf1ed9da556a2"
+        },
+        {
+            "output": "Role/7424D779DE0EBDC9D7490FCD787B726.assetBundle",
+            "mainName": "230002",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "057946eb83170373467e7e5cbf96b39011708628bd2d36725ce8d19a788b0421"
+        },
+        {
+            "output": "Role/74BBCFFBECB62471F7C41B7D7AB25DE.assetBundle",
+            "mainName": "210013",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "83e6b11975604ea3c2ffa6e2a262158e410e55f76e8ad18b8aa639a564c8ac29"
+        },
+        {
+            "output": "Role/7637F1CFB62331B17EA1F6618EB31B2.assetBundle",
+            "mainName": "230039",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "741333946364d5b2753c43bc3064c8e18c0b83295884851b2e58730cf681a617"
+        },
+        {
+            "output": "Role/7678AFEC72D1373A2915C762959194D.assetBundle",
+            "mainName": "230035",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "59fd75fa0cee190135c2059ca2ef7609fdd22e02f40ab7ac84f0ba7578952287"
+        },
+        {
+            "output": "Role/779A8D75AE34A13C0BA24827B969D20.assetBundle",
+            "mainName": "230012",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3046326e18c3de3b1ab1bfa6fe7c26a10831bf4766d883c6ef3fe6e60dc68be9"
+        },
+        {
+            "output": "Role/80993C31ED7C1A969573C767569FF48A.assetBundle",
+            "mainName": "230014",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8214a9fce56d04599e823a88f397415cd05320e017b1d84abd089bd05d75e26a"
+        },
+        {
+            "output": "Role/815D67F561F13C96C27EF66A213EE.assetBundle",
+            "mainName": "229008",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "2e8f58eda3ca0e1e734ff7df35b0dd8b6db353c8db6acef4c07ad794e23d8da9"
+        },
+        {
+            "output": "Role/8172135EAC04E64AD2E9D1A457E3E2.assetBundle",
+            "mainName": "229009",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c873f5d50ef701328d0efb6643c76aa782155422c7688dc8eb095168f8099063"
+        },
+        {
+            "output": "Role/843867F1CDF3A203B9D25AE3E5BBBB2.assetBundle",
+            "mainName": "230010",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "22689ca5bf1cd37a8ba81c85f002ebb5387c0b63251b32c5485f61ec0b7ca991"
+        },
+        {
+            "output": "Role/843E5D0719B7EB73E3656DEABCA89.assetBundle",
+            "mainName": "230034",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fbdcc10a536eed49ff52040d0ff464ae6557917d00a26ec5a4ec792333acb531"
+        },
+        {
+            "output": "Role/8B6B49515EBD8A693DCBF11DFB78F9B2.assetBundle",
+            "mainName": "230021",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3d39b55dbfa18fccb6d2870966804dd10d7d407a079ed2edc6cacddcaaa260a8"
+        },
+        {
+            "output": "Role/8EF4D1C66F698234B2BDC0F63058BAC1.assetBundle",
+            "mainName": "230008",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a652ce7693e43411624358cda07cec97b4e8bde7692d9f102aec08f821d783d4"
+        },
+        {
+            "output": "Role/8F9179912F3656E749E673356B768E24.assetBundle",
+            "mainName": "229006",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4fab70f18343fdf442fad1db85b732a15e6d1d1d47cdb5d80e86309e0c225f5d"
+        },
+        {
+            "output": "Role/966EC841A4CFCE848072E2C24D80C0CA.assetBundle",
+            "mainName": "229013",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "4161a8bd275c0bbf360067401268b56339ca428fb174b23de4fb5c67d8a1f1b0"
+        },
+        {
+            "output": "Role/96E7C3EA444B946435B912DB861D8899.assetBundle",
+            "mainName": "230015",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8fb9fd938c50ccd8fc16ec5dd37a317c0a8aed6d11fa872ddc051f6f4f109d2c"
+        },
+        {
+            "output": "Role/AAD8935EC8AE84B8BE8B41BB4B5A2F1.assetBundle",
+            "mainName": "230038",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "a01533581ca46eee86640251d59816b9bc44d9f9c594c6640101b1c429e8089f"
+        },
+        {
+            "output": "Role/ADCB91CF69B53FDE55CD3952E3BE2A.assetBundle",
+            "mainName": "229007",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3f40c3d5efe649574a82badf246697e38993b2a1434f25abc195b5ca7f1295be"
+        },
+        {
+            "output": "Role/BA17D377F68507130890BE94559DD1.assetBundle",
+            "mainName": "230017",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "268c555af11243853ea47a4328bce594837191255024fa70383b3122b1dc3428"
+        },
+        {
+            "output": "Role/BB7D8CEAF8D1A1D6C8ED5EA1947887A8.assetBundle",
+            "mainName": "230037",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "21e63546a64029ae5025760b944d243af3697434f327ab176f8de07bab0cb950"
+        },
+        {
+            "output": "Role/C53889658C7461449442ADF3717FC.assetBundle",
+            "mainName": "230040",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e1da22b61c8c23fae179cacceb03e087e71baf4783fa6678eceeba7506c74ca0"
+        },
+        {
+            "output": "Role/CC2E406FF9D443FDEE722C434507AB1.assetBundle",
+            "mainName": "230042",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "b221a962feed2336f36dd459048bf389f747d1f8202ce07487606c1768459708"
+        },
+        {
+            "output": "Role/CF2695673D653F291AE96AF8FEE3269.assetBundle",
+            "mainName": "240002",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "48d4c922cb8c388be0757ca0aadc7e90c819a3ac53a3abfe9f05313bd4dcf66b"
+        },
+        {
+            "output": "Role/D06878932D2895B88FC76E04338CE.assetBundle",
+            "mainName": "230024",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "c0f00b26a5800d7bd0ea0b0302cae7c5f45ba784e3a6bffccd9ad205d52d67cb"
+        },
+        {
+            "output": "Role/D35AA3CB27557A62FA9C8A880C3F3B.assetBundle",
+            "mainName": "210009",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "bfb8b7d5dd2f3b8056b7eb6e6e8505cc63597ef7707af36bbdf6df700b88ef6d"
+        },
+        {
+            "output": "Role/D3B171BD6C3BFDD6B6CCAD5A49C6C86.assetBundle",
+            "mainName": "230009",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "8a45d844d2d5d190ea4c2522e51b2a3f9c656e3f158d07038d5203f1f7a848ee"
+        },
+        {
+            "output": "Role/D655DBCE4224A1254EFC61C47342FA8C.assetBundle",
+            "mainName": "229011",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "1cd29b739cfceaaa34f6e1852244bdc73c8c8b1763a62fa53b4da0a85285d15f"
+        },
+        {
+            "output": "Role/D7E32D93AC25313197139D7D4256AB1.assetBundle",
+            "mainName": "230022",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "45c2f774493a6782cfd9429bbfedff8781097bb9b935aad5c7ebcf82953009f4"
+        },
+        {
+            "output": "Role/D8CF9EF85F9129ADD8D8728A78836FF.assetBundle",
+            "mainName": "230005",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7bfa1e53dcc51268aba41565c8f801a7c47bddfee8aff0d029af46faa2ae6e21"
+        },
+        {
+            "output": "Role/DBA1EFC6527C4A16EA8D9F643449A1CB.assetBundle",
+            "mainName": "230016",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "fd4dbf804a2f05b0e28700800c78b633a9c9764e340ef22e0d115ec54e69dc5c"
+        },
+        {
+            "output": "Role/DF9022664DE63DE32C3C5CBE98DC019.assetBundle",
+            "mainName": "230025",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "7f717648af7fb4a24a9a0a673283a1a14a9d0fb08b931b0ad3777c66858ae043"
+        },
+        {
+            "output": "Role/E021465B28501DFB973532425462F839.assetBundle",
+            "mainName": "230028",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "67dd18d515fe34f51a507fddeedd11e9da047f51c3b75cfe0f0c0f147865e8c4"
+        },
+        {
+            "output": "Role/E21E17DB877D35EFF124B88F2094984.assetBundle",
+            "mainName": "230030",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e20016528963ff3d3e206687fc066f471e15ed7e5d004b6ef675e2cbb3c1a224"
+        },
+        {
+            "output": "Role/E4409CF2322EF6BEF9DE7CEC4AEE0F2.assetBundle",
+            "mainName": "230033",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "5c86a7bb4a99b9316f7ff283cc0880bc49b57e1dc81a638262513a39d2077be1"
+        },
+        {
+            "output": "Role/E628E17E4844CDC53B68CC819B54A547.assetBundle",
+            "mainName": "230013",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "639750dbfbe8ed67e5e6abd9f71c903cc923417b8502875e89e4ef16c459c062"
+        },
+        {
+            "output": "Role/EA92E396A5FD58E12D66E9D3F8941B7.assetBundle",
+            "mainName": "229010",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "e2c2d9d408a63aee87cddfdb6822e4b2ff6ec40c5d0853ef9cf30404fbc35ccf"
+        },
+        {
+            "output": "Role/FDD377DA1BE83AD2171F3BFD3381994.assetBundle",
+            "mainName": "210016",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "0e993dd62e0f74b482f63288b898cdafef0c3034a068b4a3e99fec5b8639a702"
+        },
+        {
+            "output": "UIAsset/B6D4D8677D75B6CB7479C7E47A5121D.assetBundle",
+            "mainName": "SpriteAtlasInfo",
+            "mainType": "SysUIData",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "3427d1eb601cdc66076acc2971cb518096a5ff8b817cd49da44c97da43c8219b"
+        },
+        {
+            "output": "UIAsset/atlas/C4CE2DD103884302D4F1152ED83F0E2.assetBundle",
+            "mainName": "mission",
+            "mainType": "GameObject",
+            "contentCount": 1,
+            "dependencyCount": 0,
+            "sha256": "105d18de7f2748e0cc82be10f97140dcc47beb5f12e852286bb5fdcdee46a29e"
+        }
+    ],
+    "errors": []
+}

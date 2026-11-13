@@ -1,0 +1,149 @@
+Hero City 2 — Unity 2017.4.40f1 migration
+======================================
+
+Current status (2026-11-12)
+---------------------------
+Migration implementation and the documented local acceptance plan are complete.
+Linux x64 and Windows x64 development/release players all build successfully.
+Each final player passed independent checks of 493 bundles, 434 catalog entries,
+seven battle-map lightmap shader variants and its player terrain shader.
+
+Both targets passed native audits of 2,272 assets, 703 prefabs, 149 recovered
+native graphs and six build scenes, with zero required findings. Independent
+checks found zero differences in all 259 main GameObject child-name/active-state
+hierarchies and matched all 179 reviewed animation clip uses across 39 bundles.
+
+Observed core gameplay includes fresh character creation, tutorials, city/UI,
+formation/recruitment, movement/fog, manual/auto battle, victories/rewards,
+equipment, summon, audio, persistence, repeated login and network recovery.
+Latest repaired Windows siege completed tower attacks, wall collapse, normal
+defeat/result, map return and normal shutdown with zero errors. Linux completed
+tutorial map 3 (9/9), claimed its reward, unlocked chapter one and displayed a
+correctly lit battle. Final release players on both targets upgraded all 434
+cached bundles, restored saved resources/progress and quit normally with exit 0
+and zero runtime/shutdown errors. The Windows release also produced private
+city audio. All private test players are closed.
+
+Windows runtime checks use Wine/software rendering on Linux. Native Windows GPU
+performance and exhaustive late-game/multiplayer QA remain manual work; local
+acceptance does not claim those results. See Migration/USER-TESTING.txt for a
+manual run and Verification/release-acceptance-20261112.json for exact evidence
+and limitations. Failed/intermediate runs remain retained. Migration/PLAN.txt
+records completion of all eight stages within this documented scope.
+
+Original Client, server distribution and earlier unity2017 attempt stay untouched.
+Protected input checks cover 15,086 original/previous-attempt hashes. The private
+GitHub repository is https://github.com/happydreamforever/herocity2-unity2017.
+Source, recovered assets, migration provenance and structured verification reports
+are versioned. Local Unity caches, standalone builds, raw process logs, Python
+bytecode and host authentication/activation files are excluded by .gitignore and
+remain on this workspace. Original client SDK configuration is retained in this
+private repository.
+
+Project and runtime
+-------------------
+Open this directory with Unity 2017.4.40f1. Preserve the .meta files and GUIDs.
+Use its Mono/.NET 4.6 equivalent experimental scripting runtime, with C# 6.
+A .NET 4.7/4.8 installation is not a replacement for the Unity editor/runtime.
+The user has already activated this editor. Do not include license files in the
+project or reports.
+
+Assets contains six original build scenes, NGUI, runtime scripts, recovered
+source art and explicit main/content descriptors for 493 independent bundles.
+Migration/bundles.json is the project-relative resource manifest. Migration also
+contains provenance, protected input hashes and before-change snapshots.
+Assets/Editor contains native audits, shader gates and the verified build pipeline.
+Tools contains source recovery, independent content/log/cache checks and private
+runtime test helpers. Verification contains machine-readable results and logs.
+
+Native coverage: 2,272 recovered assets, 703 prefabs, 149 native graphs and six
+scenes. Required scene findings and reachable missing GUIDs are zero. Six optional
+source/example findings and 34 unreachable missing GUIDs remain recorded; they
+are not silently replaced. Bulk integration built and loaded 130 sample bundles.
+The shipped effect_constraint material constraint_02 has an original null shader,
+preserved and recorded in Verification/hierarchy-original-null-shader-review-20261112.json.
+Unity imports that material with Hidden/InternalErrorShader; no shader was invented.
+
+Built outputs (all six scenes per player):
+  Builds/StandaloneLinux64/Development/HeroCity2.x86_64
+  Builds/StandaloneLinux64/Release/HeroCity2.x86_64
+  Builds/StandaloneWindows64/Development/HeroCity2.exe
+  Builds/StandaloneWindows64/Release/HeroCity2.exe
+Each contains 493 rebuilt platform bundles and a 434-entry updater catalog.
+Catalogs: Linux 2017.4.2507.71506; Windows 2017.4.2507.71484. Resource caches are isolated beneath
+persistentDataPath/HeroCity2-Unity2017. Do not mix Linux and Windows bundles.
+
+Server.xml points to the local gate at 127.0.0.1:9090. The copied test stack lives
+outside the repo at /home/dev/codes/coh/migration-runtime. Game/fight/database
+ports are 7007/7009/33306. Migration/local-server-profile.json records the local
+profile; the earlier server list is in Migration/before-local-server-profile.
+A player moved to another machine needs a reachable server profile. Credentials,
+raw authentication-bearing player logs and local database administration files
+must stay out of source control. Local gameplay test roles are disposable data;
+no role progress was edited directly to pass a tutorial or combat check.
+
+Build and verify
+-----------------
+Installed editor wrapper:
+  /home/dev/tools/unity/2017.4.40f1/unity2017
+It supplies the recovered Linux library dependencies. A normal shell invocation:
+  nice -n 10 /home/dev/tools/unity/2017.4.40f1/unity2017 \
+    -batchmode -nographics -projectPath /absolute/path/to/project \
+    -buildTarget Linux64 -executeMethod HeroCity2017Build.BatchDevelopmentBuild \
+    -quit -logFile /absolute/path/to/development-build.log
+For Windows x64 use -buildTarget Win64 in a separate project copy. Full builds
+rebuild, load-check and install all target bundles before building a player.
+Use HeroCity2017Build.BatchBuild for a full release build. After a successful full
+bundle build for the active target, BatchDevelopmentPlayerOnly and
+BatchReleasePlayerOnly rebuild players without restaging unchanged bundles.
+
+Run one Unity editor per project. Do not edit Assets during a batch build. Keep
+platform builds in separate project copies because StreamingAssets is specific
+to the active platform. Runtime sessions that overlap builds use --snapshot-player.
+
+Independent content verification (from this directory):
+  python3 Tools/verify_built_content.py --target StandaloneLinux64 \
+    --content Builds/StandaloneLinux64/Release/HeroCity2_Data/StreamingAssets \
+    --report Verification/player-content-check.json
+This checks every bundle SHA-256 against its successful native build report,
+UnityFS format, zero external dependencies, exact names, catalog double-MD5 and
+kilobyte sizes. A successful C# compilation or splash screen is insufficient.
+
+Native Unity batch methods (use a distinct log for each):
+  HeroCity2017Audit.RecheckAssets        recovered assets, GUIDs and components
+  HeroCity2017SceneAudit.Run             prefabs, native graphs and enabled scenes
+  HeroCity2017ShaderDiagnostics.AuditSourceShaders   native shader diagnostics
+Portable protected-input/structure check:
+  python3 Tools/verify_project.py --source-root /home/dev/codes/coh/coh2 \
+    --require-complete
+Recovery tools using UnityPy/PyYAML use /home/dev/tools/coh-migration-tools/bin/python.
+
+Background testing and acceptance evidence
+------------------------------------------
+Migration/BACKGROUND-TESTING.txt describes private displays, cookies, caches,
+audio capture, input discipline and safe log auditing. These tests never use the
+user's desktop or speakers. Keep observing screenshots between gameplay actions.
+Tools/audit_runtime_errors.py detects exceptions, custom errors, native upload
+errors and all captured Unity Error/Assert/Exception severities without exposing
+packet payloads. An error-free log also needs the observed gameplay checkpoint.
+
+Recent focused results:
+  Verification/native-battle-upload-regression-20261110.json
+  Verification/role-timer-lifecycle-regression-20261110.json
+  Verification/release-audio-regression-20261110.json
+  Verification/network-pause-regression-20261109.json
+  Verification/network-drop-recovery-20261110.json
+  Verification/active-guide-enter-regression-20261110.json
+Final focused results:
+  Verification/final-artifacts-20261112.json
+  Verification/final-graph-and-animation-fidelity-20261112.json
+  Verification/siege-repaired-runtime-win64-20261112.json
+  Verification/linux-completion-and-lighting-retest-20261112.json
+  Verification/final-release-runtime-linux-20261112.json
+  Verification/final-release-runtime-win64-20261112.json
+  Verification/protected-input-and-structure-hierarchy-final-20261112.txt
+The unchanged original client completed normal tutorial travel and a lit graveyard
+battle with victory/rewards. Verification/original-wangling-reference-20261112.json
+records that comparison. Its existing exceptions and hung shutdown are retained;
+it is not a zero-error runtime baseline. Final migrated lighting was observed on
+grassland, with seven-map binding and compiled-program coverage checked separately.

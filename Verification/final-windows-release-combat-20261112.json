@@ -1,0 +1,63 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/win64-release-battle-variants-20261112",
+  "role_id": 2,
+  "map": 181003,
+  "encounter": 410209,
+  "fight_info": 150004,
+  "battle_map": "herocity2_fightscene_caodi",
+  "atlas": "LightmapFar-0CaoDi",
+  "siege_config": 710001,
+  "normal_UI_only": true,
+  "role_progress_modified_outside_game": false,
+  "preparation_observed": true,
+  "preparation_capture": "final-capital-encounter.png",
+  "player_stacks": [
+    18,
+    21,
+    54
+  ],
+  "enemy_stacks": [
+    5,
+    20,
+    10
+  ],
+  "progress_before_battle": "4/9",
+  "ore_collected_on_route": 130,
+  "resources_before_battle": [
+    59104,
+    49800,
+    49865,
+    47856
+  ],
+  "terrain_visible": true,
+  "initial_notification_regression": "FAIL: two early siege tower attacks; full loading queue repair prepared",
+  "victory": true,
+  "shutdown": "pending",
+  "passed": false,
+  "terrain_capture": "final-capital-terrain-check.png",
+  "restored_lightmap_binding_count": 64,
+  "color_atlas_dimensions": [
+    1024,
+    1024
+  ],
+  "color_atlas_format": "DXT5",
+  "additional_siege_errors": "ArrowTowerAttack and wall-collapse lookup failures; original/native wall hierarchy comparison in progress",
+  "error_report": "Verification/runtime-errors-win64-siege-before-final-repair-20261112.json",
+  "title_xp": 110,
+  "hero_xp": 250,
+  "losses": {
+    "pike": 41,
+    "centaur": 21
+  },
+  "enemy_losses": [
+    5,
+    10,
+    20
+  ],
+  "result_capture": "final-capital-result-check.png",
+  "map_return_observed": true,
+  "progress_after_battle": "5/9",
+  "castle_occupied": true,
+  "map_return_capture": "final-capital-loot-or-map.png",
+  "runtime_error_count": 14
+}

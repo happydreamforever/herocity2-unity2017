@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: frozen_07
+  m_Shader: {fileID: 4800000, guid: cba5111903140a347900672a57726399, type: 3}
+  m_ShaderKeywords: []
+  m_CustomRenderQueue: -1
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: edef0f1f90872a243a738e729e0cbaf4, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _BumpMap
+        second:
+          m_Texture: {fileID: 0}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _DecalTex
+        second:
+          m_Texture: {fileID: 0}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _SliceGuide
+        second:
+          m_Texture: {fileID: 2800000, guid: 158f6f339527d3748958beebc0ff53de, type: 3}
+          m_Scale: {x: .5, y: .5}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _DetailTex
+        second:
+          m_Texture: {fileID: 2800000, guid: 5e0c5dc48bbefe143970180a61b6f5c1, type: 3}
+          m_Scale: {x: 2, y: 2}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _InvFade
+        second: 1
+      data:
+        first:
+          name: _Shininess
+        second: .078125
+      data:
+        first:
+          name: _SliceAmount
+        second: .620000005
+      data:
+        first:
+          name: _ScrollX
+        second: .5
+      data:
+        first:
+          name: _ScrollY
+        second: .300000012
+      data:
+        first:
+          name: _Scroll2X
+        second: .5
+      data:
+        first:
+          name: _Scroll2Y
+        second: .200000003
+      data:
+        first:
+          name: _SineAmplX
+        second: .00300000003
+      data:
+        first:
+          name: _SineAmplY
+        second: .00100000005
+      data:
+        first:
+          name: _SineFreqX
+        second: 40
+      data:
+        first:
+          name: _SineFreqY
+        second: 20
+      data:
+        first:
+          name: _SineAmplX2
+        second: .00300000003
+      data:
+        first:
+          name: _SineAmplY2
+        second: .00200000009
+      data:
+        first:
+          name: _SineFreqX2
+        second: 50
+      data:
+        first:
+          name: _SineFreqY2
+        second: 50
+      data:
+        first:
+          name: _MMultiplier
+        second: 2
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: .143406123, g: .322673678, b: .768656731, a: .729411781}
+      data:
+        first:
+          name: _SpecColor
+        second: {r: .5, g: .5, b: .5, a: 1}
+      data:
+        first:
+          name: _TintColor
+        second: {r: 0, g: .496503592, b: 1, a: .701960802}
+      data:
+        first:
+          name: _Outline
+        second: {r: .686567187, g: .512363553, b: .512363553, a: .513725519}

@@ -1,0 +1,22 @@
+{
+  "status": "finished",
+  "project": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110",
+  "library_reused": false,
+  "steps": [
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentBuild",
+      "pid": 3437774,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-clean-win64-20261110-development.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchReleasePlayerOnly",
+      "pid": 3487041,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-clean-win64-20261110-release.log",
+      "exit_code": 0
+    }
+  ],
+  "snapshot_files": 13336,
+  "exit_code": 0,
+  "elapsed_seconds": 8970.2
+}

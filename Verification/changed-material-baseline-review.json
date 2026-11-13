@@ -1,0 +1,768 @@
+{
+  "rows": [
+    {
+      "guid": "0fc6af7c7a786bc44b7d2fc32e3913c6",
+      "canonical": "Assets/Object/Effects/Material/effect_ChuanSongdian/chuansongdian_01.mat",
+      "archive": "Assets/Object/Effects/Material/RecoverLife/RecoverLife_01.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Name",
+        "m_Shader",
+        "m_CustomRenderQueue",
+        "m_TexEnvs:_MainTex",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/HC2_neiwang/HeroCity2_Data/resources.assets",
+          "native_graph": false,
+          "name": "chuansongdian_01",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:QY_TEX_47!=xcq_tex_81",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/E8213BE5DA69F6CCEC3FAED798C22CE0.assetBundle",
+          "native_graph": false,
+          "name": "chuansongdian_01",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_81!=QY_TEX_47",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_recoverlife.assetBundle",
+          "native_graph": false,
+          "name": "RecoverLife_01",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_81!=xcq_TEX_81",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "_MainTex:texture-name:QY_TEX_47!=xcq_TEX_81"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/PVE/Other/5118F41F3A8BA375C63AEE495A2148B.assetBundle",
+          "native_graph": false,
+          "name": "chuansongdian_01",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_81!=QY_TEX_47",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "380bc84ccb2579542803da9a6cf2cd90",
+      "canonical": "Assets/MigrationSources/3ca990d7ccd3/ToxinAttack_05.mat",
+      "archive": "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_05.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Shader",
+        "m_TexEnvs:_MainTex",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/3F5AB8C63ADA49FCF8D749A1C2926B41.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_05",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_10",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/4FEA108CC8936A102EAF6F43B1CABDDA.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_05",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_10",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effect_toxinattack.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_05",
+          "canonical_differences": [
+            "shader",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_10"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_reduceattack.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_05",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_10!=xcq_tex_03"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_03",
+            "m_Colors:_TintColor"
+          ]
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "3862866fbc907c947850aa4c4fcf282d",
+      "canonical": "Assets/MigrationSources/46226cbf1ab5/Effects_StabBow_02.mat",
+      "archive": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_02.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_TexEnvs:_MainTex",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_02",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_02",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_magicbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_02",
+          "canonical_differences": [
+            "_MainTex:texture-name:A_start_16!=xcq_tex_12",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "_MainTex:texture-name:xcq_03!=xcq_tex_12",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_stabbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_02",
+          "canonical_differences": [
+            "_MainTex:texture-name:A_start_16!=xcq_tex_12",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "_MainTex:texture-name:xcq_03!=xcq_tex_12",
+            "m_Colors:_TintColor"
+          ]
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "3fcf3540c5116d648a22b89881dc9651",
+      "canonical": "Assets/MigrationSources/5a3f5626013d/Effects_StabBow_05.mat",
+      "archive": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_05.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_05",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_05",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_magicbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_05",
+          "canonical_differences": [
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_stabbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_05",
+          "canonical_differences": [
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "467dda5bbf64b8b42b458a65668721c3",
+      "canonical": "Assets/MigrationSources/3748a17871be/ToxinAttack_04.mat",
+      "archive": "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_04.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Shader",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/3F5AB8C63ADA49FCF8D749A1C2926B41.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_04",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/4FEA108CC8936A102EAF6F43B1CABDDA.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_04",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effect_toxinattack.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_04",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_02!=xcq_tex_09",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_02!=xcq_tex_09"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_reduceattack.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_04",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader",
+            "m_Colors:_TintColor"
+          ]
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "4c55135b646eea44c94e407faa6b355f",
+      "canonical": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_00.mat",
+      "archive": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_03.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Name",
+        "m_CustomRenderQueue",
+        "m_TexEnvs:_MainTex",
+        "m_Floats:_AllPower:only-one-source",
+        "m_Floats:_AlphaPower:only-one-source",
+        "m_Floats:_InnerColorPower:only-one-source",
+        "m_Floats:_RimPower:only-one-source",
+        "m_Floats:_SliceAmount:only-one-source",
+        "m_Floats:_Spread:only-one-source",
+        "m_Colors:_InnerColor:only-one-source",
+        "m_Colors:_Outline:only-one-source",
+        "m_Colors:_RimColor:only-one-source",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [
+        "m_TexEnvs:_EnvTex",
+        "m_TexEnvs:_SliceGuide",
+        "m_TexEnvs:_TransparentMask"
+      ],
+      "shipped_material_records": 3,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/HC2_neiwang/HeroCity2_Data/resources.assets",
+          "native_graph": false,
+          "name": "zhaohuan_00",
+          "canonical_differences": [],
+          "archive_differences": [
+            "_MainTex:texture-name:{03DD653E-3CCA-4967-865A-91A34EC2AB9B}_00000!=jt_001",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/CallOfArmy/effect_call.assetBundle",
+          "native_graph": true,
+          "name": "zhaohuan_00",
+          "canonical_differences": [],
+          "archive_differences": [
+            "_MainTex:texture-name:{03DD653E-3CCA-4967-865A-91A34EC2AB9B}_00000!=jt_001",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+          "native_graph": false,
+          "name": "zh_03",
+          "canonical_differences": [
+            "_MainTex:texture-name:jt_001!={03DD653E-3CCA-4967-865A-91A34EC2AB9B}_00000",
+            "m_Floats:_SliceAmount:absent",
+            "m_Floats:_InnerColorPower:absent",
+            "m_Floats:_RimPower:absent",
+            "m_Floats:_AlphaPower:absent",
+            "m_Floats:_AllPower:absent",
+            "m_Floats:_Spread:absent",
+            "m_Colors:_TintColor",
+            "m_Colors:_Outline:absent",
+            "m_Colors:_RimColor:absent",
+            "m_Colors:_InnerColor:absent"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "542fe0e8726f14a4cb37b0ec77b117ad",
+      "canonical": "Assets/MigrationSources/9892798eab75/ToxinAttack_01.mat",
+      "archive": "Assets/Object/Effects/Material/ToxinAttack/ToxinAttack_01.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Shader",
+        "m_TexEnvs:_MainTex",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/3F5AB8C63ADA49FCF8D749A1C2926B41.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_01",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_01!=xcq_tex_05"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_05",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/4FEA108CC8936A102EAF6F43B1CABDDA.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_01",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_01!=xcq_tex_05"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_05",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effect_toxinattack.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_01",
+          "canonical_differences": [
+            "shader",
+            "_MainTex:texture-name:xcq_tex_01!=xcq_tex_05",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_05"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_reduceattack.assetBundle",
+          "native_graph": false,
+          "name": "ToxinAttack_01",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader",
+            "_MainTex:texture-name:unresolved-guid!=xcq_tex_01",
+            "m_Colors:_TintColor"
+          ]
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "7cc26fa26c8c012409c01333a1900228",
+      "canonical": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_06.mat",
+      "archive": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_07.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Name",
+        "m_CustomRenderQueue",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 3,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/HC2_neiwang/HeroCity2_Data/resources.assets",
+          "native_graph": false,
+          "name": "zhaohuan_06",
+          "canonical_differences": [],
+          "archive_differences": [
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/CallOfArmy/effect_call.assetBundle",
+          "native_graph": true,
+          "name": "zhaohuan_06",
+          "canonical_differences": [],
+          "archive_differences": [
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+          "native_graph": false,
+          "name": "zh_07",
+          "canonical_differences": [
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "8ec4604f7e482dc4a90710e7d49b941f",
+      "canonical": "Assets/MigrationSources/ed09d55beb16/Effects_StabBow_06.mat",
+      "archive": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_06.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_06",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_06",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_magicbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_06",
+          "canonical_differences": [
+            "_MainTex:texture-name:unresolved-guid!=unresolved-external",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "_MainTex:texture-name:unresolved-guid!=unresolved-external"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_stabbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_06",
+          "canonical_differences": [
+            "_MainTex:texture-name:unresolved-guid!=unresolved-external",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": [
+            "_MainTex:texture-name:unresolved-guid!=unresolved-external"
+          ]
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "c0cb3192e722a4e4d8ebe93ff510024f",
+      "canonical": "Assets/Object/Effects/Material/effect_zhaohuan/zhaohuan_02.mat",
+      "archive": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_05.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Name",
+        "m_CustomRenderQueue",
+        "m_TexEnvs:_MainTex",
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 3,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/HC2_neiwang/HeroCity2_Data/resources.assets",
+          "native_graph": false,
+          "name": "zhaohuan_02",
+          "canonical_differences": [],
+          "archive_differences": [
+            "_MainTex:texture-name:xcq_tex_110!=xcq_tex_82",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/CallOfArmy/effect_call.assetBundle",
+          "native_graph": true,
+          "name": "zhaohuan_02",
+          "canonical_differences": [],
+          "archive_differences": [
+            "_MainTex:texture-name:xcq_tex_110!=xcq_tex_82",
+            "m_Colors:_TintColor"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+          "native_graph": false,
+          "name": "zh_05",
+          "canonical_differences": [
+            "_MainTex:texture-name:xcq_tex_82!=xcq_tex_110",
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "d08b178d36cd2a94bbdc6bb4d45084cb",
+      "canonical": "Assets/MigrationSources/477ef5d10f54/Effects_StabBow_03.mat",
+      "archive": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_03.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_03",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_03",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_magicbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_03",
+          "canonical_differences": [
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_stabbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_03",
+          "canonical_differences": [
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "d57495d35ea97964bbde73561477aed8",
+      "canonical": "Assets/MigrationSources/eb0918b8a0ca/Effects_StabBow_04.mat",
+      "archive": "Assets/Object/Effects/Material/Effects_StabBow/Effects_StabBow_04.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Colors:_TintColor"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 4,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/7CE31BC96058CBED40F92683A5D1A68C.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_04",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/F2BE121CA8BEC8B7A58A368D4A0CB9B.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_04",
+          "canonical_differences": [
+            "shader"
+          ],
+          "archive_differences": [
+            "shader"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_magicbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_04",
+          "canonical_differences": [
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/effects_stabbow.assetBundle",
+          "native_graph": false,
+          "name": "Effects_StabBow_04",
+          "canonical_differences": [
+            "m_Colors:_TintColor"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    },
+    {
+      "guid": "f463e63665759324a9e5df66a85f99d6",
+      "canonical": "Assets/Object/Effects/Material/fazhen/A16.mat",
+      "archive": "Assets/Object/Effects/Material/effect_zhaohuanhuoyuansu/zh_00.mat",
+      "equivalent_runtime_properties": false,
+      "differences": [
+        "m_Name",
+        "m_CustomRenderQueue",
+        "m_TexEnvs:_MainTex",
+        "m_Floats:_Scroll2Y"
+      ],
+      "unused_upgrade_properties": [],
+      "shipped_material_records": 3,
+      "baselines": [
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/HC2_neiwang/HeroCity2_Data/resources.assets",
+          "native_graph": false,
+          "name": "A16",
+          "canonical_differences": [
+            "m_Floats:_Scroll2Y"
+          ],
+          "archive_differences": [
+            "_MainTex:texture-name:xcq_tex_118!=wl_flow_47"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/CallOfArmy/effect_call.assetBundle",
+          "native_graph": true,
+          "name": "A16",
+          "canonical_differences": [
+            "m_Floats:_Scroll2Y"
+          ],
+          "archive_differences": [
+            "_MainTex:texture-name:xcq_tex_118!=wl_flow_47"
+          ]
+        },
+        {
+          "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/Client/Assets/StreamingAssets/Effects/B1788F7BCB46FB94207795D9558DD354.assetBundle",
+          "native_graph": false,
+          "name": "zh_00",
+          "canonical_differences": [
+            "_MainTex:texture-name:wl_flow_47!=xcq_tex_118",
+            "m_Floats:_Scroll2Y"
+          ],
+          "archive_differences": []
+        }
+      ],
+      "archive_matches_all_source_graphs": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "gate": "127.0.0.1:9090",
+  "game": "127.0.0.1:7007",
+  "fight": "127.0.0.1:7009",
+  "database": "127.0.0.1:33306",
+  "runtime_outside_repo": "/home/dev/codes/coh/migration-runtime",
+  "original_server_list_backup": "Migration/before-local-server-profile/Server.xml",
+  "database_backup_contains_preexisting_bypass_role": true,
+  "fresh_character_creation_not_yet_verified": false,
+  "credentials_in_reports": false,
+  "fresh_character_creation_evidence": "Migration/runtime-testing-20261109.json",
+  "database_lower_case_table_names": 1,
+  "database_schema_name_case_required": "Server uses Hero2DB; existing on-disk schema is hero2db. Restore lower_case_table_names=1 at startup, preserving grants and role data."
+}

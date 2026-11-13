@@ -1,0 +1,211 @@
+{
+  "target": "2017.4.40f1",
+  "status": "Final original-graph recovery builds underway. Windows repaired siege combat/map return/shutdown passed with zero runtime errors; Linux map completion and lit battle startup passed.",
+  "source_api_compilation": "PASS (player and editor defines, .NET 4.6 references, Mono C# 6)",
+  "protected_input_hashes_verified": 15086,
+  "recovered_package_assets": 1755,
+  "bundles_inventoried": 493,
+  "unresolved_bundle_mappings": 0,
+  "known_unresolved_dependency_guids": 0,
+  "editor_import": "PASS on both platforms: 2272 native assets, 703 prefabs, 149 recovered native graphs, six scenes; zero required findings, six optional findings.",
+  "player_build": "PASS: Windows x64 and Linux x64 development/release players, six scenes, independently verified 493 bundles and 434 catalog entries per output",
+  "gameplay": "Core gameplay/recovery passed. Latest Windows repaired siege: normal defeat, tower/wall combat, result, map return and exit 0; zero errors. Linux: map 3 9/9 reward, chapter-one unlock, visibly lit battle startup; zero errors.",
+  "linux_player_verification": {
+    "build_log": "Verification/background-linux-player-shader-fix-20261109.log",
+    "content_report": "Verification/player-content-StandaloneLinux64-development.json",
+    "resources_shader_repairs": "Verification/player-shader-repair.json",
+    "shader_errors": 0,
+    "initial_private_display_run": "Reached the first-run graphics selector; terminated before game startup completed",
+    "detached_runtime_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-20261109-detached",
+    "startup_verified": true,
+    "gameplay_verified": false,
+    "latest_rebuild_log": "Verification/background-native-upload-20261110-development.log",
+    "latest_rebuild_state": "PASS: native-upload lifecycle and full Unity severity capture built; both Linux player contents independently verified",
+    "current_runtime_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-native-fixed-20261110"
+  },
+  "license_activation": "Activated successfully by user on 2026-11-02",
+  "editor_script_compilation": "PASS: firstpass, runtime, editor assemblies compiled by Unity 2017.4.40f1",
+  "asset_import_issues": {
+    "unparseable_binary_metadata_files": 0,
+    "duplicate_guids": 0,
+    "case_collisions": 0,
+    "audio_encoder": "PASS: 145 audio assets reimported with native Unity importer",
+    "archived_differing_variants_reviewed": 210,
+    "variant_review_evidence": "Migration/variant-fidelity-checkpoint.json",
+    "visual_parity_pending": true
+  },
+  "licensed_import_logs": [
+    "editor-import-licensed.log",
+    "editor-import-licensed-retry.log"
+  ],
+  "native_import_audit": {
+    "exit_code": 0,
+    "asset_checks": 1758,
+    "audio_reimported": 145,
+    "errors": 0,
+    "report": "Verification/native-import-audit.json"
+  },
+  "native_assets_audit": {
+    "asset_checks": 2272,
+    "errors": 0,
+    "report": "Verification/native-assets-after-hierarchy-StandaloneLinux64-20261112.json"
+  },
+  "missing_dependency_guids_project_wide": 34,
+  "additional_exact_source_assets_recovered": 358,
+  "scene_prefab_audit": {
+    "prefabs": 703,
+    "scenes": 6,
+    "requiredFindings": 0,
+    "errors": [],
+    "findings": 6,
+    "report": "Verification/scene-prefab-after-hierarchy-StandaloneLinux64-20261112.json",
+    "nativeGraphs": 149
+  },
+  "bundle_recovery_samples": {
+    "built_and_loaded": 130,
+    "target": "StandaloneLinux64",
+    "errors": [],
+    "installed": false,
+    "report": "Verification/bulk-staging-integration-20261109.json",
+    "log": "Verification/background-bulk-staging-retry-20261109.log",
+    "shader_compile_gate": "PASS"
+  },
+  "full_rebuild": {
+    "target": "StandaloneLinux64",
+    "state": "BUNDLES_INSTALLED_AND_INDEPENDENTLY_VERIFIED",
+    "bundles_verified": 493,
+    "catalog_entries_verified": 434,
+    "bundle_errors": 0,
+    "independent_content_report": "Verification/installed-content-StandaloneLinux64.json",
+    "log": "Verification/background-linux-build-20261109.log",
+    "prior_attempt": "Stopped before installation by the shader compiler gate; projected-coordinate syntax repaired and both affected bundles rebuilt successfully"
+  },
+  "variant_graph_recovery": {
+    "bundle_rows": 51,
+    "native_graphs": 52,
+    "original_object_payloads_preserved": true,
+    "shader_materials_verified": 272,
+    "native_import_and_sample_build_verified": true,
+    "visual_parity_verified": false,
+    "report": "Migration/variant-graph-recovery.json"
+  },
+  "avatar_reference_repairs": 39,
+  "mesh_recovery": {
+    "vertices": 654,
+    "bone_bindings": 42,
+    "empty_tree_links_aligned": 16,
+    "integrity_report": "Verification/mesh-repair-integrity.json"
+  },
+  "effect_collider_repairs": {
+    "reference_fields": 10,
+    "scene_correspondence_fields": 3,
+    "integrity_report": "Verification/effect-collider-repair-integrity.json"
+  },
+  "cached_texture_recovery": {
+    "assets": 3,
+    "native_material_texture_links_verified": 1,
+    "integrity_report": "Verification/cached-texture-audio-integrity.json"
+  },
+  "obsolete_audio_field_cleanup": {
+    "removed_fields": 19,
+    "resolved_required_missing_guids": 3,
+    "shipped_controller_has_no_custom_serialized_fields": true
+  },
+  "model_avatar_repair": {
+    "links_repaired": 21,
+    "original_avatars_recovered": 1,
+    "native_avatar_valid": true,
+    "remaining_avatar_reference_failures": 0,
+    "integrity_report": "Verification/model-avatar-repair-integrity.json"
+  },
+  "bundle_input_preflight": {
+    "inputs": 493,
+    "errors": 0,
+    "report": "Verification/bundle-input-audit.json"
+  },
+  "light_probe_conversion": {
+    "probes": 36,
+    "coefficients_and_interpolation_verified": 972,
+    "report": "Verification/light-probe-format-conversion.json"
+  },
+  "server_integration": {
+    "database_restored": true,
+    "gate_connected_game_and_fight": true,
+    "fresh_role_creation_verified": true,
+    "runtime_root": "/home/dev/codes/coh/migration-runtime",
+    "fresh_role_creation_evidence": "Migration/runtime-testing-20261109.json",
+    "combat_config_recovery": "Verification/local-combat-config-recovery.json",
+    "fight_config_families_loaded": 8
+  },
+  "animation_variant_review": {
+    "reviewed": 69,
+    "runtime_equivalent": 21,
+    "reselected_from_archive": 48,
+    "report": "Verification/animation-variant-review.json",
+    "native_verification_pending": false,
+    "native_runtime_curve_verification": [
+      "Verification/native-animation-variants-linux-20261110.json",
+      "Verification/native-animation-variants-win64-20261110.json"
+    ],
+    "native_original_clip_uses_per_platform": 179
+  },
+  "clean_windows_build": {
+    "state": "CURRENT_SOURCE_CLEAN_NATIVE_AUDITS_AND_BOTH_PLAYERS_PASSED",
+    "source_sync_after_snapshot_required": false,
+    "report": "Verification/background-clean-win64-20261110-process.json",
+    "full_bundle_build_exit_code": 0,
+    "source_reconciliation_report": "Verification/background-win64-source-reconcile-20261110-process.json",
+    "runtime_session": "/home/dev/codes/coh/migration-runtime/win64-development-wm-20261110"
+  },
+  "release_player": "PASS Linux development/release build and independent content checks; release normal logout/login and account switch twice passed with zero Unity severity errors. Windows runtime and final handoff pending.",
+  "role_timer_lifecycle": {
+    "state": "PASSED_RUNTIME",
+    "report": "Verification/role-timer-lifecycle-regression-20261110.json"
+  },
+  "native_battle_upload_retest": "PASS: cold map 3 archer battle, manual movement, auto battle, victory and map return; zero runtime/shutdown errors. Verification/native-battle-upload-regression-20261110.json",
+  "network_drop_recovery": {
+    "state": "PASSED_RECOVERY",
+    "report": "Verification/network-drop-recovery-20261110.json",
+    "expected_injected_socket_diagnostics": 2,
+    "new_recovery_errors": 0
+  },
+  "protected_input_latest": "Verification/protected-input-check-final-20261112.txt",
+  "full_rebuild_windows": {
+    "state": "BUNDLES_INSTALLED_AND_INDEPENDENTLY_VERIFIED",
+    "target": "StandaloneWindows64",
+    "bundles_verified": 493,
+    "catalog_entries_verified": 434,
+    "catalog_version": "2017.4.2505.5295",
+    "bundle_errors": 0,
+    "report": "Verification/installed-content-clean-win64-20261110.json",
+    "source_sync_before_final_players_required": true
+  },
+  "windows_development_runtime": {
+    "startup_login_city_worldmap_map_entry": "PASSED",
+    "cached_bundles_verified": 434,
+    "runtime_errors": 0,
+    "cache_report": "Verification/runtime-cache-win64-development-20261110.json",
+    "audit": "Verification/runtime-errors-win64-siege-repaired-final-20261112.json",
+    "battle": "PASS full repaired siege, normal defeat and map return, zero runtime errors",
+    "release_runtime": "pending",
+    "shutdown": "PASS exit 0 and one exact OnApplicationQuit marker"
+  },
+  "battle_lightmap_binding_recovery": {
+    "report": "Migration/battle-lightmap-binding-recovery.json",
+    "maps": 7,
+    "bindings": 495,
+    "runtime_visual_verification": "PASS grassland terrain/scenery/units/effects on Linux and Windows; initial black-map failure retained in historical reports.",
+    "native_audits_passed": true,
+    "all_original_runtime_payload_hashes_verified": true,
+    "development_builds_passed": true,
+    "release_builds_passed": true,
+    "current_windows_release_session": "/home/dev/codes/coh/migration-runtime/win64-release-lightmaps-20261112",
+    "current_original_reference_session": "/home/dev/codes/coh/migration-runtime/original-wangling-parity-20261112"
+  },
+  "diagnostic_drag_repair": "Migration/diagnostic-drag-repair.json",
+  "final_build_evidence": "Verification/release-acceptance-20261112.json",
+  "final_catalogs": {
+    "StandaloneLinux64": "2017.4.2507.63039",
+    "StandaloneWindows64": "2017.4.2507.62987"
+  }
+}

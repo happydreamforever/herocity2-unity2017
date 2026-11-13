@@ -1,0 +1,49 @@
+{
+  "map": 181003,
+  "encounter": 410203,
+  "fight_info": 150003,
+  "battle_map": "herocity2_fightscene_wangling",
+  "color_atlas": "LightmapFar-0WangLin",
+  "windows_session": "/home/dev/codes/coh/migration-runtime/win64-release-lightmaps-20261112",
+  "original_session": "/home/dev/codes/coh/migration-runtime/original-wangling-parity-20261112",
+  "windows_role_id": 2,
+  "original_role_id": 3,
+  "windows_player_stacks": [
+    18,
+    34,
+    54
+  ],
+  "windows_enemy_stacks": [
+    10,
+    20
+  ],
+  "windows_normal_battle_preparation_observed": true,
+  "native_required_lightmap_bindings": 123,
+  "visual_comparison": "FAILED: static battlefield black after enabling baked renderer bindings; investigate stripped lightmap variants",
+  "normal_UI_only": true,
+  "role_progress_modified_outside_game": false,
+  "windows_victory_observed": true,
+  "windows_title_xp": 110,
+  "windows_hero_xp": 250,
+  "windows_casualties": {
+    "centaur": 13
+  },
+  "windows_enemy_losses": [
+    10,
+    20
+  ],
+  "runtime_error_count": 2,
+  "runtime_error_callsites": [
+    "ReceiveMessageOfFight.OnFightRound",
+    "ReceiveMessageOfFight.OnGroupTurnMessage"
+  ],
+  "binding_marker_count": 123,
+  "error_report": "Verification/runtime-errors-win64-lightmaps-battle-20261112.json",
+  "windows_active_battle_black_terrain_frame": "screen-066.png",
+  "windows_saved_progress_after_win": "3/9",
+  "windows_loot_observed": {
+    "stone": 1
+  },
+  "windows_session_end": "bounded private test reached one-hour duration; normal quit not verified",
+  "original_reference_resumed_session": "/home/dev/codes/coh/migration-runtime/original-wangling-saved-route-20261112"
+}

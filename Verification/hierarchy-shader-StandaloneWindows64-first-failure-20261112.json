@@ -1,0 +1,6 @@
+{
+    "materials": 100,
+    "errors": [
+        "System.InvalidOperationException: Material values changed: tou\n  at HeroCity2017Recovery.RestoreMaterialShaders (System.Boolean rootMappingsOnly, System.String prefix, System.String reportFile) [0x00240] in /home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110/Assets/Editor/HeroCity2017Recovery.cs:73 "
+    ]
+}

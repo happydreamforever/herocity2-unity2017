@@ -1,0 +1,578 @@
+<!--[字段批注]
+增加勇气塔每日挑战次数上限[0000FF]{@3:参数}[-] \n5.
+[结束批注]-->
+<Language>
+  <String Name="okString" Text="确 定"/>
+  <String Name="cancelString" Text="取 消"/>
+  <String Name="Finish" Text="完成"/>
+  <String Name="DialogBoxWarn" Text="警告"/>
+  <String Name="DialogBoxPrompt" Text="提示"/>
+  <String Name="BarrackTitle" Text="兵 营"/>
+  <String Name="BarrackBuZhen" Text="布阵"/>
+  <String Name="BarrackTuJian" Text="兵种图鉴"/>
+  <String Name="EmbattleZhaoMu" Text="招募"/>
+  <String Name="EmbattleArmy" Text="兵种招募"/>
+  <String Name="EmbattlePeiBing" Text="补充兵力"/>
+  <String Name="EmbattleAttackArmy" Text="攻击部队"/>
+  <String Name="EmbattleProtectArmy" Text="防守部队"/>
+  <String Name="EmbattleLostGovernmental" Text="剩余统御值："/>
+  <String Name="EmbattleLostShuLiang" Text="数量："/>
+  <String Name="EmbattleLostLianXie" Text="兵种连携加成"/>
+  <String Name="HeroName" Text="英雄名称："/>
+  <String Name="HeroTitleIntro" Text="英雄介绍"/>
+  <String Name="HeroTitleRecruit" Text="英雄招募"/>
+  <String Name="HeroLevel" Text="等级"/>
+  <String Name="HeroLevel2" Text="等级："/>
+  <String Name="HeroRace" Text="种族"/>
+  <String Name="HeroRace2" Text="种族："/>
+  <String Name="HeroBattleAttribute" Text="战斗属性："/>
+  <String Name="HerosPeciality" Text="专长："/>
+  <String Name="HerosTalet" Text="天赋："/>
+  <String Name="HerosIntroduction" Text="英雄简介："/>
+  <String Name="HeroAttack" Text="力  量："/>
+  <String Name="HeroDefense" Text="体  质："/>
+  <String Name="HeroCommander" Text="统御力："/>
+  <String Name="HeroSetFight" Text="设为出战英雄"/>
+  <String Name="HeroFightting" Text="已出战"/>
+  <String Name="HeroSetArmy" Text="配置部队"/>
+  <String Name="HeroSetMagic" Text="配置魔法"/>
+  <String Name="HeroDismiss" Text="解雇"/>
+  <String Name="HeroNull" Text="无"/>
+  <String Name="HeroLackSpecialty" Text="功能暂未开放"/>
+  <String Name="TavernRecruitable1" Text="可招募的英雄品质: \n[A28B70]白,绿,蓝,紫[-]"/>
+  <String Name="TavernRecruitable2" Text="可招募的英雄品质: \n[A28B70]蓝,紫[-]"/>
+  <String Name="TavernAfterRefresh" Text="后刷新英雄"/>
+  <String Name="TavernConsume" Text="花费"/>
+  <String Name="TavernManualRefresh" Text="黄金手动刷新"/>
+  <String Name="TavernFirstManual" Text="首次手动刷新得紫色英雄"/>
+  <String Name="TavernRefresh" Text="刷新"/>
+  <String Name="TavernCancel" Text="取消"/>
+  <String Name="TavernRecruit" Text="招募"/>
+  <String Name="TavernHasRecruited" Text="已招募"/>
+  <String Name="HeroTowerTitle" Text="英雄塔"/>
+  <String Name="HeroTrainHall" Text="英雄训练"/>
+  <String Name="HeroInheritPool" Text="英雄继承"/>
+  <String Name="HeroTrainSeat" Text="训练位："/>
+  <String Name="TrainSeatAdd" Text="增加"/>
+  <String Name="HeroTowerStatus" Text="状态："/>
+  <String Name="LowAltar" Text="[88AE8B]低级祭坛[-]"/>
+  <String Name="MidAltar" Text="[88A0AE]中级祭坛[-]"/>
+  <String Name="HighAltar" Text="[AEA688]高级祭坛[-]"/>
+  <String Name="AltarOpen" Text="[FF0000]VIP开启[-]"/>
+  <String Name="Trainnable" Text="[00FF00]可训练[-]"/>
+  <String Name="DisTrainnable" Text="[FF0000]已出战，不可训练[-]"/>
+  <String Name="LowAltarDesc" Text="进入低级祭坛训练[00FF00]{time}小时[-]，效果平平"/>
+  <String Name="MidAltarDesc" Text="进入中级祭坛训练[00FF00]{time}小时[-]，效果显著"/>
+  <String Name="HighAltarDesc" Text="进入高级祭坛训练[00FF00]{time}小时[-]，硕果累累"/>
+  <String Name="BeginTrain" Text="开始训练"/>
+  <String Name="InterruptTrain" Text="中断训练"/>
+  <String Name="Trainning" Text="训练中"/>
+  <String Name="HasGainExp" Text="已获得经验："/>
+  <String Name="Inheritor" Text="需要传承英雄"/>
+  <String Name="Inheritee" Text="用于传承英雄"/>
+  <String Name="InheritExp" Text="需要传承英雄经验值："/>
+  <String Name="NormalInherit" Text="普通传承"/>
+  <String Name="PerfectInherit" Text="完美传承"/>
+  <String Name="TrainGuide" Text="*爵位等级影响每分钟获得的经验值"/>
+  <String Name="InheritGuide1" Text="*拖动头像进行传承"/>
+  <String Name="InheritGuide2" Text="*普通传承可获得[00FF00]70%[-]的经验，完美传承可获得[00FF00]100%[-]的经验"/>
+  <String Name="Backpack" Text="背包"/>
+  <String Name="ItemCategoryAll" Text="全部"/>
+  <String Name="ItemCategoryEquip" Text="装备"/>
+  <String Name="ItemCategoryItem" Text="道具"/>
+  <String Name="ItemInfoClear" Text="整理"/>
+  <String Name="ItemInfoPrice" Text="售价 "/>
+  <String Name="ItemInfoCanntSell" Text="[FF0000]不可出售[-]"/>
+  <String Name="ItemInfoCoin" Text="金币"/>
+  <String Name="ItemInfoExp" Text="声望"/>
+  <String Name="ItemInfoGold" Text="金币"/>  
+  <String Name="ItemInfoWood" Text="木材"/>
+  <String Name="ItemInfoRock" Text="矿石"/>
+  <String Name="ItemInfoCrystal" Text="水晶"/>
+  <String Name="ItemInfoSourceBag" Text="资源包"/>
+  <String Name="ItemInfoContract" Text="主城契约"/>
+  <String Name="ItemInfoMercury" Text="水银"/>
+  <String Name="ItemInfoBrenstone" Text="硫磺"/>
+  <String Name="ItemInfoJewel" Text="钻石"/>
+  <String Name="ItemInfoEquipment" Text="装备"/>
+  <String Name="ItemInfoImageBook" Text="魂石"/>
+  <String Name="ItemInfoStuff" Text="材料"/>
+  <String Name="ItemInfoTaskProp" Text="任务物品"/>
+  <String Name="ItemInfoTreasureBox" Text="宝箱"/>
+  <String Name="ItemInfoScriptProp" Text="脚本物品"/>
+  <String Name="ItemInfoOther" Text="资源"/>
+  <String Name="ItemInfoArmyPackage" Text="兵种包"/>
+  <String Name="ItemInfoBattleMedal" Text="战斗勋章"/>
+  <String Name="ItemInfoMagicItem" Text="魔法道具"/>
+  <String Name="ItemInfoChip" Text="魂石碎片"/>
+  <String Name="ItemInfoVipCard" Text="VIP卡"/>
+  <String Name="EquipInfoWeapon" Text="武器"/>
+  <String Name="EquipInfoHelm" Text="头盔"/>
+  <String Name="EquipInfoClothes" Text="衣服"/>
+  <String Name="EquipInfoNecklace" Text="项链"/>
+  <String Name="EquipInfoBracers" Text="护腕"/>
+  <String Name="EquipInfoRing" Text="戒指"/>
+  <String Name="EquipInfoSuit" Text="件套："/>
+  <String Name="EquipInfoSuitEffect" Text="套装效果："/>
+  <String Name="EquipInfoCommand" Text="统御力"/>
+  <String Name="EquipInfoDamage" Text="力量"/>
+  <String Name="EquipInfoArmor" Text="体质"/>
+  <String Name="ItemInfoUseLevel" Text="使用等级 "/>
+  <String Name="ItemInfoLevel" Text="级"/>
+  <String Name="ItemInfoRankLevel" Text="需要爵位 "/>
+  <String Name="ItemInfoButtonUse" Text="使用"/>
+  <String Name="ItemInfoButtonSell" Text="出售"/>
+  <String Name="ItemInfoButtonEquip" Text="装备"/>
+  <String Name="ItemInfoButtonEnhance" Text="强化"/>
+  <String Name="ItemInfoButtonUnequip" Text="卸下"/>
+  <String Name="ItemInfoButtonOpen" Text="打开"/>
+  <String Name="ItemOpenGet" Text="获得"/>
+  <String Name="ItemInfoButtonCompose" Text="合成"/>
+  <String Name="TaskList" Text="游戏任务"/>
+  <String Name="TaskDesc" Text="任务描述"/>
+  <String Name="TaskRequest" Text="任务要求"/>
+  <String Name="TaskLevelRequest" Text="需要爵位："/>
+  <String Name="TaskReward" Text="任务奖励"/>
+  <String Name="TaskLineTag1" Text="【主】"/>
+  <String Name="TaskLineTag2" Text="【支】"/>
+  <String Name="TaskLineTag3" Text="【活动】"/>
+  <String Name="TaskBtnAccept" Text="接取任务"/>
+  <String Name="TaskBtnFinding" Text="自动寻路"/>
+  <String Name="TaskBtnSubmit" Text="提交任务"/>
+  <String Name="TaskAllCompleted" Text="已完成该版本所有任务"/>
+  <String Name="Mine" Text="矿区"/>
+  <String Name="MineBtnEnter" Text="进入"/>
+  <String Name="MineBtnOccupy" Text="占领"/>
+  <String Name="MineBtnGrab" Text="抢夺"/>
+  <String Name="MineBtnGiveup" Text="放弃"/>
+  <String Name="MineBtnMy" Text="我的矿区"/>
+  <String Name="MineBtnFastOcc" Text="快速占领"/>
+  <String Name="MinePerMinute" Text="/分"/>
+  <String Name="MineNoOccupy" Text="未占领"/>
+  <String Name="MineOccupyTime" Text="资源矿占领时间："/>
+  <String Name="MineOccupyNum" Text="占领次数："/>
+  <String Name="MineBaseOutput" Text="占领基础收益"/>
+  <String Name="MineEnterNeed" Text="进入需要"/>
+  <String Name="MineNowArea" Text="当前区域："/>
+  <String Name="MineInfo" Text="矿点信息"/>
+  <String Name="MineOutput" Text="产量:"/>
+  <String Name="MineOwner" Text="占领者："/>
+  <String Name="MineSociaty" Text="所属公会："/>
+  <String Name="MineFight" Text="部队战斗力："/>
+  <String Name="MineOccupiedTime" Text="占领时间："/>
+  <String Name="MineProtectTime" Text="占领保护时间："/>
+  <String Name="MinePrompt1" Text="*时间结束系统自动发送资源"/>
+  <String Name="MinePrompt2" Text="*保护时间内不会被抢夺"/>
+  <String Name="EquipEnhance" Text="装备强化"/>
+  <String Name="EnhanceLevel" Text="强化等级："/>
+  <String Name="EnhancedLevel" Text="强化等级 "/>
+  <String Name="EnhancedFullLevel" Text="[FF0000]已满级[-] "/>
+  <String Name="EquipAtrribute" Text="装备属性"/>
+  <String Name="EEquipInfoCommand" Text="生 命 值："/>
+  <String Name="EEquipInfoDamage" Text="攻 击 力："/>
+  <String Name="EEquipInfoArmor" Text="防 御 值："/>
+  <String Name="EnhanceDemand" Text="强化需求"/>
+  <String Name="EnhanceLuckCharmRest" Text="幸运符剩余："/>
+  <String Name="EnhanceSuccessRate" Text="成功率："/>
+  <String Name="EnhanceEquip" Text="强化装备"/>
+  <String Name="EnhanceGoodsName" Text="商品名称："/>
+  <String Name="EnhanceBuyNum" Text="购买数量："/>
+  <String Name="EnhanceConsumeCrystal" Text="花费水晶："/>
+  <String Name="EnhanceBtnCancel" Text="取 消"/>
+  <String Name="EnhanceBtnBuy" Text="购 买"/>
+  <String Name="EnhanceSuccess" Text="恭喜您强化{equipment}成功，强化等级达到{enhancedLevel}级！"/>
+  <String Name="EnhanceFail" Text="强化{equipment}失败，赠送您 {itemName}*{itemNum}，再试一次吧！"/>
+  <String Name="LoginRemoveUseName" Text="记住账号"/>
+  <String Name="LoginRemovePassWorld" Text="记住密码"/>
+  <String Name="ZidongZhanDou" Text="进入自动战斗状态..."/>
+  <String Name="ShouDongZhanDou" Text="进入手动战斗状态..."/>
+  <String Name="ZhuLiBuDui" Text="主力"/>
+  <String Name="ShouChengBuDui" Text="守城"/>
+  <String Name="NeiZhengBuDui" Text="内政"/>
+  <String Name="RecruitNum" Text="招募数量:"/>
+  <String Name="CurrentNum" Text="当前数量:"/>
+  <String Name="AutoArmyNum" Text="一键招募"/>
+  <String Name="AutoArmyNumContent" Text="战斗结束自动补兵"/>
+  <String Name="LevelTitleExploreOver" Text="探索完成" />
+  <String Name="LevelTitleReward" Text="奖励" />
+  <String Name="LevelTargetComplete" Text="目标达成" />
+  <String Name="LevelRewardRes"  Text="通关后每日可获得资源"/>
+  <String Name="LevelFirstPassReward" Text ="首次完成目标才能获得奖励" />
+  <String Name="LevelExplorePassReward" Text ="再次探索可重复获得奖励" />
+  <String Name="LevelFirstPassAlreadyReward" Text ="您已获得本次探索奖励，继续还有更多精彩内容！" />
+  <String Name="ExploreReward_Anti-addiction" Text="由于您的游戏账号未填写防沉迷信息资料而被纳入防沉迷系统，所以您本次探索关卡无法获得宝箱，请至www.woniu.com补填防沉迷信息资料" />
+  <String Name="LevelPassRewardCloseTip" Text ="点击任意位置继续" />
+  <String Name="ClickToContinue" Text ="点击任意位置继续" />
+  <String Name="LevelWipe"  Text="扫荡"/>
+  <String Name="LevelWipe_Start"  Text="开始扫荡"/>
+  <String Name="LevelWipe_Stop"  Text="终止"/>
+  <String Name="LevelWipeing"  Text="正在扫荡中.."/>
+  <String Name="LevelWipeComplete"  Text="扫荡完成"/>
+  <String Name="LevelFight"  Text="战斗"/>
+  <String Name="LevelProgress"  Text="当前关卡进度:"/>
+  <String Name="OpenLevel"  Text="开启  {@0:关卡}"/>
+  <String Name="LevelWipeNeedAction"  Text="消耗战斗勋章："/>
+  <String Name="LevelWipeMaxNum"  Text="最大"/>
+  <String Name="LevelWipeDirection" Text="提醒：通过扫荡您可以更多的资源和装备，赶快操作右侧开始吧。" />
+  <String Name="LevelWipeRewardSummary" Text="共扫荡 [e89802]{@0:扫荡次数}[-] 次，获得以下物品："/>
+  <String Name="LevelWipeRewardItem" Text="[e89802]{@0:道具名称}[-] x {@1: 道具数量}"/>
+  <String Name="LevelSetWipeNum"  Text="选择扫荡次数:"/>
+  <String Name="LevelWipeDemand"  Text="需要："/>
+  <String Name="LevelWipeTakeTime"  Text="耗时："/>
+  <String Name="LoginGameLabel" Text="登陆"/>
+  <String Name="EnrolGameLabel" Text="注册"/>
+  <String Name="Register_Mobile_Type" Text="手机账号注册"/>
+  <String Name="Register_Password" Text="设置密码"/>
+  <String Name="Register_Password_Confirm" Text="确认密码"/>
+  <String Name="Register_Mobile" Text="手机号"/>
+  <String Name="Register_Mobile_Code" Text="手机号码"/>
+  <String Name="Register_SmsCode" Text="验证码"/>
+  <String Name="Register_Get_SmsCode" Text="获取验证码"/>
+  <String Name="Register_SmsCode_CD" Text="CD 120s.."/>
+  <String Name="Register_Normal_Type" Text="个性账号注册"/>
+  <String Name="Register_UserName" Text="个性账号"/>
+  <String Name="Register_Error_1" Text="请正确填写手机号"/>
+  <String Name="Register_Error_2" Text="验证码不能为空"/>
+  <String Name="Register_Error_3" Text="密码需6-18个字符"/>
+  <String Name="Register_Error_4" Text="两次密码输入不一致"/>
+  <String Name="Register_Error_5" Text="只能包括英文、数字、下划线"/>
+  <String Name="Register_Agreement1" Text="我已仔细阅读并接受" />
+  <String Name="Register_Agreement2" Text="蜗牛通告证协议" />
+  <String Name="Register_Succ_Tips" Text="      为了确保您的账号安全，请及时到官网个人中心绑定邮箱等安全信息，谢谢合作！"/>
+  <String Name="StartGame" Text="开始游戏"/>
+  <String Name="FightReadyArmy" Text="配置部队"/>
+  <String Name="FightReadyEnterFight" Text="进入战斗"/>
+  <String Name="ArmyFightNum" Text="部队战力:"/>
+  <String Name="KnightPlayer" Text="玩       家:"/>
+  <String Name="KnightHonor" Text="主城等级:"/>
+  <String Name="KnightRepute" Text="主城声望:"/>
+  <String Name="HonorValue" Text="荣誉值:"/>
+  <String Name="KnightHonorPower" Text="主城特权"/>
+  <String Name="KnightViceName" Text="辅官姓名："/>
+  <String Name="KnightVicePhyle" Text="辅官种族："/>
+  <String Name="KnightProduceSpeed" Text="产出速度："/>
+  <String Name="KnightStopProduceTime" Text="停产时间："/>
+  <String Name="KnightCanCollection" Text="可征收："/>
+  <String Name="KnightCollection" Text="征收资源"/>
+  <String Name="KnightMin" Text="时"/>
+  <String Name="Knight" Text="内政大厅"/>
+  <String Name="KinghtUpText" Text="恭喜您的主城升级为{KinghtUp}，请再接再厉向更高的主城出发吧。"/>
+  <String Name="MailBoxContent" Text="内  容："/>
+  <String Name="MailBoxSendMail" Text="写邮件"/>
+  <String Name="MailBoxDeleMail" Text="删除"/>
+  <String Name="MailBoxAss" Text="接受附件"/>
+  <String Name="MailBoxMailNotice" Text="邮件列表最多可存放500封邮件,请及时删除邮件。"/>
+  <String Name="MailBoxMailNoticeLabel" Text="* 已读无附件邮件7日后删除"/>
+  <String Name="MailBoxWriteMailAddre" Text="收件人："/>
+  <String Name="MailBoxWriteDeleteNotice" Text="您有未读取的文件，确定删除？"/>
+  <String Name="MailBoxWriteAssDeleteNotice" Text="您有未接受的附件，确定删除？"/>
+  <String Name="MailBoxWriteMailAddFrinds" Text="添加好友"/>
+  <String Name="MailBoxWriteMailSendMail" Text="发送"/>
+  <String Name="MailBoxWriteMailSendMailError" Text="玩家名或者发送信息为空。"/>
+  <String Name="MailBoxWriteMailSendMailErrorRegistor" Text="发送邮件成功!"/>
+  <String Name="MailBoxWriteMailDeleteMailRegistor" Text="删除邮件成功!"/>
+  <String Name="MailBox" Text="邮箱"/>
+  <String Name="WriteMail" Text="写邮件"/>
+  <String Name="RankingJueWeiText" Text="主城排行"/>
+  <String Name="RankingJingJiText" Text="竞技排行"/>
+  <String Name="RankingUnionText" Text="公会："/>
+  <String Name="RankingCapacityText" Text="战斗力："/>
+  <String Name="RankingRankingText" Text="我的排行："/>
+  <String Name="RankingRankingNotAtRank" Text="未上榜"/>
+  <String Name="Ranking" Text="排行榜"/>
+  <String Name="RankingRankingTextBtn" Text="查看我的排行"/>
+  <String Name="RankingRankingWroldTextBtn" Text="查看世界排行"/>
+  <String Name="RoleActionError" Text="当前体力值不足5点，不可以进入战斗！"/>
+  <String Name="RoleActionReset" Text="当前行动力已充值。"/>
+  <String Name="RoleActionFull" Text="您当前的体力值已满，请尽快参加关卡战斗，消耗您的体力值！"/>
+  <String Name="BuyActionTitle" Text="购买行动力"/>
+  <String Name="BuyActionContent" Text="是否花费[ff0000]{time}水晶[-]购买[ff0000]{action}点体力值[-]\n剩余购买次数：{actionCount}"/>
+  <String Name="BuyActionContentError" Text="您的购买次数为0"/>
+  <String Name="BuyActionContentErrorTwo" Text="您的体力充足，不用购买."/>
+  <String Name="BuyActionContentRegist" Text="购买体力成功"/>
+  <String Name="RankError" Text="您未上榜"/>
+  <String Name="CreateRoleNameError" Text="名字为空"/>
+  <String Name="UseNameError" Text="用户名为空"/>
+  <String Name="ArmySetUpBuy" Text="招募兵种"/>
+  <String Name="ArmySetUpError" Text="临时兵种数量不足"/>
+  <String Name="ArmySetUpHeroError" Text="部队必须有一个英雄"/>
+  <String Name="knowString" Text ="知道了"/>
+  <String Name="PVEProgress" Text ="探索度："/>
+  <String Name="Level_Building_Occupy" Text ="占领"/>
+  <String Name="Level_Occupy_Building_Tips" Text ="每小时产出[10ef1a]{@0:道具数量}[-]个[10ef1a]{@1:道具名称}[-]，占领建筑越多，产出的就越多！"/>
+  <String Name="Level_ResourceBuilding_Already_Occupied" Text ="       已经占领该建筑，请到“行政大厅“收取资源"/>
+  <String Name="Level_Occupy_Army_Title" Text ="部队加入"/>
+  <String Name="Level_Occupy_Army_Join_Tips" Text ="{@0:部队数量}个[ffa800]{@1:部队名称}[-]"/>
+  <String Name="Level_ArmyBuilding_Already_Occupied" Text ="       已经加入了您的部队，请到“部队配置”界面中配置部队"/>
+  <String Name="Level_Occupy_Army_Accept_Ask" Text ="接受他们吗？"/>
+  <String Name="Level_Occupy_Army_Text" Text="感谢战神的指引，感谢您解救了我们，我们希望加入到您的部队，一起解救更多正在遭受苦难的同胞！" />
+  <String Name="Level_Occupy_Army_Desc" Text="该建筑没有部队可加入！" />
+  <String Name="Level_Occupy_Gold_Title" Text="首次点击后自动占领" />
+  <String Name="Level_Occupy_Gold_Desc" Text="去占领更多资源吧！" />
+  <String Name="GuideLead" Text="新手引导员" />
+  <String Name="max" Text="最大"/>
+  <String Name="min" Text="最小"/>
+  <String Name="NewMapProgress" Text="关卡完成度："/>
+  <String Name="NewMapRevenue" Text="通关获得产量加成："/>
+  <String Name="NewMapEnter" Text="进入关卡"/>
+  <String Name="NewMapMop" Text="扫荡关卡"/>
+  <String Name="LoadingFontContent" Text="正在加载字体文件..."/>
+  <String Name="LoadingPublicContent" Text="正在公共UI文件..."/>
+  <String Name="LoadingSceneContent" Text="正在场景UI文件..."/>
+  <String Name="MailSystemContent" Text="系统邮件"/>
+  <String Name ="CASTLEBATTLEWIN" Text ="防守胜利 您被[ff0000]{@0:玩家名}[-]攻击了,经过艰苦不懈的抗争您取得了胜利 战利品 [ff0000]荣誉{@1:荣誉}[-]"/>
+  <String Name ="CASTLEBATTLELOSE" Text ="防守失败 您被[ff0000]{@0:玩家名}[-]攻击了,虽然您奋起抗争最后还是失败了 损失 [ff0000]黄金{@1:黄金},木材{@2:木材},矿石{@3:矿石},水晶{@4:水晶}[-]"/>
+  <String Name="MailSystemGymContent" Text="恭喜你在本轮竞技场中获得第{@0:名次}排，获得矿石: {@1:矿石}  水晶 : {@2:水晶}"/>
+  <String Name="A`rmySetUpShouChengError" Text="守城部队暂未开启."/>
+  <String Name="MailSystemOre1" Text="{@0:玩家名字}抢夺你的矿点，你成功击退对方！"/>
+  <String Name="MailSystemOre2" Text="你抢夺{@0:玩家名字}的矿点失败了!"/>
+  <String Name="MailSystemOre3" Text="你抢夺{@0:玩家名字}的矿点成功了!"/>
+  <String Name="MailSystemOre4" Text="{@0:玩家名字}抢夺你的矿点，你失败了，占领了: {@1:矿名字}(时间) 获得金币:{@2:金币} 木材: {@3:木头} 矿石: {@4:矿石} 水晶: {@5:水晶}！"/>
+  <String Name="MailSystemOre5" Text="你占领的矿点已经到期，获得金币:{@0:金币} 木材: {@1:木头} 矿石: {@2:矿石} 水晶: {@3:水晶}！"/>
+  <String Name="ArmySetUpShouChengError" Text="守城部队未开启."/>
+  <String Name="KnightTitleLimitError" Text="您的资源已经达到上限！是否继续征收资源？"/>
+  <String Name="PublicDependAssetLoad" Text="公共UI依赖图集加载"/>
+  <String Name="SceneDependAssetLoad" Text="场景UI依赖图集加载"/>
+  <String Name="DailyGiftPrompt" Text="连续登陆一个月送价值[F6AB28]600RMB[-]的礼包"/>
+  <String Name="LevelGiftPrompt" Text="满足等级即可获得丰厚奖励！"/>
+  <String Name="GiftContinuousLogin" Text="连续登陆      天"/>
+  <String Name="GiftLevelTo" Text="主城      级礼包"/>
+  <String Name="GiftGet" Text="领取"/>
+  <String Name="GiftGot" Text="已领取"/>
+  <String Name="GetGift" Text="领取奖励"/>
+  <String Name="ArrangArmyTitle" Text="部队配置"/>
+  <String Name="ArrangArmyHeroDefenseLabel" Text="英雄统御力："/>
+  <String Name="ArrangArmyHeroLeadArmyLabel" Text="英雄带兵数："/>
+  <String Name="ArrangArmyTips1" Text="*请按住下方兵种，待图标弹起后拖往阵上进行部队配置"/>
+  <String Name="ArrangArmyTips2" Text="*[ffa800]切换阵容[-]可切换常用阵容，[ffa800]保存阵容[-]可将当前阵容(不含兵数）保存到常用阵容中，[ffa800]补充兵力[-]将以战斗前的部队数量进行兵力补充"/>
+  <String Name="ArrangArmyNumPanelTitle" Text="兵种"/>
+  <String Name="ArrangArmyNumPanelHeroCommand" Text="英雄统御值："/>
+  <String Name="ArrangArmyNumPanelHeroArmyNum" Text="英雄带兵数："/>
+  <String Name="ArrangArmyNumPanelArmyLeadNum" Text="本兵种所占统御值："/>
+  <String Name="ArrangArmyNumPanelArmyLimitNum" Text="本兵种可携带数："/>
+  <String Name="ArrangArmyNumPanelArmyLostNum" Text="剩余预备兵种："/>
+  <String Name="ArrangArmyNumPanelBuyArmy" Text="兵种招募"/>
+  <String Name="ArrangArmyNumPanelOkBtn" Text="确定"/>
+  <String Name="ArrangArmyNumPanelCancelBtn" Text="取消"/>
+  <String Name="ArrangBuyArmyPanelTips" Text="*单次最大招募数量为100"/>
+  <String Name="ArrangBuyArmyPanelError" Text="赠送兵种不可招募"/>
+  <String Name="ArrangArmySavePlan" Text="保存阵容"/>
+  <String Name="ArrangArmySavePlanCompleteTips" Text="保存阵容成功"/>
+  <String Name="ArrangArmySavePlanTitleSelect" Text="切换阵容"/>
+  <String Name="ArrangArmySavePlanTitleSaveTo" Text="将阵容保存到"/>
+  <String Name="ArrangArmySavePlanTA" Text="常用阵容A"/>
+  <String Name="ArrangArmySavePlanTB" Text="常用阵容B"/>
+  <String Name="ArrangArmySavePlanTC" Text="常用阵容C"/>
+  <String Name="ArrangArmySavePlanTD" Text="常用阵容D"/>
+  <String Name="ArrangArmySelectPlan" Text="切换阵容"/>
+  <String Name="ArrangArmySelectPlanError" Text="未保存过该阵容"/>
+  <String Name="DownLoadAssetCheck" Text="正在检测文件更新"/>
+  <String Name="DownLoadAssetTips0" Text="正在初始化游戏，请稍后..."/>
+  <String Name="DownLoadAssetTips1" Text="正在更新游戏资源，请稍后..."/>
+  <String Name="DownLoadAssetError" Text="文件缺失，退出程序."/>
+  <String Name="FunctionNotOpen" Text="该功能未开启"/>
+  <String Name="LoadingContent" Text="正在加载{@0:资源名}资源"/>
+  <String Name="DownLoadMoveAsset" Text="正在初始化游戏...."/>
+  <String Name="NewWorldSucceed" Text="[00ff00]已通关[-]"/>
+  <String Name="GMCCGameErrorLabel" Text="游戏问题"/>
+  <String Name="GMCCComplainLabel" Text="投诉"/>
+  <String Name="GMCCRechargeableLabel" Text="意见反馈"/>
+  <String Name="GMCCBUGLabel" Text="BUG提交"/>
+  <String Name="GMCCLabel" Text="客户服务"/>
+  <String Name="GMCCLabelErrorNone" Text="发送内容为空"/>
+  <String Name="GMCCShowLabel" Text="跟客服对话中..."/>
+  <String Name="GMCCSelectShowLabel" Text="请选择服务内容"/>
+  <String Name="FightOverPVETips" Text="（关卡战斗中不会损失兵力）"/>
+  <String Name="FightOverJJCTips" Text="（竞技场战斗中会损失所有兵力）"/>
+  <String Name="FightOverSLTTips" Text="（试练塔战斗中会损失一半的兵力）"/>
+  <String Name="LoginErrorTips" Text="登陆失败，请检查用户名密码，重新登陆"/>
+  <String Name="LoginErrorTips1" Text="您点击的速度太快了."/>
+  <String Name="KnightTipsTopLabel" Text="主城资源上限至:"/>
+  <String Name="KnightTipsBuyCostLabel" Text="强制征收"/>
+  <String Name="KnightTipsBuyCostLabelTips1" Text="花费{@0:钻石数量}[00ff00]钻石[-]，强制征收当前24小时资源产量\n          [e6c78b]黄金[-]:{@1:金币}                    [e6c78b]木材[-]:{@2:木头}[e6c78b]\n          矿石[-]:{@3:矿石}                    [e6c78b]水晶[-]:{@4:水晶}"/>
+  <String Name="CreatrRoleOKButtonTips" Text="确认创建"/>
+  <String Name="ShopDailyLimitBuy" Text="每日限购："/>
+  <String Name="ShopBuy" Text="购买"/>
+  <String Name="ShopGoods" Text="商品"/>
+  <String Name="ShopRecharge" Text="充值"/>
+  <String Name="ContractShop1" Text="魂石"/>
+  <String Name="ContractShop2" Text="装备"/>
+  <String Name="GMCCAppraiseTips1" Text="GM对话结束，请评价一下GM吧亲。"/>
+  <String Name="GMCCAppraiseTips2" Text="附言："/>
+  <String Name="GMCCAppraiseGood" Text="好评"/>
+  <String Name="GMCCAppraiseMedium" Text="中评"/>
+  <String Name="GMCCAppraiseBad" Text="差评"/>
+  <String Name="GMCCAppraiseTip3" Text="评价成功"/>
+  <String Name="FightReadQuitlyEndfight" Text="快速结束"/>
+  <String Name="ClickScreenAndClose" Text="点击屏幕关闭"/>
+  <String Name="FightOverAutoArmyTip" Text="自动补兵消耗："/>
+  <String Name="NewWorldMapTips1" Text="通关奖励："/>
+  <String Name="NewWorldMapTips2" Text="探索度奖励："/>
+  <String Name="LoaginTips1" Text="抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防上当受骗。\n适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。"/>
+  <String Name="SportGetRewardTips1" Text="获得竞技场奖励："/>
+  <String Name="SportGetRewardTips2" Text="获得试练塔奖励："/>
+  <String Name="TheSiegeBattleWinTips" Text="成功攻破了敌人的城堡，您此次获得:"/>
+  <String Name="TheSiegeBattleFileTips" Text="攻城失败，您此次只能获得："/>
+
+  
+  <String Name="OfflineWin" Text="刚刚您在战斗中掉线，系统已转为自动战斗，在此战斗中您 获得了辉煌的胜利，下面是您战斗中获得的奖励"/>
+  <String Name="OffineLose" Text="刚刚您在战斗中掉线，系统已转为自动战斗，在此战斗中您 获得了遗憾的失败，下面是您战斗中获得的奖励"/>
+  <String Name="ActiveUseNumTips1" Text="激活"/>
+  <String Name="ActiveUseNumTips2" Text="获得激活码"/>
+  <String Name="ActiveUseNumTips3" Text="您的账号未激活"/>
+  <String Name="ActiveUseNumTips4" Text="点击输入激活码"/>
+  <String Name="ActiveUseNumTips5" Text="您的账号未激活，PC不能激活账号。"/>
+  <String Name="ActiveUseNumTips6" Text="您输入的激活码不正确"/>
+  <String Name="KnightErrorTips1" Text="您的资源已达到上限，不可征收。"/>
+  <String Name="DownLoadAssetError1" Text="访问资源服务器出错，请检查您的网络。\n点击屏幕退出程序。"/>
+  <String Name="QuitGame" Text="是否退出游戏？"/>
+  <String Name="CJGTokenError" Text="藏经阁访问出错."/>
+  <String Name="CJGTokenError1" Text="蜗牛商店未安装，请下载安装蜗牛商店，并重启客户端."/>
+  <String Name="NewMagicTowerTitle" Text="魔法塔"/>
+  <String Name="CollocateMagicTitle" Text="配置魔法"/>
+  <String Name="StudyMagicTitle" Text="研究魔法"/>
+  <String Name="UpgradeMagicTitle" Text="升级魔法"/>
+  <String Name="ResolveMagicTitle" Text="分解魔法"/>
+  <String Name="MagicPoolTips" Text="*请点击下方魔法，待图标弹起后拖到阵上进行魔法配置。"/>
+  <String Name="MagicPoolTips2" Text="*点击可取下已装备的魔法。"/>
+  <String Name="MagicStudyTips1" Text="研究条件："/>
+  <String Name="MagicUpgradeTips1" Text="升级"/>
+  <String Name="ResolveMagicTips1" Text="分解"/>
+  <String Name="ResolveMagicTips2" Text="分解获得："/>
+  <String Name="ResolveMagicTips3" Text="*点击魔法可批量分解已有魔法。"/>
+  <String Name="ResolveMagicTips4" Text="您还未选中魔法"/>
+  <String Name="ResolveMagicTips5" Text="您选中的魔法有两级以上的魔法，确认分解？"/>
+  <String Name="ResolveMagicTips6" Text="*魔法满足研究条件后，魔法书发光表示可研究魔法。"/>
+  <String Name="ResolveMagicTips7" Text="*拖动魔法池中魔法至升级框内，满足条件后可升级该魔法。"/>
+  <String Name="ResolveMagicTips8" Text="*魔法可按照不同魔法系查看，魔法由高到低排序。"/>
+  <String Name="ResolveMagicTips9" Text="注入碎片"/>
+  <String Name="ResolveMagicTips10" Text="一键注入"/>
+  <String Name="ResolveMagicTips11" Text="是否注入[00ff00]{@0:魔法碎片数量}[-]颗元素石       增强至[00ff00]{@1:魔法等级}"/>
+  <String Name="ResolveMagicTips121" Text="是否注入[00ff00]{@0:魔法碎片数量}[-] 颗元素石         提升该魔法经验"/>
+  <String Name="ResolveMagicTips12" Text="升级所需不同的元素石数量会消耗相对应的资源数量"/>
+  <String Name="WarCollegeTitle" Text="战争学院"/>
+  <String Name="Atrribute" Text="属性："/>
+  <String Name="NeedHonor" Text="需要：荣誉达到"/>
+  <String Name="ClickToEnhance" Text="点击升级"/>
+  <String Name="SpreadGiftPrompt" Text="立即邀请你的朋友一起来英雄之城2的世界战斗吧！邀请成功还可以领取超值奖励！"/>
+  <String Name="FlauntInviteFriend" Text="快向朋友来炫耀通关此关吧！"/>
+  <String Name="MonsterInvade" Text="BOSS入侵"/>
+  <String Name="EnterIn" Text="进入"/>
+  <String Name="Flaunt" Text="炫耀"/>
+  <String Name="Close" Text="关闭"/>
+  <String Name="MonsterInvadePrompt" Text="        不好啦！有BOSS入侵你的领地，你的资源生产速度下降10%了，赶紧消灭他们吧！"/>
+  <String Name="CityLevel" Text="[e6c78b]主城等级:[-]"/>
+  <String Name="HeroLevel1" Text="[e6c78b]英雄等级:[-]"/>
+  <String Name="mRemainiinfChinse" Text ="[ff0000]下次挑战还需:[-]"/>
+  <Srring Name ="ForAButton" Text ="换一个"/>
+  <String Name ="SiegeButton" Text ="攻城"/>
+  <String Name ="SigningShopButton" Text ="契约商店"/>
+  <String Name="VipCardExpire" Text="将于{@0:时间}到期"/>
+  <String Name="VipCardRed" Text="VIP特权："/>
+  <String Name="VipCardPrivilege" Text="1.所有资源增长速度提升[FF9912]{@0:参数}[-]% \n2.每次免费领取战斗勋章的数量增加[FF9912]{@1:参数}[-] \n3.增加试练塔每日挑战次数上限[FF9912]{@2:参数}[-] \n4.增加每日PVP攻城战攻城次数上限[FF9912]{@3:参数}[-]"/>
+  <String Name="VipCardPrompt" Text="使用多张VIP卡将会延长VIP特权有效时间"/>
+  <String Name="CodePrompt" Text="同一种兑换码只能兑换一次，兑换后会有几分钟延迟，请注意查收邮件！"/>
+  <String Name="InputCode" Text="输入兑换码："/>
+  <String Name="LittleResource" Text="资源不足"/>
+  <String Name="TopTitle" Text="魔法等级已达满级"/>
+  <String Name="LossLevelUp" Text="升级失败"/>
+  <String Name="AmountTop" Text="魔法池已满，研究失败"/>
+  <String Name="AlreadyExist" Text="该魔法已存在，已自动分解为元素石"/>
+  <String Name="AddConent" Text="     增强魔法经验"/>
+  <String Name="AddTo" Text="增强至"/>
+  <String Name="CannotExceedTitleLevel" Text="不得超过主城等级"/>
+  <String Name="ComposeSucc" Text="魂石合成成功"/>
+  <String Name="Openloss" Text="打开失败"/>
+  <String Name="Pohuaixi" Text="破坏系"/>
+  <String Name="Heianxi" Text="黑暗系"/>
+  <String Name="Guangmingxi" Text="光明系"/>
+  <String Name="Zhaohuanxi" Text="召唤系"/>
+  <String Name="RequireMagicNum" Text="所需魔法值："/>
+  <String Name="MagicEffect" Text="[00C7FF]魔法效果：[-]"/>
+  <String Name="MagicClass" Text="阶魔法"/>
+  <String Name="OtherNoArmy" Text="对方未配置部队，您直接获得胜利！"/>
+  <String Name="willNeedNum" Text="还需[00FF00]{@0:参数}[-]颗元素石升级至下一级"/>
+  <String Name="FuWenCanPianTip" Text="[00C7FF]符文残片[-]"/>
+  <String Name="YuanSuShiTip" Text="[00C7FF]元素石[-]"/>
+  <String Name="FuWenCanPian" Text="用于研究魔法，每次研究固定消耗5个符文残片主要产出于关卡地图，也可以通过攻城战的契约商店兑换"/>
+  <String Name="YuanSuShi" Text="用于升级魔法，所需元素石根据魔法等阶决定如果研究魔法失败，则会转化为元素石"/>
+  <String Name="MpCost" Text="消耗魔法值："/>
+  <String Name="MpCur" Text="魔法值："/>
+  <String Name="ChargerGift" Text="恭喜您获得了以下礼品，请及时领取!"/>
+  <String Name="AllState" Text ="全部状态"/>
+  <String Name="TheFusion" Text ="可融合"/>
+  <String Name="NoteFusion" Text ="不可融合"/>
+  <String Name="UnitInfo" Text ="兵种信息"/>
+  <String Name="UnitTip" Text ="*兵种升星到7星时将开启突破技能"/>
+  <String Name="Race" Text ="种       族："/>
+  <String Name="AttackTypes" Text ="攻击类型："/>
+  <String Name="TheGoverning" Text ="所占统御："/>
+  <String Name="PortableNum" Text ="可携带数："/>
+  <String Name="HPText" Text ="血      量："/>
+  <String Name="AttackText" Text ="攻      击："/>
+  <String Name="DefenseText" Text ="防      御："/>
+  <String Name="LuckText" Text ="幸      运："/>
+  <String Name="MoveText" Text ="移动范围："/>
+  <String Name="SpeedText" Text ="速      度："/>
+  <String Name="ArmsText" Text ="兵种解锁"/>
+  <String Name="ArmUnLockText" Text ="你获得了魂石，解锁了下列兵种"/>
+  <String Name="ArmUnLockButtonText" Text ="兵种融合"/>
+  <String Name="OpenText" Text ="已开启："/>
+  <String Name="ArmsSummons" Text ="兵种召唤"/>
+  <String Name="CanSummons" Text ="有可能召唤出以下兵种："/>
+  <String Name="SoulStoneText" Text ="魂石数量："/>
+  <String Name="ConsumeText" Text ="召唤消耗："/>
+  <String Name="CallText" Text ="召 唤"/>
+  <String Name="ChooseSoulText" Text ="*点击魂石重新选择"/>
+  <String Name="AltarText" Text ="祭坛"/>
+  <String Name="AltarReferralText" Text ="       选择不同等阶的魂石，会随机召唤出对应等阶的新兵种！如果召唤到的兵种已经拥有，则可以增加此兵种的最大带兵数！"/>
+  <String Name="ArmOfText" Text ="兵 种"/>
+  <String Name="Comprehensive" Text ="综合"/>
+  <String Name="PrivateChat" Text ="私聊"/>
+  <String Name="LabourUnion" Text ="工会"/>
+  <String Name="ReawrdText" Text ="鉴于战斗的英勇表现"/>
+  <String Name="LoseOfUnit" Text ="损失单位:"/>
+  <String Name="ToAninEnemy" Text ="歼灭敌人："/>
+  <String Name="GameSetting" Text ="游戏设置"/>
+  <String Name="GameAudio" Text ="游戏音效"/>
+  <String Name="GameMusic" Text ="游戏音乐"/>
+  <String Name="SwitchingAccount" Text ="切换账号"/>
+  <String Name="GameHelp" Text ="游戏帮助"/>
+  <String Name="ActivityInfo" Text ="活动公告"/>
+  <String Name="ISLoading" Text ="正在加载场景..."/>
+  <String Name="SkillText" Text ="技能效果:"/>
+  <String Name="CanUpTo" Text ="可提升至"/>
+  <String Name="PromptText" Text ="*小提示：当技能达到10级时，将出现新的技能"/>
+  <String Name="UpDemand" Text ="升级需求:"/>
+  <String Name="DifferentTipText" Text ="不同等级的魂石需要向对应的魂石碎片合成"/>
+  <String Name="ScientificCenter" Text ="科研中心"/>
+  <String Name="OneOrderShard" Text ="一阶魂石碎片"/>
+  <String Name="TwoOrderShard" Text ="二阶魂石碎片"/>
+  <String Name="ThreeOrderShard" Text ="三阶魂石碎片"/>
+  <String Name="ThourOrderShard" Text ="四阶魂石碎片"/>
+  <String Name="FiveOrderShard" Text ="五阶魂石碎片"/>
+  <String Name="SixOrderShard" Text ="六阶魂石碎片"/>
+  <String Name="SyntheticNum" Text ="合成数量："/>
+  <String Name="TheResourceYield" Text ="所需消耗资源产量："/>
+  <String Name="EnterGame" Text ="进入游戏"/>
+  <String Name="ChooseServer" Text ="选择服务器"/>
+  <String Name="Crowd" Text ="拥挤"/>
+  <String Name="Full" Text ="爆满"/>
+  <String Name="Maintain" Text ="维护"/>
+  <String Name="Well" Text ="良好"/>
+  <String Name="Arena" Text ="竞技场"/>
+  <String Name="ChallengingTimes" Text ="挑战次数："/>
+  <String Name="ChallengingTip" Text ="*挑战胜利会根据您的主城等级来获得英雄经验与金币,失败获得一半的奖励"/>
+  <String Name="ArenaReward" Text ="竞技场奖励"/>
+  <String Name="RankingTip" Text ="排名："/>
+  <String Name="PropName" Text ="道具名称"/>
+  <String Name="AramrisingStar" Text ="兵种升星"/>
+  <String Name="ArmChooseTip" Text ="*点击下方兵种可以重新选择"/>
+  <String Name="UnLockSkillTip" Text ="*解锁突破技能"/>
+  <String Name="SiegeWarface" Text ="攻城战"/>
+  <String Name="StartChllenge" Text ="开始挑战"/>
+  <String Name="SpoilsTips" Text ="战利品："/>
+  <String Name="StarUpText" Text ="*点住左侧兵种，待弹起后拖动到此处进行升星"/>
+  <String Name="IsStar" Text ="升星"/>
+  
+</Language>

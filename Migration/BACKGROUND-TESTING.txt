@@ -1,0 +1,181 @@
+Background migration testing
+============================
+
+The user authorized isolated background builds and game tests on 2026-11-09.
+Do not send input to the user's :20 or :21 desktop. All automated game input
+and screenshots must explicitly use a private display :90 through :99 and the current session's
+Xauthority file recorded in its session.json. The launcher creates a separate
+cookie, cache, configuration directory and temporary audio sink for each session.
+The Xvfb display is cookie-protected and does not listen on TCP. Its recorded
+geometry is 1280x800, or 1100x700 for an exact-size original-client comparison.
+The launcher and input helper require that exact recorded framebuffer size.
+
+Use Tools/run_isolated_smoke.py with --isolate-audio. Launch it with
+setsid --fork and redirected stdin/stdout so tool-session termination does not
+kill a running game. Stop its recorded driver PID with SIGTERM when finished;
+it cleans up only its own game, display and audio sink. Never reuse an occupied
+display or terminate another editor/display to make room.
+
+Run Unity builds and game clients with nice -n 10. Build only one Unity process
+against this project at a time. Use separate project copies for simultaneous Linux/Windows rebuilds because
+StreamingAssets is platform-specific. Do not open the project in another editor
+while a batch build owns it. Other desktop applications remain usable.
+
+Test sequence and evidence
+--------------------------
+1. Build integration: full 493-bundle rebuild, zero external bundle dependencies,
+   original main/content contracts, no shader compilation errors, catalog hashes
+   and sizes checked before install. Require successful process exit and report.
+2. Independent installed-content check: Tools/verify_built_content.py --target
+   StandaloneLinux64. Repeat with --content pointing into the built player's
+   HeroCity2_Data/StreamingAssets directory.
+3. First run: use a new XDG_CONFIG_HOME under migration-runtime, with copied local
+   Server.xml. Capture loading and login; inspect exceptions and failed downloads.
+   A running process or a rendered splash screen alone is not a pass.
+4. Login: use a disposable account, first confirm no matching role exists in the
+   isolated database. Never submit the legacy external account-registration/SMS
+   forms. The local server's existing authentication profile is used as-is.
+5. Character creation: create through the normal UI. Require a new database row
+   and scene transition. Existing bypass characters do not establish this result.
+6. Gameplay: verify tutorial, city menus, movement/travel, battle, rewards and
+   persistence in sequence. Capture each checkpoint, correlate with client/server
+   errors, and compare with the original game copy on the same virtual display.
+7. Reconnection: quit normally, relaunch with the same isolated cache and account,
+   confirm character and recorded progress. Repeat a fresh-cache startup.
+8. Windows x64: after Linux runtime checks, rebuild bundles for Win64, verify
+   player contents, and run the Windows client in the isolated Wine prefix/display.
+   The same launcher accepts --wine /usr/lib/wine/wine64 and a Windows .exe.
+   It creates a new private prefix inside that session, disables Wine menu creation,
+   and stops only that prefix's wineserver during cleanup. Wine --seed-profile copies only a stopped matching private test prefix of the
+   same architecture into the new session. Symlinks stay symlinks, so Wine's Z:
+   mapping is never traversed while copying. The earlier evidence stays unchanged.
+
+Input discipline
+----------------
+Capture and inspect the current game screen before choosing controls. Hold mouse
+buttons long enough for low-frame-rate software rendering, then wait for and
+observe the resulting screen before the next action. Do not send blind sequences
+of clicks or infer success merely from input submission.
+
+Use Tools/audit_runtime_errors.py --log SESSION/player.log --report REPORT.json
+to summarize exceptions without dumping authentication-bearing debug packets.
+It includes fully qualified names such as System.Collections.Generic exceptions;
+checking only unqualified NullReferenceException lines misses those failures.
+It also detects custom [logs]-[error] messages: EventManager catches exceptions
+and logs their message/stack without the exception type. Errors after the explicit
+OnApplicationQuit marker are counted separately, and still fail the log audit.
+The legacy socket close callback disposal error was repaired and connected quit
+now passes; keep auditing both runtime and shutdown errors after later changes.
+An error-free log still needs the corresponding observed gameplay checkpoints.
+
+The launcher supports --seed-profile STOPPED_SIBLING_SESSION. It copies that
+session's private config/cache into the new evidence directory, preserving the
+old evidence while testing catalog upgrades or saved client preferences.
+
+Current evidence
+----------------
+- Optional --diagnose-input enables a development-only pointer trace. Inspect
+  MigrationPointer lines for collider paths, panel alpha and registered view IDs.
+  The probe reads UI state and does not invoke controls or expose input text.
+- Bulk staging passed 130 recovery samples on 2026-11-09:
+  Verification/bulk-staging-integration-20261109.json (zero errors).
+- Full Linux development build log:
+  Verification/background-linux-build-20261109.log
+- Original fresh role 4 reached tutorial map progress 4/5 through normal UI.
+  Verification/original-fresh-reference-20261110.json records its incomplete
+  crystal interaction. Do not count it as a complete combat parity check.
+- Final documented local acceptance passed on both targets. See
+  Verification/release-acceptance-20261112.json and Migration/USER-TESTING.txt.
+  Native Windows GPU/performance and exhaustive late-game QA remain unmeasured.
+
+- Original reference playback can use --wine /usr/lib/wine/wine --wine-arch win32
+  with a copied original client and a separate private display. Never modify the
+  protected original distribution or reuse an unrelated Wine prefix.
+- F8 with --diagnose-input dumps read-only hero/event collider and audio state.
+  It never invokes gameplay controls or changes tutorial/server progress.
+
+Private input helper
+--------------------
+Tools/private_smoke_input.py validates the recorded display, live process IDs,
+player executable and Xauthority before any input. Use --session SESSION and
+--click X Y, --drag X1 Y1 X2 Y2, --key F8, or --text TEXT --at X Y. Each action
+captures the result; inspect it before choosing the next control. --wait accepts
+up to 45 seconds, and --capture names a PNG inside that same session. With no
+action it only captures. Text is never echoed. Legacy NGUI has no Ctrl+A editing;
+the helper clears a disposable field using backspaces, then types exact text in
+a separate xdotool invocation so command arguments cannot become field input.
+
+Use --snapshot-player for tests that overlap later player builds. The launcher
+copies the complete player output into SESSION/player before launch and records
+launched_player separately from its source executable. Profile seeding continues
+to match the source player identity. The input helper validates the actual copied
+executable. Start snapshots only after the source build has finished successfully.
+
+Native error coverage
+---------------------
+New players register MigrationRuntimeLog before the first scene and emit only
+severity/sequence/fingerprint metadata for Error, Assert and Exception events.
+The runtime audit correlates those markers with known source lines to avoid
+duplicates, retaining legacy custom-error fallback. It also catches the observed
+AsyncUploadManager error in older logs that lack severity metadata. Native
+errors fail the audit even when the exception count is zero. Reports never
+include raw packet or input-field text. A rendered battle is insufficient when
+its run has a native error; preserve and repair that failure before final pass.
+
+Per-client network fault test
+-----------------------------
+Tools/run_private_tcp_proxy.py forwards bytes unchanged from 127.0.0.1:19090 to
+127.0.0.1:9090. It logs connection counts only, never payloads. A disposable player
+copy changes only its loose Server.xml port to 19090; published build outputs,
+the real gate, other clients and the database stay untouched. After normal login
+and a clean baseline audit, SIGUSR1 to the proxy's verified owned PID closes only
+its active socket pair. Observe the reconnect dialog, normal recovery input and
+restored role state. Preserve expected injected-disconnect diagnostics separately
+from an ordinary zero-error regression run. SIGTERM cleans up the owned proxy.
+
+For low-frame-rate original-client input, --hold-ms 1500 or --text-delay-ms 750
+can slow normal mouse/keyboard events. --display-size 1100x700 avoids resizing
+between the Wine graphics selector and the original game's fixed window size.
+These options change only the test harness; they do not invoke gameplay methods.
+
+Some Wine/Unity 2017 configuration dialogs need an active private window manager
+to paint and handle focus normally. --window-manager xfwm4 starts only inside the
+recorded Xvfb display, with a separate dbus-run-session and session-specific XDG
+paths. Session-manager integration and compositing are disabled. The launcher
+records and cleans up this owned process group. This never replaces the user's WM.
+
+Final baked lighting and normal close checks (2026-11-12)
+--------------------------------------------------------
+Tools/verify_lightmap_shader_variants.py independently reads the rebuilt map
+bundles and player resources.assets. Run it with the coh-migration-tools Python
+environment, --content STREAMING_ASSETS --player-resources RESOURCES_ASSETS
+--report NEW_REPORT. It compares plain LIGHTMAP_ON programs with hash-verified
+original runtime bundles. A successful shader compilation alone does not prove
+that Unity retained these programs. Manual lightmap stripping and KeepPlain are
+required by the native build validation.
+
+Use --drag-step-ms 1500 for low-frame-rate reference clients if a normal drag
+loses steps (250..2000 ms between 12 input points). Match timings when attributing
+an original/migrated input difference. Keep each failed observation.
+
+For a native Linux player without a window manager, inspect its native window ID
+on the recorded private display, then Tools/request_private_quit.py --session
+SESSION --window ID sends the normal WM_DELETE_WINDOW protocol. It validates the
+private Xvfb/auth and live native PID/window ownership, and writes shutdown intent
+before sending. Verify player_exit_code zero, OnApplicationQuit and the complete
+error audit afterward. A close request alone is not a shutdown pass. Wine may use its inspected private window-manager close button. The helper also
+accepts an exact HeroCity_Client Wine window after checking the private prefix,
+known client dimensions and validated host executable. The migrated Wine player
+closed with OnApplicationQuit and exit zero; the untouched original signaled
+OnApplicationQuit but hung until the bounded launcher cleanup.
+
+Final acceptance evidence (2026-11-12)
+--------------------------------------
+All four final players built successfully. Both final release smoke sessions
+upgraded their older isolated cache to all 434 matching final bundles, logged in,
+restored saved resources/progress and quit with exit 0 and zero audited errors.
+The complete reports are Verification/final-release-runtime-{linux,win64}-20261112.json.
+Final main hierarchy comparisons match all 259 graphs per platform; reviewed
+animation curves match 179 clip uses per platform. See final-artifacts-20261112.json
+and final-graph-and-animation-fidelity-20261112.json under Verification.
+All private players are closed. Keep prior failed runs as historical evidence.

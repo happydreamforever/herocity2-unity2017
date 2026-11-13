@@ -1,0 +1,236 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: KnightUpEffect
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: 63cf5dc4579b01d46bb310eb5de720b0, type: 2}
+  sprites:
+  - name: 0_00003
+    outer:
+      serializedVersion: 2
+      x: 485
+      y: 899
+      width: 471
+      height: 125
+    inner:
+      serializedVersion: 2
+      x: 485
+      y: 899
+      width: 471
+      height: 125
+    rotated: 0
+    paddingLeft: .0615711249
+    paddingRight: 0
+    paddingTop: .272000015
+    paddingBottom: .328000009
+  - name: 0_00005
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 647
+      width: 472
+      height: 118
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 647
+      width: 472
+      height: 118
+    rotated: 0
+    paddingLeft: .0593220331
+    paddingRight: 0
+    paddingTop: .313559324
+    paddingBottom: .381355941
+  - name: 0_00008
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 449
+      width: 453
+      height: 96
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 449
+      width: 453
+      height: 96
+    rotated: 0
+    paddingLeft: .0971302465
+    paddingRight: .00662251655
+    paddingTop: .583333313
+    paddingBottom: .5
+  - name: 0_00006
+    outer:
+      serializedVersion: 2
+      x: 473
+      y: 659
+      width: 486
+      height: 106
+    inner:
+      serializedVersion: 2
+      x: 473
+      y: 659
+      width: 486
+      height: 106
+    rotated: 0
+    paddingLeft: .028806584
+    paddingRight: 0
+    paddingTop: .415094346
+    paddingBottom: .471698105
+  - name: 0_00007
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 546
+      width: 473
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 546
+      width: 473
+      height: 100
+    rotated: 0
+    paddingLeft: .033826638
+    paddingRight: .0232558139
+    paddingTop: .519999981
+    paddingBottom: .479999989
+  - name: 0_00010
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 263
+      width: 318
+      height: 92
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 263
+      width: 318
+      height: 92
+    rotated: 0
+    paddingLeft: .245283023
+    paddingRight: .32704404
+    paddingTop: .652173936
+    paddingBottom: .521739125
+  - name: 0_00009
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 356
+      width: 360
+      height: 92
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 356
+      width: 360
+      height: 92
+    rotated: 0
+    paddingLeft: .100000001
+    paddingRight: .288888901
+    paddingTop: .652173936
+    paddingBottom: .521739125
+  - name: 0_00004
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 766
+      width: 454
+      height: 129
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 766
+      width: 454
+      height: 129
+    rotated: 0
+    paddingLeft: .0837004408
+    paddingRight: .0176211447
+    paddingTop: .240310073
+    paddingBottom: .310077518
+  - name: 0_00002
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 896
+      width: 484
+      height: 128
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 896
+      width: 484
+      height: 128
+    rotated: 0
+    paddingLeft: .00206611562
+    paddingRight: .0309917349
+    paddingTop: .2734375
+    paddingBottom: .2890625
+  - name: 0_00001
+    outer:
+      serializedVersion: 2
+      x: 455
+      y: 780
+      width: 486
+      height: 115
+    inner:
+      serializedVersion: 2
+      x: 455
+      y: 780
+      width: 486
+      height: 115
+    rotated: 0
+    paddingLeft: .00205761311
+    paddingRight: .026748972
+    paddingTop: .400000006
+    paddingBottom: .339130431
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

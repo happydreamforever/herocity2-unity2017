@@ -1,0 +1,390 @@
+System.Void GestureRecognizer::.ctor()
+IL_0000: ldarg.0
+IL_0001: ldc.i4.1
+IL_0002: stfld System.Int32 GestureRecognizer::requiredFingerCount
+IL_0007: ldarg.0
+IL_0008: ldc.i4.1
+IL_0009: stfld System.Int32 GestureRecognizer::MaxSimultaneousGestures
+IL_000e: ldarg.0
+IL_000f: ldc.i4.1
+IL_0010: stfld System.Boolean GestureRecognizer::UseSendMessage
+IL_0015: ldarg.0
+IL_0016: call System.Void UnityEngine.MonoBehaviour::.ctor()
+IL_001b: ret
+System.Void GestureRecognizer::.cctor()
+IL_0000: newobj System.Void FingerGestures/FingerList::.ctor()
+IL_0005: stsfld FingerGestures/IFingerList GestureRecognizer::EmptyFingerList
+IL_000a: ret
+System.Int32 GestureRecognizer::get_RequiredFingerCount()
+IL_0000: ldarg.0
+IL_0001: ldfld System.Int32 GestureRecognizer::requiredFingerCount
+IL_0006: ret
+System.Void GestureRecognizer::set_RequiredFingerCount(System.Int32)
+IL_0000: ldarg.0
+IL_0001: ldarg.1
+IL_0002: stfld System.Int32 GestureRecognizer::requiredFingerCount
+IL_0007: ret
+System.Boolean GestureRecognizer::get_SupportFingerClustering()
+IL_0000: ldc.i4.1
+IL_0001: ret
+GestureResetMode GestureRecognizer::GetDefaultResetMode()
+IL_0000: ldc.i4.2
+IL_0001: ret
+System.Void GestureRecognizer::Awake()
+IL_0000: ldarg.0
+IL_0001: ldfld System.String GestureRecognizer::EventMessageName
+IL_0006: call System.Boolean System.String::IsNullOrEmpty(System.String)
+IL_000b: brfalse IL_001c
+IL_0010: ldarg.0
+IL_0011: ldarg.0
+IL_0012: callvirt System.String GestureRecognizer::GetDefaultEventMessageName()
+IL_0017: stfld System.String GestureRecognizer::EventMessageName
+IL_001c: ldarg.0
+IL_001d: ldfld GestureResetMode GestureRecognizer::ResetMode
+IL_0022: brtrue IL_0033
+IL_0027: ldarg.0
+IL_0028: ldarg.0
+IL_0029: callvirt GestureResetMode GestureRecognizer::GetDefaultResetMode()
+IL_002e: stfld GestureResetMode GestureRecognizer::ResetMode
+IL_0033: ldarg.0
+IL_0034: ldfld UnityEngine.GameObject GestureRecognizer::EventMessageTarget
+IL_0039: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_003e: brtrue IL_004f
+IL_0043: ldarg.0
+IL_0044: ldarg.0
+IL_0045: call UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+IL_004a: stfld UnityEngine.GameObject GestureRecognizer::EventMessageTarget
+IL_004f: ldarg.0
+IL_0050: ldfld ScreenRaycaster GestureRecognizer::Raycaster
+IL_0055: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_005a: brtrue IL_006b
+IL_005f: ldarg.0
+IL_0060: ldarg.0
+IL_0061: call !!0 UnityEngine.Component::GetComponent<ScreenRaycaster>()
+IL_0066: stfld ScreenRaycaster GestureRecognizer::Raycaster
+IL_006b: ret
+System.Void GestureRecognizer::OnEnable()
+IL_0000: ldarg.0
+IL_0001: call System.Void FingerGestures::Register(GestureRecognizer)
+IL_0006: ret
+System.Void GestureRecognizer::OnDisable()
+IL_0000: ldarg.0
+IL_0001: call System.Void FingerGestures::Unregister(GestureRecognizer)
+IL_0006: ret
+System.Void GestureRecognizer::Acquire(FingerGestures/Finger)
+IL_0000: ldarg.1
+IL_0001: callvirt System.Collections.Generic.List`1<GestureRecognizer> FingerGestures/Finger::get_GestureRecognizers()
+IL_0006: ldarg.0
+IL_0007: callvirt System.Boolean System.Collections.Generic.List`1<GestureRecognizer>::Contains(!0)
+IL_000c: brtrue IL_001d
+IL_0011: ldarg.1
+IL_0012: callvirt System.Collections.Generic.List`1<GestureRecognizer> FingerGestures/Finger::get_GestureRecognizers()
+IL_0017: ldarg.0
+IL_0018: callvirt System.Void System.Collections.Generic.List`1<GestureRecognizer>::Add(!0)
+IL_001d: ret
+System.Boolean GestureRecognizer::Release(FingerGestures/Finger)
+IL_0000: ldarg.1
+IL_0001: callvirt System.Collections.Generic.List`1<GestureRecognizer> FingerGestures/Finger::get_GestureRecognizers()
+IL_0006: ldarg.0
+IL_0007: callvirt System.Boolean System.Collections.Generic.List`1<GestureRecognizer>::Remove(!0)
+IL_000c: ret
+System.Void GestureRecognizer::Start()
+IL_0000: ldarg.0
+IL_0001: ldfld FingerClusterManager GestureRecognizer::ClusterManager
+IL_0006: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_000b: brtrue IL_0042
+IL_0010: ldarg.0
+IL_0011: callvirt System.Boolean GestureRecognizer::get_SupportFingerClustering()
+IL_0016: brfalse IL_0042
+IL_001b: ldarg.0
+IL_001c: ldarg.0
+IL_001d: call !!0 UnityEngine.Component::GetComponent<FingerClusterManager>()
+IL_0022: stfld FingerClusterManager GestureRecognizer::ClusterManager
+IL_0027: ldarg.0
+IL_0028: ldfld FingerClusterManager GestureRecognizer::ClusterManager
+IL_002d: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_0032: brtrue IL_0042
+IL_0037: ldarg.0
+IL_0038: call FingerClusterManager FingerGestures::get_DefaultClusterManager()
+IL_003d: stfld FingerClusterManager GestureRecognizer::ClusterManager
+IL_0042: ret
+System.Boolean GestureRecognizer::Young(FingerGestures/IFingerList)
+IL_0000: ldarg.1
+IL_0001: callvirt FingerGestures/Finger FingerGestures/IFingerList::GetOldest()
+IL_0006: stloc.0
+IL_0007: ldloc.0
+IL_0008: brtrue IL_000f
+IL_000d: ldc.i4.0
+IL_000e: ret
+IL_000f: call System.Single UnityEngine.Time::get_time()
+IL_0014: ldloc.0
+IL_0015: callvirt System.Single FingerGestures/Finger::get_StarTime()
+IL_001a: sub
+IL_001b: stloc.1
+IL_001c: ldloc.1
+IL_001d: ldc.r4 0.25
+IL_0022: clt
+IL_0024: ret
+System.Void TBPan::.ctor()
+IL_0000: ldarg.0
+IL_0001: ldc.r4 1
+IL_0006: stfld System.Single TBPan::sensitivity
+IL_000b: ldarg.0
+IL_000c: ldc.r4 10
+IL_0011: stfld System.Single TBPan::smoothSpeed
+IL_0016: ldarg.0
+IL_0017: call System.Void UnityEngine.MonoBehaviour::.ctor()
+IL_001c: ret
+System.Void TBPan::add_OnPan(TBPan/PanEventHandler)
+IL_0000: ldarg.0
+IL_0001: dup
+IL_0002: ldfld TBPan/PanEventHandler TBPan::OnPan
+IL_0007: ldarg.1
+IL_0008: call System.Delegate System.Delegate::Combine(System.Delegate,System.Delegate)
+IL_000d: castclass TBPan/PanEventHandler
+IL_0012: stfld TBPan/PanEventHandler TBPan::OnPan
+IL_0017: ret
+System.Void TBPan::remove_OnPan(TBPan/PanEventHandler)
+IL_0000: ldarg.0
+IL_0001: dup
+IL_0002: ldfld TBPan/PanEventHandler TBPan::OnPan
+IL_0007: ldarg.1
+IL_0008: call System.Delegate System.Delegate::Remove(System.Delegate,System.Delegate)
+IL_000d: castclass TBPan/PanEventHandler
+IL_0012: stfld TBPan/PanEventHandler TBPan::OnPan
+IL_0017: ret
+System.Void TBPan::Awake()
+IL_0000: ldarg.0
+IL_0001: ldarg.0
+IL_0002: call UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0007: stfld UnityEngine.Transform TBPan::cachedTransform
+IL_000c: ret
+System.Void TBPan::SetidealPos(UnityEngine.Vector3)
+IL_0000: ldsfld System.String GuideStatic::GuideNo
+IL_0005: ldstr "100001"
+IL_000a: callvirt System.Boolean System.String::Equals(System.String)
+IL_000f: brtrue IL_0028
+IL_0014: ldsfld System.String GuideStatic::GuideNo
+IL_0019: ldstr "100002"
+IL_001e: callvirt System.Boolean System.String::Equals(System.String)
+IL_0023: brfalse IL_0064
+IL_0028: ldsfld System.Int32 RoleInfo::title
+IL_002d: ldc.i4.1
+IL_002e: bne.un IL_0064
+IL_0033: ldarg.0
+IL_0034: ldarga.s vec
+IL_0036: ldfld System.Single UnityEngine.Vector3::x
+IL_003b: ldarga.s vec
+IL_003d: ldfld System.Single UnityEngine.Vector3::y
+IL_0042: ldarg.0
+IL_0043: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_0048: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_position()
+IL_004d: stloc.0
+IL_004e: ldloca.s V_0
+IL_0050: ldfld System.Single UnityEngine.Vector3::z
+IL_0055: newobj System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)
+IL_005a: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_005f: br IL_009c
+IL_0064: ldarg.0
+IL_0065: ldarg.0
+IL_0066: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_006b: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_position()
+IL_0070: stloc.1
+IL_0071: ldloca.s V_1
+IL_0073: ldfld System.Single UnityEngine.Vector3::x
+IL_0078: ldarga.s vec
+IL_007a: ldfld System.Single UnityEngine.Vector3::y
+IL_007f: ldarg.0
+IL_0080: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_0085: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_position()
+IL_008a: stloc.2
+IL_008b: ldloca.s V_2
+IL_008d: ldfld System.Single UnityEngine.Vector3::z
+IL_0092: newobj System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)
+IL_0097: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_009c: ret
+System.Void TBPan::Start()
+IL_0000: ldarg.0
+IL_0001: call !!0 UnityEngine.Component::GetComponent<DragRecognizer>()
+IL_0006: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_000b: brtrue IL_0031
+IL_0010: ldstr "No drag recognizer found on "
+IL_0015: ldarg.0
+IL_0016: call System.String UnityEngine.Object::get_name()
+IL_001b: ldstr ". Disabling TBPan."
+IL_0020: call System.String System.String::Concat(System.String,System.String,System.String)
+IL_0025: call System.Void UnityEngine.Debug::LogWarning(System.Object)
+IL_002a: ldarg.0
+IL_002b: ldc.i4.0
+IL_002c: call System.Void UnityEngine.Behaviour::set_enabled(System.Boolean)
+IL_0031: ret
+System.Void TBPan::OnDrag(DragGesture)
+IL_0000: ldarg.0
+IL_0001: ldarg.1
+IL_0002: callvirt GestureRecognitionState Gesture::get_State()
+IL_0007: ldc.i4.4
+IL_0008: bne.un IL_0013
+IL_000d: ldnull
+IL_000e: br IL_0014
+IL_0013: ldarg.1
+IL_0014: stfld DragGesture TBPan::dragGesture
+IL_0019: ret
+System.Void TBPan::Update()
+IL_0000: ldarg.0
+IL_0001: ldfld DragGesture TBPan::dragGesture
+IL_0006: brfalse IL_009d
+IL_000b: ldarg.0
+IL_000c: ldfld DragGesture TBPan::dragGesture
+IL_0011: callvirt UnityEngine.Vector2 DragGesture::get_DeltaMove()
+IL_0016: stloc.2
+IL_0017: ldloca.s V_2
+IL_0019: call System.Single UnityEngine.Vector2::SqrMagnitude()
+IL_001e: ldc.r4 0
+IL_0023: ble.un IL_009d
+IL_0028: ldarg.0
+IL_0029: ldfld System.Single TBPan::sensitivity
+IL_002e: ldarg.0
+IL_002f: ldfld DragGesture TBPan::dragGesture
+IL_0034: callvirt UnityEngine.Vector2 DragGesture::get_DeltaMove()
+IL_0039: call UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(System.Single,UnityEngine.Vector2)
+IL_003e: stloc.0
+IL_003f: ldloca.s V_0
+IL_0041: ldfld System.Single UnityEngine.Vector2::x
+IL_0046: ldarg.0
+IL_0047: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_004c: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_right()
+IL_0051: call UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(System.Single,UnityEngine.Vector3)
+IL_0056: ldloca.s V_0
+IL_0058: ldfld System.Single UnityEngine.Vector2::y
+IL_005d: ldarg.0
+IL_005e: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_0063: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_up()
+IL_0068: call UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(System.Single,UnityEngine.Vector3)
+IL_006d: call UnityEngine.Vector3 UnityEngine.Vector3::op_Addition(UnityEngine.Vector3,UnityEngine.Vector3)
+IL_0072: stloc.1
+IL_0073: ldarg.0
+IL_0074: dup
+IL_0075: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_007a: ldloc.1
+IL_007b: call UnityEngine.Vector3 UnityEngine.Vector3::op_Subtraction(UnityEngine.Vector3,UnityEngine.Vector3)
+IL_0080: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_0085: ldarg.0
+IL_0086: ldfld TBPan/PanEventHandler TBPan::OnPan
+IL_008b: brfalse IL_009d
+IL_0090: ldarg.0
+IL_0091: ldfld TBPan/PanEventHandler TBPan::OnPan
+IL_0096: ldarg.0
+IL_0097: ldloc.1
+IL_0098: callvirt System.Void TBPan/PanEventHandler::Invoke(TBPan,UnityEngine.Vector3)
+IL_009d: ldarg.0
+IL_009e: ldarg.0
+IL_009f: ldarg.0
+IL_00a0: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_00a5: call UnityEngine.Vector3 TBPan::ConstrainToMoveArea(UnityEngine.Vector3)
+IL_00aa: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_00af: ldarg.0
+IL_00b0: ldfld System.Single TBPan::smoothSpeed
+IL_00b5: ldc.r4 0
+IL_00ba: ble.un IL_00f1
+IL_00bf: ldarg.0
+IL_00c0: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_00c5: ldarg.0
+IL_00c6: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_00cb: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_position()
+IL_00d0: ldarg.0
+IL_00d1: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_00d6: call System.Single UnityEngine.Time::get_deltaTime()
+IL_00db: ldarg.0
+IL_00dc: ldfld System.Single TBPan::smoothSpeed
+IL_00e1: mul
+IL_00e2: call UnityEngine.Vector3 UnityEngine.Vector3::Lerp(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
+IL_00e7: callvirt System.Void UnityEngine.Transform::set_position(UnityEngine.Vector3)
+IL_00ec: br IL_0102
+IL_00f1: ldarg.0
+IL_00f2: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_00f7: ldarg.0
+IL_00f8: ldfld UnityEngine.Vector3 TBPan::idealPos
+IL_00fd: callvirt System.Void UnityEngine.Transform::set_position(UnityEngine.Vector3)
+IL_0102: ret
+UnityEngine.Vector3 TBPan::ConstrainToPanningPlane(UnityEngine.Vector3)
+IL_0000: ldarg.0
+IL_0001: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_0006: ldarg.1
+IL_0007: callvirt UnityEngine.Vector3 UnityEngine.Transform::InverseTransformPoint(UnityEngine.Vector3)
+IL_000c: stloc.0
+IL_000d: ldloca.s V_0
+IL_000f: ldc.r4 0
+IL_0014: stfld System.Single UnityEngine.Vector3::z
+IL_0019: ldarg.0
+IL_001a: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_001f: ldloc.0
+IL_0020: callvirt UnityEngine.Vector3 UnityEngine.Transform::TransformPoint(UnityEngine.Vector3)
+IL_0025: ret
+System.Void TBPan::TeleportTo(UnityEngine.Vector3)
+IL_0000: ldarg.0
+IL_0001: ldfld UnityEngine.Transform TBPan::cachedTransform
+IL_0006: ldarg.0
+IL_0007: ldarg.0
+IL_0008: ldarg.1
+IL_0009: call UnityEngine.Vector3 TBPan::ConstrainToPanningPlane(UnityEngine.Vector3)
+IL_000e: dup
+IL_000f: stloc.0
+IL_0010: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_0015: ldloc.0
+IL_0016: callvirt System.Void UnityEngine.Transform::set_position(UnityEngine.Vector3)
+IL_001b: ret
+System.Void TBPan::FlyTo(UnityEngine.Vector3)
+IL_0000: ldarg.0
+IL_0001: ldarg.0
+IL_0002: ldarg.1
+IL_0003: call UnityEngine.Vector3 TBPan::ConstrainToPanningPlane(UnityEngine.Vector3)
+IL_0008: stfld UnityEngine.Vector3 TBPan::idealPos
+IL_000d: ret
+UnityEngine.Vector3 TBPan::ConstrainToMoveArea(UnityEngine.Vector3)
+IL_0000: ldarg.0
+IL_0001: ldfld UnityEngine.BoxCollider TBPan::moveArea
+IL_0006: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_000b: brfalse IL_009b
+IL_0010: ldarg.0
+IL_0011: ldfld UnityEngine.BoxCollider TBPan::moveArea
+IL_0016: callvirt UnityEngine.Bounds UnityEngine.Collider::get_bounds()
+IL_001b: stloc.2
+IL_001c: ldloca.s V_2
+IL_001e: call UnityEngine.Vector3 UnityEngine.Bounds::get_min()
+IL_0023: stloc.0
+IL_0024: ldarg.0
+IL_0025: ldfld UnityEngine.BoxCollider TBPan::moveArea
+IL_002a: callvirt UnityEngine.Bounds UnityEngine.Collider::get_bounds()
+IL_002f: stloc.3
+IL_0030: ldloca.s V_3
+IL_0032: call UnityEngine.Vector3 UnityEngine.Bounds::get_max()
+IL_0037: stloc.1
+IL_0038: ldarga.s p
+IL_003a: ldarga.s p
+IL_003c: ldfld System.Single UnityEngine.Vector3::x
+IL_0041: ldloca.s V_0
+IL_0043: ldfld System.Single UnityEngine.Vector3::x
+IL_0048: ldloca.s V_1
+IL_004a: ldfld System.Single UnityEngine.Vector3::x
+IL_004f: call System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
+IL_0054: stfld System.Single UnityEngine.Vector3::x
+IL_0059: ldarga.s p
+IL_005b: ldarga.s p
+IL_005d: ldfld System.Single UnityEngine.Vector3::y
+IL_0062: ldloca.s V_0
+IL_0064: ldfld System.Single UnityEngine.Vector3::y
+IL_0069: ldloca.s V_1
+IL_006b: ldfld System.Single UnityEngine.Vector3::y
+IL_0070: call System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
+IL_0075: stfld System.Single UnityEngine.Vector3::y
+IL_007a: ldarga.s p
+IL_007c: ldarga.s p
+IL_007e: ldfld System.Single UnityEngine.Vector3::z
+IL_0083: ldloca.s V_0
+IL_0085: ldfld System.Single UnityEngine.Vector3::z
+IL_008a: ldloca.s V_1
+IL_008c: ldfld System.Single UnityEngine.Vector3::z
+IL_0091: call System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
+IL_0096: stfld System.Single UnityEngine.Vector3::z
+IL_009b: ldarg.1
+IL_009c: ret

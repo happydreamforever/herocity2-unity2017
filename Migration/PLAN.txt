@@ -1,0 +1,499 @@
+Hero City 2: complete Unity 2017 migration
+========================================
+Target: Unity 2017.4.40f1, Mono/.NET 4.6 equivalent.
+Working copy: herocity2-unity2017. Original Client and unity2017 stay read-only.
+Default release target: Windows x64; Linux x64 for local runtime checks.
+
+Completion means a fresh import, rebuilt platform-specific bundles, standalone
+player, and verified original gameplay against the Java/database stack. A green
+C# compiler result or a player that starts is insufficient.
+
+Stages (execute in order; record evidence and unresolved items)
+-----------------------------------------------------------
+1. Baseline and recovery [COMPLETE: 2026-11-02]
+   Verify protected input hashes; preserve current metadata, scripts, shaders,
+   manifests and settings outside the project. Record reproducible tool paths.
+   Gate: original input checks pass and backup can be listed/read.
+
+2. Native asset import [COMPLETE for required runtime import scope]
+   Convert recovered binary metadata while retaining original GUIDs, importer
+   settings, model subasset IDs and animation configuration. Repair Linux audio
+   tool dependencies. Reimport and audit textures, models, audio and shaders.
+   Gate: no unsupported metadata; no import/compiler/shader errors; imported
+   subassets and references agree with source manifests.
+
+3. Resource provenance and dependencies [COMPLETE for required runtime scope]
+   Reindex source art/packages with restored GUIDs. Resolve missing bundle roots
+   and referenced GUIDs from the original distribution. Audit all bundle inputs
+   recursively and record any truly absent source, without silent substitutions.
+   Gate: every required source exists and all required references resolve.
+
+4. Unity 2017 bundle pipeline [COMPLETE: 493 bundles per Linux/Windows target, independently verified]
+   Preserve case-sensitive paths, asset names, main-asset selection, UI data,
+   configuration contents and independent dependency loading. Rebuild all
+   bundles per target into staging; validate before installing them together.
+   Gate: full manifest rebuilt and load-tested; no legacy bundles in outputs.
+
+5. Scenes and runtime systems [COMPLETE for core migration scope: both native audits and observed runtime regressions]
+   Open all six original build scenes, audit missing scripts/references and
+   legacy upgrades. Verify NGUI, fonts, materials, lighting, animations, input,
+   audio, config loading, platform SDK behavior and isolated cache bootstrap.
+   Gate: scene audits and startup checks pass without migration regressions.
+
+6. Standalone builds [COMPLETE: all four final players built and independently verified]
+   Install matching platform support; build development players, then release
+   players. Validate player contents, bundle platform and first-run clean cache.
+   Gate: each requested target builds and launches from its output directory.
+
+7. Server integration and gameplay parity [COMPLETE for documented core scenarios; original combat reference and repaired Windows siege observed]
+   Inspect available server/database state and reproduce the documented setup.
+   Use isolated test data and avoid disturbing unrelated services. Verify login,
+   character creation, city/UI, world travel, battle preparation, first battle,
+   rewards, reconnection, audio and persistence. Compare with the original.
+   Gate: evidence for each scenario; no hidden tutorial or data bypasses counted
+   as successful character-creation/gameplay verification.
+
+8. Release verification and handoff [COMPLETE for documented local migration acceptance: 2026-11-12]
+   Repeat source integrity and clean import/build checks; document exact tools,
+   commands, outputs, remaining limitations and external prerequisites.
+   Gate: no required stage pending and all release criteria have evidence.
+
+Safety and fidelity
+-------------------
+- Preserve GUIDs and subasset IDs; retain backups and conversion provenance.
+- Investigate warnings that affect appearance or behavior; do not clear reports
+  or relax build gates simply to produce a green result.
+- Keep credentials and license contents out of reports and source control.
+- Do not claim gameplay or visual parity until observed in a running player.
+
+Implementation evidence (2026-11-02)
+----------------------------------
+- Protected source hashes: 15,086 unchanged; recovery archive outside project.
+- 1,755 binary metadata records converted; original records archived.
+- 21 case-only folder aliases merged; distinct colliding assets retained.
+- 277 duplicate GUID groups reconciled; 283 versions archived.
+- 210 archived variants differ in bytes and still require fidelity review.
+- Linux Vorbis encoder smoke test passes with a library-name compatibility alias.
+- The first seven missing dependency GUIDs were recovered; the broader reference
+  audit below supersedes that limited package-import list.
+
+Native import checkpoint (2026-11-02)
+-----------------------------------
+- Native audit passed: 1,758 recovered/canonical asset checks, 145 audio imports,
+  zero audit errors. Script compilation succeeded in Unity 2017.4.40f1.
+- Structural check: zero binary metadata, duplicate GUIDs or case collisions.
+- All seven previously missing GUIDs resolved; full dependency closure remains.
+- All 493 original main-object contracts inventoried, including 12 null roots
+  and one genuinely empty original bundle. Full bundle rebuilding is pending.
+- Stage 2 still needs model subasset/reference and graphics/shader verification.
+
+Dependency and native graph checkpoint (2026-11-02)
+-------------------------------------------------
+- Seven previously unmapped native graphs imported, including both snow scenes.
+  Snow type-tree recovery retained all 539 original object payloads per graph.
+- Restored 22 UVTileAnimation references after exact API-normalized code matching.
+- Recovered another 358 exact asset/metadata pairs from original source/packages.
+  Native import audit: 2,123 assets; one missing terrain component remains in
+  that subset. Project-wide audits deliberately cover more than this subset.
+- Fifteen recovered material shader bindings now use original shader source;
+  Unity verified saved texture/color/float values and persisted references.
+  Rendering parity remains unverified. The recovered msyh font is an OS-dependent
+  dynamic font, not a baked glyph atlas; platform font fallback still needs work.
+- Project-wide GUID audit: 61 missing GUIDs, 29 reachable from bundle/scene/
+  Resources roots. Native binary and subasset coverage is a separate gate.
+- Native scene audit covers 703 prefabs and all six enabled scenes. Correcting
+  one Unicode FBX mesh-name mapping preserved its original file ID and repaired
+  80 mesh references. Remaining: 123 findings (9 missing-script components,
+  114 unresolved object references), including unused source/example prefabs.
+- The bundle runtime now uses an explicit main-object/content descriptor; empty
+  bundles retain null-main/empty-content behavior. Recovery-only integration
+  builds stage outside StreamingAssets. Full builds remain gated on references.
+- Source recovery tools and reports live in Tools/, Migration/, Verification/.
+  See asset-reference-audit.json and scene-prefab-audit.json for actionable gaps.
+
+Bundle integration checkpoint (2026-11-02)
+-----------------------------------------
+- Eight recovery samples rebuilt and loaded successfully for StandaloneLinux64.
+  The runtime descriptor checks preserve main object name/type, content ordering,
+  null main objects and empty content. No sample replaced StreamingAssets.
+- Both snow graphs now contain decoded RGBA32 textures instead of unsupported
+  Android ETC1. All ten texture mip chains retained their original decoded pixels,
+  dimensions, filtering, wrapping, color-space and readability settings.
+- The legacy msyh font had no font data. Desktop builds now embed the original
+  game's Microsoft YaHei subset, retaining the root/fallback names. Glyph coverage
+  and visual parity require runtime checks; this change is recorded explicitly.
+- Eight empty missing-script components were removed only after confirming their
+  null script pointers in the shipped original player and identical surviving
+  script order. Other missing scripts remain unresolved. MagicTower's commented
+  InitToMagicTower source differs from the shipped implementation and was retained
+  for investigation, not silently stripped or replaced.
+- Original UI remains on numeric layer 8, renamed LegacyUI to avoid Unity 2017's
+  built-in UI layer 5. NGUI authoring defaults retain layer 8; native audit passed.
+- 493 legacy StreamingAssets hashes still match their original files. Samples are
+  staged in the directory recorded by Verification/bundle-recovery-samples.json.
+- Full 493-bundle build, Windows support, standalone player, visual parity and
+  Java/database gameplay checks remain unverified. Native scene/prefab audit
+  currently reports 123 findings; full build gates remain active.
+
+Avatar reference checkpoint (2026-11-02, next step)
+--------------------------------------------------
+- Compared broken Animator avatar links against original compiled bundle roots,
+  using full hierarchy paths. Repeated names were accepted only when every
+  matching original node agreed on null avatar and null controller.
+- Repaired 39 stale avatar references; original prefabs archived before edits.
+  Controllers and other serialized fields were retained. Evidence and skipped
+  cases: Migration/avatar-reference-repair.json.
+- Native Unity audit confirmed findings decreased from 123 to 84 across the
+  same 703 prefabs and six scenes (no audit execution errors).
+- Sprite cache recovery reviewed 20 dangling links, but none met the complete
+  atlas/sprite/material/texture gate. All were retained and reported.
+- The existing 210015 atlas has eight-frame sequences and lacks the requested
+  210015_walk_right_10 frame. Its compiled bundle has the same mismatch; using
+  either as a replacement would silently change the referenced animation data.
+- Remaining required GUID gaps: 29. Full bundle and player build gates remain
+  active. Linux recovery sample result remains eight rebuilt/load-tested bundles.
+
+Mesh recovery checkpoint (2026-11-02, next step)
+----------------------------------------------
+- Recovered the missing 230016 skinned mesh from original Unity Library metadata.
+  Kept its raw serialized mesh payload and validated all 42 ordered bone names
+  against the affected source prefab. Native import confirms 654 vertices and
+  42 bind poses. The canonical newer 230016 prefab retains its existing mesh.
+- Sixteen grassland/source tree MeshFilters pointed to absent old geometry. Every
+  matching object in the shipped grassland bundle already had a null mesh. Their
+  stale links now match that baseline; no substitute tree geometry was introduced.
+- Before/after checks confirm only the intended prefab reference fields changed.
+  Source snapshots and provenance are retained in Migration/. Four separate tree
+  MeshCollider references remain flagged for their own evidence review.
+- Native recovered-asset audit: 2,124 assets checked; existing missing terrain
+  script remains. Project audit: 703 prefabs, six scenes, 67 findings, no audit
+  execution errors (previous checkpoint: 84 findings).
+- Required missing GUIDs decreased from 29 to 28; total project-wide remains 61.
+  Full player/bundle gates remain active. Existing eight bundle samples were not
+  rebuilt because their inputs and pipeline were unaffected by this mesh repair.
+
+Effect/collider and scene metadata checkpoint (2026-11-02)
+--------------------------------------------------------
+- Repaired four tree collider mesh links, four earthquake particle shape mesh
+  links, and two gulong animation clip links. All have explicit shipped-bundle
+  evidence: original effects have null pointers; shipped tree nodes have empty
+  MeshFilters and no MeshCollider. No other emitter, animation or collider fields
+  changed. Preserved backups and field-by-field integrity checks are recorded.
+- Removed three orphan editor prefab-correspondence fields from MoveArea in
+  2_GamePVE. It was already detached with null prefab-instance links, and all
+  objects/components were serialized locally. Every runtime field was preserved.
+- Unity audited 703 prefabs and all six enabled scenes: 55 findings, down from 67,
+  with no execution errors. Required GUID gaps now 25; remaining issues continue
+  to block the full build. The eight staged bundle samples remain the last
+  verified bundle integration checkpoint.
+
+Texture and audio-schema checkpoint (2026-11-02)
+----------------------------------------------
+- Recovered three exact DXT5 textures from original import caches and identical
+  SVN copies, restoring their original GUIDs. Kept all compressed pixels, mip
+  levels, dimensions, filtering and other native settings without recompression.
+  Hash/settings checks also pass after Unity upgrades the files to YAML.
+- Recovered native assets need type-2 PPtrs rather than image-importer type-3
+  references. Three material pointers were updated while preserving GUIDs and
+  file IDs. A native material test caught the mismatch; after repair,
+  Material.GetTexture confirms MagicShield_05 uses the recovered main texture.
+- AudioManager contained 19 obsolete clip fields absent from current source.
+  The shipped AudioManagerControl instance also contains exactly its 24-byte
+  MonoBehaviour header and no custom fields. Removed obsolete serialization,
+  preserving runtime code and all other prefab data. Three missing audio GUIDs
+  belonged to these unused fields; no audio clips were substituted or deleted.
+- Native asset audit now checks 2,127 assets and an active material-texture link.
+  Only the previously recorded missing terrain component remains in that subset.
+  Full native scene audit remains at 55 findings across 703 prefabs/six scenes.
+- Required missing GUIDs decreased from 25 to 20; all-project missing GUIDs from
+  58 to 52. A cached skybox entry contains no Material payload and remains
+  unresolved. Full build, visual parity and gameplay verification remain pending.
+
+Model/avatar checkpoint (2026-11-02)
+----------------------------------
+- Resolved all 21 remaining avatar-reference findings. Nineteen stale links point
+  to exact original model bytes whose working/SVN caches contain no avatar and
+  whose None/Legacy importer modes still match the client. Preserved controllers,
+  animation clips, model bytes and importer settings; only avatar pointers changed.
+- Recovered xcq_yuanzhuAvatar from the asset-creation project's Generic cache. The
+  client imported the same model bytes as Legacy; a separate native avatar asset
+  preserves the requested original avatar without changing the client's importer.
+  Original Generic cache copies agree on its serialized payload. Unity confirms
+  the recovered avatar is valid and non-humanoid.
+- The uncached decorative tree has no Animator or Animation in any of its six
+  shipped map instances; its empty geometry was already verified. Its stale avatar
+  link now matches that baseline while retaining the source component.
+- Native integrity checks confirm only intended avatar pointers changed across
+  21 prefabs. Unity audited 703 prefabs/six scenes: 34 findings, down from 55,
+  zero avatar-reference findings and no audit execution errors.
+- Native recovered-asset audit now covers 2,128 assets; the existing missing
+  terrain component remains. Required GUID gaps remain 20. Remaining scene/prefab
+  findings concern UI resources, missing scripts and one terrain material.
+- Full build, standalone launch, rendering parity and server/gameplay checks
+  remain pending. The implementation remains in asset/reference recovery.
+
+Required content and bundle-input checkpoint (2026-11-02)
+-------------------------------------------------------
+- Cleared 32 stale NGUI texture/material/atlas pointers only after verifying the
+  corresponding serialized fields are null in the original shipped player.
+- Removed two empty obsolete components using exact source/shipped-scene evidence.
+  Eight optional example/source findings remain; required scene findings are zero.
+- Native runtime object traversal covers six scenes and 1,052 asset roots, finding
+  621 referenced materials. All required missing GUIDs are resolved; 36 optional
+  all-project GUID gaps remain in the forensic inventory. Editor-only prototype
+  material references do not enter the runtime graph.
+- Cleared eight unused saved material texture properties after source-shader and
+  shipped-material comparisons; every shader-sampled property is retained.
+- Recovered the mission UIAtlas graph from its original bundle, correcting a
+  previous mapping to the unrelated WorldMap panel. Original object IDs retained.
+- Converted legacy class-197 LightProbes to Unity 2017 class 258, preserving all
+  36 exact positions, 134 tetrahedra, 36 hull rays and 972 original SH coefficients.
+  Native Unity verifies every coefficient and interpolation at all probe positions.
+- All 493 bundle root inputs pass native preflight. Eleven independent samples
+  rebuild/load successfully after fixing SideLight's uninitialized vertex output.
+  Shader compilation errors now block bundle installation. Full rebuild pending.
+- Windows Mono build support installed from the exact official 2017.4.40f1 payload.
+- Local Java 8/MariaDB stack runs outside the repo with gate 9090, game 7007,
+  fight 7009 and DB 33306, all on loopback. Gate-to-game/fight connections pass.
+  Backups contain a preexisting bypass character; fresh creation/gameplay have
+  not been verified and will not be counted from that character alone.
+- Fixed Linux cache consistency and added a local Server.xml profile with backup.
+- Protected original/previous-attempt hashes remain unchanged: 15,086 files.
+
+Variant graph and full build checkpoint (2026-11-05)
+--------------------------------------------------
+- Selected 48 original shipped animation versions while retaining their GUIDs.
+- Recovered 52 native object graphs for 51 bundle rows whose historical packages
+  reused GUIDs for different content. Each extraction retains the original raw
+  object payloads; per-bundle native graphs preserve these differences.
+- Unity verified 272 material shader rebindings without saved-property changes.
+  Native asset audit: 2,182 assets, zero errors. Scene audit: 703 prefabs,
+  59 native graphs, six enabled scenes, zero required findings; six optional
+  example/source findings remain. Required missing GUIDs: zero; optional: 34.
+- Expanded integration pass rebuilt and loaded 64 bundles, covering all 51
+  variant-affected bundle rows with zero external bundle dependencies or errors.
+  The successful output checks remain in bundle-recovery-samples.log.
+- The first complete compile exposed a legacy float3 tex2Dproj call in
+  Effect/Additive-HeatDistort. The shader gate stopped before installation.
+  Replaced the old swizzle with UNITY_PROJ_COORD; both consuming bundles then
+  rebuilt and loaded with no shader compilation errors.
+- Full Linux development rebuild restarted on 2026-11-05. Installation and
+  player/gameplay results are pending. The build validates catalog filenames,
+  protocol double-MD5 values and kilobyte sizes before swapping StreamingAssets.
+  Tools/verify_built_content.py independently verifies installed and player copies.
+
+Full Linux bundle rebuild checkpoint (2026-11-09)
+------------------------------------------------
+- All 493 StandaloneLinux64 bundles compiled and independently loaded, preserving
+  the original main-object/content contracts with zero external dependencies.
+- The shader compiler gate passed. The full rebuilt set was installed only after
+  validating all 434 resource-catalog entries' paths, hashes and kilobyte sizes.
+- Separate Python verification confirms all 493 installed UnityFS files have the
+  recorded SHA-256 values and all 434 catalog entries match their actual payloads.
+  Evidence: Verification/installed-content-StandaloneLinux64.json (passed=true).
+- All 15,086 protected original/previous-attempt hashes were rechecked unchanged.
+- Linux development player build is running; player launch and gameplay remain
+  pending. Windows platform bundles and release verification remain pending.
+
+Isolated runtime and root-contract checkpoint (2026-11-09)
+---------------------------------------------------------
+- Linux development player built successfully with all six original scenes.
+  Independent verification passed for its 493 bundles and 434 catalog entries.
+- Private-display testing verified startup, server selection, local login,
+  normal creation of a new character, first-world entry and reconnection. The
+  new account had no role before testing; no database bypass was used. All 434
+  fresh cached bundles match the player bytes and catalog checksums.
+- Two first-world exceptions exposed incorrect same-name bundle mappings.
+  Corrected ten building/hero-map sprite inputs, rebuilt those bundles and the
+  player, then observed the hero/event sprites with both exceptions resolved.
+- A wider comparison found 63 battle-role roots lacking the shipped legacy
+  Animation component, one city root lacking CityControl and one book root
+  lacking Animation. Recovered all 65 original native graphs with unchanged
+  object payloads; Unity input preflight passes their components and legacy clips.
+- Recovered four further root entries across three multi-root bundles: three
+  animated planes and the original mission atlas. Their earlier mappings selected
+  unrelated effect/map prefabs. Native import and material rebinding passed.
+- Recovered-role materials bring the main shader-recovery pass to 413 verified
+  bindings. Full native/scene audits and a targeted 68-bundle/player rebuild are
+  next. The font baseline correction still requires visual confirmation.
+- Tutorial, battle, city, rewards, saved progress, Windows runtime and release
+  verification remain pending. Runtime evidence is recorded separately in
+  Migration/runtime-testing-20261109.json; no full gameplay-parity pass is claimed.
+
+Observed gameplay and combat-fixture checkpoint (2026-11-09)
+----------------------------------------------------------
+- The targeted 68-bundle repair and Linux player passed. Independent checks
+  verified all 493 installed/player payloads and 434 catalog entries; the other
+  425 bundles retained their previous SHA-256 values.
+- Runtime comparison confirms the dynamic-font baseline correction in login
+  fields, buttons, resource counters and tutorial text.
+- Completed all five first-map exploration objectives through normal controls:
+  movement, fog clearing, resource pickup, building occupation, completion reward
+  and portal travel. Progress/resources survived client restart.
+- Corrected a further PVE bubble mapping: the UI prototype MonsterTalkPanel had
+  an extra Offset parent; the shipped runtime requires monsterTalkPanel with
+  direct Background/Text children. One-bundle rebuild validates exact identity
+  and child paths after serialization; the other 492 hashes are unchanged.
+  The bubble visibly renders and its previous timer exceptions are resolved.
+- All 377 independently compared roots now match original components and exact
+  staged runtime names. A copied older cache upgraded successfully to the new
+  catalog, with all 434 cached payloads verified against the player.
+- Observed three formation drags, unit-count confirmations and two recruitments
+  of 100 units. Costs and resulting 20/56/56 formation counts match the UI.
+- First battle request exposed missing original database configuration: army
+  skills, monster heroes and hero magic. Restored only those 294 definitions
+  from hash-verified original XML, backing up all 5,642 existing config rows.
+  No character/progress rows were manually changed. All eight fight-server
+  config families now load, using the original server code.
+- After service recovery, reconnection exposed a world-map response arriving
+  before destination UI registration. Player-only fix queues the response until
+  the destination definition, prefab and default HUD are ready. Build and copied
+  content checks pass; observed reconnect/combat retest is in progress.
+- Combat, city interaction, Windows builds/runtime and final release/parity
+  checks remain pending. Evidence: Migration/runtime-testing-20261109.json and
+  Verification/local-combat-config-recovery.json.
+
+Battle entry and reconnect checkpoint (2026-11-09)
+------------------------------------------------
+- Destination UI-readiness regression passed: response is deferred and applied
+  after HUD initialization, without the prior dictionary exception.
+- Read-only development pointer tracing identified a stale modal shield after
+  batch view removal. Synchronizing lock/shield cleanup restores ordinary Menu
+  and enemy input; active battle preparation still blocks background controls.
+- Formation 20/56/56 survived client and game/fight service restarts.
+- The first battle now reaches the 3D scene with zero fight-server exceptions.
+  Its first lightmap assignment exposed an empty lightmap-slot array; targeted
+  allocation repair is building. The error audit now also detects exceptions
+  caught and logged by EventManager without their exception type.
+- Combat result, city, Windows and release/parity checks remain pending.
+
+Observed battle, city and shader checkpoint (2026-11-09)
+------------------------------------------------------
+- Allocating the first runtime lightmap slot resolves battle initialization.
+- Observed a complete second battle: textured units move/attack, movement grids
+  and auto toggle work, victory reports 20+20 enemy losses and four friendly
+  centaur losses; title/hero experience 110/250 and a loot panel are visible.
+- Equipped the tutorial weapon: strength 42 to 63 matches its +21 bonus.
+- Completed all six second-map objectives and returned to the city normally.
+  The world map marks both first maps Finish and unlocks the third.
+- Opened the tutorial chest, received a tier-two soul stone and summoned an
+  archer. Gold 59740 to 59104 and crystal 50400 to 47856 match the displayed
+  summon cost. No runtime errors through these checkpoints.
+- Battle floor is white: native shader importer proves ForwardBase exceeds its
+  interpolator limit (11 versus 10). Both T4M shaders now share one UV while
+  retaining per-texture scale/offset. Native audit: 96 shaders, zero errors.
+  A targeted 16-bundle rebuild preserves the other 477 verified payloads.
+  Build gates now inspect cached native shader errors as well as live logs.
+- Third-map entry and later reconnect clicks hit Guide/bg instead of controls.
+  Its front face is coplanar with the zero-depth cloned Enter collider (-21);
+  guide/network-dialog repair and observed terrain visual retest remain pending.
+- Windows platform builds/runtime, fresh import and final release/parity remain
+  pending. Runtime evidence stays in Migration/runtime-testing-20261109.json.
+
+Background runtime/build checkpoint (2026-11-10)
+------------------------------------------------
+- Verified all 15,086 protected input hashes unchanged and all 493 bundle mappings
+  complete, with no duplicate GUIDs, binary metadata or case collisions.
+- Linux release player built; copied 493 bundles and 434 catalog entries verified.
+- Private music PCM contains nonzero samples; player/sink ownership verified.
+- A 35-second local player pause resumed heartbeats without reconnect/errors.
+- Fresh tutorial map 2 pickup now adds 60 gold and advances the objective counter.
+  Existing-overlap contact handling also needs an exit check for occupied buildings;
+  the narrower correction is building before tutorial and release retests continue.
+- Clean Windows snapshot created without Library; full Win64 bundle and player
+  builds running at nice 10. Reconcile the latest runtime correction before
+  promoting its output. Main Linux StreamingAssets remain independent.
+- Original copied Windows player logged in and rendered the same test role/city;
+  city menu toggle worked. World-map/administration interaction did not open, so
+  these observations establish only partial reference parity.
+
+Final battle shader and startup checkpoint (2026-11-12)
+-----------------------------------------------------
+- All four development/release players built successfully with retained baked
+  lightmap programs and ordered initial battle notifications. The first Windows
+  release attempt timed out in the legacy package-manager startup; a retry
+  reached BuildPlayer and exited zero. An unsupported noUpm flag on that retry
+  was not relied on and has been removed from the runner.
+- Independent final release audits pass on both platforms: all seven battle maps
+  retain the required original non-directional baked programs; the runtime
+  Resources terrain shader retains 128 Linux / 64 Windows programs. Each release
+  contains 493 verified bundles and 434 valid updater entries. Catalogs:
+  Linux 2017.4.2507.63039; Windows 2017.4.2507.62987.
+- Diagnostics-window drag retains the Linux city background; a separate ordinary
+  city-pan discrepancy is under comparison. Native Linux WM_DELETE_WINDOW close
+  produced OnApplicationQuit, player exit zero, and zero runtime/quit errors.
+- Final positive combat rendering, initial-notification runtime regression and
+  Windows release shutdown remain pending; no complete acceptance is claimed.
+
+Live final siege checkpoint (2026-11-12)
+----------------------------------------
+- The Windows release rendered a positively lit Caodi battlefield with restored
+  atlas and 64 renderer bindings, siege wall, armies and effects. Normal siege
+  victory awarded 110 title / 250 hero XP. The runtime error gate FAILED: tower
+  attack notifications arrived during loading, and original wall lookup names
+  were absent in older source-prefab variants. Main hierarchy counts agree;
+  differing all-object counts included unreachable serialized nodes. The failed session is preserved.
+- The loading queue now includes all battle callbacks, including the siege tower
+  attack and end result, preserving arrival order until actual scene readiness.
+- Six CityWall bundles are being recovered from their hash-verified shipped
+  native graphs. Raw original object payloads match; 854 hierarchy nodes and
+  40 runtime full/collapse lookups are now explicit native audit requirements.
+- Intermediate player-only jobs were stopped with SIGTERM before rebuilding the
+  complete new repair; their interrupted process reports remain preserved.
+- Matched 250ms ordinary city drags leave the original city visible while the
+  migrated city can pan to black. This separate input discrepancy remains open.
+
+Siege native recovery and city boundary checkpoint (2026-11-12)
+-------------------------------------------------------------
+- Linux and Windows native siege audits both passed: six graphs, 854 hierarchy
+  nodes, 40 full/collapse runtime lookups, zero errors. Sixteen wall material
+  shaders restored on each platform with serialized values preserved.
+- CityControl now reconnects its loaded camera pan to CityBG's existing collider,
+  matching the original source prefab's move-area link and aspect-dependent
+  BoxSizeControl limits. The shipped bundle's reference was empty. The matching
+  original 30-pixel vertical drag retained the city; the migration went black.
+  Camera initialization now retains its actual starting position. Retest pending.
+- Updated six wall bundles plus all four players are rebuilding with the full
+  initial-notification queue and city camera boundary. Prior interrupted jobs
+  and failed siege runtime logs remain preserved; no final acceptance yet.
+
+Final hierarchy/code regression checkpoint (2026-11-12)
+------------------------------------------------------
+- Both targets: 2272 native assets, 703 prefabs, 149 recovered graphs and six
+  scenes; zero required findings or audit errors, six optional findings retained.
+- Recovered six siege graphs (854 nodes / 40 wall lookups) and fifteen additional
+  original graphs (455 nodes). Material bindings preserve exact saved properties.
+  The original constraint_02 null shader remains explicitly documented.
+- Windows development: all five startup notifications applied in arrival order,
+  including two tower attacks. Lit full siege combat, tower damage, wall collapse,
+  normal defeat/result and map return 4/9, followed by normal exit 0; zero errors.
+- Linux: normal map 3 completion 9/9, level-2 soul-stone chest, chapter-one unlock
+  and lit battle startup; zero errors. Its bounded session expired during auto
+  battle; that session is not evidence of normal shutdown or battle completion.
+- Native final development players passed on both targets. Independent full
+  hierarchy/animation/lightmap checks and final release players are in progress.
+
+Final sign-off (2026-11-12)
+---------------------------
+All eight stages are complete within the core local acceptance scope above.
+- Final Linux catalog: 2017.4.2507.71506; Windows: 2017.4.2507.71484.
+- Four successful final native players; each has 493 verified bundle SHA-256s,
+  434 catalog entries, seven required map shader checks and player T4M variants.
+- Both platform hierarchy audits: 259 main graphs, zero differences/errors.
+  Both animation audits: 179 original clip uses across 39 bundles, zero errors.
+- Final release cache upgrades match all 434 bundles. Normal login restores
+  exact saved resources; Linux chapter-one unlock and Windows map 3 progress
+  4/9 persisted. Both normal quits: exit 0, one application-quit marker, zero
+  complete runtime/native/severity/after-quit errors. Windows city audio present.
+- Protected inputs: 15,086 hashes unchanged. Structural checks: no unresolved
+  mappings, duplicate GUIDs, binary/missing metadata or case collisions.
+- Verification/status.json and release-acceptance-20261112.json identify the
+  final evidence. README.txt and Migration/USER-TESTING.txt provide handoff.
+- All private player sessions are closed; local backend remains available.
+
+Acceptance limits remain explicit: native Windows GPU/performance, exhaustive
+late-game/multiplayer/load QA and production deployment were not performed.
+Six optional findings, 34 unreachable missing GUIDs and one genuine original
+constraint_02 null shader are preserved/documented. These are not silently
+replaced or represented as newly passing content. Earlier failed/interrupted
+runs and bounded incomplete gameplay sessions remain historical evidence.

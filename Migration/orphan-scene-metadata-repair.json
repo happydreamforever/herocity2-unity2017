@@ -1,0 +1,37 @@
+{
+  "scene": "Assets/Scenes/2_GamePVE.unity",
+  "game_object": "Terrain/MoveArea",
+  "rows": [
+    {
+      "scene_object_id": 1505102301,
+      "class_id": 1,
+      "old_correspondence": {
+        "fileID": 100002,
+        "guid": "e5c64da86608fce41b6c6bde21cac6f1",
+        "type": 2
+      }
+    },
+    {
+      "scene_object_id": 1505102302,
+      "class_id": 4,
+      "old_correspondence": {
+        "fileID": 400002,
+        "guid": "e5c64da86608fce41b6c6bde21cac6f1",
+        "type": 2
+      }
+    },
+    {
+      "scene_object_id": 1505102303,
+      "class_id": 65,
+      "old_correspondence": {
+        "fileID": 6500002,
+        "guid": "e5c64da86608fce41b6c6bde21cac6f1",
+        "type": 2
+      }
+    }
+  ],
+  "all_runtime_fields_preserved": true,
+  "native_verification_pending": false,
+  "reason": "Fully serialized scene object already has null prefab-instance links; missing editor correspondence is orphan metadata",
+  "verification_report": "Verification/scene-prefab-audit.json"
+}

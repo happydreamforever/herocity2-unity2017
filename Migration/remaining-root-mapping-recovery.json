@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "bundle": "PVE/Other/5118F41F3A8BA375C63AEE495A2148B.assetBundle",
+      "changes": [
+        {
+          "previous_source": "Assets/Prefabs/Effects/Skill/effect_yunwu.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/6077273433ae57b1bcd3892d53b58ff3/xcq_plan_side.asset",
+          "original_root": {
+            "name": "xcq_plan_side",
+            "components": [
+              "Animation",
+              "MeshFilter",
+              "MeshRenderer",
+              "Transform"
+            ],
+            "layer": 0
+          },
+          "objects": 6,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        }
+      ]
+    },
+    {
+      "bundle": "UIAsset/UI/46696E696F9A5F3A72BFEA5A845491.assetBundle",
+      "changes": [
+        {
+          "previous_source": "Assets/Prefabs/Effects/Skill/effect_yunwu.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/45b8387dd2ae56da9ea045930ee5860b/xcq_plan_side.asset",
+          "original_root": {
+            "name": "xcq_plan_side",
+            "components": [
+              "Animation",
+              "MeshFilter",
+              "MeshRenderer",
+              "Transform"
+            ],
+            "layer": 0
+          },
+          "objects": 6,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        }
+      ]
+    },
+    {
+      "bundle": "UIAsset/UI/721F8271958BFE61629D152EDDFA9.assetBundle",
+      "changes": [
+        {
+          "previous_source": "Assets/Prefabs/Effects/Skill/effect_yunwu.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/8f30ba37c3cb58778db5bfdc37934edf/xcq_plan_side.asset",
+          "original_root": {
+            "name": "xcq_plan_side",
+            "components": [
+              "Animation",
+              "MeshFilter",
+              "MeshRenderer",
+              "Transform"
+            ],
+            "layer": 0
+          },
+          "objects": 6,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        },
+        {
+          "previous_source": "Assets/Resources/UI/Prefab/WorldMap.prefab",
+          "asset": "Assets/MigrationRecoveredRootMappings/42d015d08e0354558e9ea9b1f8d588fd/mission.asset",
+          "original_root": {
+            "name": "mission",
+            "components": [
+              "Transform",
+              "UIAtlas"
+            ],
+            "layer": 0
+          },
+          "objects": 7,
+          "raw_payloads_equal": true,
+          "root_legacy_clips": []
+        }
+      ]
+    }
+  ],
+  "native_verification_pending": false,
+  "native_assets_audit": "Verification/native-assets-audit.json",
+  "scene_audit": "Verification/scene-prefab-audit.json",
+  "rebuilt_bundle_verification": "Verification/reviewed-contract-repairs-bundle-build.json",
+  "runtime_verification_pending": true
+}

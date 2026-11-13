@@ -1,0 +1,30 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/linux-smoke-shield-20261109/player.log",
+  "exception_count": 0,
+  "exception_types": [],
+  "exceptions": [],
+  "logged_error_count": 2,
+  "logged_errors": [
+    {
+      "line": 6472,
+      "stack": [
+        "at (wrapper stelemref) System.Object:virt_stelemref_sealed_class (intptr,object)",
+        "at ReadyToFight.OnLoadLightMap (System.String lightMapName) [0x00009] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/Battle/ReadyToFight.cs:101",
+        "at ReadyToFight.ProcessEvent (System.String evt, EventManager+EventParamInterface param) [0x0005d] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/Battle/ReadyToFight.cs:74",
+        "at EventManager.Update () [0x00078] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/EventListener/Listener/EventManager.cs:150"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "line": 6975,
+      "stack": [
+        "at System.Net.Sockets.Socket.EndReceive (System.IAsyncResult asyncResult) [0x00012] in <29644300878340d7aabe2467c2459c0d>:0",
+        "at ClientRpc.OnRead (System.IAsyncResult ar) [0x00065] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/NetWork/NetPack/ClientRpc.cs:60"
+      ],
+      "after_application_quit": true
+    }
+  ],
+  "runtime_error_count": 1,
+  "after_application_quit_error_count": 1,
+  "gameplay_verified": false
+}

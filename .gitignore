@@ -1,0 +1,33 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/Builds/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+/Verification/Assemblies/
+/Migration/bundle-build-success.json
+# Raw local process logs can contain activation or authentication data.
+*.log
+/Verification/*.stdout
+/Verification/*.launcher
+# Local credentials and Unity activation files.
+.env
+.env.*
+!.env.example
+*.ulf
+*.alf
+*.pem
+*.p12
+*.keystore
+*.jks
+# Python helper caches and local editor settings.
+__pycache__/
+*.py[cod]
+*.csproj
+*.sln
+*.user
+.vs/
+.idea/
+.DS_Store

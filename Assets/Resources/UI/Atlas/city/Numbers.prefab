@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: Numbers
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: ff80bec6195b4f940bd22348eada9c2e, type: 2}
+  sprites:
+  - name: hero_bingshu_number3
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 82
+      width: 17
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 82
+      width: 17
+      height: 22
+    rotated: 0
+    paddingLeft: .176470593
+    paddingRight: .117647059
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number5
+    outer:
+      serializedVersion: 2
+      x: 18
+      y: 82
+      width: 17
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 18
+      y: 82
+      width: 17
+      height: 22
+    rotated: 0
+    paddingLeft: .235294119
+    paddingRight: .0588235296
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number9
+    outer:
+      serializedVersion: 2
+      x: 36
+      y: 82
+      width: 17
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 36
+      y: 82
+      width: 17
+      height: 22
+    rotated: 0
+    paddingLeft: .235294119
+    paddingRight: .0588235296
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number8
+    outer:
+      serializedVersion: 2
+      x: 19
+      y: 106
+      width: 18
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 19
+      y: 106
+      width: 18
+      height: 22
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .111111112
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number4
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 59
+      width: 17
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 59
+      width: 17
+      height: 22
+    rotated: 0
+    paddingLeft: .176470593
+    paddingRight: .117647059
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number7
+    outer:
+      serializedVersion: 2
+      x: 18
+      y: 59
+      width: 17
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 18
+      y: 59
+      width: 17
+      height: 22
+    rotated: 0
+    paddingLeft: .235294119
+    paddingRight: .0588235296
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number6
+    outer:
+      serializedVersion: 2
+      x: 36
+      y: 59
+      width: 17
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 36
+      y: 59
+      width: 17
+      height: 22
+    rotated: 0
+    paddingLeft: .176470593
+    paddingRight: .117647059
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number2
+    outer:
+      serializedVersion: 2
+      x: 38
+      y: 106
+      width: 18
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 38
+      y: 106
+      width: 18
+      height: 22
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .055555556
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_number1
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 13
+      width: 15
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 13
+      width: 15
+      height: 22
+    rotated: 0
+    paddingLeft: .266666681
+    paddingRight: .200000003
+    paddingTop: .181818187
+    paddingBottom: 0
+  - name: hero_bingshu_xiegang
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 105
+      width: 18
+      height: 23
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 105
+      width: 18
+      height: 23
+    rotated: 0
+    paddingLeft: .166666672
+    paddingRight: .055555556
+    paddingTop: .130434781
+    paddingBottom: 0
+  - name: hero_bingshu_number0
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 36
+      width: 17
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 36
+      width: 17
+      height: 22
+    rotated: 0
+    paddingLeft: .176470593
+    paddingRight: .117647059
+    paddingTop: .181818187
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

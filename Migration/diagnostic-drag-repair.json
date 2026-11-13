@@ -1,0 +1,42 @@
+{
+  "trigger": "Drag the legacy diagnostics window horizontally over the city.",
+  "original_session": "/home/dev/codes/coh/migration-runtime/original-wangling-parity-20261112",
+  "original_before": "reference-city-current.png",
+  "original_after": "reference-city-overlay-drag.png",
+  "original_city_background_retained": true,
+  "migration_session": "/home/dev/codes/coh/migration-runtime/win64-release-lightmaps-20261112",
+  "migration_before": "release-city-ready.png",
+  "migration_after": "release-city-after-overlay.png",
+  "migration_city_background_retained": false,
+  "original_and_native_TBPan_serialized_fields_agree": true,
+  "original_sensitivity": 1.0,
+  "original_move_area_null": true,
+  "fix": "Retain diagnostics-window mouse capture for the entire drag and suppress camera pan gestures from that captured pointer. Normal panning stays active elsewhere.",
+  "runtime_regression_retest": {
+    "diagnostic_window_drag": "passed; city background retained",
+    "ordinary_city_pan": "black background after 30-pixel drag; original baseline comparison pending",
+    "session": "/home/dev/codes/coh/migration-runtime/linux-release-diagnostic-drag-20261112",
+    "captures": [
+      "linux-city-current.png",
+      "linux-city-overlay-drag.png",
+      "linux-city-normal-pan.png"
+    ],
+    "errors": 0,
+    "normal_close": {
+      "method": "WM_DELETE_WINDOW",
+      "player_exit_code": 0,
+      "OnApplicationQuit_observed": true
+    },
+    "windows_release_diagnostic_drag": {
+      "session": "/home/dev/codes/coh/migration-runtime/win64-release-battle-variants-20261112",
+      "before": "final-release-city-loaded.png",
+      "after": "final-release-overlay-drag.png",
+      "city_background_retained": true
+    }
+  },
+  "source_sha256": {
+    "Assets/Scripts/Tools/Fps.cs": "1ff5197ee0f87bd591eb8cade57b8d5c8e33fda3a3753d1696f992aca535291f",
+    "Assets/Extends/FigherGestures/FingerGestures/Scripts/Toolbox/Camera/TBPan.cs": "11016cab6b72971c8bc2fe680c630168a3fe4fd21aeb70692f38688f4ada9dea"
+  },
+  "pointer_capture_update_runs_before_gesture_poller": true
+}

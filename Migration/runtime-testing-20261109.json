@@ -1,0 +1,559 @@
+{
+  "display": ":90",
+  "private_audio_verified": true,
+  "user_desktop_input_used": false,
+  "linux_development_build_passed": true,
+  "installed_and_player_bundle_counts_verified": 493,
+  "fresh_cache_entries_verified": 434,
+  "server_selection_reached": true,
+  "local_gate_login_reached_character_creation": true,
+  "fresh_character_creation": {
+    "account": "mmig1109a",
+    "preexisting_roles_for_account": 0,
+    "new_role_id": 2,
+    "created_through_normal_ui": true,
+    "server_create_time": "2026-11-09 17:51:12",
+    "guide_flag": 0,
+    "preexisting_bypass_role_used": false
+  },
+  "first_world_entered": true,
+  "sprite_mapping_retest": {
+    "ten_bundles_rebuilt_and_verified": true,
+    "complete_player_content_verified": true,
+    "reconnected_created_character": true,
+    "hero_and_event_sprites_visible": true,
+    "initial_two_world_exceptions_resolved": true,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-20261109-repaired/reconnect-world.png"
+  },
+  "remaining_component_contract_recovery": {
+    "role_graphs": 63,
+    "city_graphs": 1,
+    "book_graphs": 1,
+    "original_object_payloads_preserved": true,
+    "native_input_components_and_legacy_clips_verified": true,
+    "material_shaders_rebound": 413,
+    "rebuilt_bundle_validation_pending": false,
+    "evidence": "Migration/native-component-contract-recovery.json",
+    "rebuilt_bundles_verified": true,
+    "native_audit_assets": 2251,
+    "required_scene_findings": 0
+  },
+  "observed_failures": [
+    {
+      "source": "Assets/Scripts/Business/Modules/FightLevelModel.cs:604",
+      "cause": "PVE Other bundle selected the building atlas instead of the original building UISprite prefab"
+    },
+    {
+      "source": "Assets/Scripts/Business/PVE/PVEAnimationController.cs:65",
+      "cause": "PVE HeroMove bundles selected same-named 3D battle prefabs instead of the original map UISprite prefabs"
+    },
+    {
+      "source": "Assets/Extends/NGUI/Scripts/UI/UIFont.cs",
+      "cause": "Dynamic glyphs render above legacy line boxes; corrected baseline placement awaits runtime comparison",
+      "resolution": "Visually verified in rebuilt player: login input/button text, world resource counters and tutorial text align correctly."
+    }
+  ],
+  "mapping_repair": "Migration/sprite-bundle-mapping-repair.json",
+  "additional_root_mapping_recovery": "Migration/remaining-root-mapping-recovery.json",
+  "reviewed_contract_rebuild": "Migration/reviewed-contract-repairs.json",
+  "repair_build_log": "Verification/background-sprite-mapping-repair-20261109.log",
+  "gameplay_parity_verified": false,
+  "evidence_directory": "/home/dev/codes/coh/migration-runtime/linux-smoke-20261109-detached",
+  "reviewed_contract_rebuild_report": "Verification/reviewed-contract-repairs-bundle-build.json",
+  "reviewed_contract_runtime_retest": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-contracts-20261109",
+    "fresh_cache_entries_verified": 434,
+    "catalog_version": "2017.4.2504.65806",
+    "reconnected_created_character": true,
+    "first_world_visible": true,
+    "font_baseline_visually_verified": true,
+    "font_evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-contracts-20261109/login-filled.png",
+    "world_evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-contracts-20261109/world-current.png",
+    "exception_markers_at_world_entry": [],
+    "tutorial_speech_advanced": true,
+    "tutorial_completed": false,
+    "combat_verified": false,
+    "city_verified": false,
+    "first_exploration_map_completed": true,
+    "exploration_objectives_completed": 5,
+    "portal_travel_to_second_map_verified": true,
+    "map_completion_reward_observed": true,
+    "post_portal_failure": {
+      "source": "Assets/Scripts/UI/PveMaps/MonsterTalkPanelControl.cs:30,44",
+      "exception": "NullReferenceException",
+      "scope": "Monster speech-bubble hierarchy; observed after portal travel",
+      "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-contracts-20261109/tutorial-portal-result.png"
+    },
+    "test_session_stopped_for_repair": true,
+    "server_guide_flag_after_portal": 100002,
+    "private_audio_routing_reverified": true
+  },
+  "monster_bubble_repair": "Migration/monster-bubble-mapping-repair.json",
+  "bubble_runtime_retest": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-bubble-20261109",
+    "seed_cache_version": "2017.4.2504.65806",
+    "upgraded_cache_version": "2017.4.2504.67542",
+    "cached_entries_verified": 434,
+    "source_profile_evidence_preserved": true,
+    "normal_login_submitted": true,
+    "second_map_bubble_timer_retest_pending": false,
+    "previous_exceptions_resolved": true,
+    "bubble_visually_verified": true,
+    "bubble_evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-bubble-20261109/map2-target2-result.png",
+    "resource_totals_persisted_after_restart": true
+  },
+  "battle_preparation": {
+    "three_formation_drags_verified": true,
+    "two_recruitments_of_100_verified": true,
+    "formation_counts": [
+      20,
+      56,
+      56
+    ],
+    "resource_costs_verified": true,
+    "client_exception_count_before_battle": 0
+  },
+  "initial_battle_start_failure": {
+    "server": "local fight service",
+    "method": "SkillReleaseService.releaseHaloSkill",
+    "cause": "Original restored database lacked all ARMYSKILL, MONSTERHERO and HEROMAGIC configuration records; startup aborted combat-cache loading",
+    "client_exception_count": 0,
+    "fixture_recovery": "Verification/local-combat-config-recovery.json",
+    "retest_pending": false,
+    "config_definitions_restored": 294,
+    "existing_config_rows_preserved": 5642,
+    "all_eight_combat_cache_families_loaded": true,
+    "game_and_fight_services_restarted": true,
+    "retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-combat-20261109",
+    "server_error_resolved": true
+  },
+  "post_service_restart_reconnect_failure": {
+    "exception": "System.Collections.Generic.KeyNotFoundException",
+    "source": "GUIManager.AddUIView / FightLevelControl.OnQueryPassMission",
+    "cause": "Unlocked-area response arrives before destination UI scene registration; world-map view 13013 is defined only in city UI configuration",
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-combat-20261109/reconnect-current.png",
+    "repair_pending": false,
+    "player_rebuild_passed": true,
+    "retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-ui-ready-20261109",
+    "repair": "Queue unlocked-area responses until destination definition, prefab, unlocked UI and default city HUD are ready",
+    "deferred_response_observed": true,
+    "deferred_response_applied": true,
+    "adventure_scene_restored": true,
+    "qualified_client_exception_count": 0,
+    "retest_evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-ui-ready-20261109/world-map-after-ready.png"
+  },
+  "ordinary_map_input_after_reconnect": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-ui-ready-20261109",
+    "enemy_clicks_opened_battle_panel": true,
+    "menu_click_opened_menu": true,
+    "qualified_client_exception_count": 0,
+    "terrain_click_markers": 0,
+    "diagnosis_pending": false,
+    "diagnostic_player_build_passed": true,
+    "diagnostic_retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-pointer-20261109",
+    "probe": "Development-only read-only pointer target, collider bounds, panel alpha and registered view IDs; enabled only by explicit launch flag",
+    "proven_blocker": "UI/UICamera/ShieldCollider",
+    "evidence": "Verification/pointer-blocker-20261109.json",
+    "repair": "Synchronize lock registry and modal shield after GUIManager.HideAllView batch-removes dynamic panels",
+    "retest_pending": false,
+    "modal_background_input_blocked": true,
+    "formation_persisted_after_service_restart": [
+      20,
+      56,
+      56
+    ],
+    "retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-shield-20261109",
+    "retest_evidence": "enemy-after-cleanup.png"
+  },
+  "battle_scene_lightmap_failure": {
+    "scene_entered": true,
+    "server_exception_count": 0,
+    "source": "ReadyToFight.OnLoadLightMap:101",
+    "cause": "Battle scene has zero LightmapSettings.lightmaps entries; legacy code assumes slot 0 exists",
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-shield-20261109/battle-loaded.png",
+    "repair": "Allocate one slot when the loaded scene has none, then assign the requested original lightmap",
+    "repair_build_pending": false,
+    "repair_build_passed": true,
+    "retest_pending": false,
+    "initialization_error_resolved": true,
+    "retest_evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-lightmap-20261109/battle-active.png",
+    "battlefield_floor_rendering_still_incorrect": false
+  },
+  "observed_combat": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-lightmap-20261109",
+    "guide_pages_advanced_normally": 3,
+    "unit_models_visible": true,
+    "movement_grid_visible": true,
+    "unit_movement_and_attack_animation_observed": true,
+    "auto_toggle_verified": true,
+    "victory_observed": true,
+    "enemy_losses": [
+      20,
+      20
+    ],
+    "friendly_centaur_losses": 4,
+    "title_exp": 110,
+    "hero_exp": 250,
+    "runtime_error_count_through_result": 0,
+    "battle_floor_white": true,
+    "visual_parity_verified": false,
+    "evidence": "auto-toggle-result.png"
+  },
+  "post_battle_equipment": {
+    "battle_loot_panel_observed": true,
+    "hero_level": 2,
+    "item_selected_and_equipped_through_normal_ui": true,
+    "strength_before": 42,
+    "strength_after": 63,
+    "item_strength_bonus": 21,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-lightmap-20261109/equipment-equipped.png"
+  },
+  "second_exploration_map": {
+    "objectives_completed": 6,
+    "treasure_event_410107_activated": true,
+    "completion_counter_green": true,
+    "normal_return_to_city_verified": true,
+    "city_scene_visible": true,
+    "runtime_error_count_at_city_entry": 0,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-lightmap-20261109/city-loading.png"
+  },
+  "battle_floor_repair": {
+    "cause": "Native shader importer: too many texture interpolators for ForwardBase (11 exceeds 10); player compiled a non-texturing fallback",
+    "repair": "Share one raw UV interpolator and apply each existing texture scale/offset in fragment shader",
+    "source_shader_audit": {
+      "shaders": 96,
+      "errors": 0
+    },
+    "dependent_bundles": 16,
+    "unchanged_bundles_to_preserve": 477,
+    "repair_recipe": "Migration/terrain-shader-repair.json",
+    "build_pending": false,
+    "runtime_retest_pending": false,
+    "build_passed": true,
+    "all_493_bundles_and_434_catalog_entries_verified": true,
+    "unchanged_hashes_preserved": 477,
+    "catalog_version": "2017.4.2504.77009",
+    "textured_floor_visually_verified": true,
+    "runtime_shader_supported": true,
+    "runtime_shader_passes": 6,
+    "runtime_material_textures_present": 5,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-terrain-guide-20261109/terrain-battle-visible.png"
+  },
+  "shutdown_socket_error": {
+    "observed_only_after_OnApplicationQuit": true,
+    "repair": "Ignore asynchronous read callbacks once GameMain has announced application shutdown; runtime connection errors remain active",
+    "runtime_retest_pending": false,
+    "connected_process_quit_verified": true,
+    "after_application_quit_error_count": 0,
+    "evidence": "Verification/runtime-errors-guide-fresh-role-20261109.json"
+  },
+  "city_tutorial": {
+    "reward_chest_opened": true,
+    "tier_two_soul_stone_received": 1,
+    "summon_animation_observed": true,
+    "new_unit_summoned": "archer",
+    "displayed_summon_cost": {
+      "gold": 636,
+      "crystal": 2544
+    },
+    "runtime_error_count_through_summon": 0,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-lightmap-20261109/summoned-unit.png",
+    "summon_resource_costs_verified": true,
+    "gold_after_summon": 59104,
+    "crystal_after_summon": 47856,
+    "world_map_marks_first_two_maps_finished": true,
+    "third_map_unlocked": true
+  },
+  "third_map_connection_drop": {
+    "source": "ClientRpc.OnRead / Socket.EndReceive",
+    "error": "Object disposed before asynchronous receive completed",
+    "occurred_before_application_quit": true,
+    "local_services_listening": true,
+    "reconnect_pending": true,
+    "evidence": "/home/dev/codes/coh/migration-runtime/linux-smoke-lightmap-20261109/third-map-loading.png",
+    "retry_button_blocked_by": "UITips/UICamera/Guide/bg",
+    "third_map_enter_click_also_intercepted_by_guide_background": true,
+    "third_map_entered": true,
+    "test_session_stopped_for_repair": true,
+    "overlay_diagnosis": "Guide clones put collider center at -21; background front face is also -21; zero-depth Enter collider has a coplanar raycast tie",
+    "overlay_repair_pending": false,
+    "network_dialog_repair_pending": true,
+    "overlay_repair": "Clone collider center moved to -22 ahead of background front face -21; hide guide/background and stop pending guide routines on connection error",
+    "player_rebuild_pending": false,
+    "player_rebuild_passed": true,
+    "retest_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-terrain-guide-20261109",
+    "normal_entry_after_restart_verified": true,
+    "active_tutorial_overlay_retest_pending": false,
+    "repaired_shader_battle_connection_closed_by_server": true,
+    "active_overlay_evidence": "Verification/active-guide-enter-regression-20261110.json"
+  },
+  "active_guide_fresh_role_retest": {
+    "account": "mmig1109b",
+    "preexisting_roles": 0,
+    "normal_creation_pending": false,
+    "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-guide-fresh-role-20261109",
+    "reason": "Original test account consumed the summoning prerequisite before reconnect, so its third-map click no longer exercises the active tutorial overlay",
+    "created_through_normal_ui": true,
+    "role_id": 3,
+    "castle_style": 0,
+    "server_create_time": "2026-11-09 23:04:51",
+    "initial_guide_flag": 0,
+    "first_map_objectives_completed": 5,
+    "first_map_completion_reward_observed": true,
+    "runtime_error_count_through_first_map": 0,
+    "portal_to_second_map_verified": true,
+    "server_guide_flag": 100002,
+    "stopped_at_checkpoint_for_repaired_player": true,
+    "formation_tutorial_resumed_after_reconnect": true,
+    "normal_formation_counts": [
+      20,
+      56,
+      56
+    ],
+    "two_recruitments_of_100_verified": true,
+    "resource_cost_per_recruitment": {
+      "gold": 200,
+      "wood": 200,
+      "rock": 200,
+      "crystal": 0
+    },
+    "resources_after_recruitment": {
+      "gold": 59730,
+      "wood": 49800,
+      "rock": 49730,
+      "crystal": 50400
+    },
+    "current_session": "/home/dev/codes/coh/migration-runtime/linux-smoke-contact-exit-20261110",
+    "first_battle_retest_pending": true,
+    "battle_scene_rendered_with_textured_floor": true,
+    "first_battle_victory_observed": true,
+    "first_battle_friendly_losses": {
+      "centaurs": 3
+    },
+    "first_battle_runtime_audit_passed": false,
+    "native_upload_error": {
+      "count": 1,
+      "source": "LoadingControl.cs:198",
+      "evidence": "Verification/runtime-errors-contact-exit-native-20261110.json",
+      "repair": "Migration/upload-lifecycle-repair.json",
+      "retest_pending": true
+    },
+    "second_map_objectives_completed": 6,
+    "city_entered": true,
+    "chest_opened": true,
+    "tier_two_soul_stone_received": true,
+    "archer_summon_observed": true,
+    "summon_gold_before": 59730,
+    "summon_gold_after": 59094,
+    "summon_crystal_before": 50400,
+    "summon_crystal_after": 47856,
+    "active_world_map_enter_passed": true,
+    "third_map_entered": true
+  },
+  "expanded_bundle_integration": {
+    "rows": 130,
+    "built_and_loaded": true,
+    "external_dependencies": 0,
+    "errors": 0,
+    "installed": false,
+    "evidence": "Verification/bulk-staging-integration-20261109.json"
+  },
+  "network_lifecycle": {
+    "repair": "Ignore intentionally closed or stale asynchronous sockets; reset the heartbeat window after a local frame stall of at least one ping interval.",
+    "controlled_pause_passed": true,
+    "simulated_stall_seconds": 35.001,
+    "evidence": "Verification/network-pause-regression-20261109.json",
+    "natural_battle_load_retest_pending": true,
+    "normal_logout_retest_pending": true
+  },
+  "audio_runtime": {
+    "nonzero_music_samples_verified": true,
+    "private_sink_ownership_verified": true,
+    "microphone_or_user_audio_recorded": false,
+    "evidence": "Verification/private-audio-contact-20261109.json",
+    "walk_stop_late_load_repair": "Migration/walk-audio-lifecycle-repair.json",
+    "walk_stop_retest_pending": false,
+    "walking_audio_observed_with_music_off": true,
+    "walking_stops_to_silence": true,
+    "audio_evidence_session": "/home/dev/codes/coh/migration-runtime/linux-release-native-20261110"
+  },
+  "event_contact": {
+    "observed": "Map 181002 starts the hero within resource 410105 collider, so its movement ray cannot detect the resource.",
+    "repair": "Handle an existing overlap with a current map event through the normal server request path.",
+    "evidence": "Migration/event-contact-repair.json",
+    "retest_pending": true,
+    "pickup_retest_passed": true,
+    "occupied_building_exit_retest_pending": false,
+    "normal_exit_to_battle_panel_verified": true
+  },
+  "original_reference": {
+    "session": "/home/dev/codes/coh/migration-runtime/original-smoke-parity-20261109",
+    "normal_login_verified": true,
+    "same_role_and_resources_restored": true,
+    "city_rendered": true,
+    "menu_expand_collapse_verified": true,
+    "city_evidence": "/home/dev/codes/coh/migration-runtime/original-smoke-parity-20261109/original-city.png",
+    "world_map_opened": false,
+    "administration_opened": false,
+    "full_gameplay_parity_verified": false,
+    "note": "Original city Out and administration clicks did not open panels; reference parity remains incomplete. Original files were not modified."
+  },
+  "linux_release": {
+    "build_passed": true,
+    "content_verified": true,
+    "runtime_retest_pending": true,
+    "evidence": "Verification/player-content-audio-release-20261110.json",
+    "latest_runtime_corrections_built": true,
+    "fresh_cache_startup_passed": true,
+    "normal_login_and_resource_persistence_passed": true,
+    "third_map_entered": true,
+    "strict_runtime_error_count_so_far": 0,
+    "session": "/home/dev/codes/coh/migration-runtime/linux-release-native-20261110"
+  },
+  "windows_clean_build": {
+    "state": "Fresh import and complete platform build running in a separate snapshot",
+    "project": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110",
+    "library_reused": false,
+    "latest_contact_exit_code_update_required": true,
+    "process_report": "Verification/background-clean-win64-20261110-process.json"
+  },
+  "native_battle_upload_retest": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-native-fixed-20261110",
+    "account": "mmig1109b",
+    "role_id": 3,
+    "map": 181003,
+    "encounter": 410202,
+    "normal_ui_only": true,
+    "battle_entry": true,
+    "manual_move_observed": true,
+    "auto_battle_toggle_observed": true,
+    "textured_terrain_observed": true,
+    "terrain_shader": "T4M 4 Textures",
+    "terrain_passes": 6,
+    "victory_observed": true,
+    "title_experience": 110,
+    "hero_experience": 250,
+    "enemy_stacks_defeated": [
+      10,
+      10
+    ],
+    "lost_units": {
+      "centaur": 14,
+      "ice_dragon": 1
+    },
+    "returned_to_map": true,
+    "map_progress": "1/9",
+    "runtime_errors": 0,
+    "native_upload_errors": 0,
+    "severity_capture_enabled": true,
+    "screenshots": [
+      "native-fixed-battle-frame.png",
+      "native-fixed-manual-move.png",
+      "native-fixed-auto-battle.png",
+      "native-fixed-battle-progress.png",
+      "native-fixed-battle-map-stable.png"
+    ],
+    "audit": "Verification/runtime-errors-native-fixed-battle-return-20261110.json",
+    "scope": "One cold third-map battle load and map return. Earlier failed runs remain failed; this does not prove all upload races impossible.",
+    "passed": true
+  },
+  "role_timer_lifecycle_regression": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-release-role-timer-20261110",
+    "normal_ui_only": true,
+    "initial_role": 2,
+    "initial_account": "mmig1109a",
+    "same_account_relogin": {
+      "passed": true,
+      "resource_totals": [
+        59104,
+        49800,
+        49735,
+        47856
+      ]
+    },
+    "second_account_switch": {
+      "passed": true,
+      "role_id": 3,
+      "account": "mmig1109b",
+      "resource_totals": [
+        59094,
+        49800,
+        49730,
+        47856
+      ]
+    },
+    "normal_logout_cycles": 2,
+    "cleanup_timer_counts": [
+      0,
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    "runtime_errors": 0,
+    "severity_capture_enabled": true,
+    "screenshots": [
+      "repaired-release-city-first.png",
+      "repaired-release-logout-server.png",
+      "repaired-release-relogin-city.png",
+      "repaired-release-switch-server.png",
+      "repaired-release-switch-city.png"
+    ],
+    "audit": "Verification/runtime-errors-role-timer-account-switch-20261110.json",
+    "shutdown_check_pending": true,
+    "passed": true
+  },
+  "controlled_connection_drop_recovery": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-release-reconnect-20261110",
+    "role_id": 3,
+    "account": "mmig1109b",
+    "loopback_proxy_only": true,
+    "server_processes_restarted": false,
+    "drop_count": 1,
+    "baseline_runtime_errors": 0,
+    "injected_socket_diagnostics": 2,
+    "fault_fingerprints": [
+      "d8f3cb40d7474782",
+      "805ebab4b7906226"
+    ],
+    "errors_added_during_recovery": 0,
+    "reconnect_dialog_observed": true,
+    "reconnected_through_normal_confirm": true,
+    "proxy_connections_accepted": 2,
+    "same_role_and_resource_totals_restored": [
+      59094,
+      49800,
+      49730,
+      47856
+    ],
+    "worldmap_input_after_reconnect": true,
+    "map_after_reconnect": 181003,
+    "map_progress_after_reconnect": "1/9",
+    "recovery_passed": true,
+    "ordinary_zero_error_run": false,
+    "shutdown_check": "pending",
+    "screenshots": [
+      "reconnect-city-baseline.png",
+      "reconnect-after-timeout.png",
+      "reconnect-recovered-city.png",
+      "reconnect-worldmap-working.png",
+      "reconnect-map-restored.png"
+    ],
+    "audit_before": "Verification/runtime-errors-reconnect-baseline-20261110.json",
+    "audit_fault": "Verification/runtime-errors-reconnect-after-drop-20261110.json",
+    "audit_after": "Verification/runtime-errors-reconnect-after-confirm-20261110.json"
+  },
+  "final_acceptance_20261112": {
+    "complete_for_documented_local_scope": true,
+    "report": "Verification/release-acceptance-20261112.json",
+    "latest_siege_result": "Normal defeat; full combat/result/map return/normal exit, zero errors. Earlier victories/rewards remain separately recorded.",
+    "final_release_runtime": [
+      "Verification/final-release-runtime-linux-20261112.json",
+      "Verification/final-release-runtime-win64-20261112.json"
+    ],
+    "original_reference": "Verification/original-wangling-reference-20261112.json",
+    "manual_testing": "Migration/USER-TESTING.txt",
+    "historical_entries_preserved": true
+  }
+}

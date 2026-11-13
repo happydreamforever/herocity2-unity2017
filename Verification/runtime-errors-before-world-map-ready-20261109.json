@@ -1,0 +1,21 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/linux-smoke-combat-20261109/player.log",
+  "exception_count": 1,
+  "exception_types": [
+    "System.Collections.Generic.KeyNotFoundException"
+  ],
+  "exceptions": [
+    {
+      "type": "System.Collections.Generic.KeyNotFoundException",
+      "line": 3254,
+      "stack": [
+        "at System.Collections.Generic.Dictionary`2[TKey,TValue].get_Item (TKey key) [0x0001e] in <96a2980540ac4006b7a04455c3e3ad39>:0",
+        "at GUIManager.AddUIView (System.String id) [0x0007f] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/UI/UIControl/GUIManager.cs:648",
+        "at FightLevelControl.OnQueryPassMission (MessageBody messageBody) [0x00157] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/Business/Modules/FightLevelControl.cs:416",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00018] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/Common/Net/OpcodeMap.cs:228",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00029] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/Business/Modules/Control.cs:42 ,41474"
+      ]
+    }
+  ],
+  "gameplay_verified": false
+}

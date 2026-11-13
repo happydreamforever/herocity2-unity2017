@@ -1,0 +1,9 @@
+{
+  "bundle": "GuiObjects/msyh.ab",
+  "original_asset": "Assets/MigrationRecoveredBundles/6f9ff7b63b205ca1bab6af9ca49faafd/msyh.asset",
+  "embedded_font_source": "Assets/MigrationRecoveredFonts/simpleMsyh.ttf",
+  "font_sha256": "318d3b77c84afd37987ad45a660622cc40c92cd8b843d92a76d471eefc551b5e",
+  "reason": "Legacy msyh relies on an OS font and has no embedded data; Unity 2017 standalone requires embedded font data. Reuse the original game bundled Microsoft YaHei subset from simpleMsyh.ab, retaining root name and original fallback names.",
+  "font_family": "Microsoft YaHei",
+  "glyph_coverage_and_visual_parity_verified": false
+}

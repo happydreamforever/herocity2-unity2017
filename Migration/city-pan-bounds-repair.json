@@ -1,0 +1,42 @@
+{
+  "reason": "A 30-pixel vertical city drag moves the migrated camera off the city plane; the matching original gesture retains the city. The shipped runtime camera has lost its authoring move-area link.",
+  "comparison": "Verification/city-pan-comparison-20261112.json",
+  "original_authoring_prefab": "Assets/Models/City/HumanGameObject.prefab",
+  "authoring_camera_bounds": "TBPan.moveArea -> City/CityBG BoxCollider (fileID 6500000)",
+  "runtime_shipped_camera_bounds_null": true,
+  "restoration": "CityControl connects its city camera pan to the existing background collider after loading, retaining the original BoxSizeControl aspect-dependent limits. Initialize the pan target from its real camera position.",
+  "source_change": "Assets/Scripts/City/CityControl.cs",
+  "runtime_retest": {
+    "session": "/home/dev/codes/coh/migration-runtime/linux-development-siege-city-20261112",
+    "before": "siege-city-ready.png",
+    "after": "siege-city-normal-pan-retest.png",
+    "matched_vertical_drag": [
+      690,
+      600,
+      690,
+      570
+    ],
+    "drag_step_ms": 250,
+    "city_background_retained": true,
+    "runtime_error_count": 0,
+    "horizontal_pan": {
+      "capture": "siege-city-horizontal-pan.png",
+      "camera_moves": true,
+      "city_background_retained": true,
+      "magic_tower_visible_after_pan": true
+    }
+  },
+  "source_sha256": "055fd70435d32fb9100f46f982ba180eece8890390b6c0ad742f0ff6b549b271",
+  "windows_runtime_retest": {
+    "session": "/home/dev/codes/coh/migration-runtime/win64-development-siege-city-20261112",
+    "before": "siege-win-city-ready.png",
+    "after": "siege-win-city-pan-retest.png",
+    "vertical_drag": [
+      690,
+      613,
+      690,
+      583
+    ],
+    "city_background_retained": true
+  }
+}

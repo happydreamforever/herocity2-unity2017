@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "asset": "Assets/Resources/UI/Prefab/MagicTowerPanel.prefab",
+      "component_file_id": 11400078,
+      "game_object_file_id": 100026,
+      "script_guid": "8cd9c9fd9c487854889b21fc6c0894e5",
+      "reason": "Original and migrated class source are fully commented out; no active source reference exists"
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Terrain/Floor.prefab",
+      "component_file_id": 11400000,
+      "game_object_file_id": 100000,
+      "script_guid": "8dddc60e53271104f821104849a0295e",
+      "reason": "Shipped Floor has the same four working component types and matching collider geometry, with no MonoBehaviour"
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Terrain/Hero2_dixue_dimian13.prefab",
+      "component_file_id": 11400000,
+      "game_object_file_id": 100000,
+      "script_guid": "fea7b13af3077854db9d7d5ea70ad5f6",
+      "reason": "The original prefab carries the same source-less legacy T4M/LOD component; every instance explicitly removes it, the only containing scene is not in the six-scene player build, and the current matching terrain material is used instead."
+    }
+  ],
+  "disabled_source_sha256": "540a25717c767045f5e334d11bf3cef4710814217a6d5042b02830c2119b1864",
+  "original_scene": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/HC2_neiwang/HeroCity2_Data/level1",
+  "native_verification_pending": true
+}

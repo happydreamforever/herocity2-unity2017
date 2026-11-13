@@ -1,0 +1,50 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/win64-development-siege-city-20261112",
+  "role_id": 3,
+  "map": 181003,
+  "encounter": 410209,
+  "fight_info": 150004,
+  "battle_map": "herocity2_fightscene_caodi",
+  "color_atlas": "LightmapFar-0CaoDi",
+  "player_stacks": [
+    16,
+    42,
+    56
+  ],
+  "enemy_stacks": [
+    5,
+    20,
+    10
+  ],
+  "preparation_capture": "siege-win-preparation-ready.png",
+  "normal_UI_only": true,
+  "data_modified_outside_game": false,
+  "precombat_runtime_errors": 0,
+  "city_pan_regression_passed": true,
+  "full_initial_notification_queue": {
+    "queued": 5,
+    "applied": 5,
+    "includes_two_tower_attacks": true
+  },
+  "siege_wall_runtime_lookup": {
+    "tower_attacks_observed": true,
+    "wall_collapse_observed": true,
+    "capture": "siege-win-battle-current.png"
+  },
+  "victory": false,
+  "passed": true,
+  "static_lit_terrain_visible": true,
+  "active_runtime_error_count": 0,
+  "error_report": "Verification/runtime-errors-win64-siege-repaired-result-20261112.json",
+  "outcome": "Normal defeat; full siege combat, wall collapse, result and return to map 4/9 completed.",
+  "result_capture": "siege-win-result-check.png",
+  "result_runtime_error_count": 0,
+  "battle_completed": true,
+  "title_xp": 0,
+  "hero_xp": 0,
+  "normal_shutdown": true,
+  "player_exit_code": 0,
+  "runtime_errors": 0,
+  "final_error_report": "Verification/runtime-errors-win64-siege-repaired-final-20261112.json",
+  "map_return_screenshot": "/home/dev/codes/coh/migration-runtime/win64-development-siege-city-20261112/siege-win-result-dismissed-second.png"
+}

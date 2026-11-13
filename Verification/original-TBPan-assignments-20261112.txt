@@ -1,0 +1,4 @@
+System.Void TBPan::.ctor()
+IL_0000: ldarg.0
+IL_0001: ldc.r4 1
+IL_0006: stfld System.Single TBPan::sensitivity

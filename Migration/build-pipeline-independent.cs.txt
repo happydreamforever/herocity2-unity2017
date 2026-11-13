@@ -1,0 +1,289 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEngine;
+
+// Independent builds intentionally duplicate dependencies, matching the legacy loader.
+// A shared-bundle build would require a different runtime dependency-loading protocol.
+public static class HeroCity2017Build
+{
+    [Serializable] public class Generated { public string name; public string content; }
+    [Serializable] public class Missing { public string name; public string type; }
+    [Serializable] public class Row
+    {
+        public string output;
+        public string[] sources;
+        public Generated[] generated;
+        public Missing[] unresolved;
+        public string mainAssetName;
+        public string mainAssetType;
+        public string runtimeMainType;
+        public bool mainAssetIsNull;
+        public bool legacyEmpty;
+        public string legacySha256;
+        public bool recoveredNativeGraph;
+        public string embeddedFontSource;
+    }
+    [Serializable] public class Manifest { public Row[] rows; }
+    [Serializable] public class DependencyAudit { public string[] unresolved_guids; }
+    [Serializable] public class BuildCheck { public string output; public string mainName; public string mainType; public int contentCount; }
+    [Serializable] public class BuildReport
+    {
+        public string unity;
+        public string target;
+        public string stage;
+        public bool installed;
+        public List<BuildCheck> bundles = new List<BuildCheck>();
+        public List<string> errors = new List<string>();
+    }
+    [Serializable] public class InputCheck { public string output; public string expectedName; public string expectedType; public string[] actual; }
+    [Serializable] public class InputReport { public List<InputCheck> rows = new List<InputCheck>(); public List<string> errors = new List<string>(); }
+    static string Root { get { return Directory.GetParent(Application.dataPath).FullName; } }
+    static Manifest ReadManifest()
+    {
+        return JsonUtility.FromJson<Manifest>(File.ReadAllText(System.IO.Path.Combine(Root, "Migration/bundles.json")));
+    }
+    static string MainType(Row row) { return string.IsNullOrEmpty(row.runtimeMainType) ? row.mainAssetType : row.runtimeMainType; }
+    public static void AuditBundleInputs()
+    {
+        var report = new InputReport();
+        try
+        {
+            foreach (var row in ReadManifest().rows)
+            {
+                var objects = (row.sources ?? new string[0]).Select(AssetDatabase.LoadMainAssetAtPath).ToArray();
+                var check = new InputCheck { output = row.output, expectedName = row.mainAssetName, expectedType = MainType(row),
+                    actual = objects.Select(o => o == null ? "missing" : o.GetType().Name + ":" + o.name).Concat((row.generated ?? new Generated[0]).Select(g => "SysUIData:" + g.name)).ToArray() };
+                report.rows.Add(check);
+                if (objects.Any(o => o == null)) report.errors.Add("Missing input: " + row.output);
+                if (!row.mainAssetIsNull)
+                {
+                    int matches = objects.Count(o => o != null && o.name == row.mainAssetName && o.GetType().Name == MainType(row));
+                    if (row.mainAssetType == "MonoBehaviour") matches += (row.generated ?? new Generated[0]).Count(g => g.name == row.mainAssetName);
+                    bool stagedCaseClone = row.mainAssetType == "GameObject" && objects.Length == 1 && objects[0] is GameObject &&
+                        string.Equals(objects[0].name, row.mainAssetName, StringComparison.OrdinalIgnoreCase) &&
+                        row.sources[0].EndsWith(".prefab", StringComparison.OrdinalIgnoreCase);
+                    if (matches != 1 && !stagedCaseClone) report.errors.Add("Main contract mismatch: " + row.output + " expected " + MainType(row) + ":" + row.mainAssetName + ", actual " + string.Join(", ", check.actual));
+                }
+            }
+        }
+        catch (Exception e) { report.errors.Add(e.ToString()); Debug.LogException(e); }
+        File.WriteAllText(System.IO.Path.Combine(Root, "Verification/bundle-input-audit.json"), JsonUtility.ToJson(report, true));
+        EditorApplication.Exit(report.errors.Count == 0 ? 0 : 1);
+    }
+
+    [MenuItem("HeroCity2 2017/Validate rebuild inputs")]
+    public static void Validate()
+    {
+        if (!Application.unityVersion.StartsWith("2017.4."))
+            throw new InvalidOperationException("Open this project with Unity 2017.4.40f1.");
+        var audit = JsonUtility.FromJson<DependencyAudit>(File.ReadAllText(
+            System.IO.Path.Combine(Root, "Migration/source-imports.json")));
+        if (audit.unresolved_guids != null && audit.unresolved_guids.Length > 0)
+            throw new InvalidOperationException("Resolve missing dependency GUIDs in Migration/source-imports.json before building.");
+        var manifest = ReadManifest();
+        if (manifest == null || manifest.rows == null || manifest.rows.Length == 0)
+            throw new InvalidOperationException("Missing bundle manifest.");
+        var errors = manifest.rows.Where(r =>
+            (r.unresolved != null && r.unresolved.Length > 0) ||
+            string.IsNullOrEmpty(r.legacySha256) ||
+            (!r.legacyEmpty && (r.sources == null || r.sources.Length == 0) && (r.generated == null || r.generated.Length == 0)) ||
+            (r.sources ?? new string[0]).Any(s => !File.Exists(System.IO.Path.Combine(Root, s))))
+            .Select(r => r.output).ToArray();
+        if (errors.Length > 0)
+            throw new InvalidOperationException("Unresolved bundle inputs (not safe to build): " + string.Join(", ", errors));
+        var scenes = JsonUtility.FromJson<HeroCity2017SceneAudit.Report>(File.ReadAllText(
+            System.IO.Path.Combine(Root, "Verification/scene-prefab-audit.json")));
+        if (!scenes.dependencyScopeAudited || scenes.errors.Count != 0 || scenes.requiredFindings != 0 || scenes.scenes != EditorBuildSettings.scenes.Count(s => s.enabled))
+            throw new InvalidOperationException("Resolve required scene/prefab dependencies before a full build; retain optional findings in the audit report.");
+        Debug.Log("Validated " + manifest.rows.Length + " bundle definitions.");
+    }
+
+    [MenuItem("HeroCity2 2017/Rebuild bundles for active platform")]
+    public static void RebuildBundles()
+    {
+        Validate();
+        BuildRows(ReadManifest().rows, true);
+    }
+
+    // Stage recovered graphs, format conversions, legacy casing and empty content.
+    // This integration check does not install content or bypass the release gate.
+    public static void RebuildRecoverySamples()
+    {
+        try
+        {
+            var all = ReadManifest().rows;
+            var casing = all.First(r => r.mainAssetType == "GameObject" && r.sources.Length == 1 && r.sources[0].EndsWith(".prefab") &&
+                AssetDatabase.LoadMainAssetAtPath(r.sources[0]).name != r.mainAssetName &&
+                string.Equals(AssetDatabase.LoadMainAssetAtPath(r.sources[0]).name, r.mainAssetName, StringComparison.OrdinalIgnoreCase));
+            var rows = all.Where(r => r.recoveredNativeGraph || r.legacyEmpty || !string.IsNullOrEmpty(r.runtimeMainType) || r == casing).ToArray();
+            if (rows.Length < 8 || rows.Count(r => r.legacyEmpty) != 1) throw new InvalidOperationException("Missing recovery graph/empty-bundle samples.");
+            BuildRows(rows, false);
+            EditorApplication.Exit(0);
+        }
+        catch (Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
+    }
+
+    static void BuildRows(Row[] rows, bool install)
+    {
+        string stage = System.IO.Path.Combine(Root, "Builds/Bundles/" + EditorUserBuildSettings.activeBuildTarget + "/" + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(stage);
+        var report = new BuildReport { unity = Application.unityVersion,
+            target = EditorUserBuildSettings.activeBuildTarget.ToString(), stage = stage };
+        string generatedDir = "Assets/MigrationGenerated";
+        if (AssetDatabase.IsValidFolder(generatedDir))
+            throw new InvalidOperationException("Remove a previous incomplete MigrationGenerated build before rebuilding.");
+        AssetDatabase.CreateFolder("Assets", "MigrationGenerated");
+        var shaderErrors = new List<string>();
+        Application.LogCallback captureShaderError = (message, stack, type) => {
+            if (message.StartsWith("Shader error", StringComparison.OrdinalIgnoreCase))
+                lock (shaderErrors) shaderErrors.Add(message);
+        };
+        Application.logMessageReceivedThreaded += captureShaderError;
+        try
+        {
+            int index = 0;
+            foreach (var row in rows)
+            {
+                if (row.output.Contains("..") || System.IO.Path.IsPathRooted(row.output))
+                    throw new InvalidOperationException("Unsafe bundle path.");
+                var sources = (row.sources ?? new string[0]).ToList();
+                string rowDir = generatedDir + "/" + index++;
+                AssetDatabase.CreateFolder(generatedDir, System.IO.Path.GetFileName(rowDir));
+                if (row.mainAssetType == "GameObject" && sources.Count == 1 && sources[0].EndsWith(".prefab", StringComparison.OrdinalIgnoreCase))
+                {
+                    var original = AssetDatabase.LoadAssetAtPath<GameObject>(sources[0]);
+                    if (original != null && original.name != row.mainAssetName && string.Equals(original.name, row.mainAssetName, StringComparison.OrdinalIgnoreCase))
+                    {
+                        string clonePath = rowDir + "/" + row.mainAssetName + ".prefab";
+                        if (!AssetDatabase.CopyAsset(sources[0], clonePath)) throw new InvalidOperationException("Failed to stage legacy-name prefab: " + row.output);
+                        var clone = AssetDatabase.LoadAssetAtPath<GameObject>(clonePath);
+                        clone.name = row.mainAssetName;
+                        EditorUtility.SetDirty(clone);
+                        sources[0] = clonePath;
+                    }
+                }
+                if (!string.IsNullOrEmpty(row.embeddedFontSource))
+                {
+                    if (sources.Count != 1) throw new InvalidOperationException("Expected one original font root.");
+                    var originalFont = AssetDatabase.LoadAssetAtPath<Font>(sources[0]);
+                    var sourceFont = AssetDatabase.LoadAssetAtPath<Font>(row.embeddedFontSource);
+                    if (originalFont == null || sourceFont == null || !sourceFont.dynamic)
+                        throw new InvalidOperationException("Missing embedded dynamic font: " + row.output);
+                    var font = UnityEngine.Object.Instantiate(sourceFont);
+                    font.name = originalFont.name;
+                    font.fontNames = originalFont.fontNames;
+                    string fontPath = rowDir + "/" + font.name + ".asset";
+                    AssetDatabase.CreateAsset(font, fontPath);
+                    sources.Clear();
+                    sources.Add(fontPath);
+                }
+                foreach (var generated in row.generated ?? new Generated[0])
+                {
+                    var asset = ScriptableObject.CreateInstance<SysUIData>();
+                    asset.name = generated.name;
+                    asset.content = generated.content;
+                    string path = rowDir + "/" + generated.name + ".asset";
+                    AssetDatabase.CreateAsset(asset, path);
+                    sources.Add(path);
+                }
+                var content = sources.Select(AssetDatabase.LoadMainAssetAtPath).ToArray();
+                if (content.Any(o => o == null)) throw new InvalidOperationException("An input failed to import: " + row.output);
+                foreach (var go in content.OfType<GameObject>())
+                    if (go.GetComponentsInChildren<Component>(true).Any(c => c == null))
+                        throw new InvalidOperationException("Missing component in bundle root: " + row.output);
+                var entry = ScriptableObject.CreateInstance<HeroCityBundleEntry>();
+                entry.name = BundleMainAssetShim.EntryName;
+                entry.contentAssets = content;
+                entry.legacyPath = row.output;
+                entry.legacyEmpty = row.legacyEmpty;
+                if (!row.mainAssetIsNull)
+                {
+                    var candidates = content.Where(o => o.name == row.mainAssetName &&
+                        (o.GetType().Name == MainType(row) || (row.mainAssetType == "MonoBehaviour" && o is SysUIData))).ToArray();
+                    if (candidates.Length != 1) throw new InvalidOperationException("Cannot identify original main object: " + row.output);
+                    entry.mainAsset = candidates[0];
+                }
+                if (row.legacyEmpty && (content.Length != 0 || !row.mainAssetIsNull))
+                    throw new InvalidOperationException("Invalid empty-bundle contract: " + row.output);
+                string entryPath = rowDir + "/" + BundleMainAssetShim.EntryName + ".asset";
+                AssetDatabase.CreateAsset(entry, entryPath);
+                sources.Add(entryPath);
+                AssetDatabase.SaveAssets();
+                string name = row.output.ToLowerInvariant();
+                var build = new AssetBundleBuild { assetBundleName = name, assetNames = sources.ToArray() };
+                var result = BuildPipeline.BuildAssetBundles(stage, new[] { build },
+                    BuildAssetBundleOptions.ForceRebuildAssetBundle, EditorUserBuildSettings.activeBuildTarget);
+                lock (shaderErrors)
+                    if (shaderErrors.Count != 0) throw new InvalidOperationException("Shader compilation failed: " + string.Join("\n", shaderErrors.ToArray()));
+                if (result == null || !File.Exists(System.IO.Path.Combine(stage, name)))
+                    throw new InvalidOperationException("Bundle rebuild failed: " + row.output);
+                var check = AssetBundle.LoadFromFile(System.IO.Path.Combine(stage, name));
+                if (check == null) throw new InvalidOperationException("Bundle verification failed: " + row.output);
+                try
+                {
+                    foreach (var source in sources)
+                        if (check.LoadAsset(source) == null)
+                            throw new InvalidOperationException("Missing rebuilt asset: " + source);
+                    // Exercise the same API used by the game, not an editor-only lookup.
+                    var main = check.MainAsset();
+                    var loaded = check.ContentAssets();
+                    if (loaded.Length != content.Length || loaded.Any(o => o == null))
+                        throw new InvalidOperationException("Content contract changed: " + row.output);
+                    if (row.mainAssetIsNull ? main != null : main == null || main.name != row.mainAssetName)
+                        throw new InvalidOperationException("Main-object contract changed: " + row.output);
+                    if (main != null && main.GetType().Name != entry.mainAsset.GetType().Name)
+                        throw new InvalidOperationException("Main-object type changed: " + row.output);
+                    for (int i = 0; i < loaded.Length; i++)
+                        if (loaded[i].name != content[i].name || loaded[i].GetType() != content[i].GetType())
+                            throw new InvalidOperationException("Content order/type changed: " + row.output);
+                    report.bundles.Add(new BuildCheck { output = row.output, mainName = main == null ? "" : main.name,
+                        mainType = main == null ? "" : main.GetType().Name, contentCount = loaded.Length });
+                }
+                finally { check.Unload(true); }
+                Debug.Log("Rebuilt and verified " + row.output);
+            }
+            // Install only after the complete rebuild passes. Never leave a mixed generation.
+            if (install) foreach (var row in rows)
+            {
+                string destination = System.IO.Path.Combine(Application.streamingAssetsPath, row.output);
+                Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destination));
+                File.Copy(System.IO.Path.Combine(stage, row.output.ToLowerInvariant()), destination, true);
+            }
+            report.installed = install;
+            if (install) AssetDatabase.Refresh();
+        }
+        catch (Exception e) { report.errors.Add(e.ToString()); throw; }
+        finally
+        {
+            Application.logMessageReceivedThreaded -= captureShaderError;
+            File.WriteAllText(System.IO.Path.Combine(Root, install ? "Verification/bundle-build.json" : "Verification/bundle-recovery-samples.json"), JsonUtility.ToJson(report, true));
+            AssetDatabase.DeleteAsset(generatedDir);
+        }
+    }
+
+    [MenuItem("HeroCity2 2017/Build standalone player")]
+    public static void BuildPlayer()
+    {
+        RebuildBundles();
+        var target = EditorUserBuildSettings.activeBuildTarget;
+        string extension = target == BuildTarget.StandaloneWindows || target == BuildTarget.StandaloneWindows64
+            ? ".exe" : target == BuildTarget.StandaloneOSX ? ".app" : ".x86_64";
+        string output = System.IO.Path.Combine(Root, "Builds/" + target + "/HeroCity2" + extension);
+        Directory.CreateDirectory(System.IO.Path.GetDirectoryName(output));
+        string[] scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
+        if (scenes.Length == 0) throw new InvalidOperationException("No enabled build scenes.");
+        string error = BuildPipeline.BuildPlayer(scenes, output, target, BuildOptions.None);
+        if (!string.IsNullOrEmpty(error)) throw new InvalidOperationException(error);
+        Debug.Log("Player built: " + output);
+    }
+
+    // For -executeMethod; exceptions produce a nonzero result in batch mode.
+    public static void BatchBuild()
+    {
+        try { BuildPlayer(); EditorApplication.Exit(0); }
+        catch (Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
+    }
+}

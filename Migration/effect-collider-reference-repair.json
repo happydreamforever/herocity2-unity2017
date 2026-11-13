@@ -1,0 +1,120 @@
+{
+  "rows": [
+    {
+      "asset": "Assets/MigrationSources/6c7c36032713/earthquake.prefab",
+      "hierarchy": "earthquake/partic",
+      "component_file_id": 19800000,
+      "fields": [
+        "ShapeModule.m_Mesh"
+      ],
+      "original_bundles": [
+        "Effects/3A96FB28B2E4E4351B73C3532D1FE0AC.assetBundle",
+        "Effects/earthquake.assetBundle"
+      ],
+      "reason": "Every shipped matching particle system has a null shape mesh"
+    },
+    {
+      "asset": "Assets/MigrationSources/6c7c36032713/earthquake.prefab",
+      "hierarchy": "earthquake/partic/partic",
+      "component_file_id": 19800006,
+      "fields": [
+        "ShapeModule.m_Mesh"
+      ],
+      "original_bundles": [
+        "Effects/3A96FB28B2E4E4351B73C3532D1FE0AC.assetBundle",
+        "Effects/earthquake.assetBundle"
+      ],
+      "reason": "Every shipped matching particle system has a null shape mesh"
+    },
+    {
+      "asset": "Assets/Prefabs/Effects/Skill/earthquake.prefab",
+      "hierarchy": "earthquake/partic/partic",
+      "component_file_id": 19800000,
+      "fields": [
+        "ShapeModule.m_Mesh"
+      ],
+      "original_bundles": [
+        "Effects/3A96FB28B2E4E4351B73C3532D1FE0AC.assetBundle",
+        "Effects/earthquake.assetBundle"
+      ],
+      "reason": "Every shipped matching particle system has a null shape mesh"
+    },
+    {
+      "asset": "Assets/Prefabs/Effects/Skill/earthquake.prefab",
+      "hierarchy": "earthquake/partic",
+      "component_file_id": 19800004,
+      "fields": [
+        "ShapeModule.m_Mesh"
+      ],
+      "original_bundles": [
+        "Effects/3A96FB28B2E4E4351B73C3532D1FE0AC.assetBundle",
+        "Effects/earthquake.assetBundle"
+      ],
+      "reason": "Every shipped matching particle system has a null shape mesh"
+    },
+    {
+      "asset": "Assets/Prefabs/Effects/Skill/effect_gulong.prefab",
+      "hierarchy": "effect_gulong",
+      "component_file_id": 11100000,
+      "fields": [
+        "m_Animation",
+        "m_Animations.Array.data[0]"
+      ],
+      "original_bundles": [
+        "Effects/C722CFAE9E16CBDBC3559E759432CF60.assetBundle"
+      ],
+      "reason": "Shipped animation has a null default clip and a single null clip entry"
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Plant/Tree_bajiao_tc_01.prefab",
+      "hierarchy": "Tree_bajiao_tc_01",
+      "component_file_id": 6400000,
+      "fields": [
+        "m_Mesh"
+      ],
+      "original_bundles": [
+        "MapOfFight/herocity2_fightscene_caodi.assetBundle"
+      ],
+      "reason": "Shipped tree has no collider and only null mesh filters; source collider matches the verified empty geometry"
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Plant/Tree_kushugan_tc_01.prefab",
+      "hierarchy": "Tree_kushugan_tc_01/Tree_kushugan_tc_01_a",
+      "component_file_id": 6400000,
+      "fields": [
+        "m_Mesh"
+      ],
+      "original_bundles": [
+        "MapOfFight/herocity2_fightscene_caodi.assetBundle"
+      ],
+      "reason": "Shipped tree has no collider and only null mesh filters; source collider matches the verified empty geometry"
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Plant/Tree_kushugan_tc_01.prefab",
+      "hierarchy": "Tree_kushugan_tc_01/Tree_kushugan_tc_01_b",
+      "component_file_id": 6400002,
+      "fields": [
+        "m_Mesh"
+      ],
+      "original_bundles": [
+        "MapOfFight/herocity2_fightscene_caodi.assetBundle"
+      ],
+      "reason": "Shipped tree has no collider and only null mesh filters; source collider matches the verified empty geometry"
+    },
+    {
+      "asset": "Assets/Prefabs/Maps/Plant/Tree_kushugan_tc_01.prefab",
+      "hierarchy": "Tree_kushugan_tc_01/Tree_kushugan_tc_01_d",
+      "component_file_id": 6400004,
+      "fields": [
+        "m_Mesh"
+      ],
+      "original_bundles": [
+        "MapOfFight/herocity2_fightscene_caodi.assetBundle"
+      ],
+      "reason": "Shipped tree has no collider and only null mesh filters; source collider matches the verified empty geometry"
+    }
+  ],
+  "fields_repaired": 10,
+  "native_verification_pending": false,
+  "verification_report": "Verification/scene-prefab-audit.json"
+}

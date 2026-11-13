@@ -1,0 +1,91 @@
+    static string FileSha256(string path)
+    {
+        using (var stream = File.OpenRead(path))
+        using (var hash = SHA256.Create()) return BitConverter.ToString(hash.ComputeHash(stream)).Replace("-", "").ToLowerInvariant();
+    }
+
+    static void InstallVerifiedContent(Row[] rows, string stage, BuildReport report)
+    {
+        var catalog = new XmlDocument();
+        string originalCatalog = System.IO.Path.Combine(Application.streamingAssetsPath, "ResVersion.xml");
+        catalog.Load(originalCatalog);
+        var stamp = DateTime.UtcNow;
+        report.resourceCatalogVersion = "2017.4." + (int)(stamp.Date - new DateTime(2020, 1, 1)).TotalDays + "." + (int)stamp.TimeOfDay.TotalSeconds;
+        catalog.DocumentElement.SetAttribute("Version", report.resourceCatalogVersion);
+        foreach (XmlElement entry in catalog.SelectNodes("/VersionAssets/VersionAsset"))
+        {
+            string expected = entry.GetAttribute("Path") + "/" + entry.GetAttribute("ID") + ".assetBundle";
+            var row = rows.SingleOrDefault(r => string.Equals(r.output, expected, StringComparison.OrdinalIgnoreCase));
+            if (row == null) throw new InvalidOperationException("Resource catalog entry has no rebuilt bundle: " + expected);
+            byte[] bytes = File.ReadAllBytes(System.IO.Path.Combine(stage, row.output.ToLowerInvariant()));
+            byte[] checksum;
+            using (var md5 = MD5.Create()) checksum = md5.ComputeHash(md5.ComputeHash(bytes));
+            // Preserve the original protocol's unpadded uppercase double-MD5.
+            entry.SetAttribute("Md5", string.Concat(checksum.Select(b => b.ToString("X")).ToArray()));
+            entry.SetAttribute("Size", ((bytes.LongLength + 1023) / 1024).ToString());
+            entry.SetAttribute("File", row.output);
+            report.resourceCatalogEntries++;
+        }
+        catalog.Save(System.IO.Path.Combine(stage, "ResVersion.xml"));
+        string baseline = System.IO.Path.Combine(Root, "Migration/before-resource-catalog-rebuild/ResVersion.xml");
+        if (!File.Exists(baseline)) { Directory.CreateDirectory(System.IO.Path.GetDirectoryName(baseline)); File.Copy(originalCatalog, baseline); }
+        string candidate = System.IO.Path.Combine(stage, "StreamingAssets");
+        Directory.CreateDirectory(candidate);
+        foreach (string path in Directory.GetFiles(Application.streamingAssetsPath, "*", SearchOption.AllDirectories))
+        {
+            string dest = System.IO.Path.Combine(candidate, path.Substring(Application.streamingAssetsPath.Length + 1));
+            Directory.CreateDirectory(System.IO.Path.GetDirectoryName(dest)); File.Copy(path, dest);
+        }
+        foreach (var row in rows)
+        {
+            string destination = System.IO.Path.Combine(candidate, row.output);
+            Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destination));
+            File.Copy(System.IO.Path.Combine(stage, row.output.ToLowerInvariant()), destination, true);
+        }
+        File.Copy(System.IO.Path.Combine(stage, "ResVersion.xml"), System.IO.Path.Combine(candidate, "ResVersion.xml"), true);
+        string previous = System.IO.Path.Combine(stage, "previous-StreamingAssets");
+        Directory.Move(Application.streamingAssetsPath, previous);
+        try { Directory.Move(candidate, Application.streamingAssetsPath); }
+        catch { Directory.Move(previous, Application.streamingAssetsPath); throw; }
+    }
+
+    static void BuildVerifiedPlayer(bool development)
+    {
+        var target = EditorUserBuildSettings.activeBuildTarget;
+        string reportPath = System.IO.Path.Combine(Root, "Verification/bundle-build-" + target + ".json");
+        var report = JsonUtility.FromJson<BuildReport>(File.ReadAllText(reportPath));
+        if (!report.installed || report.errors.Count != 0 || report.target != target.ToString() || report.bundles.Count != ReadManifest().rows.Length)
+            throw new InvalidOperationException("A complete bundle build is required for this platform.");
+        foreach (var check in report.bundles)
+            if (check.sha256 != FileSha256(System.IO.Path.Combine(Application.streamingAssetsPath, check.output)))
+                throw new InvalidOperationException("Installed bundle differs from verified build: " + check.output);
+        string extension = target == BuildTarget.StandaloneWindows || target == BuildTarget.StandaloneWindows64
+            ? ".exe" : target == BuildTarget.StandaloneOSX ? ".app" : ".x86_64";
+        string output = System.IO.Path.Combine(Root, "Builds/" + target + "/" + (development ? "Development/" : "Release/") + "HeroCity2" + extension);
+        Directory.CreateDirectory(System.IO.Path.GetDirectoryName(output));
+        string[] scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
+        if (scenes.Length != 6) throw new InvalidOperationException("Expected all six original build scenes.");
+        string error = BuildPipeline.BuildPlayer(scenes, output, target, development ? BuildOptions.Development : BuildOptions.None);
+        if (!string.IsNullOrEmpty(error)) throw new InvalidOperationException(error);
+        File.WriteAllText(System.IO.Path.Combine(Root, "Verification/player-build-" + target + (development ? "-development" : "-release") + ".txt"),
+            "Unity " + Application.unityVersion + "\n" + output + "\nScenes: " + string.Join(", ", scenes) + "\nVerified bundles: " + report.bundles.Count + "\n");
+        Debug.Log("Player built: " + output);
+    }
+
+    public static void BatchDevelopmentBuild()
+    {
+        try { RebuildBundles(); BuildVerifiedPlayer(true); EditorApplication.Exit(0); }
+        catch (Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
+    }
+
+    public static void BatchDevelopmentPlayerOnly()
+    {
+        try { BuildVerifiedPlayer(true); EditorApplication.Exit(0); }
+        catch (Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
+    }
+
+    public static void BatchReleasePlayerOnly()
+    {
+        try { BuildVerifiedPlayer(false); EditorApplication.Exit(0); }
+        catch (Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
+    }

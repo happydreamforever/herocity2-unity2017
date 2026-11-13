@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Legacy native AsyncUploadManager error fails audit without exception headers",
+    "Severity marker and original source error counted once using a message fingerprint",
+    "Unmarked custom EventManager error remains counted alongside native markers",
+    "Post-quit errors counted separately and still fail audit"
+  ],
+  "network_payload_or_field_text_in_reports": false
+}

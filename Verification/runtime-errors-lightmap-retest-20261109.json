@@ -1,0 +1,22 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/linux-smoke-lightmap-20261109/player.log",
+  "exception_count": 0,
+  "exception_types": [],
+  "exceptions": [],
+  "logged_error_count": 1,
+  "logged_errors": [
+    {
+      "line": 19374,
+      "stack": [
+        "at System.Net.Sockets.Socket.ThrowIfDisposedAndClosed () [0x0001b] in <29644300878340d7aabe2467c2459c0d>:0",
+        "at System.Net.Sockets.Socket.EndReceive (System.IAsyncResult asyncResult, System.Net.Sockets.SocketError& errorCode) [0x00000] in <29644300878340d7aabe2467c2459c0d>:0",
+        "at System.Net.Sockets.Socket.EndReceive (System.IAsyncResult asyncResult) [0x00000] in <29644300878340d7aabe2467c2459c0d>:0",
+        "at ClientRpc.OnRead (System.IAsyncResult ar) [0x00065] in /home/dev/codes/coh/coh2/herocity2-unity2017/Assets/Scripts/NetWork/NetPack/ClientRpc.cs:60"
+      ],
+      "after_application_quit": false
+    }
+  ],
+  "runtime_error_count": 1,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

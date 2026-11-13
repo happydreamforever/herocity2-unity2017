@@ -1,0 +1,22 @@
+{
+  "status": "finished",
+  "project": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110",
+  "target": "StandaloneWindows64",
+  "launcher_pid": 3169028,
+  "steps": [
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentBattleLightmapShaderRepair",
+      "pid": 3169042,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-battle-variants-StandaloneWindows64-20261112-process-0.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchReleasePlayerOnly",
+      "pid": 3203362,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-battle-variants-StandaloneWindows64-20261112-process-1.log",
+      "exit_code": 1
+    }
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 1618.5
+}

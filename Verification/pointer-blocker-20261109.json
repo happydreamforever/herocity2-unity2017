@@ -1,0 +1,16 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/linux-smoke-pointer-20261109",
+  "trace": "MigrationPointer scene=2_GamePVE uiScene=2_GameCitying guide=100005 position=(1036.0, 61.0, 0.0) timeScale=1 hovered=True target=UI/UICamera/ShieldCollider collider=ShieldCollider center=(-1000.0, 0.0, 0.0) size=(3.7, 2.3, 0.0) views=13035,13001,17007,13004,13055",
+  "active_view_ids": [
+    "13035",
+    "13001",
+    "17007",
+    "13004",
+    "13055"
+  ],
+  "all_recorded_views_are_default": true,
+  "cause": "GUIManager.HideAllView removes dynamic views directly without refreshing the modal shield or lock registry",
+  "repair_pending": true,
+  "player_build_passed": true,
+  "player_build_log": "Verification/background-modal-shield-player-20261109.log"
+}

@@ -1,0 +1,1460 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: CityAtlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: 0de7eef8a114fea40b9825478bff8570, type: 2}
+  sprites:
+  - name: hero_mainui_11
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 274
+      width: 70
+      height: 60
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 274
+      width: 70
+      height: 60
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_24
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 788
+      width: 211
+      height: 54
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 788
+      width: 211
+      height: 54
+    rotated: 0
+    paddingLeft: .0331753567
+    paddingRight: .00947867334
+    paddingTop: .0185185187
+    paddingBottom: .0185185187
+  - name: hero_mainui_06
+    outer:
+      serializedVersion: 2
+      x: 882
+      y: 906
+      width: 114
+      height: 118
+    inner:
+      serializedVersion: 2
+      x: 882
+      y: 906
+      width: 114
+      height: 118
+    rotated: 0
+    paddingLeft: .0263157897
+    paddingRight: .0263157897
+    paddingTop: .0338983051
+    paddingBottom: .0169491526
+  - name: hero_mainui_37
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 98
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 98
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0238095243
+    paddingBottom: .0238095243
+  - name: hero_mainui_40
+    outer:
+      serializedVersion: 2
+      x: 85
+      y: 515
+      width: 22
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 85
+      y: 515
+      width: 22
+      height: 22
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_19
+    outer:
+      serializedVersion: 2
+      x: 327
+      y: 88
+      width: 34
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 327
+      y: 88
+      width: 34
+      height: 34
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: .0294117648
+    paddingTop: .0294117648
+    paddingBottom: .0294117648
+  - name: hero_mainui_25
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 183
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 183
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0238095243
+    paddingBottom: .0238095243
+  - name: hero_mainui_26
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 268
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 268
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0238095243
+    paddingBottom: .0238095243
+  - name: hero_mainui_13
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 441
+      width: 84
+      height: 96
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 441
+      width: 84
+      height: 96
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .010416667
+    paddingBottom: .03125
+  - name: hero_mainui_21
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 353
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 353
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0357142873
+    paddingBottom: .0119047621
+  - name: hero_mainui_08
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 560
+      width: 76
+      height: 90
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 560
+      width: 76
+      height: 90
+    rotated: 0
+    paddingLeft: .0263157897
+    paddingRight: .0263157897
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_09
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 651
+      width: 76
+      height: 90
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 651
+      width: 76
+      height: 90
+    rotated: 0
+    paddingLeft: .0263157897
+    paddingRight: .0263157897
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_04
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 502
+      width: 84
+      height: 94
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 502
+      width: 84
+      height: 94
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0319148935
+    paddingBottom: .0319148935
+  - name: hero_mainui_30
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 611
+      width: 84
+      height: 87
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 611
+      width: 84
+      height: 87
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: 0
+    paddingBottom: .0114942528
+  - name: hero_mainui_17
+    outer:
+      serializedVersion: 2
+      x: 300
+      y: 986
+      width: 581
+      height: 38
+    inner:
+      serializedVersion: 2
+      x: 300
+      y: 986
+      width: 581
+      height: 38
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: .157894731
+  - name: hero_mainui_02
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 56
+      width: 84
+      height: 95
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 56
+      width: 84
+      height: 95
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0210526325
+    paddingBottom: .0315789469
+  - name: hero_mainui_28
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 408
+      width: 84
+      height: 93
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 408
+      width: 84
+      height: 93
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0430107526
+    paddingBottom: .0322580636
+  - name: hero_mainui_32
+    outer:
+      serializedVersion: 2
+      x: 300
+      y: 953
+      width: 551
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 300
+      y: 953
+      width: 551
+      height: 32
+    rotated: 0
+    paddingLeft: .00907441042
+    paddingRight: .00725952815
+    paddingTop: .09375
+    paddingBottom: .09375
+  - name: hero_mainui_29
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 523
+      width: 84
+      height: 87
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 523
+      width: 84
+      height: 87
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: 0
+    paddingBottom: .0114942528
+  - name: hero_mainui_18
+    outer:
+      serializedVersion: 2
+      x: 988
+      y: 867
+      width: 34
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 988
+      y: 867
+      width: 34
+      height: 34
+    rotated: 0
+    paddingLeft: .0294117648
+    paddingRight: .0294117648
+    paddingTop: .0294117648
+    paddingBottom: .0294117648
+  - name: hero_mainui_14
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 344
+      width: 84
+      height: 96
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 344
+      width: 84
+      height: 96
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .010416667
+    paddingBottom: .03125
+  - name: hero_mainui_03
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 692
+      width: 84
+      height: 95
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 692
+      width: 84
+      height: 95
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0210526325
+    paddingBottom: .0315789469
+  - name: hero_mainui_31
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 902
+      width: 299
+      height: 122
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 902
+      width: 299
+      height: 122
+    rotated: 0
+    paddingLeft: .0100334445
+    paddingRight: 0
+    paddingTop: .0327868834
+    paddingBottom: .0245901644
+  - name: hero_mainui_23
+    outer:
+      serializedVersion: 2
+      x: 327
+      y: 788
+      width: 211
+      height: 54
+    inner:
+      serializedVersion: 2
+      x: 327
+      y: 788
+      width: 211
+      height: 54
+    rotated: 0
+    paddingLeft: .0331753567
+    paddingRight: .00947867334
+    paddingTop: .0185185187
+    paddingBottom: .0185185187
+  - name: hero_mainui_36
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 13
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 13
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0238095243
+    paddingBottom: .0238095243
+  - name: hero_mainui_07
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 724
+      width: 114
+      height: 118
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 724
+      width: 114
+      height: 118
+    rotated: 0
+    paddingLeft: .0263157897
+    paddingRight: .0263157897
+    paddingTop: .0338983051
+    paddingBottom: .0169491526
+  - name: hero_mainui_15
+    outer:
+      serializedVersion: 2
+      x: 755
+      y: 846
+      width: 232
+      height: 55
+    inner:
+      serializedVersion: 2
+      x: 755
+      y: 846
+      width: 232
+      height: 55
+    rotated: 0
+    paddingLeft: .0258620698
+    paddingRight: .0948275849
+    paddingTop: .0181818176
+    paddingBottom: .0363636352
+  - name: hero_mainui_33
+    outer:
+      serializedVersion: 2
+      x: 988
+      y: 846
+      width: 33
+      height: 20
+    inner:
+      serializedVersion: 2
+      x: 988
+      y: 846
+      width: 33
+      height: 20
+    rotated: 0
+    paddingLeft: .0606060624
+    paddingRight: .0303030312
+    paddingTop: .100000001
+    paddingBottom: 0
+  - name: hero_mainui_10
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 156
+      width: 67
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 156
+      width: 67
+      height: 58
+    rotated: 0
+    paddingLeft: .0149253728
+    paddingRight: .0298507456
+    paddingTop: .0172413792
+    paddingBottom: .0172413792
+  - name: hero_mainui_35
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 152
+      width: 84
+      height: 95
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 152
+      width: 84
+      height: 95
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0210526325
+    paddingBottom: .0315789469
+  - name: hero_mainui_22
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 438
+      width: 84
+      height: 84
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 438
+      width: 84
+      height: 84
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0357142873
+    paddingBottom: .0119047621
+  - name: hero_mainui_27
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 314
+      width: 84
+      height: 93
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 314
+      width: 84
+      height: 93
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0430107526
+    paddingBottom: .0322580636
+  - name: hero_mainui_12
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 215
+      width: 67
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 215
+      width: 67
+      height: 58
+    rotated: 0
+    paddingLeft: .0149253728
+    paddingRight: .0298507456
+    paddingTop: .0172413792
+    paddingBottom: .0172413792
+  - name: hero_mainui_16
+    outer:
+      serializedVersion: 2
+      x: 522
+      y: 846
+      width: 232
+      height: 55
+    inner:
+      serializedVersion: 2
+      x: 522
+      y: 846
+      width: 232
+      height: 55
+    rotated: 0
+    paddingLeft: .0258620698
+    paddingRight: .0948275849
+    paddingTop: .0181818176
+    paddingBottom: .0363636352
+  - name: hero_mainui_34
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 248
+      width: 84
+      height: 95
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 248
+      width: 84
+      height: 95
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0210526325
+    paddingBottom: .0315789469
+  - name: hero_mainui_05
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 597
+      width: 84
+      height: 94
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 597
+      width: 84
+      height: 94
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: .0319148935
+    paddingBottom: .0319148935
+  - name: hero_paihangbang_08
+    outer:
+      serializedVersion: 2
+      x: 997
+      y: 948
+      width: 21
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 997
+      y: 948
+      width: 21
+      height: 34
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_paihangbang_10
+    outer:
+      serializedVersion: 2
+      x: 997
+      y: 913
+      width: 21
+      height: 34
+    inner:
+      serializedVersion: 2
+      x: 997
+      y: 913
+      width: 21
+      height: 34
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_paihangbang_09
+    outer:
+      serializedVersion: 2
+      x: 997
+      y: 983
+      width: 26
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 997
+      y: 983
+      width: 26
+      height: 41
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_008
+    outer:
+      serializedVersion: 2
+      x: 445
+      y: 739
+      width: 475
+      height: 2
+    inner:
+      serializedVersion: 2
+      x: 445
+      y: 739
+      width: 475
+      height: 2
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_paihangbang_13
+    outer:
+      serializedVersion: 2
+      x: 445
+      y: 714
+      width: 36
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 445
+      y: 714
+      width: 36
+      height: 24
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_43
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 21
+      width: 57
+      height: 25
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 21
+      width: 57
+      height: 25
+    rotated: 0
+    paddingLeft: .0350877196
+    paddingRight: .0175438598
+    paddingTop: .119999997
+    paddingBottom: .0799999982
+  - name: hero_liaotiandi_04
+    outer:
+      serializedVersion: 2
+      x: 85
+      y: 492
+      width: 22
+      height: 22
+    inner:
+      serializedVersion: 2
+      x: 91
+      y: 498
+      width: 10
+      height: 10
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_pve_05
+    outer:
+      serializedVersion: 2
+      x: 690
+      y: 911
+      width: 184
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 690
+      y: 911
+      width: 184
+      height: 41
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_58
+    outer:
+      serializedVersion: 2
+      x: 539
+      y: 802
+      width: 195
+      height: 40
+    inner:
+      serializedVersion: 2
+      x: 539
+      y: 802
+      width: 195
+      height: 40
+    rotated: 0
+    paddingLeft: .00512820529
+    paddingRight: .0205128212
+    paddingTop: .0250000004
+    paddingBottom: .0250000004
+  - name: hero_mainui_55
+    outer:
+      serializedVersion: 2
+      x: 495
+      y: 911
+      width: 194
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 495
+      y: 911
+      width: 194
+      height: 41
+    rotated: 0
+    paddingLeft: .010309278
+    paddingRight: .0206185561
+    paddingTop: 0
+    paddingBottom: .024390243
+  - name: hero_mainui_57
+    outer:
+      serializedVersion: 2
+      x: 735
+      y: 802
+      width: 195
+      height: 40
+    inner:
+      serializedVersion: 2
+      x: 735
+      y: 802
+      width: 195
+      height: 40
+    rotated: 0
+    paddingLeft: .00512820529
+    paddingRight: .0205128212
+    paddingTop: .0250000004
+    paddingBottom: .0250000004
+  - name: hero_mainui_56
+    outer:
+      serializedVersion: 2
+      x: 300
+      y: 911
+      width: 194
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 300
+      y: 911
+      width: 194
+      height: 41
+    rotated: 0
+    paddingLeft: .010309278
+    paddingRight: .0206185561
+    paddingTop: 0
+    paddingBottom: .024390243
+  - name: hero_mainui_jiazai_lan_53
+    outer:
+      serializedVersion: 2
+      x: 300
+      y: 903
+      width: 10
+      height: 7
+    inner:
+      serializedVersion: 2
+      x: 300
+      y: 903
+      width: 10
+      height: 7
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_jiazai_lv_54
+    outer:
+      serializedVersion: 2
+      x: 311
+      y: 903
+      width: 10
+      height: 7
+    inner:
+      serializedVersion: 2
+      x: 311
+      y: 903
+      width: 10
+      height: 7
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_030
+    outer:
+      serializedVersion: 2
+      x: 362
+      y: 714
+      width: 82
+      height: 27
+    inner:
+      serializedVersion: 2
+      x: 395
+      y: 714
+      width: 16
+      height: 27
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shezhi_di_00
+    outer:
+      serializedVersion: 2
+      x: 448
+      y: 742
+      width: 162
+      height: 45
+    inner:
+      serializedVersion: 2
+      x: 448
+      y: 742
+      width: 162
+      height: 45
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shezhi_huakuai_02
+    outer:
+      serializedVersion: 2
+      x: 611
+      y: 750
+      width: 80
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 611
+      y: 750
+      width: 80
+      height: 37
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shezhi_qiepian_04
+    outer:
+      serializedVersion: 2
+      x: 852
+      y: 960
+      width: 25
+      height: 25
+    inner:
+      serializedVersion: 2
+      x: 852
+      y: 960
+      width: 25
+      height: 25
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shezhi_shu_03
+    outer:
+      serializedVersion: 2
+      x: 93
+      y: 696
+      width: 7
+      height: 27
+    inner:
+      serializedVersion: 2
+      x: 93
+      y: 696
+      width: 7
+      height: 27
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_shezhi_di_01
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 742
+      width: 162
+      height: 45
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 742
+      width: 162
+      height: 45
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_huicheng_over_10
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 538
+      width: 92
+      height: 92
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 538
+      width: 92
+      height: 92
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_huicheng_up_11
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 631
+      width: 92
+      height: 92
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 631
+      width: 92
+      height: 92
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: tongguanmubiao
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 47
+      width: 74
+      height: 24
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 47
+      width: 74
+      height: 24
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_38
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 843
+      width: 260
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 843
+      width: 260
+      height: 58
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_39
+    outer:
+      serializedVersion: 2
+      x: 261
+      y: 843
+      width: 260
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 261
+      y: 843
+      width: 260
+      height: 58
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: PP_over
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 479
+      width: 76
+      height: 80
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 479
+      width: 76
+      height: 80
+    rotated: 0
+    paddingLeft: .092105262
+    paddingRight: .092105262
+    paddingTop: .0625
+    paddingBottom: .0625
+  - name: PP_up
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 225
+      width: 84
+      height: 88
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 225
+      width: 84
+      height: 88
+    rotated: 0
+    paddingLeft: .0357142873
+    paddingRight: .0357142873
+    paddingTop: .0113636367
+    paddingBottom: .0113636367
+  - name: hero_mainui_67
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 136
+      width: 84
+      height: 88
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 136
+      width: 84
+      height: 88
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_69
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 47
+      width: 84
+      height: 88
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 47
+      width: 84
+      height: 88
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_68
+    outer:
+      serializedVersion: 2
+      x: 200
+      y: 699
+      width: 84
+      height: 88
+    inner:
+      serializedVersion: 2
+      x: 200
+      y: 699
+      width: 84
+      height: 88
+    rotated: 0
+    paddingLeft: .0119047621
+    paddingRight: .0119047621
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_62
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 123
+      width: 68
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 123
+      width: 68
+      height: 32
+    rotated: 0
+    paddingLeft: .14705883
+    paddingRight: .117647059
+    paddingTop: .0625
+    paddingBottom: .09375
+  - name: hero_mainui_63
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 18
+      width: 85
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 18
+      width: 85
+      height: 37
+    rotated: 0
+    paddingLeft: .0117647061
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_72
+    outer:
+      serializedVersion: 2
+      x: 115
+      y: 9
+      width: 84
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 115
+      y: 9
+      width: 84
+      height: 37
+    rotated: 0
+    paddingLeft: .0238095243
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_70
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 72
+      width: 41
+      height: 50
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 72
+      width: 41
+      height: 50
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_71
+    outer:
+      serializedVersion: 2
+      x: 362
+      y: 667
+      width: 37
+      height: 46
+    inner:
+      serializedVersion: 2
+      x: 362
+      y: 667
+      width: 37
+      height: 46
+    rotated: 0
+    paddingLeft: .0540540554
+    paddingRight: .0540540554
+    paddingTop: .0434782617
+    paddingBottom: .0434782617
+  - name: hero_mainui_73
+    outer:
+      serializedVersion: 2
+      x: 925
+      y: 755
+      width: 75
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 925
+      y: 755
+      width: 75
+      height: 32
+    rotated: 0
+    paddingLeft: .0799999982
+    paddingRight: .0666666701
+    paddingTop: .09375
+    paddingBottom: .0625
+  - name: hero_mainui_65
+    outer:
+      serializedVersion: 2
+      x: 931
+      y: 805
+      width: 85
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 931
+      y: 805
+      width: 85
+      height: 37
+    rotated: 0
+    paddingLeft: .0117647061
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_64
+    outer:
+      serializedVersion: 2
+      x: 769
+      y: 755
+      width: 77
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 769
+      y: 755
+      width: 77
+      height: 32
+    rotated: 0
+    paddingLeft: .0649350658
+    paddingRight: .0519480519
+    paddingTop: .0625
+    paddingBottom: .09375
+  - name: hero_mainui_66
+    outer:
+      serializedVersion: 2
+      x: 847
+      y: 755
+      width: 77
+      height: 32
+    inner:
+      serializedVersion: 2
+      x: 847
+      y: 755
+      width: 77
+      height: 32
+    rotated: 0
+    paddingLeft: .0649350658
+    paddingRight: .0519480519
+    paddingTop: .0625
+    paddingBottom: .09375
+  - name: hero_mainui_61
+    outer:
+      serializedVersion: 2
+      x: 692
+      y: 750
+      width: 76
+      height: 37
+    inner:
+      serializedVersion: 2
+      x: 692
+      y: 750
+      width: 76
+      height: 37
+    rotated: 0
+    paddingLeft: .0789473653
+    paddingRight: .0526315793
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_mainui_74
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 407
+      width: 66
+      height: 71
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 407
+      width: 66
+      height: 71
+    rotated: 0
+    paddingLeft: .0303030312
+    paddingRight: .0303030312
+    paddingTop: .0281690136
+    paddingBottom: .0140845068
+  - name: hero_mainui_75
+    outer:
+      serializedVersion: 2
+      x: 285
+      y: 335
+      width: 66
+      height: 71
+    inner:
+      serializedVersion: 2
+      x: 285
+      y: 335
+      width: 66
+      height: 71
+    rotated: 0
+    paddingLeft: .0303030312
+    paddingRight: .0303030312
+    paddingTop: .0281690136
+    paddingBottom: .0140845068
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

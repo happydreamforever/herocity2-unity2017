@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "platforms": [
+    {
+      "target": "StandaloneLinux64",
+      "main_hierarchy_graphs": 259,
+      "hierarchy_differences": 0,
+      "animation_clip_uses": 179,
+      "animation_bundles": 39,
+      "passed": true
+    },
+    {
+      "target": "StandaloneWindows64",
+      "main_hierarchy_graphs": 259,
+      "hierarchy_differences": 0,
+      "animation_clip_uses": 179,
+      "animation_bundles": 39,
+      "passed": true
+    }
+  ],
+  "scope": "Main GameObject child paths/active states and reviewed AnimationClip runtime curves; shader/material/native asset checks recorded separately."
+}

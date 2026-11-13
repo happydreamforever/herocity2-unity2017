@@ -1,0 +1,31 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/original-city-exact-final-20261110/player.log",
+  "exception_count": 2,
+  "exception_types": [
+    "System.NullReferenceException"
+  ],
+  "exceptions": [
+    {
+      "type": "System.NullReferenceException",
+      "line": 4105,
+      "stack": [],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 4115,
+      "stack": [],
+      "after_application_quit": false
+    }
+  ],
+  "logged_error_count": 0,
+  "logged_errors": [],
+  "native_error_count": 0,
+  "native_errors": [],
+  "severity_error_count": 0,
+  "severity_errors": [],
+  "severity_capture_enabled": false,
+  "runtime_error_count": 2,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

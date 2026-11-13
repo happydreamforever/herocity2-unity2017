@@ -1,0 +1,55 @@
+{
+  "status": "finished",
+  "project": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110",
+  "steps": [
+    {
+      "method": "HeroCity2017Audit.RecheckAssets",
+      "pid": 3488637,
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017SceneAudit.Run",
+      "pid": 3490152,
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentPlayerOnly",
+      "pid": 3491187,
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchReleasePlayerOnly",
+      "pid": 3492328,
+      "exit_code": 0
+    }
+  ],
+  "promoted": true,
+  "changed": [
+    "Assets/Scripts/AudioManager/AudioManagerControl.cs",
+    "Assets/Scripts/Business/Modules/SceneControl.cs",
+    "Assets/Scripts/Business/PVE/PVEAnimationController.cs",
+    "Assets/Scripts/UI/HeroTower/LoopTimer.cs",
+    "Assets/Scripts/UI/Loading/LoadingControl.cs",
+    "Assets/Scripts/UI/UIControl/InitGame.cs"
+  ],
+  "added": [
+    "Assets/Scripts/Main/MigrationRuntimeLog.cs.meta",
+    "Assets/Scripts/Main/MigrationRuntimeLog.cs"
+  ],
+  "missing": [],
+  "unexpected": [],
+  "synchronized_sha256": {
+    "Assets/Scripts/AudioManager/AudioManagerControl.cs": "166dbe7002c887d9da091221fa0dfa58ffa36ea9485686e38730d79c80e0c0f8",
+    "Assets/Scripts/Business/Modules/SceneControl.cs": "88cb1d99430f577e2fc88874fa32e485fd845cf97bbb27ed9908c7c6de450a0d",
+    "Assets/Scripts/Business/PVE/PVEAnimationController.cs": "30e9bba9e4e144c3651786068e6e5849020b92a49d6196a8b128d56ee48c2bbc",
+    "Assets/Scripts/Main/MigrationRuntimeLog.cs": "d7f9f9406f0f5617986f40a62a771a853d72b79e9d377fa24c5250bdf340398b",
+    "Assets/Scripts/Main/MigrationRuntimeLog.cs.meta": "c6a583b1b3b85fe824c7d3fac728c2d110cd03170b3597b2d99712b58a2e0e67",
+    "Assets/Scripts/UI/HeroTower/LoopTimer.cs": "aa52675aecd6a5857577fb45c52af82a14c41057ad44860651e5c427f47ad9ab",
+    "Assets/Scripts/UI/Loading/LoadingControl.cs": "dfc61adb0f2207d02979d36b3977b49a3a1fcde6bcf98840847f5af9588f5731",
+    "Assets/Scripts/UI/UIControl/InitGame.cs": "c73752acef681aa8fed8b95f1d1125132039bafc86ded40e76bd7fa0e415f8fe"
+  },
+  "exit_code": 0,
+  "output": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/StandaloneWindows64",
+  "runtime_verification": "pending",
+  "elapsed_seconds": 2019.7
+}

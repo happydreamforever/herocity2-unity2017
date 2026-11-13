@@ -1,0 +1,4025 @@
+{
+  "source": "/home/dev/codes/coh/coh2/coh2/extracted/full/fwd/HC2_neiwang/HeroCity2_Data/resources.assets",
+  "script_payloads_decoded": false,
+  "rows": [
+    {
+      "path": "AudioManager",
+      "scripts": [
+        {
+          "script": "AudioManagerControl",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 737
+          },
+          "object_id": 11193
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel",
+      "scripts": [
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 11393
+        },
+        {
+          "script": "SendMessageOfHeroPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 609
+          },
+          "object_id": 11507
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Backgroud",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11610
+        },
+        {
+          "script": "UIDragObject",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 852
+          },
+          "object_id": 11705
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/BgBorder",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12877
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/BgBorderLeft",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11790
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Bracers",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 15267
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Bracers/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15305
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Bracers/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 14147
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Bracers/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14183
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Weapon",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 15280
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Weapon/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15292
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Weapon/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 13964
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Weapon/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14004
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Ring",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 14077
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Ring/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14247
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Ring/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 13756
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Ring/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13798
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Necklace",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 13713
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Necklace/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13883
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Necklace/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 13533
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Necklace/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13579
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Helm",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 13231
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Helm/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13437
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Helm/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 13004
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Helm/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13063
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Clothes",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 14619
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Clothes/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13485
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Clothes/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 15378
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Equipments/Clothes/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13388
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Buttons/CloseBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 12746
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 12679
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Buttons/CloseBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12813
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Buttons/FireBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 13177
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 12941
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Buttons/FireBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13337
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/Buttons/FireBtn/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13285
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/StrAttack",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 11870
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/AttackBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11951
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/AttackLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12030
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12611
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/DefenseBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12108
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/StrDefense",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12184
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/DefenseLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12258
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/Title",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12329
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/StrCommand",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12401
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/CommandBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12473
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/BattleAttribute/CommandLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12543
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Name",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14645
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Level/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14740
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Level/StrLevel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14763
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Level/LabelBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14786
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/NameBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13624
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Race/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14870
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Race/StrRace",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14890
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Race/LabelBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14911
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item2/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15076
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item2/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15092
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item2/Str",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15060
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item1/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14990
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item1/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15026
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item1/Str",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15009
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item0/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14952
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item0/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14971
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Item0/Str",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14931
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Title",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15043
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/AttributePart/Specialty/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15108
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList",
+      "scripts": [
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 15155
+        },
+        {
+          "script": "UIDraggablePanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 461
+          },
+          "object_id": 15139
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList/UIGrid",
+      "scripts": [
+        {
+          "script": "UIGrid",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 354
+          },
+          "object_id": 14540
+        },
+        {
+          "script": "HeroListManager",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 532
+          },
+          "object_id": 15213
+        },
+        {
+          "script": null,
+          "script_pointer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "object_id": 15241
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList/HeroPrefab",
+      "scripts": [
+        {
+          "script": "UICheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 840
+          },
+          "object_id": 14593
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 14567
+        },
+        {
+          "script": "UIDragPanelContents",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 1009
+          },
+          "object_id": 15185
+        },
+        {
+          "script": "UIHero",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 179
+          },
+          "object_id": 15227
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList/HeroPrefab/Border",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15199
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList/HeroPrefab/Mask",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14483
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList/HeroPrefab/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15171
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList/HeroPrefab/Status",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14512
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroList/HeroPrefab/Border",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13668
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroPortrait/BgBorder",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14670
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroPortrait/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14695
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/HeroPortrait/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14717
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/ExpProgress",
+      "scripts": [
+        {
+          "script": "UISlider",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 51
+          },
+          "object_id": 14808
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/ExpProgress/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14851
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/ExpProgress/Foreground",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14830
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/ExpProgress/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13121
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/UpArrow",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 14216
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 14113
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/UpArrow/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14277
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/DownArrow",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 13924
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 14041
+        }
+      ]
+    },
+    {
+      "path": "HeroPanel/DownArrow/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13842
+        }
+      ]
+    },
+    {
+      "path": "HumanGameObject",
+      "scripts": [
+        {
+          "script": "CityControl",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 44
+          },
+          "object_id": 11571
+        }
+      ]
+    },
+    {
+      "path": "HumanGameObject/City/CityBG",
+      "scripts": [
+        {
+          "script": null,
+          "script_pointer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "object_id": 11671
+        }
+      ]
+    },
+    {
+      "path": "HumanGameObject/City/Camera",
+      "scripts": [
+        {
+          "script": "DragRecognizer",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 157
+          },
+          "object_id": 11457
+        },
+        {
+          "script": "TBPan",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 393
+          },
+          "object_id": 11191
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel",
+      "scripts": [
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 12069
+        },
+        {
+          "script": null,
+          "script_pointer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "object_id": 12147
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackBG",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11991
+        },
+        {
+          "script": "UIDragObject",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 852
+          },
+          "object_id": 11443
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackTitle",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 11910
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackBtns/CloseBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 11748
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackBtns/CloseBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11830
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackBtns/BuZhenBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12295
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackBtns/BuZhenBtn/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12222
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackBtns/TuJianBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11657
+        }
+      ]
+    },
+    {
+      "path": "barracksPanel/BarrackBtns/TuJianBtn/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 11557
+        }
+      ]
+    },
+    {
+      "path": "DeathGameObject",
+      "scripts": [
+        {
+          "script": "CityControl",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 44
+          },
+          "object_id": 11669
+        }
+      ]
+    },
+    {
+      "path": "DeathGameObject/City/CityBG",
+      "scripts": [
+        {
+          "script": null,
+          "script_pointer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "object_id": 11189
+        }
+      ]
+    },
+    {
+      "path": "DeathGameObject/City/Camera",
+      "scripts": [
+        {
+          "script": "DragRecognizer",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 157
+          },
+          "object_id": 11569
+        },
+        {
+          "script": "TBPan",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 393
+          },
+          "object_id": 11455
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel",
+      "scripts": [
+        {
+          "script": "SendMessageOfMagicTower",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 222
+          },
+          "object_id": 13845
+        },
+        {
+          "script": "InitToMagicTower",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 560
+          },
+          "object_id": 13886
+        },
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 14007
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/CurSkillIcon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12034
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/EquipSkill0",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13927
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/FitOutSkillBarBack0",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12405
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/EquipSkill",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14044
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/MagicTowerBack0",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12333
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/CloseMagicPanel",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 13671
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 13627
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/CloseMagicPanel/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13967
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/MagicTowerBack2",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13801
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUp",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 12881
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 12817
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUp/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12945
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/PromptLabel1",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13288
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelLabel1",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13066
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillBarBack0",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12477
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillBarBack",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12615
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/FitOutSkillBarBack",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11955
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillBarLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12683
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/FitOutSkillBarLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12547
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12750
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/crystalLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13536
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/WoodLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13440
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/Gold",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11616
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/crystal",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11514
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/GoldLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13582
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/OreLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13488
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/TitleOfNobility",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 11401
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/Ore",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11710
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelUpNeed/Wood",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11794
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/MagicTowerBack",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13716
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/MagicTowerTitlePic",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12262
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/MagicTowerTitle",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 12188
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/Division",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12112
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/CurSkillIconBack",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13391
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/SkillLevelBack",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13180
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/MagicTowerBack1",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11874
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/Direction",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13234
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/PromptLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13340
+        }
+      ]
+    },
+    {
+      "path": "MagicTowerPanel/PromptLabel0",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14080
+        }
+      ]
+    },
+    {
+      "path": "BrutehoodGameObject",
+      "scripts": [
+        {
+          "script": "CityControl",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 44
+          },
+          "object_id": 11668
+        }
+      ]
+    },
+    {
+      "path": "BrutehoodGameObject/City/CityBG",
+      "scripts": [
+        {
+          "script": null,
+          "script_pointer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "object_id": 11568
+        }
+      ]
+    },
+    {
+      "path": "BrutehoodGameObject/City/Camera",
+      "scripts": [
+        {
+          "script": "DragRecognizer",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 157
+          },
+          "object_id": 11454
+        },
+        {
+          "script": "TBPan",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 393
+          },
+          "object_id": 11188
+        }
+      ]
+    },
+    {
+      "path": "WorldMap",
+      "scripts": [
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 12779
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/bg",
+      "scripts": [
+        {
+          "script": "UITexture",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 943
+          },
+          "object_id": 11439
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/closeBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 12712
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/closeBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12644
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/item/item",
+      "scripts": [
+        {
+          "script": "UIDragObject",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 852
+          },
+          "object_id": 12575
+        },
+        {
+          "script": "UITexture",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 943
+          },
+          "object_id": 11553
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/item/lock",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12505
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/leftBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 12434
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/leftBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12363
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/missionItem",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12291
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/miniMapDa",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12218
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/rightBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 12143
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/rightBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12065
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/returnBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 11987
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/returnBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11906
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/title/bg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11826
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/title/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 11744
+        }
+      ]
+    },
+    {
+      "path": "WorldMap/miniMap",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11653
+        }
+      ]
+    },
+    {
+      "path": "EidolonGameObject",
+      "scripts": [
+        {
+          "script": "CityControl",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 44
+          },
+          "object_id": 11670
+        }
+      ]
+    },
+    {
+      "path": "EidolonGameObject/City/CityBG",
+      "scripts": [
+        {
+          "script": null,
+          "script_pointer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "object_id": 11190
+        }
+      ]
+    },
+    {
+      "path": "EidolonGameObject/City/Camera",
+      "scripts": [
+        {
+          "script": "DragRecognizer",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 157
+          },
+          "object_id": 11570
+        },
+        {
+          "script": "TBPan",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 393
+          },
+          "object_id": 11456
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel",
+      "scripts": [
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 15569
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backgroud",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15524
+        },
+        {
+          "script": "UIDragObject",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 852
+          },
+          "object_id": 11506
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/mask",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11392
+        },
+        {
+          "script": "UIStretch",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 38
+          },
+          "object_id": 15509
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DraggablePanel",
+      "scripts": [
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 15212
+        },
+        {
+          "script": "UIDraggablePanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 461
+          },
+          "object_id": 15226
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DraggablePanel/Backpack",
+      "scripts": [
+        {
+          "script": "UIBackpack",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 576
+          },
+          "object_id": 15240
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DraggablePanel/Backpack/BackpackItem",
+      "scripts": [
+        {
+          "script": "UIBackpackItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 414
+          },
+          "object_id": 15254
+        },
+        {
+          "script": "UIButtonScale",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 819
+          },
+          "object_id": 15266
+        },
+        {
+          "script": "UIDragPanelContents",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 1009
+          },
+          "object_id": 15279
+        },
+        {
+          "script": "UIEventListener",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 940
+          },
+          "object_id": 15291
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DraggablePanel/Backpack/BackpackItem/Background",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 15304
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DraggablePanel/Backpack/BackpackItem/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15317
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DraggablePanel/Backpack/BackpackItem/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15328
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DraggablePanel/Backpack/BackpackItem/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 15339
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox0",
+      "scripts": [
+        {
+          "script": "UICheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 840
+          },
+          "object_id": 15377
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15387
+        },
+        {
+          "script": "BackpackCheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 794
+          },
+          "object_id": 15395
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox0/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15411
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox0/Checkmark",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15403
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox0/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15419
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox1",
+      "scripts": [
+        {
+          "script": "UICheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 840
+          },
+          "object_id": 15427
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15434
+        },
+        {
+          "script": "BackpackCheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 794
+          },
+          "object_id": 15441
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox1/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15455
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox1/Checkmark",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15448
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox1/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15462
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox2",
+      "scripts": [
+        {
+          "script": "UICheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 840
+          },
+          "object_id": 15468
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15474
+        },
+        {
+          "script": "BackpackCheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 794
+          },
+          "object_id": 15481
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox2/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15491
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox2/Checkmark",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15486
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/CategoryItems/Checkbox2/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15496
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/BgInsideBorder",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15533
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/ClearButton",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 15536
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15539
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/ClearButton/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15542
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/ClearButton/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15545
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/DivideLine",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15548
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/SumLabel/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15564
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/SumLabel/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15349
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Backpack/SumLabel/Sprite (LabelBg)",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15567
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/CloseButton",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 15551
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15554
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/CloseButton/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15557
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/BgBorderRight",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11609
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/BgBorderLeft",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11704
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Bracers",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 11789
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Bracers/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11950
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Bracers/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 12029
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Bracers/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 11869
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Weapon",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 12107
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Weapon/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12257
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Weapon/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 12328
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Weapon/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12183
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Ring",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 12400
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Ring/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12542
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Ring/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 12610
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Ring/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12472
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Necklace",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 12678
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Necklace/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12812
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Necklace/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 12876
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Necklace/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 12745
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Helm",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 12940
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Helm/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13062
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Helm/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 13120
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Helm/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13003
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Clothes",
+      "scripts": [
+        {
+          "script": "UIEquipmentItem",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 473
+          },
+          "object_id": 13176
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Clothes/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13284
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Clothes/Border",
+      "scripts": [
+        {
+          "script": "UISlicedSprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 849
+          },
+          "object_id": 13336
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Equipments/Clothes/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13230
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/SetMagicBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 15368
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15359
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/SetMagicBtn/FixZ/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15198
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/SetMagicBtn/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15500
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/FireBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 13436
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 13387
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/FireBtn/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13484
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/FireBtn/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15503
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/SetFightBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 13532
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 13578
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/SetFightBtn/FixZ/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13623
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/SetFightBtn/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13667
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/ArrangeArmyBtn",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 15521
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15518
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/ArrangeArmyBtn/FixZ/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15515
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/Buttons/ArrangeArmyBtn/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15512
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/StrAttack",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13712
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/AttackBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13755
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/AttackLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13797
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13841
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/DefenseBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 13882
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/StrDefense",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13923
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/DefenseLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 13963
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/Title",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14003
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/StrCommand",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14040
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/CommandBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14076
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/BattleAttribute/CommandLabel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14112
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Name",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14146
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Level/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14182
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Level/StrLevel",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14215
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Level/LabelBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14246
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/NameBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14276
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Race/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14306
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Race/StrRace",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14335
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Race/LabelBg",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14365
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item2/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14395
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item2/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14424
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item2/Str",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14453
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item1/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14482
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item1/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14511
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item1/Str",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14539
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item0/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14566
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item0/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14592
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Item0/Str",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14618
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Title",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15506
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14669
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/AttributePart/Specialty/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 14644
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList",
+      "scripts": [
+        {
+          "script": "UIPanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 334
+          },
+          "object_id": 14694
+        },
+        {
+          "script": "UIDraggablePanel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 461
+          },
+          "object_id": 14716
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList/UIGrid",
+      "scripts": [
+        {
+          "script": "UIGrid",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 354
+          },
+          "object_id": 14739
+        },
+        {
+          "script": "HeroListManager",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 532
+          },
+          "object_id": 14762
+        },
+        {
+          "script": null,
+          "script_pointer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "object_id": 14785
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList/HeroPrefab",
+      "scripts": [
+        {
+          "script": "UICheckbox",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 840
+          },
+          "object_id": 14807
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 14829
+        },
+        {
+          "script": "UIDragPanelContents",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 1009
+          },
+          "object_id": 14850
+        },
+        {
+          "script": "UIHero",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 179
+          },
+          "object_id": 14869
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList/HeroPrefab/Border",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14889
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList/HeroPrefab/Mask",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14910
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList/HeroPrefab/Icon",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14930
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList/HeroPrefab/Status",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14951
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroList/HeroPrefab/Border",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14970
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroPortrait/BgBorder",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 14989
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroPortrait/Icon",
+      "scripts": [
+        {
+          "script": "UITexture",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 943
+          },
+          "object_id": 15008
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/HeroPortrait/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15025
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/ExpProgress",
+      "scripts": [
+        {
+          "script": "UISlider",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 51
+          },
+          "object_id": 15042
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/ExpProgress/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15075
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/ExpProgress/Foreground",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15059
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/ExpProgress/Label",
+      "scripts": [
+        {
+          "script": "UILabel",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 174
+          },
+          "object_id": 15091
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/UpArrow",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 15107
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15123
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/UpArrow/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15138
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/DownArrow",
+      "scripts": [
+        {
+          "script": "UIImageButton",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 731
+          },
+          "object_id": 15154
+        },
+        {
+          "script": "UIButtonSound",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 536
+          },
+          "object_id": 15170
+        }
+      ]
+    },
+    {
+      "path": "HeroBackpackPanel/Hero/DownArrow/Background",
+      "scripts": [
+        {
+          "script": "UISprite",
+          "script_pointer": {
+            "m_FileID": 4,
+            "m_PathID": 997
+          },
+          "object_id": 15184
+        }
+      ]
+    }
+  ]
+}

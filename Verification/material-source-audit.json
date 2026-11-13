@@ -1,0 +1,102 @@
+{
+    "rows": [
+        {
+            "asset": "Assets/Object/Effects/Material/SacredTreat/SacredTreat_07.mat",
+            "name": "SacredTreat_07",
+            "shader": "Effect/Additive",
+            "properties": [
+                "_TintColor",
+                "_MainTex"
+            ]
+        },
+        {
+            "asset": "Assets/Object/Effects/Material/constraint/constraint_09.mat",
+            "name": "constraint_09",
+            "shader": "Effect/Additive",
+            "properties": [
+                "_TintColor",
+                "_MainTex"
+            ]
+        },
+        {
+            "asset": "Assets/Object/Effects/Material/constraint/constraint_10.mat",
+            "name": "constraint_10",
+            "shader": "Effect/Additive",
+            "properties": [
+                "_TintColor",
+                "_MainTex"
+            ]
+        },
+        {
+            "asset": "Assets/Object/Effects/Material/effect_ChuanSong/ChuanSong_3.mat",
+            "name": "ChuanSong_3",
+            "shader": "Effect/Additive",
+            "properties": [
+                "_TintColor",
+                "_MainTex"
+            ]
+        },
+        {
+            "asset": "Assets/Object/Effects/Material/effect_shengjichenggong/Mask.mat",
+            "name": "Mask",
+            "shader": "Effect/Additive",
+            "properties": [
+                "_TintColor",
+                "_MainTex"
+            ]
+        },
+        {
+            "asset": "Assets/Object/Effects/Material/effect_zhaohuanfenghuang/effect_zhaohuanfenghuang_01.mat",
+            "name": "effect_zhaohuanfenghuang_01",
+            "shader": "Effect/Additive",
+            "properties": [
+                "_TintColor",
+                "_MainTex"
+            ]
+        },
+        {
+            "asset": "Assets/Object/Effects/Material/frozen/frozen_03.mat",
+            "name": "frozen_03",
+            "shader": "Effect/TransparentRim",
+            "properties": [
+                "_RimColor",
+                "_InnerColor",
+                "_InnerColorPower",
+                "_RimPower",
+                "_AlphaPower",
+                "_AllPower"
+            ]
+        },
+        {
+            "asset": "Assets/Objects/Terrain/Materials/Plane.mat",
+            "name": "Plane",
+            "shader": "Legacy Shaders/Transparent/Cutout/Soft Edge Unlit",
+            "properties": [
+                "_Color",
+                "_MainTex",
+                "_Cutoff"
+            ]
+        },
+        {
+            "asset": "Assets/Objects/Tiles/Materials/tile1.mat",
+            "name": "tile1",
+            "shader": "SnailMobile/Transparent-Cutout-Unlit",
+            "properties": [
+                "_Color",
+                "_MainTex",
+                "_Cutoff"
+            ]
+        },
+        {
+            "asset": "Assets/Objects/Tiles/Materials/tile2.mat",
+            "name": "tile2",
+            "shader": "SnailMobile/Transparent-Cutout-Unlit",
+            "properties": [
+                "_Color",
+                "_MainTex",
+                "_Cutoff"
+            ]
+        }
+    ],
+    "errors": []
+}

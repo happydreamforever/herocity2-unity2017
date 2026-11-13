@@ -1,0 +1,560 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: GuideAtlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: b67f3e25bda58164fa1edbc3d5dcccbe, type: 2}
+  sprites:
+  - name: hero_xinshouyindao_01
+    outer:
+      serializedVersion: 2
+      x: 901
+      y: 376
+      width: 104
+      height: 136
+    inner:
+      serializedVersion: 2
+      x: 901
+      y: 376
+      width: 104
+      height: 136
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_xinshouyindao_00
+    outer:
+      serializedVersion: 2
+      x: 388
+      y: 339
+      width: 512
+      height: 173
+    inner:
+      serializedVersion: 2
+      x: 523
+      y: 369
+      width: 242
+      height: 113
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_xinshouyindao_02
+    outer:
+      serializedVersion: 2
+      x: 388
+      y: 236
+      width: 102
+      height: 102
+    inner:
+      serializedVersion: 2
+      x: 406
+      y: 254
+      width: 66
+      height: 66
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_xinshouyindao_03
+    outer:
+      serializedVersion: 2
+      x: 794
+      y: 103
+      width: 214
+      height: 33
+    inner:
+      serializedVersion: 2
+      x: 794
+      y: 103
+      width: 214
+      height: 33
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_xinshouyindao_06
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 107
+      width: 387
+      height: 405
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 107
+      width: 387
+      height: 405
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_public_015
+    outer:
+      serializedVersion: 2
+      x: 350
+      y: 76
+      width: 30
+      height: 30
+    inner:
+      serializedVersion: 2
+      x: 356
+      y: 82
+      width: 18
+      height: 18
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_4
+    outer:
+      serializedVersion: 2
+      x: 388
+      y: 135
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 388
+      y: 135
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_1
+    outer:
+      serializedVersion: 2
+      x: 388
+      y: 34
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 388
+      y: 34
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_7
+    outer:
+      serializedVersion: 2
+      x: 491
+      y: 238
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 491
+      y: 238
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_11
+    outer:
+      serializedVersion: 2
+      x: 491
+      y: 137
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 491
+      y: 137
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_12
+    outer:
+      serializedVersion: 2
+      x: 491
+      y: 36
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 491
+      y: 36
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_5
+    outer:
+      serializedVersion: 2
+      x: 592
+      y: 238
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 592
+      y: 238
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_9
+    outer:
+      serializedVersion: 2
+      x: 592
+      y: 137
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 592
+      y: 137
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_8
+    outer:
+      serializedVersion: 2
+      x: 592
+      y: 36
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 592
+      y: 36
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_10
+    outer:
+      serializedVersion: 2
+      x: 693
+      y: 238
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 693
+      y: 238
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_6
+    outer:
+      serializedVersion: 2
+      x: 794
+      y: 238
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 794
+      y: 238
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_13
+    outer:
+      serializedVersion: 2
+      x: 895
+      y: 238
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 895
+      y: 238
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_2
+    outer:
+      serializedVersion: 2
+      x: 693
+      y: 137
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 693
+      y: 137
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_0
+    outer:
+      serializedVersion: 2
+      x: 693
+      y: 36
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 693
+      y: 36
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_3
+    outer:
+      serializedVersion: 2
+      x: 794
+      y: 137
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 794
+      y: 137
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: icon_yindaokuang_14
+    outer:
+      serializedVersion: 2
+      x: 895
+      y: 137
+      width: 100
+      height: 100
+    inner:
+      serializedVersion: 2
+      x: 895
+      y: 137
+      width: 100
+      height: 100
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hdt
+    outer:
+      serializedVersion: 2
+      x: 794
+      y: 38
+      width: 64
+      height: 64
+    inner:
+      serializedVersion: 2
+      x: 802
+      y: 46
+      width: 48
+      height: 48
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_skip_over_12
+    outer:
+      serializedVersion: 2
+      x: 901
+      y: 339
+      width: 112
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 901
+      y: 339
+      width: 112
+      height: 36
+    rotated: 0
+    paddingLeft: .0446428582
+    paddingRight: .0267857146
+    paddingTop: .055555556
+    paddingBottom: .055555556
+  - name: hero_skip_up_13
+    outer:
+      serializedVersion: 2
+      x: 859
+      y: 66
+      width: 112
+      height: 36
+    inner:
+      serializedVersion: 2
+      x: 859
+      y: 66
+      width: 112
+      height: 36
+    rotated: 0
+    paddingLeft: .0446428582
+    paddingRight: .0267857146
+    paddingTop: .055555556
+    paddingBottom: .055555556
+  - name: hero_xinshouyindao_24 (1)
+    outer:
+      serializedVersion: 2
+      x: 859
+      y: 22
+      width: 38
+      height: 43
+    inner:
+      serializedVersion: 2
+      x: 859
+      y: 22
+      width: 38
+      height: 43
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_xinshouyindao_24 (2)
+    outer:
+      serializedVersion: 2
+      x: 350
+      y: 48
+      width: 22
+      height: 27
+    inner:
+      serializedVersion: 2
+      x: 350
+      y: 48
+      width: 22
+      height: 27
+    rotated: 0
+    paddingLeft: .363636374
+    paddingRight: .363636374
+    paddingTop: .296296299
+    paddingBottom: .296296299
+  - name: hero_xinshouyindao_34
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 2
+      width: 174
+      height: 104
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 2
+      width: 174
+      height: 104
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: hero_xinshouyindao_35
+    outer:
+      serializedVersion: 2
+      x: 175
+      y: 10
+      width: 174
+      height: 96
+    inner:
+      serializedVersion: 2
+      x: 175
+      y: 10
+      width: 174
+      height: 96
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: .0833333358
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

@@ -1,0 +1,28 @@
+{
+  "status": "interrupted",
+  "project": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110",
+  "target": "StandaloneWindows64",
+  "launcher_pid": 3264867,
+  "steps": [
+    {
+      "method": "HeroCity2017Recovery.RestoreSiegeWallShaders",
+      "pid": 3264873,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-siege-graph-StandaloneWindows64-20261112-process-0.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017SiegeWallAudit.Run",
+      "pid": 3275913,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-siege-graph-StandaloneWindows64-20261112-process-1.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentSiegeWallRepair",
+      "pid": 3277290,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-siege-graph-StandaloneWindows64-20261112-process-2.log",
+      "exit_code": -15
+    }
+  ],
+  "exit_code": -15,
+  "elapsed_seconds": 687.5
+}

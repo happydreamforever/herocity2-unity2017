@@ -1,0 +1,236 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: zhangjiekaiqiAtlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: fac52ad20c0c7d8478156925f13da2b9, type: 2}
+  sprites:
+  - name: 0_00009
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 824
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 824
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00000
+    outer:
+      serializedVersion: 2
+      x: 501
+      y: 824
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 501
+      y: 824
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00006
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 623
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 623
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00005
+    outer:
+      serializedVersion: 2
+      x: 501
+      y: 623
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 501
+      y: 623
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00004
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 422
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 422
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00002
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 221
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 221
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00003
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 20
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 20
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00001
+    outer:
+      serializedVersion: 2
+      x: 501
+      y: 422
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 501
+      y: 422
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00008
+    outer:
+      serializedVersion: 2
+      x: 501
+      y: 221
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 501
+      y: 221
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  - name: 0_00007
+    outer:
+      serializedVersion: 2
+      x: 501
+      y: 20
+      width: 500
+      height: 200
+    inner:
+      serializedVersion: 2
+      x: 501
+      y: 20
+      width: 500
+      height: 200
+    rotated: 0
+    paddingLeft: 0
+    paddingRight: 0
+    paddingTop: 0
+    paddingBottom: 0
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

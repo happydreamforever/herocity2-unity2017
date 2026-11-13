@@ -1,0 +1,674 @@
+{
+  "rows": [
+    {
+      "guid": "06e6657a171affc48b617b7448f14dc7",
+      "canonical": "Assets/MigrationSources/51af390b3269/effect_kanji.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_kanji.prefab",
+      "canonical_objects": 37,
+      "archived_objects": 37,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "15e73d3215d334e42856f4d4c613272f",
+      "canonical": "Assets/MigrationSources/7bed407b3339/effect_JingLingLong.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_JingLingLong.prefab",
+      "canonical_objects": 19,
+      "archived_objects": 19,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "18a56e10a434105489d759bc182e1dc8",
+      "canonical": "Assets/MigrationSources/fb17d1fe0853/effects_purifylight.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_PurifyLight.prefab",
+      "canonical_objects": 42,
+      "archived_objects": 42,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100000:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_purifylight",
+          "archive": "Effects_PurifyLight"
+        }
+      ]
+    },
+    {
+      "guid": "1ca085d5c90096746b7de1af8c014c68",
+      "canonical": "Assets/Object/Effects/Material/effect_yanjiumofa/effect_yanjiumofa_move.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_yanjiumofa_move.prefab",
+      "canonical_objects": 13,
+      "archived_objects": 13,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "20bf0eef5531bdf4db2dc1003643ea5e",
+      "canonical": "Assets/MigrationSources/a86e0ef6aba8/effects_magicattacked_1.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_MagicAttacked_1.prefab",
+      "canonical_objects": 25,
+      "archived_objects": 25,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100010:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_magicattacked_1",
+          "archive": "Effects_MagicAttacked_1"
+        },
+        {
+          "path": "19800004:198/ShapeModule/type",
+          "issue": "value",
+          "canonical": 1,
+          "archive": 0
+        }
+      ]
+    },
+    {
+      "guid": "2d971295c2296ba4c81becb5bd2d1a95",
+      "canonical": "Assets/MigrationSources/b9a069ecf372/effect_bimeng.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_bimeng.prefab",
+      "canonical_objects": 22,
+      "archived_objects": 22,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "4bb34c1c2ea4066428dc560367cf4dfd",
+      "canonical": "Assets/MigrationSources/22ff9317cb49/effects_magicattacked_2.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_MagicAttacked_2.prefab",
+      "canonical_objects": 25,
+      "archived_objects": 25,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100000:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_magicattacked_2",
+          "archive": "Effects_MagicAttacked_2"
+        },
+        {
+          "path": "19800000:198/ShapeModule/type",
+          "issue": "value",
+          "canonical": 1,
+          "archive": 0
+        }
+      ]
+    },
+    {
+      "guid": "50f5be61e917228458f9c7d058e6e345",
+      "canonical": "Assets/MigrationSources/d363fa022305/effects_entanglingroots.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_EntanglingRoots.prefab",
+      "canonical_objects": 111,
+      "archived_objects": 111,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100022:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_entanglingroots",
+          "archive": "Effects_EntanglingRoots"
+        }
+      ]
+    },
+    {
+      "guid": "5aefe8312554db34c939dd8104d37c1c",
+      "canonical": "Assets/MigrationSources/73017a4fbb38/effect_zhanji.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_zhanji.prefab",
+      "canonical_objects": 31,
+      "archived_objects": 31,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "668f35d1594255c489a9ed4d8794af64",
+      "canonical": "Assets/MigrationSources/c378b1b51de4/effects_reducedefense.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_ReduceDefense.prefab",
+      "canonical_objects": 22,
+      "archived_objects": 22,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100002:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_reducedefense",
+          "archive": "Effects_ReduceDefense"
+        },
+        {
+          "path": "19800000:198/InitialModule/startSpeed/scalar",
+          "issue": "value",
+          "canonical": 3,
+          "archive": 2
+        }
+      ]
+    },
+    {
+      "guid": "6ebff736959984044a014eb28e7dbfa1",
+      "canonical": "Assets/MigrationSources/f22cc502624d/effect_luanzhan.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_luanzhan.prefab",
+      "canonical_objects": 96,
+      "archived_objects": 96,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "76e8a6503b317ab458e8172a7b61e6d2",
+      "canonical": "Assets/MigrationSources/2a028ee48f88/effects_blindingattack.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_BlindingAttack.prefab",
+      "canonical_objects": 11,
+      "archived_objects": 11,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100002:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_blindingattack",
+          "archive": "Effects_BlindingAttack"
+        },
+        {
+          "path": "19800000:198/ForceModule/x/scalar",
+          "issue": "value",
+          "canonical": 2,
+          "archive": -2
+        },
+        {
+          "path": "19800000:198/ForceModule/y/scalar",
+          "issue": "value",
+          "canonical": 5,
+          "archive": 3
+        },
+        {
+          "path": "19800000:198/ForceModule/z/scalar",
+          "issue": "value",
+          "canonical": 2,
+          "archive": -2
+        },
+        {
+          "path": "19800000:198/RotationModule/curve/scalar",
+          "issue": "value",
+          "canonical": 6.28318501,
+          "archive": -6.283185
+        },
+        {
+          "path": "19800000:198/ShapeModule/type",
+          "issue": "value",
+          "canonical": 7,
+          "archive": 4
+        },
+        {
+          "path": "19800002:198/ForceModule/x/scalar",
+          "issue": "value",
+          "canonical": 2,
+          "archive": -2
+        },
+        {
+          "path": "19800002:198/ForceModule/y/scalar",
+          "issue": "value",
+          "canonical": 5,
+          "archive": 3
+        },
+        {
+          "path": "19800002:198/ForceModule/z/scalar",
+          "issue": "value",
+          "canonical": 2,
+          "archive": -2
+        },
+        {
+          "path": "19800002:198/RotationModule/curve/scalar",
+          "issue": "value",
+          "canonical": 6.28318501,
+          "archive": -6.283185
+        },
+        {
+          "path": "19800002:198/ShapeModule/type",
+          "issue": "value",
+          "canonical": 7,
+          "archive": 4
+        }
+      ]
+    },
+    {
+      "guid": "8acc373e28fce6f41adfd6e956079b93",
+      "canonical": "Assets/Resources/Prefabs/PVE/Effects/effect_GuangHuan.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_GuangHuan.prefab",
+      "canonical_objects": 18,
+      "archived_objects": 18,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "400002:4/m_LocalPosition/z",
+          "issue": "value",
+          "canonical": 25,
+          "archive": 0
+        },
+        {
+          "path": "400002:4/m_LocalRotation/w",
+          "issue": "value",
+          "canonical": -0.972369909,
+          "archive": 0.92387956
+        },
+        {
+          "path": "400002:4/m_LocalRotation/x",
+          "issue": "value",
+          "canonical": 0.233445376,
+          "archive": 0.3826835
+        }
+      ]
+    },
+    {
+      "guid": "8fd956837985ad84eb76af9abdb79d00",
+      "canonical": "Assets/Resources/Prefabs/PVE/Single/build_chuansongmen.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_ChuanSong.prefab",
+      "canonical_objects": 24,
+      "archived_objects": 24,
+      "object_ids_match": false,
+      "common_field_differences": [
+        {
+          "path": "400000:4/m_LocalPosition/x",
+          "issue": "value",
+          "canonical": -0.139360294,
+          "archive": -1.6500692
+        },
+        {
+          "path": "400000:4/m_LocalPosition/y",
+          "issue": "value",
+          "canonical": 16.5189819,
+          "archive": 4.1431274
+        },
+        {
+          "path": "400002:4/m_LocalPosition/x",
+          "issue": "value",
+          "canonical": -7.70277596,
+          "archive": 0
+        },
+        {
+          "path": "400002:4/m_LocalPosition/y",
+          "issue": "value",
+          "canonical": -59.315567,
+          "archive": -16
+        },
+        {
+          "path": "400004:4/m_LocalPosition/x",
+          "issue": "value",
+          "canonical": -2.30914593,
+          "archive": -0.40411758
+        },
+        {
+          "path": "400004:4/m_LocalPosition/y",
+          "issue": "value",
+          "canonical": 16.1032486,
+          "archive": 5.655678
+        },
+        {
+          "path": "400004:4/m_LocalScale/x",
+          "issue": "value",
+          "canonical": 0.889999986,
+          "archive": 0.25
+        },
+        {
+          "path": "400004:4/m_LocalScale/y",
+          "issue": "value",
+          "canonical": 1.78036904,
+          "archive": 0.5
+        },
+        {
+          "path": "400004:4/m_LocalScale/z",
+          "issue": "value",
+          "canonical": 0.889999986,
+          "archive": 0.45
+        },
+        {
+          "path": "400006:4/m_LocalPosition/y",
+          "issue": "value",
+          "canonical": 14.5679016,
+          "archive": 6
+        },
+        {
+          "path": "400008:4/m_LocalRotation/w",
+          "issue": "value",
+          "canonical": 7.12148964e-15,
+          "archive": 1
+        },
+        {
+          "path": "400008:4/m_LocalRotation/x",
+          "issue": "value",
+          "canonical": 1,
+          "archive": 0
+        },
+        {
+          "path": "400010:4/m_LocalScale/x",
+          "issue": "value",
+          "canonical": 3,
+          "archive": 1
+        },
+        {
+          "path": "400010:4/m_LocalScale/y",
+          "issue": "value",
+          "canonical": 3,
+          "archive": 1
+        },
+        {
+          "path": "400010:4/m_LocalScale/z",
+          "issue": "value",
+          "canonical": 3,
+          "archive": 1
+        },
+        {
+          "path": "100008:1/m_Component",
+          "issue": "array-length",
+          "canonical": 2,
+          "archive": 1
+        },
+        {
+          "path": "100008:1/m_Name",
+          "issue": "value",
+          "canonical": "build_chuansongmen",
+          "archive": "effect_ChuanSong"
+        },
+        {
+          "path": "100010:1/m_Component",
+          "issue": "array-length",
+          "canonical": 3,
+          "archive": 4
+        },
+        {
+          "path": "19800000:198/InitialModule/startSize",
+          "issue": "value",
+          "canonical": 120,
+          "archive": 30
+        },
+        {
+          "path": "19800002:198/InitialModule/startSize",
+          "issue": "value",
+          "canonical": 43,
+          "archive": 13
+        },
+        {
+          "path": "19800004:198/InitialModule/startSize/scalar",
+          "issue": "value",
+          "canonical": 6,
+          "archive": 2.5
+        },
+        {
+          "path": "19800004:198/InitialModule/startSpeed/scalar",
+          "issue": "value",
+          "canonical": 50,
+          "archive": -50
+        },
+        {
+          "path": "19800004:198/ShapeModule/radius",
+          "issue": "value",
+          "canonical": 84.184639,
+          "archive": 28.492777
+        },
+        {
+          "path": "19900000:199/m_MaxParticleSize",
+          "issue": "value",
+          "canonical": 2,
+          "archive": 0.5
+        }
+      ]
+    },
+    {
+      "guid": "95d5fc417859c3f49b1c7e65feb9d6a3",
+      "canonical": "Assets/MigrationSources/36feb82c2c2d/effects_auradefense.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_AuraDefense.prefab",
+      "canonical_objects": 27,
+      "archived_objects": 27,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100008:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_auradefense",
+          "archive": "Effects_AuraDefense"
+        },
+        {
+          "path": "19800000:198/ShapeModule/type",
+          "issue": "value",
+          "canonical": 1,
+          "archive": 0
+        }
+      ]
+    },
+    {
+      "guid": "987f73c05c073fc4ab5e9d3e00c69a75",
+      "canonical": "Assets/Resources/Prefabs/PVE/Effects/effect_chuansongdian 1.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_chuansongdian 1.prefab",
+      "canonical_objects": 28,
+      "archived_objects": 28,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "400006:4/m_LocalRotation/w",
+          "issue": "value",
+          "canonical": 0.984807789,
+          "archive": 1
+        },
+        {
+          "path": "400006:4/m_LocalRotation/x",
+          "issue": "value",
+          "canonical": -0.173648193,
+          "archive": 0
+        },
+        {
+          "path": "400006:4/m_LocalScale/x",
+          "issue": "value",
+          "canonical": 27,
+          "archive": 1
+        },
+        {
+          "path": "400006:4/m_LocalScale/y",
+          "issue": "value",
+          "canonical": 27,
+          "archive": 1
+        },
+        {
+          "path": "400006:4/m_LocalScale/z",
+          "issue": "value",
+          "canonical": 27,
+          "archive": 1
+        },
+        {
+          "path": "19800000:198/InitialModule/startSize",
+          "issue": "value",
+          "canonical": 130,
+          "archive": 3.8
+        },
+        {
+          "path": "19800000:198/InitialModule/startSpeed",
+          "issue": "value",
+          "canonical": 160,
+          "archive": 4
+        },
+        {
+          "path": "9500000:95/m_Avatar/fileID",
+          "issue": "value",
+          "canonical": 0,
+          "archive": 9000000
+        }
+      ]
+    },
+    {
+      "guid": "9acce3c81082f3a4e901dae26a57912a",
+      "canonical": "Assets/MigrationSources/a54258bb3694/effects_recoverlife.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_RecoverLife.prefab",
+      "canonical_objects": 37,
+      "archived_objects": 37,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100010:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_recoverlife",
+          "archive": "Effects_RecoverLife"
+        },
+        {
+          "path": "19800000:198/InitialModule/startSpeed/scalar",
+          "issue": "value",
+          "canonical": 5,
+          "archive": 3
+        },
+        {
+          "path": "9500000:95/m_Avatar/fileID",
+          "issue": "value",
+          "canonical": 0,
+          "archive": 9000000
+        },
+        {
+          "path": "9500002:95/m_Avatar/fileID",
+          "issue": "value",
+          "canonical": 0,
+          "archive": 9000000
+        }
+      ]
+    },
+    {
+      "guid": "b5a7b5775ef58644488cd1c186b64636",
+      "canonical": "Assets/MigrationSources/151cd285ef48/effect_daji.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_daji.prefab",
+      "canonical_objects": 48,
+      "archived_objects": 48,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "ba34f95991baf2749a085d2917a5af3c",
+      "canonical": "Assets/MigrationSources/729e9a638e26/effects_reduceattack.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_ReduceAttack.prefab",
+      "canonical_objects": 33,
+      "archived_objects": 33,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100006:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_reduceattack",
+          "archive": "Effects_ReduceAttack"
+        },
+        {
+          "path": "19800000:198/InitialModule/startSize/scalar",
+          "issue": "value",
+          "canonical": 2,
+          "archive": 1.6
+        }
+      ]
+    },
+    {
+      "guid": "c398875e4817133498a2ecc50a28e7b5",
+      "canonical": "Assets/MigrationSources/bca3f9e93743/effect_cisha.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_cisha.prefab",
+      "canonical_objects": 18,
+      "archived_objects": 18,
+      "object_ids_match": true,
+      "common_field_differences": []
+    },
+    {
+      "guid": "c4a848a2697fdf546af2116f2ba5bccb",
+      "canonical": "Assets/MigrationSources/539d9f246e0b/effects_purge.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_Purge.prefab",
+      "canonical_objects": 33,
+      "archived_objects": 33,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100012:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_purge",
+          "archive": "Effects_Purge"
+        }
+      ]
+    },
+    {
+      "guid": "c6cae7cb7d111ad4ca674492f53b4f23",
+      "canonical": "Assets/MigrationSources/567c3ba86090/effects_torpor.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_Torpor.prefab",
+      "canonical_objects": 11,
+      "archived_objects": 11,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100004:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_torpor",
+          "archive": "Effects_Torpor"
+        }
+      ]
+    },
+    {
+      "guid": "c7482e611f5126045a2968f5564c8d38",
+      "canonical": "Assets/MigrationSources/c0af38f2b26e/effects_stabbow.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_StabBow.prefab",
+      "canonical_objects": 57,
+      "archived_objects": 57,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100012:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_stabbow",
+          "archive": "Effects_StabBow"
+        }
+      ]
+    },
+    {
+      "guid": "cb78107cf90bbbf42aaf8b89dc8dd683",
+      "canonical": "Assets/MigrationSources/85cd653ff9af/effects_magicbow.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_MagicBow.prefab",
+      "canonical_objects": 57,
+      "archived_objects": 57,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100024:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_magicbow",
+          "archive": "Effects_MagicBow"
+        }
+      ]
+    },
+    {
+      "guid": "cc76bae3efa0e69479cddb4ca03c03cf",
+      "canonical": "Assets/MigrationSources/741cbda7f1fd/effects_magicattack1.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_MagicAttack1..prefab",
+      "canonical_objects": 18,
+      "archived_objects": 18,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100008:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_magicattack1",
+          "archive": "Effects_MagicAttack1."
+        }
+      ]
+    },
+    {
+      "guid": "d56cbf689400d58498f799e996f75533",
+      "canonical": "Assets/MigrationSources/f1832a0c0f4e/effects_magicattack2.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/Effects_MagicAttack2.prefab",
+      "canonical_objects": 22,
+      "archived_objects": 22,
+      "object_ids_match": true,
+      "common_field_differences": [
+        {
+          "path": "100004:1/m_Name",
+          "issue": "value",
+          "canonical": "effects_magicattack2",
+          "archive": "Effects_MagicAttack2"
+        }
+      ]
+    },
+    {
+      "guid": "d7336d60d2ed2834bb48db5117cd93ba",
+      "canonical": "Assets/MigrationSources/95570f4ed1c9/effect_zdks.prefab",
+      "archive": "Assets/Prefabs/Effects/Skill/effect_zdks.prefab",
+      "canonical_objects": 26,
+      "archived_objects": 26,
+      "object_ids_match": true,
+      "common_field_differences": []
+    }
+  ],
+  "schema_fields_added_in_newer_versions_not_compared": true
+}

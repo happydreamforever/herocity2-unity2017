@@ -1,0 +1,117 @@
+{
+  "rows": [
+    {
+      "bundle": "CallOfArmy/effect_call.assetBundle",
+      "asset": "Assets/MigrationRecoveredBundles/84f32168e12b57a19406c78c6a438e86/effect_call.asset",
+      "guid": "84f32168e12b57a19406c78c6a438e86",
+      "main_file_id": 57,
+      "main_type": "GameObject",
+      "main_name": "effect_call",
+      "objects": 145,
+      "sha256": "c4b0042b33c5d9d8ea7d72f49574f26e0a7dc6c299b2f3e3353abe0a6b980651",
+      "unity_version": "4.1.2f1",
+      "version_string_repaired": false,
+      "font_names": []
+    },
+    {
+      "bundle": "CityWall/84EAE05FA6281FC97CC8447A988B27E.assetBundle",
+      "asset": "Assets/MigrationRecoveredBundles/6fcd6ae67ca35bb38191173b1289293f/attack.asset",
+      "guid": "6fcd6ae67ca35bb38191173b1289293f",
+      "main_file_id": 29,
+      "main_type": "GameObject",
+      "main_name": "attack",
+      "objects": 58,
+      "sha256": "781f16699efcbbde6e654218b520f338177f35b9439168c3d522b8a1798a9cfd",
+      "unity_version": "4.3.2f1",
+      "version_string_repaired": false,
+      "font_names": []
+    },
+    {
+      "bundle": "CityWall/C3FD45E4539E797F50F154DF95D3C06D.assetBundle",
+      "asset": "Assets/MigrationRecoveredBundles/81034373964c55e4a0944f8313c1763a/tsceffect.asset",
+      "guid": "81034373964c55e4a0944f8313c1763a",
+      "main_file_id": 4,
+      "main_type": "GameObject",
+      "main_name": "tsceffect",
+      "objects": 7,
+      "sha256": "9e0e20caac3100d3f802b048bdc0163c9d18bc699f97dcefe2e164d7421a0e8e",
+      "unity_version": "4.1.2f1",
+      "version_string_repaired": false,
+      "font_names": []
+    },
+    {
+      "bundle": "CityWall/E153584B334B1AC68D7AD2FEC12496.assetBundle",
+      "asset": "Assets/MigrationRecoveredBundles/6f7ed00887b158758889e342270f15ed/jlchengqiang.asset",
+      "guid": "6f7ed00887b158758889e342270f15ed",
+      "main_file_id": 284,
+      "main_type": "GameObject",
+      "main_name": "jlchengqiang",
+      "objects": 783,
+      "sha256": "44a5308987e52344260c0d63f7d000e11a2c975173580d35fe6117204f85d682",
+      "unity_version": "4.1.2f1",
+      "version_string_repaired": false,
+      "font_names": []
+    },
+    {
+      "bundle": "GuiObjects/A5C2595CE79CD319339048E6DC21B5.assetBundle",
+      "asset": "Assets/MigrationRecoveredBundles/36d67a547cb3572c9eb7d7bd414273b3/fightscene_snow.asset",
+      "guid": "36d67a547cb3572c9eb7d7bd414273b3",
+      "main_file_id": 135,
+      "main_type": "GameObject",
+      "main_name": "fightscene_snow",
+      "objects": 539,
+      "sha256": "4a96380dab9b44a99ab435d1533f218c2bc655b28ec91b7dd66850d643b472f7",
+      "unity_version": "4.1.2f1\n1",
+      "version_string_repaired": true,
+      "font_names": []
+    },
+    {
+      "bundle": "GuiObjects/map001.assetBundle",
+      "asset": "Assets/MigrationRecoveredBundles/c31a0b6bf2245bb0bcd659ffb68e6cfe/fightscene_snow.asset",
+      "guid": "c31a0b6bf2245bb0bcd659ffb68e6cfe",
+      "main_file_id": 135,
+      "main_type": "GameObject",
+      "main_name": "fightscene_snow",
+      "objects": 539,
+      "sha256": "4a96380dab9b44a99ab435d1533f218c2bc655b28ec91b7dd66850d643b472f7",
+      "unity_version": "4.1.2f1\n1",
+      "version_string_repaired": true,
+      "font_names": []
+    },
+    {
+      "bundle": "GuiObjects/msyh.ab",
+      "asset": "Assets/MigrationRecoveredBundles/6f9ff7b63b205ca1bab6af9ca49faafd/msyh.asset",
+      "guid": "6f9ff7b63b205ca1bab6af9ca49faafd",
+      "main_file_id": 4,
+      "main_type": "Font",
+      "main_name": "msyh",
+      "objects": 4,
+      "sha256": "f95de83862df23583141681c43311a4ede9cf3038aba7bc25cb9ab204020bb14",
+      "unity_version": "3.4.2f2",
+      "version_string_repaired": false,
+      "font_names": [
+        "Microsoft YaHei",
+        "\u5fae\u8f6f\u96c5\u9ed1",
+        "Arial"
+      ]
+    }
+  ],
+  "empty_legacy_bundles": [
+    {
+      "output": "PVE/HeroMove/9283A0478395E63B4459DB42C0D207D.assetBundle",
+      "objects": 1,
+      "container_entries": 0
+    }
+  ],
+  "unity_rebuild_verified": true,
+  "unity_recovery_sample_rebuild_verified": true,
+  "verified_target": "StandaloneLinux64",
+  "verification_report": "Verification/bundle-recovery-samples.json",
+  "extraction_hashes_are_historical": true,
+  "subsequent_transformations": [
+    "material-shader-recovery.json",
+    "snow-type-restoration.json",
+    "texture-format-recovery.json",
+    "font-recovery.json"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "stage": "complete-for-documented-local-acceptance",
+  "complete": true,
+  "catalogs": {
+    "StandaloneLinux64": "2017.4.2507.71506",
+    "StandaloneWindows64": "2017.4.2507.71484"
+  },
+  "passed": [
+    "native assets/scene audits on both platforms",
+    "493 bundles and 434 catalog entries in both final development players",
+    "7-map and player lightmap shader variants on both development platforms",
+    "179 original animation clip uses across 39 bundles on each platform",
+    "834 runtime scripts agree between platform project copies",
+    "15086 protected original hashes unchanged",
+    "repaired Windows siege full result/map return/normal quit with zero errors",
+    "Linux map3 9/9 completion/reward/chapter unlock and lit battle startup with zero errors",
+    "all four final native player builds and bundle/catalog/lightmap shader checks",
+    "259 main GameObject hierarchy graphs match on each platform, zero differences/errors",
+    "both release cache upgrades match all 434 final bundles",
+    "both final release login/persistence/normal-close zero-error smoke tests",
+    "manual testing and final evidence handoff"
+  ],
+  "pending": [],
+  "acceptance": "Verification/release-acceptance-20261112.json"
+}

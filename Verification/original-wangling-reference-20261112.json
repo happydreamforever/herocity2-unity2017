@@ -1,0 +1,37 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/original-wangling-saved-route-20261112",
+  "role_id": 3,
+  "map": 181003,
+  "encounter": 410203,
+  "fight_info": 150003,
+  "battle_map": "herocity2_fightscene_wangling",
+  "atlas": "LightmapFar-0WangLin",
+  "preparation": "reference-wangling-encounter.png",
+  "active_battle": "reference-wangling-active.png",
+  "player_stacks": [
+    16,
+    56,
+    56
+  ],
+  "enemy_stacks": [
+    10,
+    20
+  ],
+  "normal_UI_only": true,
+  "static_terrain_lighting_visible": true,
+  "victory": true,
+  "raw_original_error_count_at_loading": 3,
+  "original_errors_report": "Verification/runtime-errors-original-wangling-loading-20261112.json",
+  "note": "Original binary under Wine has baseline exceptions; this is visual/gameplay reference, not a zero-error migrated-runtime pass.",
+  "title_xp": 110,
+  "hero_xp": 250,
+  "centaur_losses": 14,
+  "enemy_losses": [
+    10,
+    20
+  ],
+  "result_capture": "reference-wangling-result-check.png",
+  "map_progress_after_win": "3/9",
+  "title_level_up_observed": "1 -> 2",
+  "shutdown": "Normal close signaled OnApplicationQuit; original process hung until bounded launcher cleanup, so exit zero is not claimed."
+}

@@ -1,0 +1,54 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/win64-release-lightmaps-20261112/player.log",
+  "exception_count": 2,
+  "exception_types": [
+    "System.NullReferenceException"
+  ],
+  "exceptions": [
+    {
+      "type": "System.NullReferenceException",
+      "line": 3374,
+      "stack": [
+        "at ReceiveMessageOfFight.OnFightRound (MessageBody messageBody) [0x00018] in <295edea0529543e28d0df0adee506915>:0",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00014] in <295edea0529543e28d0df0adee506915>:0",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00021] in <295edea0529543e28d0df0adee506915>:0 ,45174"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "System.NullReferenceException",
+      "line": 3385,
+      "stack": [
+        "at ReceiveMessageOfFight.OnGroupTurnMessage (MessageBody messageBody) [0x00043] in <295edea0529543e28d0df0adee506915>:0",
+        "at OpcodeMap.DispatchMessage (System.Int32 opcode, MessageBody data) [0x00014] in <295edea0529543e28d0df0adee506915>:0",
+        "at Control.HandleBinaryPacket (NetPack pack) [0x00021] in <295edea0529543e28d0df0adee506915>:0 ,45142"
+      ],
+      "after_application_quit": false
+    }
+  ],
+  "logged_error_count": 0,
+  "logged_errors": [],
+  "native_error_count": 0,
+  "native_errors": [],
+  "severity_error_count": 2,
+  "severity_errors": [
+    {
+      "type": "Error",
+      "sequence": 1,
+      "fingerprint": "3fe7035e6db500d7",
+      "line": 3370,
+      "after_application_quit": false
+    },
+    {
+      "type": "Error",
+      "sequence": 2,
+      "fingerprint": "3fe7035e6db500d7",
+      "line": 3381,
+      "after_application_quit": false
+    }
+  ],
+  "severity_capture_enabled": true,
+  "runtime_error_count": 2,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

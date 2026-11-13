@@ -1,0 +1,18 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/linux-development-siege-city-20261112",
+  "role_id": 2,
+  "normal_UI_only": true,
+  "map_181003_exploration": "9/9 (completed after collecting remaining chest, wood and gold)",
+  "reward_observed": "Soul-stone chest level 2",
+  "completion_capture": "siege-linux-map3-complete.png",
+  "city_vertical_and_horizontal_pan_passed": true,
+  "paired_battle_visual_retest": "Lit grassland battle entered in chapter-one map 180001 (not the graveyard reference); 18 dragons/13 pikemen vs 38 pikemen, normal auto battle activated.",
+  "passed": true,
+  "terrain_lighting_visible": true,
+  "lighting_capture": "linux-chapter-one-auto.png",
+  "chapter_one_unlocked": true,
+  "runtime_error_report": "Verification/runtime-errors-linux-chapter-one-20261112.json",
+  "battle_finished": false,
+  "shutdown": "Bounded private test expired during auto battle; no normal-exit claim.",
+  "pass_scope": "Normal map 181003 completion/reward, bounded city pan and lit chapter-one battle startup. Final release startup/normal shutdown remains a separate gate."
+}

@@ -1,0 +1,10 @@
+{
+  "loopback_listeners": {
+    "9090": true,
+    "7007": true,
+    "7009": true,
+    "33306": true
+  },
+  "passed": true,
+  "probe": "TCP connect only; no authentication payloads recorded"
+}

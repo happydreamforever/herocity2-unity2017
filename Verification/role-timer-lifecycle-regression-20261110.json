@@ -1,0 +1,49 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/linux-release-role-timer-20261110",
+  "normal_ui_only": true,
+  "initial_role": 2,
+  "initial_account": "mmig1109a",
+  "same_account_relogin": {
+    "passed": true,
+    "resource_totals": [
+      59104,
+      49800,
+      49735,
+      47856
+    ]
+  },
+  "second_account_switch": {
+    "passed": true,
+    "role_id": 3,
+    "account": "mmig1109b",
+    "resource_totals": [
+      59094,
+      49800,
+      49730,
+      47856
+    ]
+  },
+  "normal_logout_cycles": 2,
+  "cleanup_timer_counts": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0
+  ],
+  "runtime_errors": 0,
+  "severity_capture_enabled": true,
+  "screenshots": [
+    "repaired-release-city-first.png",
+    "repaired-release-logout-server.png",
+    "repaired-release-relogin-city.png",
+    "repaired-release-switch-server.png",
+    "repaired-release-switch-city.png"
+  ],
+  "audit": "Verification/runtime-errors-role-timer-account-switch-20261110.json",
+  "shutdown_check_pending": false,
+  "passed": true,
+  "shutdown_errors": 0,
+  "final_audit": "Verification/runtime-errors-role-timer-final-20261110.json"
+}

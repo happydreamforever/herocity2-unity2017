@@ -1,0 +1,7 @@
+{
+  "legacy_ui_layer": 8,
+  "legacy_ui_name": "LegacyUI",
+  "builtin_ui_layer": 5,
+  "numeric_gameobject_layers_and_camera_masks_changed": false,
+  "reason": "Unity 2017 reserves UI at layer 5; preserve the original game UI at layer 8 with an unambiguous name. NGUI authoring defaults use layer 8."
+}

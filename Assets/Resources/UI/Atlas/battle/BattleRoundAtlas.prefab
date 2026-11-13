@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 4
+  m_Component:
+  - 4: {fileID: 400000}
+  - 114: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: BattleRoundAtlas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5753958a40843a4bbd99afb57903f52, type: 3}
+  m_Name: 
+  material: {fileID: 2100000, guid: f759c2218cffe6f47bde6be757c3ab24, type: 2}
+  sprites:
+  - name: hero_zhandouhuihe_4.png
+    outer:
+      serializedVersion: 2
+      x: 106
+      y: 160
+      width: 54
+      height: 54
+    inner:
+      serializedVersion: 2
+      x: 106
+      y: 160
+      width: 54
+      height: 54
+    rotated: 0
+    paddingLeft: .111111112
+    paddingRight: .0740740746
+    paddingTop: .111111112
+    paddingBottom: .0740740746
+  - name: hero_zhandouhuihe_6.png
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 97
+      width: 51
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 97
+      width: 51
+      height: 58
+    rotated: 0
+    paddingLeft: .137254909
+    paddingRight: .117647059
+    paddingTop: .068965517
+    paddingBottom: .0344827585
+  - name: hero_zhandouhuihe_5.png
+    outer:
+      serializedVersion: 2
+      x: 54
+      y: 40
+      width: 49
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 54
+      y: 40
+      width: 49
+      height: 56
+    rotated: 0
+    paddingLeft: .163265303
+    paddingRight: .142857149
+    paddingTop: .107142858
+    paddingBottom: .0357142873
+  - name: hero_zhandouhuihe_7.png
+    outer:
+      serializedVersion: 2
+      x: 104
+      y: 101
+      width: 46
+      height: 54
+    inner:
+      serializedVersion: 2
+      x: 104
+      y: 101
+      width: 46
+      height: 54
+    rotated: 0
+    paddingLeft: .239130437
+    paddingRight: .152173907
+    paddingTop: .111111112
+    paddingBottom: .0740740746
+  - name: hero_zhandouhuihe_2.png
+    outer:
+      serializedVersion: 2
+      x: 161
+      y: 158
+      width: 52
+      height: 56
+    inner:
+      serializedVersion: 2
+      x: 161
+      y: 158
+      width: 52
+      height: 56
+    rotated: 0
+    paddingLeft: .115384616
+    paddingRight: .115384616
+    paddingTop: .0714285746
+    paddingBottom: .0714285746
+  - name: hero_zhandouhuihe_8.png
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 38
+      width: 51
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 38
+      width: 51
+      height: 58
+    rotated: 0
+    paddingLeft: .156862751
+    paddingRight: .0980392173
+    paddingTop: .068965517
+    paddingBottom: .0344827585
+  - name: hero_zhandouhuihe_9.png
+    outer:
+      serializedVersion: 2
+      x: 54
+      y: 156
+      width: 51
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 54
+      y: 156
+      width: 51
+      height: 58
+    rotated: 0
+    paddingLeft: .176470593
+    paddingRight: .0784313753
+    paddingTop: .068965517
+    paddingBottom: .0344827585
+  - name: hero_zhandouhuihe_0.png
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 156
+      width: 53
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 156
+      width: 53
+      height: 58
+    rotated: 0
+    paddingLeft: .113207549
+    paddingRight: .094339624
+    paddingTop: .068965517
+    paddingBottom: .0344827585
+  - name: hero_zhandouhuihe_1.png
+    outer:
+      serializedVersion: 2
+      x: 104
+      y: 46
+      width: 42
+      height: 54
+    inner:
+      serializedVersion: 2
+      x: 104
+      y: 46
+      width: 42
+      height: 54
+    rotated: 0
+    paddingLeft: .285714298
+    paddingRight: .238095239
+    paddingTop: .111111112
+    paddingBottom: .0740740746
+  - name: hero_zhandouhuihe_3.png
+    outer:
+      serializedVersion: 2
+      x: 54
+      y: 97
+      width: 49
+      height: 58
+    inner:
+      serializedVersion: 2
+      x: 54
+      y: 97
+      width: 49
+      height: 58
+    rotated: 0
+    paddingLeft: .163265303
+    paddingRight: .142857149
+    paddingTop: .068965517
+    paddingBottom: .0344827585
+  - name: hero_zhandouhuihe_huihe.png
+    outer:
+      serializedVersion: 2
+      x: 0
+      y: 215
+      width: 194
+      height: 41
+    inner:
+      serializedVersion: 2
+      x: 0
+      y: 215
+      width: 194
+      height: 41
+    rotated: 0
+    paddingLeft: .0824742243
+    paddingRight: .0515463911
+    paddingTop: .268292695
+    paddingBottom: .097560972
+  mCoordinates: 0
+  mPixelSize: 1
+  mReplacement: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 100000}
+  m_IsPrefabParent: 1
+  m_IsExploded: 1

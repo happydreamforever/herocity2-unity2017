@@ -1,0 +1,64 @@
+{
+  "table": "Assets/Resources/MigrationBattleLightmaps.json",
+  "maps": 7,
+  "binding_count": 495,
+  "rows": [
+    {
+      "bundle": "MapOfFight/herocity2_dixue.assetBundle",
+      "original_sha256": "483444e9ecd0f614219c7e2ba9de4d4825992bf4776b9730b5f1d998f76e52ea",
+      "rebuilt_sha256": "b4ecf5ace5440bcbe76c48494dc63930d9ec830e3ce9408efe2d54c8cc40181f",
+      "renderer_count": 50,
+      "lost_lightmap_bindings": 50,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/herocity2_fightscene_caodi.assetBundle",
+      "original_sha256": "da2ada73d670d8782c174d8ce4906bee89c8bfcafbf8da90a4e8b4637984cfbf",
+      "rebuilt_sha256": "95c268457320abec0e84585e9b9d3f3b68b1b3ea0a36548583d3a99e6e5736ad",
+      "renderer_count": 76,
+      "lost_lightmap_bindings": 64,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/herocity2_fightscene_jingjichang.assetBundle",
+      "original_sha256": "3b92ea1f9bcb5e2b413072778ec60bf857ab4568b395514b1323719bcb2838e8",
+      "rebuilt_sha256": "2b0c8ba915ab26f3c8aee0b520dd31c82f8d2677fddb914e7eb44d7baf70aa3e",
+      "renderer_count": 79,
+      "lost_lightmap_bindings": 79,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/herocity2_fightscene_rongyan.assetBundle",
+      "original_sha256": "5364b79c0cb7220b2e3a2c9a0cb51b0389ee01ca9d517598d20c70a3ae8be25c",
+      "rebuilt_sha256": "6718bad3c7b5ebf3048e35afa32495dde94f47230189dd70ffb8de20cb9f7f1d",
+      "renderer_count": 50,
+      "lost_lightmap_bindings": 50,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/herocity2_fightscene_shamo.assetBundle",
+      "original_sha256": "a81119bab5303eefe6ca72469b47d86b3672b3a32a7d14bd68c12cd0755688fc",
+      "rebuilt_sha256": "66f388e6ff4202a4607b264dd23f5ef91fe07201d8e141eb04b23fafa60bdbf5",
+      "renderer_count": 55,
+      "lost_lightmap_bindings": 55,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/herocity2_fightscene_wangling.assetBundle",
+      "original_sha256": "a14c9e9634ab9d657bd1068215c64574f5c2af50b5eeec4cafbf31bfe711fcd9",
+      "rebuilt_sha256": "11d0a13650ca81d64a82e9935d10352e1ee3d0287a8e0ef0df3e1ec8916a948d",
+      "renderer_count": 123,
+      "lost_lightmap_bindings": 123,
+      "hierarchy_verified": true
+    },
+    {
+      "bundle": "MapOfFight/herocity2_fightscene_xuedi.assetBundle",
+      "original_sha256": "ecb344f5104005ebe70e344f2df76bbe57f418f53aec5d67d0191ca53cf7e626",
+      "rebuilt_sha256": "66dcb8aef59dfc65d2ceb333b60c71d02f2451601bc26d151b5b7d7e7639fd88",
+      "renderer_count": 74,
+      "lost_lightmap_bindings": 74,
+      "hierarchy_verified": true
+    }
+  ],
+  "runtime_visual_verification": "pending"
+}
