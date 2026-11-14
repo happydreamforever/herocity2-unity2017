@@ -106,17 +106,17 @@ public class PluginTools
             U3DInitRegisterServerAddress(registerServerUrl);
         }
 
-#if UNITY_ANDROID && !UNITY_EDITOR && PLATFORM_UC
+#if UNITY_ANDROID && !UNITY_EDITOR && PLATFORM_UC && COH_LEGACY_ANDROID_SDK
         checkUpdateUrl = ServiceInfo.version_update_path_android_uc;
         InitToAndroid();
         checkUpdate.CallStatic("setDebugModel", ServiceInfo.debug);
         CallRegister("initRegisterServerAddress", new string[] { registerServerUrl });
-#elif UNITY_ANDROID && !UNITY_EDITOR && PLATFORM_CJG
+#elif UNITY_ANDROID && !UNITY_EDITOR && PLATFORM_CJG && COH_LEGACY_ANDROID_SDK
         checkUpdateUrl = ServiceInfo. version_update_path_android_cjg;
         InitToAndroid();
         checkUpdate.CallStatic("setDebugModel", ServiceInfo.debug);
         CallRegister("initRegisterServerAddress", new string[] { registerServerUrl });
-#elif UNITY_ANDROID 
+#elif UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         checkUpdateUrl = ServiceInfo.version_update_path_android;
         InitToAndroid();
         checkUpdate.CallStatic("setDebugModel", ServiceInfo.debug);
@@ -129,7 +129,7 @@ public class PluginTools
     /// </summary>
     public static void GetMacAdress(string gameobject)
     {
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
         CallRegister("getMacAddress", new string[] { gameobject });
 #endif
@@ -162,7 +162,7 @@ public class PluginTools
             {
                 U3DCheckUpdate(checkUpdateUrl);
             }
-#if UNITY_ANDROID && !UNITY_EDITOR
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
         CallRegister("checkUpdate", new string[] { checkUpdateUrl });
         curInfoMes = checkUpdateUrl;
@@ -198,7 +198,7 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DCommondRegister(uname, password, accessId, accessPassword, accessType, accessSeed, GAME_ID, CHANNEL_ID);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
         CallRegister("commonRegister", new string[] { uname, password, accessId, accessPassword, accessType, accessSeed, GAME_ID, CHANNEL_ID });
         curInfoMes = uname + "," + password + "," + GAME_ID;
@@ -215,9 +215,9 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DMobileRegister(mobile, password, smscode, accessId, accessPassword, accessType, accessSeed, GAME_ID, CHANNEL_ID);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
-        CallRegister("mobileRegister", new string[] { mobile, password, smscode, accessId, accessPassword, accessType, accessSeed, GAME_ID });
+        CallRegister("mobileRegister", new string[] { mobile, password, smscode, accessId, accessPassword, accessType, accessSeed, GAME_ID, CHANNEL_ID });
         curInfoMes = mobile + "," + password + smscode;
 #endif
     }
@@ -230,7 +230,7 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DSendSMS(mobile);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
         CallRegister("sendSMS", new string[] { mobile });
         curInfoMes = mobile;
@@ -244,7 +244,7 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DAccountActive(accout, actKey, PluginTools.GAME_ID, "0");
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
         checkUpdate.CallStatic("accountActive", accout, actKey, PluginTools.GAME_ID, "0");
 #endif
@@ -280,9 +280,9 @@ public class PluginTools
     {
         if (IsAllowRunning() && !string.IsNullOrEmpty(GAME_ID))
             U3DDataCollectionInit(Convert.ToInt32(GAME_ID), serverId, serverIp, account, roleName, CHANNEL_ID);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
-        checkUpdate.CallStatic("dataCollectionInit", Convert.ToInt32(GAME_ID), serverId, serverIp, account, roleName);
+        checkUpdate.CallStatic("dataCollectionInit", Convert.ToInt32(GAME_ID), serverId, serverIp, account, roleName, CHANNEL_ID);
 #endif
     }
 
@@ -294,9 +294,9 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DCollectLogin(time);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
-        checkUpdate.CallStatic("collectLogin", time);
+        checkUpdate.CallStatic("collectLogin", (int)Math.Min(int.MaxValue, Math.Max(0L, time)));
 #endif
     }
 
@@ -308,9 +308,9 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DCollectCreate(time);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
-        checkUpdate.CallStatic("collectCreateRole", time);
+        checkUpdate.CallStatic("collectCreateRole", (int)Math.Min(int.MaxValue, Math.Max(0L, time)));
 #endif
     }
 
@@ -322,9 +322,9 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DCollectDisConnect(time);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
-        checkUpdate.CallStatic("collectOffLine", time);
+        checkUpdate.CallStatic("collectOffLine", (int)Math.Min(int.MaxValue, Math.Max(0L, time)));
 #endif
     }
 
@@ -336,7 +336,7 @@ public class PluginTools
     {
         if (IsAllowRunning())
             U3DCollectLoadResource(isSuccess);
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         InitToAndroid();
         checkUpdate.CallStatic("collectLoadResource", isSuccess);
 #endif
@@ -354,7 +354,7 @@ public class PluginTools
     }
 
     public static string curInfoMes = "";
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
     private const string SDK_JAVA_CLASS_REGISTER = "com.snail.adr.hero.UnityRegisterService";
 
 
@@ -493,7 +493,7 @@ public class PluginTools
     #endregion
 #endif
     #region 微信 新浪微博 腾讯微博 选择相片 Android接口
-#if UNITY_ANDROID && !UNITY_EDITOR
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
     private static AndroidJavaClass jc = null;
     private static int platformType = 0;
     //private static AndroidJavaObject jo = null;
@@ -585,7 +585,7 @@ public class PluginTools
         Debugging.Log("registWebChat");
 #if UNITY_IPHONE && !UNITY_EDITOR &&!PLATFORM_PP
         U3DRegistWebChat(appId);
-#elif UNITY_ANDROID && !UNITY_EDITOR
+#elif UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         RegisterWXAndroidAppId(appId);
 #endif
     }
@@ -636,7 +636,7 @@ public class PluginTools
         Debugging.Log("changeShareScene:" + (int)sceneid);
 #if UNITY_IPHONE && !UNITY_EDITOR &&!PLATFORM_PP
         U3DChangeShareScene((int)sceneid);
-#elif UNITY_ANDROID && !UNITY_EDITOR
+#elif UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         SetSharePlatform((int)sceneid);
 #endif
     }
@@ -683,7 +683,7 @@ public class PluginTools
         wxSenderHandler = handler;
 #if UNITY_IPHONE && !UNITY_EDITOR &&!PLATFORM_PP
         U3DSendImageContent(title, content, url);
-#elif UNITY_ANDROID && !UNITY_EDITOR 
+#elif UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         ShareAndroidImageContent(title, content, url);
 #endif
 
@@ -698,7 +698,7 @@ public class PluginTools
         chooseImageHandler = handler;
 #if UNITY_IPHONE && !UNITY_EDITOR &&!PLATFORM_PP
         U3DChooseImage();
-#elif UNITY_ANDROID && !UNITY_EDITOR
+#elif UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         PlayerHeaderAndroid();
 #endif
     }

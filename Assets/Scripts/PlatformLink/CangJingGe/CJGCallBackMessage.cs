@@ -5,7 +5,7 @@ public class CJGCallBackMessage : MonoBehaviour {
     public static string uuid = null;
     public static string token = null;
     public static string CJGErrorCode = null;
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
     public void sendAuthorizationDebug(string error)
     {
         if (GUIManager.Instance.GetUIView(UIConfig.RegisterPanel) != null)

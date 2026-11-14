@@ -139,7 +139,7 @@ public class ServerOption : MonoBehaviour
                 if (webview)
                     webview.SetVisibility(false);
                 
-#if PLATFORM_UC || PLATFORM_PP || PLATFORM_CJG
+#if (COH_LEGACY_ANDROID_SDK && (PLATFORM_UC || PLATFORM_CJG)) || PLATFORM_PP
                 if (PlatformLink.ShowLoginView())
                 {
                     AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_jinruyouxi);

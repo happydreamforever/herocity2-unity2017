@@ -17,7 +17,7 @@ public class WebViewBehavior : MonoBehaviour
 	public void Awake()
 	{
 
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR
 		webView = new WebViewAndroid();
 #elif UNITY_IPHONE
 		webView = new WebViewIOS();

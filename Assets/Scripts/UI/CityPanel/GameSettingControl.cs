@@ -112,7 +112,7 @@ public class GameSettingControl : MonoBehaviour
 
     void EnsureFunc(GameObject go)
     {
-#if PLATFORM_CJG
+#if PLATFORM_CJG && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         ServerOption.Is_Open_CJG_SHOP = true;
         PluginTools.OpenCJGShop("CJGCallBack");
 #endif

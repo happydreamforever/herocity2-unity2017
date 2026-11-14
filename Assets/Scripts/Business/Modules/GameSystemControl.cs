@@ -43,7 +43,7 @@ public class GameSystemControl : ControlBase, EventManager.EventProcessInterface
                 break;
 
             case ObjectEvent.GAME_NETWORK_CONNECT_SUCC://第三方平台接入，原来LoginControl上的ProcessEvent无效了，故在这里处理
-#if (UNITY_ANDROID&&PLATFORM_UC) || (UNITY_IPHONE && !UNITY_EDITOR && PLATFORM_PP)
+#if (UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK && PLATFORM_UC) || (UNITY_IPHONE && !UNITY_EDITOR && PLATFORM_PP)
                 //SceneControl control = ControlManager.GetControl<SceneControl>();
                 //if (control != null)
                 //{
@@ -198,7 +198,7 @@ public class GameSystemControl : ControlBase, EventManager.EventProcessInterface
             //end add
             this.ShowTryConnect(true);
             Client.network.TryAsyncConnect();
-#if UNITY_ANDROID
+#if UNITY_ANDROID && COH_LEGACY_ANDROID_SDK
             Client.network.SendDisconnReConnect();
 #endif
         }

@@ -266,11 +266,13 @@ public class LoginControl : MonoBehaviour, EventManager.EventProcessInterface
 
             Client.network.AsyncConnectToServer();
             Debug.Log("==toLoginGame==");
+#if UNITY_ANDROID && COH_LEGACY_ANDROID_SDK
             if (Application.platform == RuntimePlatform.Android)
             {
                 OnLoginGame();
                 Debug.Log("==toLoginGameAndroid==");
             }
+#endif
         }
         else
         {

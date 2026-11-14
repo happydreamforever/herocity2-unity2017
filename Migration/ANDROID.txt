@@ -1,0 +1,203 @@
+Hero City 2 — Android development on Unity 2017.4.40f1
+====================================================
+
+Scope and validation status (2026-11-14)
+--------------------------------------
+Android uses this shared game project, its English resources and the existing
+server protocol. It does not require a second maintained copy of the client.
+The build wrapper creates an isolated working copy for platform imports and
+Android StreamingAssets, then publishes its outputs back to this project.
+
+Native Development APK and Gradle export builds pass, and the exported project
+passes standalone assembleDebug. Both signed APKs independently pass identity,
+ABI, catalog and all 493 bundle checks. Device runtime validation is pending.
+Desktop/build reports do not establish Android gameplay, touch layout, graphics,
+audio, performance or installation results. Exact evidence is recorded in
+Verification/android-build-acceptance-20261114.json.
+This workflow targets a local development APK. Google Play publication and a
+production signing/release process require their own compatibility review.
+
+Build profile
+-------------
+Unity:                 2017.4.40f1, Mono/.NET 4.6 equivalent runtime, C# 6
+Application ID:        com.happydreamforever.herocity2
+Version / code:        1.0.0 / 1
+Minimum / target API:  21 / 27
+Scripting / CPU:       Mono / ARMv7 (32-bit)
+Graphics:              OpenGL ES 2.0
+Packaging:             Internal APK builder; Gradle project export; no OBB
+Orientation:           Landscape left
+Native APK activity:   com.unity3d.player.UnityPlayerActivity
+Gradle activity:       com.happydreamforever.herocity2.UnityPlayerActivity
+                       Unity-generated copy of its canonical activity template.
+Source permissions:    INTERNET and ACCESS_NETWORK_STATE
+Packaged permissions:  Network permissions plus Unity 2017-added external
+                       storage READ/WRITE permissions (verified in the APK).
+
+Use a device whose supported ABI list includes armeabi-v7a. Some newer phones
+support only 64-bit apps. Unity 2017.4.40 exposes ARM64, but that requires a
+separate IL2CPP/NDK build and validation; the default Mono profile does not need
+the NDK. The retained legacy Android SDK integration is optional under the
+COH_LEGACY_ANDROID_SDK scripting define. Those integrations are retained for reference; their external vendor services
+are not part of the selected or validated default build path.
+Existing-account game-server login remains available. Vendor SDK registration,
+payments, updater, sharing and telemetry are outside this Android profile.
+
+Workspace toolchain
+-------------------
+Editor wrapper:
+  /home/dev/tools/unity/2017.4.40f1/unity2017
+Android module location:
+  /home/dev/tools/unity/2017.4.40f1/Editor/Data/PlaybackEngines/AndroidPlayer
+JDK 8:
+  /home/dev/tools/java/jdk8
+Isolated Android SDK:
+  /home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk
+SDK baseline:
+  tools 26.1.1; platforms/android-27; build-tools/28.0.3; platform-tools
+
+The JDK path resolves to Zulu OpenJDK 1.8.0_512, 64-bit. Unity's archived 2017.4
+manual specifies JDK 8 and illustrates API 27 with build-tools 27.0.3. The SDK
+platform remains API 27; Build Tools 28.0.3 meets the exported AGP 3.4.0 requirement.
+Build Tools 27.0.3 is also retained locally. These SDK versions form this
+migration's pinned development baseline. The system JDK 25
+and the separate /home/dev/Android/Sdk platform-35 installation remain available
+for other work; they are not the selected Unity 2017 build toolchain.
+
+The wrapper accepts explicit --sdk and --jdk paths. Native batch entry points
+also accept HEROCITY_ANDROID_SDK_ROOT and HEROCITY_ANDROID_JDK_ROOT. Build-time
+external-tool preferences are restored when the native build finishes.
+
+Official downloads and references:
+  https://unity.com/releases/editor/whats-new/2017.4.40f1
+  https://netstorage.unity3d.com/unity/6e14067f8a9a/unity-2017.4.40f1-linux.ini
+  https://download.unity3d.com/download_unity/6e14067f8a9a/MacEditorTargetInstaller/UnitySetup-Android-Support-for-Editor-2017.4.40f1.pkg
+  https://docs.unity3d.com/2017.4/Documentation/Manual/android-sdksetup.html
+  https://docs.unity3d.com/2017.4/Documentation/Manual/android-gradle-overview.html
+  https://developer.android.com/tools/releases/sdk-tools
+  https://dl.google.com/android/repository/sdk-tools-linux-4333796.zip
+  https://dl.google.com/android/repository/platform-27_r03.zip
+  https://dl.google.com/android/repository/build-tools_r27.0.3-linux.zip
+  https://dl.google.com/android/repository/build-tools_r28.0.3-linux.zip
+  https://developer.android.com/build/releases/agp-3-4-0-release-notes
+  https://dl.google.com/android/repository/repository2-1.xml
+
+The official Linux component list points to the shared .pkg Android module.
+Its listed size is 386824216 bytes and MD5 is
+b6990ae00717ee4d2a534a23695670c9. Google repository metadata lists SHA-1
+35f747e7e70b2d16e0e4246876be28d15ea1c353 for platform-27_r03.zip and
+d85e7a6320eddffe7eeace3437605079dac938ca for build-tools_r27.0.3-linux.zip.
+The build-tools 28.0.3 Linux archive has SHA-1
+ea6f2f7103cd9da9ff0bdf6e37fbbba548fa4165.
+Download tools outside this repository. Do not commit SDKs, JDKs, signing keys,
+license files or authentication-bearing process logs.
+
+Build commands
+--------------
+Run from the project root. Check the toolchain before starting Unity:
+  python3 Tools/build_android.py --variant development --format apk \
+    --sdk /home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk \
+    --jdk /home/dev/tools/java/jdk8 --preflight-only
+
+Build Android content and the development APK plus Gradle export:
+  python3 Tools/build_android.py --variant development --format both \
+    --sdk /home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk \
+    --jdk /home/dev/tools/java/jdk8
+
+Add --assemble-gradle to also compile the exported project with bundled Gradle
+5.1.1 and JDK 8. This runs assembleDebug for Development and assembleRelease for Release. The export
+uses Google Maven and Maven Central, removing the retired jcenter repository.
+Set HEROCITY_ANDROID_GRADLE_CACHE to share an existing compatible dependency
+cache; otherwise the wrapper uses Builds/Android/GradleCache.
+
+Use --variant release for the release configuration; use --format apk or
+--format gradle for a single output. --workspace selects an alternate isolated
+working directory; its default is Builds/Android/Workspace. --reuse-content
+reuses a previously completed Android content build for player-only packaging.
+Rebuild content after changing bundled assets, resources or shaders.
+
+Published outputs:
+  Builds/Android/Development/APK/HeroCity2.apk
+  Builds/Android/Development/Gradle/HeroCity2/HeroCity_Client
+  Builds/Android/Release/APK/HeroCity2.apk
+  Builds/Android/Release/Gradle/HeroCity2/HeroCity_Client
+  Builds/Android/Content/StreamingAssets
+
+A full content build rebuilds all 493 Android bundles and the 434-entry updater
+catalog. Android bundles and persistent resource caches are platform-specific.
+Keep desktop content out of the Android cache and package. Run one editor per
+working copy and finish Assets changes before launching a native build.
+
+Direct native entry points (all require -buildTarget Android):
+  HeroCity2017Build.BatchAndroidDevelopmentBuild
+  HeroCity2017Build.BatchAndroidReleaseBuild
+  HeroCity2017Build.BatchAndroidDevelopmentPlayerOnly
+  HeroCity2017Build.BatchAndroidReleasePlayerOnly
+  HeroCity2017Build.BatchAndroidDevelopmentGradleExport
+  HeroCity2017Build.BatchAndroidReleaseGradleExport
+  HeroCity2017Build.BatchAndroidDevelopmentGradlePlayerOnly
+  HeroCity2017Build.BatchAndroidReleaseGradlePlayerOnly
+
+The full methods rebuild content before packaging. PlayerOnly methods require
+matching completed Android content. The wrapper automatically finds Unity 2017's nested product-name project and
+uses an Iterable noCompress list to avoid the JVM's 255-argument limit.
+A Gradle export is a generated build
+project, and still requires the selected legacy Java/SDK toolchain to assemble
+an APK. It is not a separately maintained game source repository.
+
+After a full build, independently check its content:
+  python3 Tools/verify_built_content.py --target Android \
+    --content Builds/Android/Content/StreamingAssets \
+    --report Verification/android-content-check.json
+
+Device connection and local server
+----------------------------------
+At initial audit, /home/dev/Android/Sdk/platform-tools/adb version 37.0.1 was
+installed and no Android devices were connected. No Android emulator or system
+image was installed, and /dev/kvm was absent. An APK build can run without a
+connected device; runtime acceptance requires a compatible phone or emulator.
+
+For a USB-connected phone, enable Developer options and USB debugging, authorize
+this computer on the phone, then check connectivity and CPU support:
+  /home/dev/Android/Sdk/platform-tools/adb devices -l
+  /home/dev/Android/Sdk/platform-tools/adb shell getprop ro.product.cpu.abilist
+
+Start the copied local server stack under migration-runtime as described by the
+existing local-server profile. For the loopback server profile, forward the
+phone's gate/game/fight TCP ports to this Linux host:
+  /home/dev/Android/Sdk/platform-tools/adb reverse tcp:9090 tcp:9090
+  /home/dev/Android/Sdk/platform-tools/adb reverse tcp:7007 tcp:7007
+  /home/dev/Android/Sdk/platform-tools/adb reverse tcp:7009 tcp:7009
+
+These tunnels allow the existing 127.0.0.1 addresses to reach the test stack.
+Restore the reverse rules after reconnecting the device. For a remote server,
+use a reachable gate and matching reachable game/fight addresses returned by
+that server. Android emulators commonly expose the host as 10.0.2.2; verify the
+entire endpoint chain before changing the server profile. The database port is
+not a client endpoint and does not need a device tunnel.
+
+Install and launch the development APK:
+  /home/dev/Android/Sdk/platform-tools/adb install -r Builds/Android/Development/APK/HeroCity2.apk
+  /home/dev/Android/Sdk/platform-tools/adb shell monkey -p com.happydreamforever.herocity2 -c android.intent.category.LAUNCHER 1
+
+Android acceptance checklist
+----------------------------
+1. Verify the APK installs, launches into the expected orientation and displays
+   English loading/login art without missing textures, pink shaders or JNI errors.
+2. Log in with an existing test account through the gate and confirm game/fight
+   connectivity. Check fresh APK content extraction and a second launch using
+   the persistent cache.
+3. Exercise touch selection, dialogs, text entry/keyboard, scrolling and back
+   navigation. Check smaller screens and English labels for clipping/overlap.
+4. Exercise city, formation/recruitment, map movement/fog, battle controls,
+   victory/rewards, equipment and summons. Compare important visuals/audio with
+   the accepted desktop baseline.
+5. Background/resume the app, interrupt/reconnect networking, restart it and
+   verify account progress and resources persist. Record memory, frame pacing,
+   loading times and sustained device temperature during a longer play session.
+6. Keep raw logcat, account identifiers and screenshots with personal data in
+   private migration-runtime storage. Commit only sanitized results identifying
+   device/OS/ABI, APK hash, observed checkpoints, failures and remaining limits.
+
+Record APK inspection separately from device gameplay. A successful compile,
+bundle audit, Gradle export or startup image establishes only that check's scope.

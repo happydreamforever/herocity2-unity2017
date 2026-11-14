@@ -1,7 +1,8 @@
 """Run a finite, sequential set of Unity batch methods with durable progress.
 
-Use a separate project per platform. Exit codes, not log silence, determine
-success. This runner never activates licenses or changes source/platform data.
+Run platforms sequentially, using an isolated copy for Android imports. Exit
+codes, not log silence, determine success. This runner never activates licenses;
+Unity receives the explicitly requested build target.
 """
 import argparse
 import json
@@ -16,7 +17,7 @@ from private_session import write_record
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--project', type=Path, required=True)
-    parser.add_argument('--target', choices=('StandaloneLinux64', 'StandaloneWindows64'), required=True)
+    parser.add_argument('--target', choices=('StandaloneLinux64', 'StandaloneWindows64', 'Android'), required=True)
     parser.add_argument('--method', action='append', required=True)
     parser.add_argument('--report', type=Path, required=True)
     args = parser.parse_args()

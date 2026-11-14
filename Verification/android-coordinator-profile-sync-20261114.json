@@ -1,0 +1,42 @@
+{
+  "status": "interrupted",
+  "passed": false,
+  "project": "/home/dev/codes/coh/coh2/herocity2-unity2017",
+  "launcher_pid": 505331,
+  "workspace": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Android/Workspace",
+  "variant": "development",
+  "format": "both",
+  "preflight": {
+    "passed": true,
+    "unity": "/home/dev/tools/unity/2017.4.40f1/unity2017",
+    "sdk": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk",
+    "jdk": "/home/dev/tools/java/zulu8.98.0.107-ca-jdk8.0.512-linux_x64",
+    "java_version": "openjdk version \"1.8.0_512\"",
+    "required_files": {
+      "unity": "/home/dev/tools/unity/2017.4.40f1/unity2017",
+      "android_module": "/home/dev/tools/unity/2017.4.40f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll",
+      "jdk_java": "/home/dev/tools/java/zulu8.98.0.107-ca-jdk8.0.512-linux_x64/bin/java",
+      "jdk_javac": "/home/dev/tools/java/zulu8.98.0.107-ca-jdk8.0.512-linux_x64/bin/javac",
+      "sdk_platform_27": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk/platforms/android-27/android.jar",
+      "sdk_aapt": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk/build-tools/28.0.3/aapt",
+      "sdk_dx": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk/build-tools/28.0.3/dx",
+      "sdk_zipalign": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk/build-tools/28.0.3/zipalign",
+      "sdk_legacy_tools": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk/tools/source.properties",
+      "sdk_adb": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk/platform-tools/adb"
+    },
+    "errors": []
+  },
+  "steps": [
+    {
+      "method": "HeroCity2017Build.BatchAndroidDevelopmentBuild",
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/android-development-0.log",
+      "pid": 505633
+    }
+  ],
+  "errors": [
+    "Build interrupted; Unity child was stopped before releasing the workspace."
+  ],
+  "source_fingerprint": "909102af33f7e3eed50c1873bd12e46638f50b9fb06549625330d37674c4324b",
+  "elapsed_seconds": 6604.3,
+  "note": "Coordinator intentionally stopped between successful native APK and separate aligned Gradle export; the Unity APK process had already exited0."
+}

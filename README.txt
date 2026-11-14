@@ -12,7 +12,25 @@ English build validation targets Linux x64 Development. Existing Windows and
 Release outputs belong to the older desktop baseline and need rebuilding to
 include this update. Verification/english-release-acceptance-20261114.json records
 the final English-specific checks and remaining coverage limits.
-Android conversion has not started; it is separate from this language change.
+At this English checkpoint, Android conversion had not started; see the separate
+Android update below for current work.
+
+Android build support (2026-11-14)
+----------------------------------
+Android uses this shared project with an isolated build workspace. The selected
+profile is Mono/ARMv7, OpenGL ES 2.0, API 21 minimum/API 27 target and application
+ID com.happydreamforever.herocity2. It uses the stock Unity activity and existing
+account login; retained vendor SDK features require separate opt-in integration.
+Native Development APK and Gradle export builds pass; the exported project
+also passes standalone assembleDebug. Both APKs are signed and independently
+verify all 493 Android bundles and 434 catalog entries. Physical-device
+gameplay remains untested. See Verification/android-build-acceptance-20261114.json.
+See Migration/ANDROID.txt for the pinned JDK8/API27/BuildTools28 toolchain, build
+commands, output paths, USB server tunnels and Android acceptance checklist.
+Tools/build_android.py supports development/release APKs and Gradle exports;
+its --preflight-only check does not start Unity. Android and desktop bundles
+stay separate. Android outputs are development artifacts; Google Play release
+compatibility and production signing are separate work.
 
 Desktop migration baseline (2026-11-12)
 ---------------------------

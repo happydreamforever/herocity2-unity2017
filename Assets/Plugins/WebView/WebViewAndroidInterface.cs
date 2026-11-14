@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR
 
 namespace Kogarasi.WebView
 {

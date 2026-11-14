@@ -9,7 +9,7 @@ using System;
 /// </summary>
 public class UCCallbackMessage : MonoBehaviour
 {
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
     private string str = "";
 	public void OnUCGameSdkCallback (string jsonstr)
 	{

@@ -1,0 +1,21 @@
+{
+  "scope": "Read-only equivalence proof for Unity2017-generated Gradle launcher relocation. No device runtime test.",
+  "original_template": "/home/dev/tools/unity/2017.4.40f1/Editor/Data/PlaybackEngines/AndroidPlayer/Source/com/unity3d/player/UnityPlayerActivity.java",
+  "generated_launcher": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Android/Workspace/Builds/Android/Development/Gradle/HeroCity2/HeroCity_Client/src/main/java/com/happydreamforever/herocity2/UnityPlayerActivity.java",
+  "normalization": "Remove package declaration and only the export-added import com.unity3d.player.*; all Android imports, comments and method bodies retained.",
+  "equivalent_after_package_import_only_normalization": true,
+  "original_normalized_sha256": "e416e86fe13240edf08095063ad8156285b959c7b3ac6265aebcb908a5bca9e6",
+  "generated_normalized_sha256": "e416e86fe13240edf08095063ad8156285b959c7b3ac6265aebcb908a5bca9e6",
+  "apk": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Android/Workspace/Builds/Android/Development/Gradle/HeroCity2/HeroCity_Client/build/outputs/apk/debug/HeroCity_Client-debug.apk",
+  "dex_class_definitions": [
+    {
+      "descriptor": "Lcom/happydreamforever/herocity2/UnityPlayerActivity;",
+      "superclass": "Landroid/app/Activity;",
+      "source_file": "UnityPlayerActivity.java",
+      "class_def_index": 9,
+      "dex_entry": "classes2.dex"
+    }
+  ],
+  "device_runtime_tested": false,
+  "passed": true
+}

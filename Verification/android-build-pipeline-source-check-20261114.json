@@ -1,0 +1,40 @@
+{
+  "scope": "Android build pipeline source/API/content-verifier checks only. Native Android APK/export and device runtime are separate acceptance gates.",
+  "unity_api_source": "Local Unity 2017.4.40f1 UnityEditor.dll metadata",
+  "source_compile": {
+    "firstpass": 5,
+    "runtime": 1023,
+    "editor": 72,
+    "passed": true
+  },
+  "content_gate_fixtures": {
+    "installed_tree": true,
+    "gradle_project": true,
+    "apk_archive": true,
+    "tampering_rejected": true,
+    "duplicate_apk_entry_rejected": true,
+    "wrong_target_rejected": true
+  },
+  "desktop_content_regression": {
+    "target": "StandaloneLinux64",
+    "content": "/home/dev/codes/coh/coh2/herocity2-unity2017/Assets/StreamingAssets",
+    "bundles_checked": 493,
+    "catalog_entries_checked": 434,
+    "catalog_version": "2017.4.2507.71506",
+    "errors": [],
+    "passed": true
+  },
+  "temporary_settings": [
+    "Android Mono scripting backend",
+    "ARMv7 architecture",
+    "OpenGLES2 graphics API",
+    "LandscapeLeft orientation",
+    "Internal APK or Gradle export build system",
+    "No APK expansion files",
+    "Internet permission",
+    "Android SDK/JDK external-tool preference paths"
+  ],
+  "content_isolation": "Builds/Android/Content/StreamingAssets; packaging uses temporary StreamingAssets swap with finally restoration",
+  "native_android_build_executed": false,
+  "android_device_runtime_tested": false
+}

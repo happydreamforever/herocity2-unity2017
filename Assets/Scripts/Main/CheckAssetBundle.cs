@@ -33,6 +33,7 @@ public class CheckAssetBundle : MonoBehaviour
         if (Application.isEditor
             || Application.platform == RuntimePlatform.WindowsPlayer
             || Application.platform == RuntimePlatform.LinuxPlayer
+            || Application.platform == RuntimePlatform.Android
             || Application.platform == RuntimePlatform.WebGLPlayer)
         {
             m_Updater = gameObject.AddComponent<ResourcesUpdater>();

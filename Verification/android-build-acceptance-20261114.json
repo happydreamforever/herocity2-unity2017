@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-14",
+  "passed": true,
+  "scope": "Android build support in the existing shared Unity2017 client: native Development APK, Gradle export and independently assembled Gradle debug APK. Not Android device gameplay acceptance.",
+  "shared_repository": "/home/dev/codes/coh/coh2/herocity2-unity2017",
+  "profile": {
+    "unity": "2017.4.40f1",
+    "application_id": "com.happydreamforever.herocity2",
+    "version_name": "1.0.0",
+    "version_code": 1,
+    "min_sdk": 21,
+    "target_sdk": 27,
+    "build_tools": "28.0.3",
+    "backend": "Mono (.NET4.6 equivalent)",
+    "abi": "armeabi-v7a",
+    "graphics": "OpenGLES2",
+    "orientation": "LandscapeLeft",
+    "expansion_files": false,
+    "source_permissions": [
+      "INTERNET",
+      "ACCESS_NETWORK_STATE"
+    ],
+    "actual_apk_permissions": [
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.INTERNET",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE"
+    ],
+    "legacy_vendor_sdk_default": "Disabled; opt-in COH_LEGACY_ANDROID_SDK only."
+  },
+  "implementation": [
+    "Eight Android Development/Release APK/Gradle full-build/player-only editor entry points.",
+    "Isolated Android workspace, Library and 493 Android bundles; desktop StreamingAssets preserved.",
+    "Source fingerprint and native checksum/catalog verification before content reuse; selective publication after success.",
+    "Stock native launcher and equivalent Unity-generated Gradle activity; default legacy SDK startup, updater and telemetry excluded.",
+    "Fixed packaged-asset jar:file URLs, config extraction, first-boot platform gate and duplicate Android login/reconnect sends.",
+    "Gradle launcher resolves Unity2017 product-name nesting, uses live Google/Central repositories and preserves >255 noCompress entries through Iterable assignment."
+  ],
+  "artifacts": {
+    "native_apk": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Android/Development/APK/HeroCity2.apk",
+    "gradle_export": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Android/Development/Gradle/HeroCity2",
+    "gradle_project": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Android/Development/Gradle/HeroCity2/HeroCity_Client",
+    "gradle_apk": "/home/dev/codes/coh/coh2/herocity2-unity2017/Builds/Android/Development/Gradle/HeroCity2/HeroCity_Client/build/outputs/apk/debug/HeroCity_Client-debug.apk"
+  },
+  "native_apk": {
+    "exit_code": 0,
+    "bytes": 371719169,
+    "sha256": "f2b97497c07dd2d8891b4d530335b8d8463b94e34d017b3cf24c8b59a5ef4810",
+    "signed_v1": true,
+    "signed_v2": true,
+    "activity": "com.unity3d.player.UnityPlayerActivity"
+  },
+  "gradle_apk": {
+    "assembly_exit_code": 0,
+    "bytes": 376049872,
+    "sha256": "c6fbe48ce2180bc4feffd48d4b937590ee8a78d5fc26a7b6be7091f376d580c0",
+    "signed_v1": true,
+    "signed_v2": true,
+    "activity": "com.happydreamforever.herocity2.UnityPlayerActivity",
+    "generated_activity_proof": "Verification/android-gradle-launcher-equivalence-20261114.json"
+  },
+  "content": {
+    "bundles": 493,
+    "catalog_entries": 434,
+    "catalog_version": "2017.4.2509.46520",
+    "independent_checks_passed_for": [
+      "Native APK",
+      "Gradle exported assets",
+      "Gradle assembled APK"
+    ],
+    "all_gradle_bundles_zip_stored": true
+  },
+  "verification": [
+    "android-native-apk-audit-20261114.json",
+    "android-first-apk-content-20261114.json",
+    "android-native-gradle-export-20261114.json",
+    "android-gradle-apk-audit-20261114.json",
+    "android-gradle-apk-content-20261114.json",
+    "android-development-gradle-content.json",
+    "android-gradle-normalization-20261114.json",
+    "android-desktop-content-regression-20261114.json",
+    "android-full-apk-build-20261114.json",
+    "android-runtime-compatibility-20261114.json",
+    "android-build-pipeline-source-check-20261114.json",
+    "android-toolchain-20261114.json",
+    "android-effective-profile-cache-20261114.json",
+    "android-gradle-assembly-20261114.json"
+  ],
+  "desktop_regression": {
+    "content_passed": true,
+    "bundles": 493,
+    "catalog_entries": 434,
+    "shared_streamingassets_unchanged": true
+  },
+  "device_runtime": {
+    "tested": false,
+    "connected_device_available": false,
+    "emulator_available": false,
+    "manual_instructions": "Migration/ANDROID.txt"
+  },
+  "limits": [
+    "Device installation, cold start, touch layout, graphics, audio, server login and gameplay remain untested on a physical Android device.",
+    "Requires a device supporting 32-bit ARMv7; ARM64/IL2CPP and modern store release/signing are outside this default legacy profile.",
+    "Development APK/export/Gradle debug assembly validated; Release entry points compile but no Release artifact was built in this run.",
+    "Unity2017 adds external-storage permissions to the built APK despite the minimal source manifest; actual permissions recorded above.",
+    "Original cinematic and inactive third-party SDK/resources are retained."
+  ],
+  "intermediate_evidence_retained": [
+    "android-first-import-interrupted-20261114.json",
+    "android-coordinator-profile-sync-20261114.json",
+    "android-gradle-initial-root-failure-20261114.json",
+    "android-gradle-initial-launcher-audit-20261114.json"
+  ]
+}

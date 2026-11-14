@@ -42,6 +42,7 @@ public static class HeroCity2017Build
         public string target;
         public string stage;
         public bool installed;
+        public string contentRoot;
         public string strategy = "Unique staged roots with embedded dependencies";
         public int resourceCatalogEntries;
         public string resourceCatalogVersion;
@@ -51,6 +52,11 @@ public static class HeroCity2017Build
     [Serializable] public class InputCheck { public string output; public string expectedName; public string expectedType; public string[] actual; }
     [Serializable] public class InputReport { public List<InputCheck> rows = new List<InputCheck>(); public List<string> errors = new List<string>(); }
     static string Root { get { return Directory.GetParent(Application.dataPath).FullName; } }
+    static string InstalledContentRoot
+    {
+        get { return EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android
+            ? System.IO.Path.Combine(Root, "Builds/Android/Content/StreamingAssets") : Application.streamingAssetsPath; }
+    }
     static Manifest ReadManifest()
     {
         return JsonUtility.FromJson<Manifest>(File.ReadAllText(System.IO.Path.Combine(Root, "Migration/bundles.json")));
@@ -144,7 +150,9 @@ public static class HeroCity2017Build
     public static void RebuildBundles()
     {
         Validate();
-        BuildRows(ReadManifest().rows, true);
+        if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
+            using (var settings = new AndroidBuildSettings(false)) BuildRows(ReadManifest().rows, true);
+        else BuildRows(ReadManifest().rows, true);
     }
 
     // Stage recovered graphs, format conversions, legacy casing and empty content.
@@ -202,10 +210,11 @@ public static class HeroCity2017Build
     static void BuildRows(Row[] rows, bool install)
     {
         HeroCity2017ShaderDiagnostics.RequireCleanShaders(rows.SelectMany(r => r.sources ?? new string[0]), false);
-        string stage = System.IO.Path.Combine(Root, "Builds/Bundles/" + EditorUserBuildSettings.activeBuildTarget + "/" + Guid.NewGuid().ToString("N"));
+        string stage = System.IO.Path.Combine(Root,
+            (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android ? "Builds/Android/Bundles/" : "Builds/Bundles/" + EditorUserBuildSettings.activeBuildTarget + "/") + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(stage);
         var report = new BuildReport { unity = Application.unityVersion,
-            target = EditorUserBuildSettings.activeBuildTarget.ToString(), stage = stage };
+            target = EditorUserBuildSettings.activeBuildTarget.ToString(), stage = stage, contentRoot = InstalledContentRoot };
         const string generatedDir = "Assets/MigrationGenerated";
         if (AssetDatabase.IsValidFolder(generatedDir))
             throw new InvalidOperationException("Remove a previous incomplete MigrationGenerated build before rebuilding.");
@@ -352,7 +361,7 @@ public static class HeroCity2017Build
             }
             if (install) InstallVerifiedContent(rows, stage, report);
             report.installed = install;
-            if (install) AssetDatabase.Refresh();
+            if (install && EditorUserBuildSettings.activeBuildTarget != BuildTarget.Android) AssetDatabase.Refresh();
         }
         catch (Exception e) { report.errors.Add(e.ToString()); throw; }
         finally
@@ -410,10 +419,14 @@ public static class HeroCity2017Build
         }
         File.Copy(System.IO.Path.Combine(stage, "ResVersion.xml"), System.IO.Path.Combine(candidate, "ResVersion.xml"), true);
         ValidateInstalledCandidate(candidate, rows, catalog);
+        string destinationRoot = InstalledContentRoot;
+        Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destinationRoot));
         string previous = System.IO.Path.Combine(stage, "previous-StreamingAssets");
-        Directory.Move(Application.streamingAssetsPath, previous);
-        try { Directory.Move(candidate, Application.streamingAssetsPath); }
-        catch { Directory.Move(previous, Application.streamingAssetsPath); throw; }
+        bool hadPrevious = Directory.Exists(destinationRoot);
+        if (hadPrevious) Directory.Move(destinationRoot, previous);
+        try { Directory.Move(candidate, destinationRoot); }
+        catch { if (hadPrevious) Directory.Move(previous, destinationRoot); throw; }
+        report.contentRoot = destinationRoot;
     }
 
     // The updater uses a historical, unpadded double-MD5 protocol.  Validate the
@@ -449,30 +462,213 @@ public static class HeroCity2017Build
                 throw new InvalidOperationException("Rebuilt bundle missing from candidate: " + row.output);
     }
 
-    static void BuildVerifiedPlayer(bool development)
+    static BuildReport RequireVerifiedContent()
     {
         var target = EditorUserBuildSettings.activeBuildTarget;
         string reportPath = System.IO.Path.Combine(Root, "Verification/bundle-build-" + target + ".json");
+        if (!File.Exists(reportPath)) throw new InvalidOperationException("Build and verify all bundles for " + target + " first.");
         var report = JsonUtility.FromJson<BuildReport>(File.ReadAllText(reportPath));
-        if (!report.installed || report.errors.Count != 0 || report.target != target.ToString() || report.bundles.Count != ReadManifest().rows.Length)
+        var rows = ReadManifest().rows;
+        if (report == null || !report.installed || report.errors.Count != 0 || report.target != target.ToString() ||
+            report.bundles.Count != rows.Length || !new HashSet<string>(report.bundles.Select(b => b.output)).SetEquals(rows.Select(r => r.output)))
             throw new InvalidOperationException("A complete bundle build is required for this platform.");
         foreach (var check in report.bundles)
-            if (check.sha256 != FileSha256(System.IO.Path.Combine(Application.streamingAssetsPath, check.output)))
-                throw new InvalidOperationException("Installed bundle differs from verified build: " + check.output);
+        {
+            string path = System.IO.Path.Combine(InstalledContentRoot, check.output);
+            if (!File.Exists(path) || check.sha256 != FileSha256(path) || check.dependencyCount != 0)
+                throw new InvalidOperationException("Installed bundle differs from verified independent build: " + check.output);
+        }
+        var catalog = new XmlDocument();
+        catalog.Load(System.IO.Path.Combine(InstalledContentRoot, "ResVersion.xml"));
+        ValidateInstalledCandidate(InstalledContentRoot, rows, catalog);
+        if (catalog.DocumentElement.GetAttribute("Version") != report.resourceCatalogVersion ||
+            catalog.SelectNodes("/VersionAssets/VersionAsset").Count != report.resourceCatalogEntries)
+            throw new InvalidOperationException("Installed resource catalog differs from its verified build report.");
+        return report;
+    }
+
+    // The Android tree is kept outside Assets. Only packaging temporarily exposes
+    // it as StreamingAssets; the desktop content is restored even if BuildPlayer fails.
+    sealed class AndroidContentScope : IDisposable
+    {
+        readonly string workspace;
+        readonly string previous;
+        bool movedOriginal;
+        bool installedAndroid;
+        public AndroidContentScope()
+        {
+            workspace = System.IO.Path.Combine(Root, "Builds/Android/Packaging/" + Guid.NewGuid().ToString("N"));
+            previous = System.IO.Path.Combine(workspace, "original-StreamingAssets");
+            string candidate = System.IO.Path.Combine(workspace, "android-StreamingAssets");
+            Directory.CreateDirectory(candidate);
+            foreach (string path in Directory.GetFiles(InstalledContentRoot, "*", SearchOption.AllDirectories))
+            {
+                string destination = System.IO.Path.Combine(candidate, path.Substring(InstalledContentRoot.Length + 1));
+                Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destination));
+                File.Copy(path, destination);
+            }
+            try
+            {
+                if (Directory.Exists(Application.streamingAssetsPath))
+                { Directory.Move(Application.streamingAssetsPath, previous); movedOriginal = true; }
+                Directory.Move(candidate, Application.streamingAssetsPath); installedAndroid = true;
+                AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+            }
+            catch { Dispose(); throw; }
+        }
+        public void Dispose()
+        {
+            if (installedAndroid && Directory.Exists(Application.streamingAssetsPath))
+            {
+                Directory.Move(Application.streamingAssetsPath, System.IO.Path.Combine(workspace, "packaged-StreamingAssets"));
+                installedAndroid = false;
+            }
+            if (movedOriginal) { Directory.Move(previous, Application.streamingAssetsPath); movedOriginal = false; }
+            AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+            if (Directory.Exists(workspace)) Directory.Delete(workspace, true);
+        }
+    }
+
+    sealed class AndroidBuildSettings : IDisposable
+    {
+        readonly ScriptingImplementation backend;
+        readonly AndroidArchitecture architectures;
+        readonly UIOrientation orientation;
+        readonly UnityEngine.Rendering.GraphicsDeviceType[] graphics;
+        readonly bool defaultGraphics, expansionFiles, forceInternet, export;
+        readonly AndroidBuildSystem buildSystem;
+        readonly Dictionary<string, string> externalTools = new Dictionary<string, string>();
+        public AndroidBuildSettings(bool gradleExport)
+        {
+            if (EditorUserBuildSettings.activeBuildTarget != BuildTarget.Android)
+                throw new InvalidOperationException("Launch Unity with -buildTarget Android before using an Android build method.");
+            // This exact 2017 API is internal; inspect the installed editor's
+            // implementation just as ShaderDiagnostics does for ShaderUtil.
+            var supported = typeof(BuildPipeline).GetMethod("IsBuildTargetSupported",
+                System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic,
+                null, new[] { typeof(BuildTargetGroup), typeof(BuildTarget) }, null);
+            if (supported == null || !(bool)supported.Invoke(null, new object[] { BuildTargetGroup.Android, BuildTarget.Android }))
+                throw new InvalidOperationException("Install Unity 2017.4.40f1 Android Build Support before building Android.");
+            string identifier = PlayerSettings.GetApplicationIdentifier(BuildTargetGroup.Android);
+            if (string.IsNullOrEmpty(identifier) || identifier.Split('.').Length < 3)
+                throw new InvalidOperationException("Configure the Android application identifier in PlayerSettings first.");
+            backend = PlayerSettings.GetScriptingBackend(BuildTargetGroup.Android);
+            architectures = PlayerSettings.Android.targetArchitectures;
+            orientation = PlayerSettings.defaultInterfaceOrientation;
+            graphics = PlayerSettings.GetGraphicsAPIs(BuildTarget.Android);
+            defaultGraphics = PlayerSettings.GetUseDefaultGraphicsAPIs(BuildTarget.Android);
+            expansionFiles = PlayerSettings.Android.useAPKExpansionFiles;
+            forceInternet = PlayerSettings.Android.forceInternetPermission;
+            buildSystem = EditorUserBuildSettings.androidBuildSystem;
+            export = EditorUserBuildSettings.exportAsGoogleAndroidProject;
+            try
+            {
+                SetExternalTool("HEROCITY_ANDROID_SDK_ROOT", "AndroidSdkRoot");
+                SetExternalTool("HEROCITY_ANDROID_JDK_ROOT", "JdkPath");
+                PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.Mono2x);
+                PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARMv7;
+                PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
+                // Source shaders predate GLES3. Use the same compatible renderer
+                // for Android bundles and players instead of mixing variants.
+                PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, false);
+                PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { UnityEngine.Rendering.GraphicsDeviceType.OpenGLES2 });
+                PlayerSettings.Android.useAPKExpansionFiles = false;
+                PlayerSettings.Android.forceInternetPermission = true;
+                EditorUserBuildSettings.androidBuildSystem = gradleExport ? AndroidBuildSystem.Gradle : AndroidBuildSystem.Internal;
+                EditorUserBuildSettings.exportAsGoogleAndroidProject = gradleExport;
+            }
+            catch { Dispose(); throw; }
+        }
+        void SetExternalTool(string environment, string key)
+        {
+            string path = Environment.GetEnvironmentVariable(environment);
+            if (string.IsNullOrEmpty(path)) return;
+            if (!Directory.Exists(path)) throw new DirectoryNotFoundException(environment + " must name an installed tool directory.");
+            externalTools[key] = EditorPrefs.HasKey(key) ? EditorPrefs.GetString(key) : null;
+            EditorPrefs.SetString(key, System.IO.Path.GetFullPath(path));
+        }
+        public void Dispose()
+        {
+            PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, backend);
+            PlayerSettings.Android.targetArchitectures = architectures;
+            PlayerSettings.defaultInterfaceOrientation = orientation;
+            PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, graphics);
+            PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, defaultGraphics);
+            PlayerSettings.Android.useAPKExpansionFiles = expansionFiles;
+            PlayerSettings.Android.forceInternetPermission = forceInternet;
+            EditorUserBuildSettings.androidBuildSystem = buildSystem;
+            EditorUserBuildSettings.exportAsGoogleAndroidProject = export;
+            foreach (var pair in externalTools)
+                if (pair.Value == null) EditorPrefs.DeleteKey(pair.Key); else EditorPrefs.SetString(pair.Key, pair.Value);
+            AssetDatabase.SaveAssets();
+        }
+    }
+
+    static void BuildVerifiedPlayer(bool development)
+    {
+        if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
+        {
+            using (var settings = new AndroidBuildSettings(false)) BuildVerifiedPlayerCore(development, false);
+        }
+        else BuildVerifiedPlayerCore(development, false);
+    }
+
+    static void BuildVerifiedPlayerCore(bool development, bool gradleExport)
+    {
+        var target = EditorUserBuildSettings.activeBuildTarget;
+        var report = RequireVerifiedContent();
+        bool android = target == BuildTarget.Android;
+        if (gradleExport && !android) throw new InvalidOperationException("Gradle project export requires Android.");
         string extension = target == BuildTarget.StandaloneWindows || target == BuildTarget.StandaloneWindows64
-            ? ".exe" : target == BuildTarget.StandaloneOSX ? ".app" : ".x86_64";
-        string output = System.IO.Path.Combine(Root, "Builds/" + target + "/" + (development ? "Development/" : "Release/") + "HeroCity2" + extension);
+            ? ".exe" : target == BuildTarget.StandaloneOSX ? ".app" : android ? ".apk" : ".x86_64";
+        string flavor = development ? "Development" : "Release";
+        string output = android
+            ? System.IO.Path.Combine(Root, "Builds/Android/" + flavor + (gradleExport ? "/Gradle/HeroCity2" : "/APK/HeroCity2.apk"))
+            : System.IO.Path.Combine(Root, "Builds/" + target + "/" + flavor + "/HeroCity2" + extension);
         Directory.CreateDirectory(System.IO.Path.GetDirectoryName(output));
         string[] scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
         if (scenes.Length != 6) throw new InvalidOperationException("Expected all six original build scenes.");
         HeroCity2017ShaderDiagnostics.RequireCleanShaders(scenes, true);
-        string error = BuildPipeline.BuildPlayer(scenes, output, target, development ? BuildOptions.Development : BuildOptions.None);
-        if (!string.IsNullOrEmpty(error)) throw new InvalidOperationException(error);
+        BuildOptions options = development ? BuildOptions.Development : BuildOptions.None;
+        if (gradleExport) options |= BuildOptions.AcceptExternalModificationsToPlayer;
+        using (var content = android ? new AndroidContentScope() : null)
+        {
+            string error = BuildPipeline.BuildPlayer(scenes, output, target, options);
+            if (!string.IsNullOrEmpty(error)) throw new InvalidOperationException(error);
+        }
         HeroCity2017ShaderDiagnostics.RequireCleanShaders(scenes, true);
-        File.WriteAllText(System.IO.Path.Combine(Root, "Verification/player-build-" + target + (development ? "-development" : "-release") + ".txt"),
-            "Unity " + Application.unityVersion + "\n" + output + "\nScenes: " + string.Join(", ", scenes) + "\nVerified bundles: " + report.bundles.Count + "\n");
+        if (gradleExport ? !Directory.Exists(output) : !File.Exists(output) && !Directory.Exists(output))
+            throw new InvalidOperationException("Unity did not produce the expected build output: " + output);
+        string suffix = (development ? "-development" : "-release") + (gradleExport ? "-gradle" : "");
+        File.WriteAllText(System.IO.Path.Combine(Root, "Verification/player-build-" + target + suffix + ".txt"),
+            "Unity " + Application.unityVersion + "\n" + output + "\nScenes: " + string.Join(", ", scenes) +
+            "\nVerified bundles: " + report.bundles.Count + "\nResource catalog entries: " + report.resourceCatalogEntries +
+            (android ? "\nAndroid: Mono, ARMv7, OpenGLES2, landscape left; " + (gradleExport ? "Gradle project export" : "Internal APK") : "") + "\n");
         Debug.Log("Player built: " + output);
     }
+
+    static void RunAndroidBuild(bool development, bool rebuildContent, bool gradleExport)
+    {
+        try
+        {
+            using (var settings = new AndroidBuildSettings(gradleExport))
+            {
+                Validate();
+                if (rebuildContent) BuildRows(ReadManifest().rows, true);
+                BuildVerifiedPlayerCore(development, gradleExport);
+            }
+            EditorApplication.Exit(0);
+        }
+        catch (Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
+    }
+    public static void BatchAndroidDevelopmentBuild() { RunAndroidBuild(true, true, false); }
+    public static void BatchAndroidReleaseBuild() { RunAndroidBuild(false, true, false); }
+    public static void BatchAndroidDevelopmentPlayerOnly() { RunAndroidBuild(true, false, false); }
+    public static void BatchAndroidReleasePlayerOnly() { RunAndroidBuild(false, false, false); }
+    public static void BatchAndroidDevelopmentGradleExport() { RunAndroidBuild(true, true, true); }
+    public static void BatchAndroidReleaseGradleExport() { RunAndroidBuild(false, true, true); }
+    public static void BatchAndroidDevelopmentGradlePlayerOnly() { RunAndroidBuild(true, false, true); }
+    public static void BatchAndroidReleaseGradlePlayerOnly() { RunAndroidBuild(false, false, true); }
 
     public static void BatchDevelopmentBuild()
     {

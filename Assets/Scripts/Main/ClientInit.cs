@@ -62,7 +62,7 @@ public class ClientInit
             if (Application.platform == RuntimePlatform.Android)
             {
                 //ResourceManager.RES_PATH = "jar:File://" + Application.dataPath + "!/assets/";
-                ResourceManager.RES_PATH = Application.streamingAssetsPath;
+                ResourceManager.RES_PATH = ResourceManager.GetLocalAssetPath();
             }
             else if (Application.platform == RuntimePlatform.IPhonePlayer)
             {

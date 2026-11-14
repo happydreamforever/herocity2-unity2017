@@ -2,7 +2,7 @@ using UnityEngine;
 using System.Collections;
 
 public class CJGGameSdk : MonoBehaviour {
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
 
     private const string CJGCallBackName = "CJGCallBack";
     public static CJGCallBackMessage cjgCallBack = null;

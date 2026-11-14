@@ -1,85 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.snail.adr.hero"
-    android:installLocation="preferExternal"
-    android:theme="@android:style/Theme.NoTitleBar"
-    android:versionCode="1"
-    android:versionName="1.0" >
-    
-    <supports-screens
-        android:anyDensity="true"
-        android:largeScreens="true"
-        android:normalScreens="true"
-        android:smallScreens="true"
-        android:xlargeScreens="true" />
-
-    <uses-sdk
-        android:minSdkVersion="8"
-        android:targetSdkVersion="17" />
-    
-
+          package="com.happydreamforever.herocity2"
+          android:installLocation="auto">
+    <!-- SDK levels come from the Android build profile in PlayerSettings. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
-    <uses-permission android:name="android.permission.VIBRATE"/>
-    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
-    <uses-permission android:name="android.permission.GET_TASKS" />
-    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
-    <uses-permission android:name="android.permission.SEND_SMS" />
-
-    <application
-        android:name="com.snail.SnailApp"
-        android:allowBackup="true"
-        android:icon="@drawable/ic_launcher"
-        android:label="@string/app_name"
-        android:theme="@style/AppTheme" >
-        <activity
-            android:name=".MainActivity"
-            android:configChanges="fontScale|keyboard|keyboardHidden|locale|mnc|mcc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|touchscreen"
-            android:label="@string/app_name" >
+    <uses-feature android:glEsVersion="0x00020000" android:required="true" />
+    <application android:label="@string/app_name"
+                 android:icon="@drawable/app_icon"
+                 android:theme="@style/UnityThemeSelector"
+                 android:allowBackup="true"
+                 android:usesCleartextTraffic="true">
+        <activity android:name="com.unity3d.player.UnityPlayerActivity"
+                  android:label="@string/app_name"
+                  android:launchMode="singleTask"
+                  android:screenOrientation="landscape"
+                  android:exported="true"
+                  android:configChanges="fontScale|mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <intent-filter>
-                <action android:name="com.snail.adr.hero.LaunchNotifier" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
         </activity>
-        
-        <service android:name="com.snail.pushservice.NotificationService">
-            <intent-filter>
-                <action android:name="com.snail.adr.hero.NotificationService"/>
-            </intent-filter>
-        </service>
-        
-        <receiver android:name="com.snail.pushservice.BootCompleteReceiver">
-            <intent-filter>
-                <action android:name="android.intent.action.BOOT_COMPLETED"/>
-            </intent-filter>
-        </receiver>
-        
-        <activity
-            android:name="cn.uc.gamesdk.SdkActivity"
-            android:configChanges="fontScale|keyboard|keyboardHidden|locale|mnc|mcc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|touchscreen"
-            android:label="@string/app_name"
-            android:theme="@android:style/Theme.Translucent.NoTitleBar"
-            android:windowSoftInputMode="adjustResize" >
-
-            <!-- android:theme="@android:style/Theme.Translucent" -->
-            <intent-filter>
-                <action android:name="cn.uc.gamesdk.sdkweb" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-
     </application>
-    
-    <uses-feature android:glEsVersion="0x00020000" />
-
 </manifest>

@@ -133,7 +133,7 @@ public class ResourcesUpdater : MonoBehaviour
         m_StreamResRootPath = "File://" + Application.dataPath + "/Raw";
         m_LocalResRootPath = Application.persistentDataPath;
 #elif UNITY_ANDROID
-        m_StreamResRootPath = "jar:File://" + Application.dataPath + "!/assets";
+        m_StreamResRootPath = Application.streamingAssetsPath.TrimEnd('/');
         m_LocalResRootPath = Application.persistentDataPath;
 #endif
     }

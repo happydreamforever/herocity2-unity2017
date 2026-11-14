@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-14",
+  "passed": true,
+  "scope": "Android runtime/plugin source compatibility and compilation only. Native APK packaging, device rendering, touch, media playback, network login and gameplay are separate acceptance gates.",
+  "owned_files_changed": [
+    "Assets/Plugins/Android/AndroidManifest.xml",
+    "Assets/Plugins/Android/res/values/strings.xml",
+    "Assets/Plugins/WebView/WebViewAndroidInterface.cs",
+    "Assets/Plugins/WebView/WebViewBehavior.cs",
+    "Assets/Scripts/Business/Modules/GameSystemControl.cs",
+    "Assets/Scripts/Business/Modules/SceneControl.cs",
+    "Assets/Scripts/Main/CheckAssetBundle.cs",
+    "Assets/Scripts/Main/ClientInit.cs",
+    "Assets/Scripts/Main/LoadConfigs.cs",
+    "Assets/Scripts/PlatformLink/CangJingGe/CJGCallBackMessage.cs",
+    "Assets/Scripts/PlatformLink/CangJingGe/CJGGameSdk.cs",
+    "Assets/Scripts/PlatformLink/PlatformLink.cs",
+    "Assets/Scripts/PlatformLink/UC/UCCallbackMessage.cs",
+    "Assets/Scripts/PlatformLink/UC/UCGameSdk.cs",
+    "Assets/Scripts/Resource/ResourceManager.cs",
+    "Assets/Scripts/Tools/PluginTools.cs",
+    "Assets/Scripts/U3D_ResVersionUpdater_Build/ResourcesUpdater.cs",
+    "Assets/Scripts/UI/ArmToFuse/InItToCallAndStarUpOfArm.cs",
+    "Assets/Scripts/UI/CityPanel/GameSettingControl.cs",
+    "Assets/Scripts/UI/Login/LoginControl.cs",
+    "Assets/Scripts/UI/Login/ServerOption.cs"
+  ],
+  "owned_file_count": 21,
+  "existing_meta_guids_unchanged": true,
+  "manifest": {
+    "file": "Assets/Plugins/Android/AndroidManifest.xml",
+    "application_id": "com.happydreamforever.herocity2",
+    "launcher": "com.unity3d.player.UnityPlayerActivity",
+    "screen_orientation": "landscape",
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.ACCESS_NETWORK_STATE"
+    ],
+    "sdk_levels_from_PlayerSettings": true,
+    "stock_unity_theme": "@style/UnityThemeSelector",
+    "legacy_sdk_application_services_receivers_removed": true,
+    "cleartext_http_allowed_for_existing_resource_urls": true
+  },
+  "legacy_android_sdk": {
+    "opt_in_define": "COH_LEGACY_ANDROID_SDK",
+    "editor_JNI_disabled": true,
+    "default_Android_assembly_excludes_legacy_SDK_class_names": true,
+    "legacy_JAR_retained": "Assets/Plugins/Android/UnitySnailStaticHeroTool.jar",
+    "legacy_JAR_classes": 2924,
+    "duplicate_Unity_player_entries": 0,
+    "JAR_sha256": "029d3d441a03a053b9f72468dfcd3b0f2369f4fe80b53cda7a68c932fe7b19e4",
+    "WebView_bridge_retained_in_Android_firstpass": true,
+    "known_signature_corrections": [
+      "dataCollectionInit includes channel ID as sixth argument",
+      "mobileRegister includes channel ID as ninth argument",
+      "collectLogin, collectCreateRole and collectOffLine use bounded Java int elapsed durations"
+    ],
+    "limitation": "Opting in restores source call paths only; the stock manifest and inactive legacy SDK resources do not establish working legacy store/registration/payment integration. UC/CJG launcher classes and the UC activity/bridge are missing from the supplied JAR. Those integrations require separate implementation and validation."
+  },
+  "resource_handling": {
+    "packaged_Android_base": "Application.streamingAssetsPath",
+    "trailing_slash_for_concatenation": true,
+    "jar_file_HTTPS_and_case_insensitive_file_URLs_accepted": true,
+    "Config_cache_directory_created": true,
+    "packaged_config_bundles_copied_with_WWW": true,
+    "filesystem_config_copy_targets_Config_subdirectory": true,
+    "desktop_platform_path_branches_retained": true
+  },
+  "network_flow": {
+    "default_Android": "Uses existing NetConnect.OnConnected callback for success/authentication dispatch or reconnect handshake.",
+    "legacy_duplicate_workarounds_gated": [
+      "LoginControl immediate OnLoginGame after AsyncConnectToServer",
+      "SceneControl manually posting connection success after AsyncConnectToServer",
+      "GameSystemControl manual reconnect send after TryAsyncConnect"
+    ],
+    "account_protocol_and_authentication_values_unchanged": true,
+    "deployment_requirement": "Current local Server.xml endpoint needs an adb reverse mapping for localhost:9090 or a reachable server profile on the device."
+  },
+  "input_orientation_review": {
+    "NGUI_UICamera": "Awake enables touch and disables mouse on RuntimePlatform.Android; ProcessTouches handles real touch input.",
+    "NGUI_UIInput": "Android TouchScreenKeyboard paths already exist.",
+    "runtime_orientation_override_found": false,
+    "orientation": "Stock manifest requests landscape; Android build profile controls matching PlayerSettings.",
+    "intro_movie_present": "Assets/StreamingAssets/HeroCityCGMovie.mp4"
+  },
+  "source_compilation": [
+    {
+      "variant": "AndroidPlayer",
+      "phase": "firstpass",
+      "sources": 5,
+      "passed": true
+    },
+    {
+      "variant": "AndroidPlayer",
+      "phase": "runtime",
+      "sources": 1023,
+      "passed": true
+    },
+    {
+      "variant": "AndroidEditor",
+      "phase": "firstpass",
+      "sources": 5,
+      "passed": true
+    },
+    {
+      "variant": "AndroidEditor",
+      "phase": "runtime",
+      "sources": 1023,
+      "passed": true
+    },
+    {
+      "variant": "AndroidEditor",
+      "phase": "editor",
+      "sources": 72,
+      "passed": true
+    },
+    {
+      "variant": "AndroidLegacyOptional",
+      "phase": "firstpass",
+      "sources": 5,
+      "passed": true
+    },
+    {
+      "variant": "AndroidLegacyOptional",
+      "phase": "runtime",
+      "sources": 1023,
+      "passed": true
+    },
+    {
+      "variant": "DesktopPlayer",
+      "phase": "firstpass",
+      "sources": 5,
+      "passed": true
+    },
+    {
+      "variant": "DesktopPlayer",
+      "phase": "runtime",
+      "sources": 1023,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "No Unity editor or player was launched for this source audit.",
+    "Source compilation does not verify Android Java invocation, APK packaging, graphics, touch/keyboard, audio, video, network/login or game behavior on a device.",
+    "SDK registration, payment, sharing, push and telemetry are excluded from the default migrated Android product. Existing-account game-server login remains the supported path.",
+    "Retained legacy JAR/assets/resource files are deliberately inactive for SDK entry points; user-triggered WebView uses the supplied bridge."
+  ],
+  "sources": [
+    "https://docs.unity3d.com/2017.4/Documentation/Manual/StreamingAssets.html",
+    "https://docs.unity3d.com/2017.4/Documentation/Manual/AndroidUnityPlayerActivity.html"
+  ],
+  "privacy": "No private SDK configuration values, authentication material, account data or raw runtime logs are included.",
+  "cold_start_source_review": {
+    "passed": true,
+    "proven_blocker_fixed": {
+      "file": "Assets/Scripts/Main/CheckAssetBundle.cs",
+      "cause": "The resource-update startup platform condition previously excluded Android. It created the download panel but never started the updater or entered the login scene.",
+      "fix": "Android now enters the existing updater/callback path alongside the previously supported targets.",
+      "reviewed_flow": "GameMain.StartGame -> InitGame.Init -> CheckAssetBundle.OnStartCheckAsset -> ResourcesUpdater.CheckUpdater -> jar:file ResVersion.xml/catalog copy -> CheckUpdate callback -> EnterLoginScene."
+    },
+    "startup_parameters": {
+      "packaged_param_res_path_empty": true,
+      "packaged_param_config_path_empty": true,
+      "effect": "The normal package selects APK StreamingAssets fallback without appending an extra Android subdirectory."
+    },
+    "server_profile": "ServerInfoLoader reads Server.xml through WWW using ResourceManager.GetLocalFullPath. Device localhost still needs adb reverse or a reachable server profile.",
+    "config_tables": "Base game/map/System/UI configuration comes from Resources. Optional Config/configList.bin and named config bundles are absent in the current content; their WWW failure exits that optional path, leaving Resources data available. Hashed Config bundles remain present in the updater catalog.",
+    "sdk_callback": "GameMain calls GetMacAdress without awaiting a callback. The default build leaves deviceToken empty; no native SDK callback is required to continue startup. Empty-token Android server acceptance has not been tested on a device.",
+    "webview": "Bundled Java bytecode creates WebView with UnityPlayer.currentActivity and Activity.runOnUiThread. No custom SnailApp or legacy MainActivity context dependency was found in that path.",
+    "authentication": "LoginControl handles the existing queued connection-success callback once; SceneControl sends user verification then login after its response. Optional legacy immediate authentication/reconnect duplicates remain excluded from the default build.",
+    "intro_movie": "HeroCityCGMovie.mp4 exists in source StreamingAssets, and the Android pipeline retains loose StreamingAssets files. Codec/device playback remains untested.",
+    "limitations": "Source-path review only. No APK or device runtime test was performed by this review."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "packages": [
+    {
+      "name": "UnitySetup-Android-Support-for-Editor-2017.4.40f1.pkg",
+      "url": "https://download.unity3d.com/download_unity/6e14067f8a9a/MacEditorTargetInstaller/UnitySetup-Android-Support-for-Editor-2017.4.40f1.pkg",
+      "bytes": 386824216,
+      "sha256": "ea232357648b56e0ad139538d878afee93415ddea2af5d3a938fa1fcb90ff63b",
+      "official_checksum_algorithm": "md5",
+      "official_checksum": "b6990ae00717ee4d2a534a23695670c9",
+      "official_checksum_verified": true
+    },
+    {
+      "name": "platform-27_r03.zip",
+      "url": "https://dl.google.com/android/repository/platform-27_r03.zip",
+      "bytes": 65635348,
+      "sha256": "020c4c090bc82ce87ebaae5d1a922e21b39a1d03c78ffa43f0c3e42fc7d28169",
+      "official_checksum_algorithm": "sha1",
+      "official_checksum": "35f747e7e70b2d16e0e4246876be28d15ea1c353",
+      "official_checksum_verified": true
+    },
+    {
+      "name": "build-tools_r27.0.3-linux.zip",
+      "url": "https://dl.google.com/android/repository/build-tools_r27.0.3-linux.zip",
+      "bytes": 54478554,
+      "sha256": "5e1f4fc5203f13de120c56f9cc103bb2e57d940959547506196ab10ddc9e6b97",
+      "official_checksum_algorithm": "sha1",
+      "official_checksum": "d85e7a6320eddffe7eeace3437605079dac938ca",
+      "official_checksum_verified": true
+    },
+    {
+      "name": "sdk-tools-linux-4333796.zip",
+      "url": "https://dl.google.com/android/repository/sdk-tools-linux-4333796.zip",
+      "bytes": 154582459,
+      "sha256": "92ffee5a1d98d856634e8b71132e8a95d96c83a63fde1099be3d86df3106def9",
+      "official_checksum_algorithm": null,
+      "official_checksum": null,
+      "official_checksum_verified": false
+    },
+    {
+      "name": "build-tools_r28.0.3-linux.zip",
+      "url": "https://dl.google.com/android/repository/build-tools_r28.0.3-linux.zip",
+      "bytes": 57830695,
+      "sha256": "7954956a40633c88f693d638cbc23f68e9e2499dc7a4b7dfdaf6a3e91387749a",
+      "official_checksum_algorithm": "sha1",
+      "official_checksum": "ea6f2f7103cd9da9ff0bdf6e37fbbba548fa4165",
+      "official_checksum_verified": true
+    }
+  ],
+  "unity": "2017.4.40f1",
+  "android_module": "/home/dev/tools/unity/2017.4.40f1/Editor/Data/PlaybackEngines/AndroidPlayer",
+  "sdk": "/home/dev/codes/coh/migration-runtime/toolchains/unity2017-android-sdk",
+  "jdk": "/home/dev/tools/java/jdk8",
+  "isolated_from_existing_sdk": true,
+  "platform_tools": "Reuses existing platform-tools through read-only-target symlink; existing SDK installation unchanged.",
+  "scope": "Installed build toolchain, not APK/runtime acceptance.",
+  "selected_build_tools": "28.0.3 (required by exported AGP 3.4.0; 27.0.3 also retained)"
+}

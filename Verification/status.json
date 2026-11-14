@@ -71,5 +71,13 @@
     "acceptance": "Verification/english-release-acceptance-20261114.json",
     "built_target": "StandaloneLinux64/Development",
     "android_conversion_started": false
+  },
+  "android_build_support": {
+    "implemented": true,
+    "development_apk_built": true,
+    "gradle_project_exported": true,
+    "gradle_debug_assembled": true,
+    "device_runtime_tested": false,
+    "acceptance": "Verification/android-build-acceptance-20261114.json"
   }
 }

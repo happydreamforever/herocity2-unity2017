@@ -1,0 +1,8 @@
+{
+  "reason": "Keep the current Android-native APK step running; hold the coordinator before its next Unity invocation so the saved Android GLES2 profile can be synchronized between closed editor processes.",
+  "launcher_pid": 505331,
+  "unity_pid": 505633,
+  "main_android_graphics": "OpenGLES2 enum8",
+  "current_native_profile": "Already explicitly OpenGLES2; effective bundle/player settings unchanged.",
+  "source_assets_edited": false
+}

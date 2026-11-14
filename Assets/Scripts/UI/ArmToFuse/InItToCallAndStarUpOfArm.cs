@@ -329,7 +329,7 @@ public class InItToCallAndStarUpOfArm : MonoBehaviour
         string pathName = "";
         if (Application.platform == RuntimePlatform.Android)
         {
-            pathName = "jar:File://" + Application.dataPath + "!/assets/";
+            pathName = ResourceManager.GetLocalAssetPath();
         }
         else if (Application.platform == RuntimePlatform.IPhonePlayer)
         {

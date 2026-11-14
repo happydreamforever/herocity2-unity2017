@@ -64,7 +64,7 @@
             string pathName = "";
             if (Application.platform == RuntimePlatform.Android)
             {
-                pathName = "jar:File://" + Application.dataPath + "!/assets/";
+                pathName = Application.streamingAssetsPath.TrimEnd('/') + "/";
             }
             else if (Application.platform == RuntimePlatform.IPhonePlayer)
             {
@@ -116,7 +116,7 @@
             }
             else if (Application.platform == RuntimePlatform.Android)
             {
-                return "jar:File://" + Application.dataPath + "!/assets/" + fileName;
+                return GetLocalAssetPath() + fileName;
             }
             else if (Application.platform == RuntimePlatform.IPhonePlayer)
             {

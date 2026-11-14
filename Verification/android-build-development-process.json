@@ -1,0 +1,22 @@
+{
+  "status": "finished",
+  "passed": true,
+  "scope": "Android build support in the existing shared Unity2017 client: native Development APK, Gradle export and independently assembled Gradle debug APK. Not Android device gameplay acceptance.",
+  "native_apk_build": {
+    "method": "HeroCity2017Build.BatchAndroidDevelopmentBuild",
+    "exit_code": 0,
+    "report": "Verification/android-full-apk-build-20261114.json"
+  },
+  "native_gradle_export": {
+    "method": "HeroCity2017Build.BatchAndroidDevelopmentGradlePlayerOnly",
+    "exit_code": 0,
+    "report": "Verification/android-native-gradle-export-20261114.json"
+  },
+  "standalone_gradle_assembly": {
+    "task": "assembleDebug",
+    "exit_code": 0,
+    "report": "Verification/android-gradle-assembly-20261114.json"
+  },
+  "acceptance": "Verification/android-build-acceptance-20261114.json",
+  "errors": []
+}

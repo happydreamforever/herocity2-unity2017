@@ -22,7 +22,7 @@ public class PlatformLink
     /// </summary>
     public static bool InitPlatformLink()
     {
-#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR
+#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         //uc平台对接
         PlatformInfo platform = XMLManager.PlatformInfo.GetPlatformInfo("2");
         //UCGameSdk.initSDK(true, 0, UCConfig.cpid, UCConfig.gameid, UCConfig.serverid, UCConfig.servername, false, false);
@@ -35,7 +35,7 @@ public class PlatformLink
         PPHelperLink.initSDK(platform.AppId,platform.AppKey,false,10,true,true,false,"close recharge message",true,true,true,true,PPHelperBehaviour.Instance.name);
         platformType = 2;
         return true;
-#elif PLATFORM_CJG
+#elif PLATFORM_CJG && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         CJGGameSdk.InitCJGSKD();
         platformType = 4;
         return true;
@@ -47,7 +47,7 @@ public class PlatformLink
     /// </summary>
     public static bool ShowLoginView()
     {
-#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR
+#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         //uc平台对接
         if (UCConfig.inited)
         {
@@ -63,7 +63,7 @@ public class PlatformLink
 #elif UNITY_IPHONE && !UNITY_EDITOR && PLATFORM_PP
         PPHelperLink.showLoginView();
         return true;
-#elif PLATFORM_CJG
+#elif PLATFORM_CJG && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         //CJGGameSdk.getAuthorization();
         CJGGameSdk.login();
         return true;
@@ -78,7 +78,7 @@ public class PlatformLink
 /// <param name="product">各平台上的商品标识，应该在平台上架时考虑统一</param>
     public static void Pay(ShopItem product, string info)
     {
-#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR
+#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         //uc平台对接
         info = ServiceInfo.gameId + "," + ServiceInfo.serverId.ToString() + "," + info;
         //UCGameSdk.pay(false, (float)product.ItemPrice, ServiceInfo.serverId, RoleInfo.roleId.ToString(), RoleInfo.roleName, RoleInfo.title.ToString(), "", XMLManager.WebAdressLoad.GetURLByID("3"));
@@ -101,7 +101,7 @@ public class PlatformLink
     /// </summary>
     public static void QuitGame()
     {
-#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR
+#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         //uc平台对接
         UCGameSdk.exitSDK();
 #endif
@@ -139,7 +139,7 @@ public class PlatformLink
             //{
             //    control.ColseTryConnect();
         //}
-#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR
+#if PLATFORM_UC && UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
         UCGameSdk.logout();
 #elif UNITY_IPHONE && !UNITY_EDITOR && PLATFORM_PP
         PPHelperLink.PPlogout();

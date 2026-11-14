@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "scope": "AGP3.4.0 buildscript dependency resolution only; no exported game compile or device runtime",
+  "gradle": "5.1.1 bundled with Unity2017.4.40f1",
+  "jdk": "/home/dev/tools/java/jdk8",
+  "repositories": [
+    "google()",
+    "mavenCentral()"
+  ],
+  "jcenter_used": false,
+  "gradle_user_home": "/home/dev/codes/coh/migration-runtime/toolchains/gradle-cache-2017",
+  "log": "/tmp/coh-android-gradle-340-probe.log",
+  "sdk_build_tools_required": "28.0.3",
+  "sdk_build_tools_official_url": "https://dl.google.com/android/repository/build-tools_r28.0.3-linux.zip",
+  "sdk_build_tools_sha1": "ea6f2f7103cd9da9ff0bdf6e37fbbba548fa4165",
+  "sdk_build_tools_bytes": 57830695
+}

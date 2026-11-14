@@ -496,7 +496,7 @@ public class SceneControl : ControlBase, EventManager.EventProcessInterface, ISc
                     {
 
                         Client.network.AsyncConnectToServer();
-#if UNITY_ANDROID
+#if UNITY_ANDROID && COH_LEGACY_ANDROID_SDK
                         EventManager.PostEvent(ObjectEvent.GAME_NETWORK_CONNECT_SUCC, null);
 #endif
                         Debug.Log("==toLoginGame==");

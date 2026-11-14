@@ -1,0 +1,9 @@
+{
+  "fingerprint": "c0601589e848e07c3cb0a95f51358039cf74f6ba923933095a46f926dd9841d0",
+  "built_source_fingerprint": "909102af33f7e3eed50c1873bd12e46638f50b9fb06549625330d37674c4324b",
+  "source_difference_proven": "Only persisted Android GLES3 enum11 to GLES2 enum8. The native build already explicitly enforced GLES2 for every bundle and APK.",
+  "prior_source_hash_reconstructed_exactly": true,
+  "effective_native_profile_unchanged": true,
+  "verified_apk_content": "Verification/android-first-apk-content-20261114.json",
+  "verified_apk_signature_and_metadata": "Verification/android-native-apk-audit-20261114.json"
+}

@@ -6,7 +6,7 @@ using System.Collections;
 /// </summary>
 public class UCGameSdk : MonoBehaviour
 {
-#if UNITY_ANDROID
+#if UNITY_ANDROID && !UNITY_EDITOR && COH_LEGACY_ANDROID_SDK
     private const string SDK_JAVA_CLASS = "cn.uc.gamesdk.unity3d.UCGameSdk";
 
     private static AndroidJavaClass ucClass = null;

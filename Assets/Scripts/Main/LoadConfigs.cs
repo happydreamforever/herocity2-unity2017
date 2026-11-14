@@ -314,20 +314,24 @@ public class LoadConfigs {
         m_StreamResRootPath = "File://" + Application.dataPath + "/Raw";
         m_LocalResRootPath = Application.persistentDataPath;
 #elif UNITY_ANDROID
-        m_StreamResRootPath = "jar:File://" + Application.dataPath + "!/assets";
+        m_StreamResRootPath = Application.streamingAssetsPath.TrimEnd('/');
         m_LocalResRootPath = Application.persistentDataPath;
 #endif
 
         //如果资源服务器上和本地streamingasset文件夹下都不存在configList则不进行接下来的操作
         string pathName = ResourceManager.GetConfigFullPath("Config/configList.bin");
         Debug.Log("pathName = " + pathName + ", this is the server's path of config, or it will be the streamingasset path");
-        if ((!pathName.Contains("http://")) &&(!pathName.Contains("File://")))
-          if ((!pathName.Contains("http://")) && (!pathName.Contains("File://")))
+        if (string.IsNullOrEmpty(pathName) ||
+            (!pathName.StartsWith("http://", StringComparison.OrdinalIgnoreCase) &&
+             !pathName.StartsWith("https://", StringComparison.OrdinalIgnoreCase) &&
+             !pathName.StartsWith("file://", StringComparison.OrdinalIgnoreCase) &&
+             !pathName.StartsWith("jar:file://", StringComparison.OrdinalIgnoreCase)))
        {
             yield break;
         }
         Debug.Log("!pathName.Contains(\"http://\")");
         //读写文件夹下不存在 而 streamingasset文件夹下存在则进行本地拷贝
+        Directory.CreateDirectory(m_LocalResRootPath + "/Config");
         if (!System.IO.File.Exists(m_LocalResRootPath + "/Config/configList.bin"))
         {
             if (!Application.streamingAssetsPath.Contains("://"))
@@ -341,7 +345,7 @@ public class LoadConfigs {
                         Debug.Log(configPath);
                         if (configPath.EndsWith(".assetbundle") || configPath.EndsWith(".bin"))
                         {
-                            File.Copy(configPath, m_LocalResRootPath + configPath.Substring(configPath.LastIndexOf('/')),true);
+                            File.Copy(configPath, m_LocalResRootPath + "/Config/" + System.IO.Path.GetFileName(configPath),true);
                         }
                     }
                 }
@@ -349,7 +353,7 @@ public class LoadConfigs {
             else
             {
                 Debug.Log("www method copy configList.bin");
-                WWW www = new WWW(System.IO.Path.Combine(Application.streamingAssetsPath, "Config/configList.bin"));
+                WWW www = new WWW(ResourceManager.GetLocalAssetPath() + "Config/configList.bin");
                 yield return www;
                 if (www.error != null)
                 {
@@ -360,7 +364,7 @@ public class LoadConfigs {
                 foreach (string pair in pairs)
                 {
                     string[] rawStr = pair.Split('-');
-                    WWW configFile = new WWW(System.IO.Path.Combine(Application.streamingAssetsPath, "Config/" + rawStr[0] + ".assetbundle"));
+                    WWW configFile = new WWW(ResourceManager.GetLocalAssetPath() + "Config/" + rawStr[0] + ".assetbundle");
                     yield return configFile;
                     if (configFile.error != null)
                     {
