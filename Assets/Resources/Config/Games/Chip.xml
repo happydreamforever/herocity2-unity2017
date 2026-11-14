@@ -1,2 +1,14 @@
-﻿<?xml version="1.0" encoding="UTF-8"?><!--[字段批注]
-字段：No (编号)  字段：Name (名称)  字段：ChipId (碎片ID)  字段：ChipNum (碎片数量)  字段：RockID (魂石ID)  字段：RockNum (魂石数量)  字段：GoldCost (消耗金币)  字段：WoodCost (消耗木材)  字段：RockCost (消耗矿石)  字段：CrystalCost (消耗水晶)  [结束批注]--><Chip No="" Name=""><Property No="1" Name="1阶魂石碎片" ChipId="320015" ChipNum="50" RockID="320001" RockNum="1" GoldCost="100" WoodCost="0" RockCost="0" CrystalCost="400" /> <Property No="2" Name="2阶魂石碎片" ChipId="320016" ChipNum="70" RockID="320002" RockNum="1" GoldCost="500" WoodCost="0" RockCost="0" CrystalCost="2000" /> <Property No="3" Name="3阶魂石碎片" ChipId="320017" ChipNum="80" RockID="320003" RockNum="1" GoldCost="1000" WoodCost="0" RockCost="0" CrystalCost="4000" /> <Property No="4" Name="4阶魂石碎片" ChipId="320018" ChipNum="300" RockID="320004" RockNum="1" GoldCost="2000" WoodCost="0" RockCost="0" CrystalCost="8000" /> <Property No="5" Name="5阶魂石碎片" ChipId="320019" ChipNum="500" RockID="320005" RockNum="1" GoldCost="7000" WoodCost="0" RockCost="0" CrystalCost="28000" /> <Property No="6" Name="6阶魂石碎片" ChipId="320020" ChipNum="800" RockID="320006" RockNum="1" GoldCost="30000" WoodCost="0" RockCost="0" CrystalCost="120000" /> </Chip>
+﻿<?xml version="1.0" encoding="UTF-8"?><!--[Note to Fields]
+
+Field: No (number)
+Fields: Name
+Field: ChipId (debris ID)
+Field: ChipNum (scatters)
+Field: RockID
+Field: RockNum (number of phantoms)
+Field: GoldCost (Depleted Gold)
+Field: WoodCost (Depleted Wood)
+Field: RockCost (Depleted ore)
+Field: CrystalCost (Depleted Crystal)
+
+[Conclusion comment]--><Chip No="" Name=""><Property No="1" Name="Tier 1 Soul Stone Fragment" ChipId="320015" ChipNum="50" RockID="320001" RockNum="1" GoldCost="100" WoodCost="0" RockCost="0" CrystalCost="400" /> <Property No="2" Name="Tier 2 Soul Stone Fragment" ChipId="320016" ChipNum="70" RockID="320002" RockNum="1" GoldCost="500" WoodCost="0" RockCost="0" CrystalCost="2000" /> <Property No="3" Name="Tier 3 Soul Stone Fragment" ChipId="320017" ChipNum="80" RockID="320003" RockNum="1" GoldCost="1000" WoodCost="0" RockCost="0" CrystalCost="4000" /> <Property No="4" Name="Tier 4 Soul Stone Fragment" ChipId="320018" ChipNum="300" RockID="320004" RockNum="1" GoldCost="2000" WoodCost="0" RockCost="0" CrystalCost="8000" /> <Property No="5" Name="Tier 5 Soul Stone Fragment" ChipId="320019" ChipNum="500" RockID="320005" RockNum="1" GoldCost="7000" WoodCost="0" RockCost="0" CrystalCost="28000" /> <Property No="6" Name="Tier 6 Soul Stone Fragment" ChipId="320020" ChipNum="800" RockID="320006" RockNum="1" GoldCost="30000" WoodCost="0" RockCost="0" CrystalCost="120000" /> </Chip>

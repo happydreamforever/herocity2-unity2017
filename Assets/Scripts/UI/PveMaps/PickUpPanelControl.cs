@@ -90,7 +90,7 @@ public class PickUpPanelControl : MonoBehaviour {
             }
             else
             {
-                Debug.LogError("BaseItem中不存在该item，编号:" + dropItems[i].DropItemNo);
+                Debug.LogError("Item not found in BaseItem. ID: " + dropItems[i].DropItemNo);
             }
         }
     }

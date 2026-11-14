@@ -38,7 +38,7 @@ public static class LoopTimer{
             if (!identifiers.ContainsKey(identifier))
                 identifiers.Add(identifier, attach);
             else
-                Debugging.LogError("已有LoopTimerAttach使用标识：" + identifier);
+                Debugging.LogError("Existing LoopTimerAttach ID: " + identifier);
         }
         if (!loopEvents.ContainsKey(attach))
         {
@@ -154,7 +154,7 @@ public static class LoopTimer{
             if (action != null)
             {
                 action();
-                Debug.Log("执行looptimer 第一次不完整 action  , " + Time.realtimeSinceStartup);
+                Debug.Log("Executing initial partial loop timer action, " + Time.realtimeSinceStartup);
             }
         }
         while (true)
@@ -163,7 +163,7 @@ public static class LoopTimer{
             if (action != null)
             {
                 action();
-                Debug.Log("执行looptimer 完整 action , " + Time.realtimeSinceStartup);
+                Debug.Log("Executing complete loop timer action, " + Time.realtimeSinceStartup);
             }
         }
     }

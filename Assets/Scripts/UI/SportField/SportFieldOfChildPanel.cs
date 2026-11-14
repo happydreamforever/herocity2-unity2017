@@ -77,6 +77,8 @@ public class SportFieldOfChildPanel : MonoBehaviour
     public void SetRoleInfo(int index, RoleRankInfo roleRankInfo)
     {
         mChooseType = roleRankInfo.getEnemy();
+        mPlayerName.preserveUserText = true;
+        mPlayerName.MarkAsChanged();
         mPlayerName.text = roleRankInfo.getRoleName();
         string[] raw = XMLManager.Titles.GetTitleInfo(roleRankInfo.getTitle()).Name.Split('.');
         mNobilityName.text = "[FFFFFF]" + raw[0] + ".[-]" + raw[1];//XMLManager.Titles.GetTitleInfo(roleRankInfo.getTitle()).Name;

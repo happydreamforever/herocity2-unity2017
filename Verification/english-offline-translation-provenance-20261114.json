@@ -1,0 +1,13 @@
+{
+  "engine": "CTranslate2 with SentencePiece, official Argos Chinese->English 1.9 model",
+  "model_download": "https://argos-net.com/v1/translate-zh_en-1_9.argosmodel",
+  "official_index": "https://raw.githubusercontent.com/argosopentech/argospm-index/main/index.json",
+  "model_sha256": "62e7af5a3a48b530e47b7b3e5c78c2de79073ecd815750d2bf3ab35b4a67da2d",
+  "dependencies": {
+    "ctranslate2": "4.9.0",
+    "sentencepiece": "0.2.3",
+    "pypinyin": "0.55.0"
+  },
+  "strings_sent_to_external_translation_services": false,
+  "model_outside_repository": true
+}

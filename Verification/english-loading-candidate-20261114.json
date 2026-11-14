@@ -1,0 +1,23 @@
+{
+  "passed": false,
+  "scope": "English loading-logo candidate; superseded before publication.",
+  "session": "/home/dev/codes/coh/migration-runtime/english-acceptance-smoke-20261114",
+  "observed_passes": [
+    "Server selector, login form, standalone login logo and loading title are English",
+    "Normal login succeeds, password masked, saved resources restored",
+    "City captions and hero menu English",
+    "Persisted player name preserved; no runtime errors; normal shutdown"
+  ],
+  "failure": "A random loading background exposed an embedded Chinese Wolf Rider information column; all six loading backgrounds require coverage and deterministic visual review.",
+  "screenshots": [
+    "english-acceptance-server-ready.png",
+    "english-acceptance-login.png",
+    "english-acceptance-loading.png",
+    "english-acceptance-city.png",
+    "english-acceptance-heroes.png"
+  ],
+  "normal_shutdown": true,
+  "exit_code": 0,
+  "application_quit_count": 1,
+  "runtime_report": "Verification/english-loading-candidate-runtime-errors-20261114.json"
+}

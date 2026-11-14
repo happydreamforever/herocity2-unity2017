@@ -27,7 +27,7 @@ public class PlatformLink
         PlatformInfo platform = XMLManager.PlatformInfo.GetPlatformInfo("2");
         //UCGameSdk.initSDK(true, 0, UCConfig.cpid, UCConfig.gameid, UCConfig.serverid, UCConfig.servername, false, false);
         //UCGameSdk.initSDK(true, 0, platform.CpId, platform.AppId, ServiceInfo.serverId, ServiceInfo.game_server_name, false, false);
-        UCGameSdk.initSDK(ServiceInfo.UC_DebugMode, 0, platform.CpId, platform.AppId, 2384, "英雄之城Ⅱ", false, false);
+        UCGameSdk.initSDK(ServiceInfo.UC_DebugMode, 0, platform.CpId, platform.AppId, 2384, "Hero City II", false, false);
         platformType = 3;
         return true;
 #elif UNITY_IPHONE && !UNITY_EDITOR && PLATFORM_PP

@@ -61,6 +61,9 @@ public class LoadingControl : MonoBehaviour {
         UISceneName = uiSceneName;
         loadSceneName = sceneName;
         DependAtlas.Clear();
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        if (EnglishLoadingArtworkAudit.TryStart(this, LoadLoadingScene(loadData))) return;
+#endif
         StartCoroutine(LoadLoadingScene(loadData));//切换场景，移除被切换场景的资源，并回收
     }
     private int AssetSize = 0;

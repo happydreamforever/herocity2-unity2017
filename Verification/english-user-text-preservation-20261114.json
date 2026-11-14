@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-14",
+  "passed": true,
+  "scope": "Source review and source compilation for preservation of authored identity/input/chat/mail text during English display localization; not exhaustive dynamic coverage of all identity fields.",
+  "assignment_sites": 24,
+  "files": 15,
+  "identity_sites": 23,
+  "received_mail_body_sites": 1,
+  "sites": [
+    {
+      "file": "Assets/Scripts/UI/Knight/KnightControl.cs",
+      "line": 281,
+      "label_expression": "roleNameLabel",
+      "preserve_expression": "true",
+      "assignment": "roleNameLabel.text = roleName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Knight/KnightControl.cs",
+      "line": 284,
+      "label_expression": "roleNameLabel2",
+      "preserve_expression": "true",
+      "assignment": "roleNameLabel2.text = roleName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/CityPanel/CityUIControl.cs",
+      "line": 284,
+      "label_expression": "roleName",
+      "preserve_expression": "true",
+      "assignment": "roleName.text = RoleInfo.roleName;//\u73a9\u5bb6\u540d\u5b57",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Battle/BattleUIControl.cs",
+      "line": 194,
+      "label_expression": "transform.Find(\"topLeft/topLeft/Name\").GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "transform.Find(\"topLeft/topLeft/Name\").GetComponent<UILabel>().text = leftPlayerName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Battle/BattleUIControl.cs",
+      "line": 197,
+      "label_expression": "transform.Find(\"topLeft/topLeft/GongHuiName\").GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "transform.Find(\"topLeft/topLeft/GongHuiName\").GetComponent<UILabel>().text = leftPlayerGuideName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Battle/BattleUIControl.cs",
+      "line": 222,
+      "label_expression": "transform.Find(\"topRight/topRight/Name\").GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "transform.Find(\"topRight/topRight/Name\").GetComponent<UILabel>().text = rightPlayerName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Battle/BattleUIControl.cs",
+      "line": 225,
+      "label_expression": "transform.Find(\"topRight/topRight/GongHuiName\").GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "transform.Find(\"topRight/topRight/GongHuiName\").GetComponent<UILabel>().text = rightPlayerGuideName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/DelayTimeTips/DelayTimeTipsControl.cs",
+      "line": 68,
+      "label_expression": "knight.transform.Find(\"roleInfo/Label\").GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "knight.transform.Find(\"roleInfo/Label\").GetComponent<UILabel>().text = RoleInfo.roleName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/PveMaps/PVETalkControl.cs",
+      "line": 78,
+      "label_expression": "heroName",
+      "preserve_expression": "true",
+      "assignment": "heroName.text = RoleInfo.roleName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Ranking/RankingControl.cs",
+      "line": 163,
+      "label_expression": "roleName",
+      "preserve_expression": "true",
+      "assignment": "roleName.text = RoleInfo.roleName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Ranking/RankingControl.cs",
+      "line": 369,
+      "label_expression": "childT.Find(\"labels/roleName\").GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "childT.Find(\"labels/roleName\").GetComponent<UILabel>().text = title.getName();",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Ranking/NewRankingControl.cs",
+      "line": 345,
+      "label_expression": "roleName",
+      "preserve_expression": "true",
+      "assignment": "roleName.text = RoleInfo.roleName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/Ranking/NewRankingItemControl.cs",
+      "line": 237,
+      "label_expression": "child.Find(\"labels/roleName\").GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "child.Find(\"labels/roleName\").GetComponent<UILabel>().text = title.getName();",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/SportField/SportFieldOfChildPanel.cs",
+      "line": 80,
+      "label_expression": "mPlayerName",
+      "preserve_expression": "true",
+      "assignment": "mPlayerName.text = roleRankInfo.getRoleName();",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/TheSiegeBattle/UITheSiegeOfBattle.cs",
+      "line": 192,
+      "label_expression": "mPlayerName",
+      "preserve_expression": "true",
+      "assignment": "mPlayerName.text = \"[ffa800]\" + opCastleInfo.getUserName() + \"[-]\";",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/MineCompete/MinePage.cs",
+      "line": 49,
+      "label_expression": "minePoints[oreIndex].owner",
+      "preserve_expression": "true",
+      "assignment": "minePoints[oreIndex].owner.text = owner;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/MineCompete/MineInfoControl.cs",
+      "line": 76,
+      "label_expression": "oreOwner",
+      "preserve_expression": "true",
+      "assignment": "oreOwner.text = ownerName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/MineCompete/MineInfoControl.cs",
+      "line": 79,
+      "label_expression": "this.guild",
+      "preserve_expression": "true",
+      "assignment": "this.guild.text = guild;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/MailBox/MailBoxControl.cs",
+      "line": 345,
+      "label_expression": "sendName",
+      "preserve_expression": "true",
+      "assignment": "sendName.text = info.SendRoleName;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/MailBox/MailBoxControl.cs",
+      "line": 431,
+      "label_expression": "mailContentLabel",
+      "preserve_expression": "mailDic[id].MailType != 2",
+      "assignment": "mailContentLabel.text = mailDic[id].MailContext;",
+      "cached_geometry_refreshed": true,
+      "kind": "received_mail_body"
+    },
+    {
+      "file": "Assets/Scripts/UI/MailBox/WriteMailControl.cs",
+      "line": 32,
+      "label_expression": "mailAddress",
+      "preserve_expression": "true",
+      "assignment": "mailAddress.text = address;",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/CreactRole/CreactRoleControl.cs",
+      "line": 49,
+      "label_expression": "transform.Find(\"name/Input/Label\").gameObject.GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "transform.Find(\"name/Input/Label\").gameObject.GetComponent<UILabel>().text = RandomRoleName();",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/CreactRole/CreactRoleControl.cs",
+      "line": 323,
+      "label_expression": "transform.Find(\"name/Input/Label\").gameObject.GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "transform.Find(\"name/Input/Label\").gameObject.GetComponent<UILabel>().text = RandomRoleName();",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    },
+    {
+      "file": "Assets/Scripts/UI/CreactRole/CreactRoleControl.cs",
+      "line": 381,
+      "label_expression": "transform.Find(\"name/Input/Label\").gameObject.GetComponent<UILabel>()",
+      "preserve_expression": "true",
+      "assignment": "transform.Find(\"name/Input/Label\").gameObject.GetComponent<UILabel>().text = RandomRoleName();",
+      "cached_geometry_refreshed": true,
+      "kind": "user_identity"
+    }
+  ],
+  "behavior": {
+    "labels": "UILabel translates processed display text only when preserveUserText is false and password mode is false. Raw mText and the text getter remain unchanged.",
+    "identities": "Reviewed role/player/guild/mine-owner/mail-sender/mail-recipient and generated-character-name assignments set preserveUserText before assigning text.",
+    "processed_text_cache": "Every reviewed preservation assignment calls MarkAsChanged before assigning text so an unchanged raw value still rebuilds its rendered geometry.",
+    "input": {
+      "file": "Assets/Extends/NGUI/Scripts/UI/UIInput.cs",
+      "initialization_guard_present": true,
+      "guard": "!useLabelTextAtStart && !label.preserveUserText",
+      "meaning": "Default hint copy may translate before entering preservation mode. Existing explicitly preserved labels and useLabelTextAtStart input values bypass initialization translation. Input labels then preserve authored text; password labels also bypass the display fallback."
+    },
+    "chat": {
+      "file": "Assets/Scripts/UI/Chat/ChatSystemControl.cs",
+      "normal_text_preserved": true,
+      "link_text_preserved": true,
+      "meaning": "Both normal and linked chat labels enable preserveUserText before content assignment."
+    },
+    "mail": {
+      "file": "Assets/Scripts/UI/MailBox/MailBoxControl.cs",
+      "preservation_condition": "mailDic[id].MailType != 2",
+      "known_system_type": 2,
+      "system_type_evidence": "Assets/Scripts/UI/UISocket/UISocketControl.cs explicitly handles MailType == 2 as system mail and resolves its UI configuration text keys.",
+      "meaning": "Received user mail bodies preserve exact copy. Known type-2 system mail remains eligible for display localization. Sender and recipient identity labels preserve their names."
+    }
+  },
+  "validation": {
+    "source_review_passed": true,
+    "line_endings_preserved": true,
+    "source_compile": {
+      "tool": "Tools/compile_sources.py",
+      "result": "passed",
+      "firstpass_sources": 5,
+      "runtime_sources": 1022,
+      "editor_sources": 72,
+      "unity_launched_by_this_review": false
+    },
+    "root_final_native_build": "Running independently at report creation; its result is not asserted by this source-review report."
+  },
+  "limitations": [
+    "Not an exhaustive runtime test of every possible player/guild/name field, scene lifecycle, or server-origin content variant.",
+    "The 24 assignments are proven reviewed sinks; future identity fields must explicitly opt out of game-copy translation.",
+    "This source review does not establish rendered layout or exhaustive linguistic quality."
+  ],
+  "privacy": "Contains source paths and expressions only; no account identifiers, credentials, player messages, or raw process logs."
+}

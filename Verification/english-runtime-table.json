@@ -1,0 +1,247 @@
+{
+  "language": "en",
+  "entries": 7600,
+  "reviewed_sources": {
+    "game-data.json": 6036,
+    "game-glossary.json": 6109,
+    "runtime-literals.json": 54,
+    "ui-assets.json": 171,
+    "ui-image-reviewed.json": 48,
+    "serialized-labels-reviewed.json": 387,
+    "system-ui.json": 1225
+  },
+  "canonical_term_overrides": {
+    "\u91d1\u5e01": "Gold",
+    "\u6728\u6750": "Wood",
+    "\u77ff\u77f3": "Ore",
+    "\u6c34\u6676": "Crystal",
+    "\u94bb\u77f3": "Diamonds",
+    "\u82f1\u96c4": "Hero",
+    "\u6280\u80fd": "Skill",
+    "\u9b54\u6cd5": "Spell",
+    "\u4e3b\u57ce": "City",
+    "\u884c\u653f\u5927\u5385": "Town Hall",
+    "\u6218\u4e89\u5b66\u9662": "War Academy",
+    "\u9b54\u6cd5\u5854": "Magic Tower",
+    "\u57ce\u5821": "Castle",
+    "\u8fd4\u56de": "Back",
+    "\u786e\u5b9a": "Confirm",
+    "\u786e\u8ba4": "Confirm",
+    "\u53d6\u6d88": "Cancel",
+    "\u8d26\u53f7": "Account",
+    "\u5bc6\u7801": "Password",
+    "\u767b\u5f55": "Log In",
+    "\u767b\u9646": "Log In",
+    "\u6ce8\u518c": "Register",
+    "\u653b\u51fb": "Attack",
+    "\u9632\u5fa1": "Defend",
+    "\u64a4\u9000": "Retreat",
+    "\u56de\u5408": "Round",
+    "\u80dc\u5229": "Victory",
+    "\u5931\u8d25": "Defeat",
+    "\u81ea\u52a8\u6218\u6597": "Auto Battle",
+    "\u53d6\u6d88\u81ea\u52a8": "Manual Battle",
+    "\u957f\u67aa\u5175": "Pikeman",
+    "\u534a\u4eba\u9a6c": "Centaur",
+    "\u51b0\u971c\u5de8\u9f99": "Frost Dragon",
+    "\u6bd4\u8499": "Behemoth"
+  },
+  "contextual_translation_conflicts": [
+    {
+      "source": "\u4e3b\u57ce\u5347\u7ea7",
+      "previous": "Main City Upgrade",
+      "selected": "City Level Up!",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u7bad\u5854\u8981\u585e",
+      "previous": "Arrow Tower Fortress",
+      "selected": "Arrow Tower Fortifications",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u6295\u77f3\u6280\u672f",
+      "previous": "Catapult Engineering",
+      "selected": "Catapult Technology",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u589e\u5f3a\u57ce\u5899",
+      "previous": "Reinforce the Walls",
+      "selected": "Reinforced Walls",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u7cbe\u7075\u6811\u5c4b",
+      "previous": "Elven Treehouse",
+      "selected": "Elven Tree House",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u6c34\u8f66",
+      "previous": "Watermill",
+      "selected": "Waterwheel",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u7ed8\u56fe\u5ba4",
+      "previous": "Cartographer's Workshop",
+      "selected": "Cartographer",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u7cbe\u7075\u738b\u57ce",
+      "previous": "Elven Royal City",
+      "selected": "Elven Capital",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u4f10\u6728\u573a",
+      "previous": "Lumber Mill",
+      "selected": "Sawmill",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u4ea1\u7075\u5723\u6bbf",
+      "previous": "Undead Sanctum",
+      "selected": "Undead Temple",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u77ff\u5751",
+      "previous": "Mine Pit",
+      "selected": "Ore Mine",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u4eba\u65cf\u738b\u57ce",
+      "previous": "Human Royal City",
+      "selected": "Human Capital",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u6b7b\u7075\u5854",
+      "previous": "Necromancer Tower",
+      "selected": "Necromancer's Tower",
+      "selected_from": "ui-assets.json"
+    },
+    {
+      "source": "\u82f1\u96c4\u4e4b\u57ce",
+      "previous": "Hero City II",
+      "selected": "Hero City 2",
+      "selected_from": "ui-image-reviewed.json"
+    },
+    {
+      "source": "\u5b9d\u7bb1",
+      "previous": "Treasure Chest",
+      "selected": "Chest",
+      "selected_from": "ui-image-reviewed.json"
+    },
+    {
+      "source": "\u82f1\u96c4\u4e4b\u57ce\u2161",
+      "previous": "Hero City II",
+      "selected": "Hero City 2",
+      "selected_from": "ui-image-reviewed.json"
+    },
+    {
+      "source": "\u4e00\u9636\u9b42\u77f3",
+      "previous": "Tier 1 Soul Stone",
+      "selected": "Tier One Soul Stone",
+      "selected_from": "serialized-labels-reviewed.json"
+    },
+    {
+      "source": "\u4e2a\u6027\u8d26\u53f7\u6ce8\u518c",
+      "previous": "Account Registration",
+      "selected": "Register Username",
+      "selected_from": "serialized-labels-reviewed.json"
+    },
+    {
+      "source": "\u5175\u79cd",
+      "previous": "Units",
+      "selected": "Troop Type",
+      "selected_from": "serialized-labels-reviewed.json"
+    },
+    {
+      "source": "\u624b\u673a\u8d26\u53f7\u6ce8\u518c",
+      "previous": "Mobile Registration",
+      "selected": "Register with Phone",
+      "selected_from": "serialized-labels-reviewed.json"
+    },
+    {
+      "source": "\u7bad\u5854\u8981\u585e",
+      "previous": "Arrow Tower Fortifications",
+      "selected": "Arrow Tower Fortress",
+      "selected_from": "serialized-labels-reviewed.json"
+    },
+    {
+      "source": "\u8f89\u714c\u7684\u80dc\u5229\uff01",
+      "previous": "A Glorious Victory!",
+      "selected": "Glorious Victory!",
+      "selected_from": "serialized-labels-reviewed.json"
+    },
+    {
+      "source": "\u90e8\u961f\u914d\u7f6e",
+      "previous": "Army Formation",
+      "selected": "Army Setup",
+      "selected_from": "serialized-labels-reviewed.json"
+    },
+    {
+      "source": "\u5f53\u524d\u670d\u52a1\u5668\uff1a",
+      "previous": "Current Server:",
+      "selected": "Current server:",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u9996\u6b21\u624b\u52a8\u5237\u65b0\u5f97\u7d2b\u8272\u82f1\u96c4",
+      "previous": "First refresh guarantees an Epic hero",
+      "selected": "Your first manual refresh guarantees an Epic hero.",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u6218\u6597\u52cb\u7ae0",
+      "previous": "Battle Medals",
+      "selected": "Battle Medal",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u9b42\u77f3\u788e\u7247",
+      "previous": "Soul Stone Shards",
+      "selected": "Soul Stone Fragment",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u8bb0\u4f4f\u8d26\u53f7",
+      "previous": "Remember Account",
+      "selected": "Remember",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u8bb0\u4f4f\u5bc6\u7801",
+      "previous": "Remember Password",
+      "selected": "Remember",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u9b54\u6cd5\u7b49\u7ea7\u5df2\u8fbe\u6ee1\u7ea7",
+      "previous": "This spell is already at maximum level.",
+      "selected": "This spell is at maximum level.",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u4efb\u52a1",
+      "previous": "Quest",
+      "selected": "Quests",
+      "selected_from": "system-ui.json"
+    },
+    {
+      "source": "\u521b\u5efa\u4eba\u7269",
+      "previous": "Create Character",
+      "selected": "Character Creation",
+      "selected_from": "system-ui.json"
+    }
+  ],
+  "all_targets_english": true,
+  "source_keys_preserved": true,
+  "output": "Assets/Resources/Localization/EnglishGameText.json",
+  "scope": "Source table display values, serialized UILabel fallback, reviewed image captions and game-copy literals. User input/chat are intentionally preserved."
+}

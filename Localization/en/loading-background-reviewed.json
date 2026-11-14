@@ -1,0 +1,175 @@
+{
+  "scope": "All six background UITextures selected by LoadingControl.SetData / LoadingPanel bgs/bg0..bg5. Every source image visually reviewed and locally OCR-scanned.",
+  "preservation": "Only the reviewed typography rectangles are geometrically removed at runtime and covered with English; source raster bytes, illustration UVs elsewhere, widget names and loading selection are unchanged.",
+  "source_prefab": "Assets/Resources/Panel/LoadingPanel.prefab",
+  "variants": [
+    {
+      "texture": "loading",
+      "image": "Assets/Resources/Panel/loadingAsset/loading.PNG",
+      "width": 1024,
+      "height": 768,
+      "source_git_blob": "7f49f713d85f3253fc9ff1be22d90d59596c419f",
+      "review": "Visually reviewed artwork only; no embedded Chinese lettering.",
+      "regions": []
+    },
+    {
+      "texture": "loading_01",
+      "image": "Assets/Resources/Panel/loadingAsset/loading_01.png",
+      "width": 1024,
+      "height": 768,
+      "source_git_blob": "22d048674553eaf27ee985f09876735a3ca0e0c2",
+      "review": "Visually reviewed artwork only; no embedded Chinese lettering.",
+      "regions": []
+    },
+    {
+      "texture": "loading_02",
+      "image": "Assets/Resources/Panel/loadingAsset/loading_02.png",
+      "width": 1024,
+      "height": 736,
+      "source_git_blob": "8c005b6f437c5936a032b5d05365efce9b1d47b0",
+      "review": "Chinese unit/skill typography; all seven reviewed regions localized.",
+      "regions": [
+        {
+          "source": "幽灵骑士",
+          "target": "Ghost Knight",
+          "x": 0.59277344,
+          "y": 0.17934783,
+          "width": 0.36914062,
+          "height": 0.09918478
+        },
+        {
+          "source": "兵种技能：",
+          "target": "Unit Skill:",
+          "x": 0.58691406,
+          "y": 0.29076087,
+          "width": 0.37597656,
+          "height": 0.05434783
+        },
+        {
+          "source": "幽灵砍杀",
+          "target": "Ghostly Slash",
+          "x": 0.5859375,
+          "y": 0.3451087,
+          "width": 0.37695312,
+          "height": 0.05027174
+        },
+        {
+          "source": "幽灵骑士会鬼魅般砍杀远程兵种，攻击远程兵种时伤害提高50%",
+          "target": "Deals 50% more damage to ranged units.",
+          "x": 0.58203125,
+          "y": 0.39402174,
+          "width": 0.38183594,
+          "height": 0.08831522
+        },
+        {
+          "source": "突破技能：",
+          "target": "Breakthrough Skill:",
+          "x": 0.5703125,
+          "y": 0.52445652,
+          "width": 0.39355469,
+          "height": 0.05570652
+        },
+        {
+          "source": "幽灵意志",
+          "target": "Ghostly Will",
+          "x": 0.56933594,
+          "y": 0.58016304,
+          "width": 0.39453125,
+          "height": 0.04891304
+        },
+        {
+          "source": "幽灵骑士坚定地意志可以使他免疫麻痹效果",
+          "target": "Immune to paralysis.",
+          "x": 0.56347656,
+          "y": 0.62771739,
+          "width": 0.40136719,
+          "height": 0.08831522
+        }
+      ]
+    },
+    {
+      "texture": "loading_03",
+      "image": "Assets/Resources/Panel/loadingAsset/loading_03.png",
+      "width": 1024,
+      "height": 736,
+      "source_git_blob": "c4adbc6b015dc6525cb2bcaf749ebfc2f3a91d91",
+      "review": "Chinese unit/skill typography; all seven reviewed regions localized.",
+      "regions": [
+        {
+          "source": "狼骑兵",
+          "target": "Wolf Rider",
+          "x": 0.59277344,
+          "y": 0.17934783,
+          "width": 0.36914062,
+          "height": 0.09918478
+        },
+        {
+          "source": "兵种技能：",
+          "target": "Unit Skill:",
+          "x": 0.58691406,
+          "y": 0.29076087,
+          "width": 0.37597656,
+          "height": 0.05434783
+        },
+        {
+          "source": "弱者恶梦",
+          "target": "Nightmare of the Weak",
+          "x": 0.5859375,
+          "y": 0.3451087,
+          "width": 0.37695312,
+          "height": 0.05027174
+        },
+        {
+          "source": "狼骑兵鄙视躲在后方的敌人，攻击远程兵种时会增加30%攻击伤害",
+          "target": "Deals 30% more attack damage to ranged units.",
+          "x": 0.58203125,
+          "y": 0.39402174,
+          "width": 0.38183594,
+          "height": 0.08831522
+        },
+        {
+          "source": "突破技能：",
+          "target": "Breakthrough Skill:",
+          "x": 0.5703125,
+          "y": 0.52445652,
+          "width": 0.39355469,
+          "height": 0.05570652
+        },
+        {
+          "source": "灵敏",
+          "target": "Agility",
+          "x": 0.56933594,
+          "y": 0.58016304,
+          "width": 0.39453125,
+          "height": 0.04891304
+        },
+        {
+          "source": "狼骑兵每行动一格，攻击伤害就会增加2%，效果持续到战斗结束",
+          "target": "Each tile moved increases attack damage by 2% for the rest of the battle.",
+          "x": 0.56347656,
+          "y": 0.62771739,
+          "width": 0.40136719,
+          "height": 0.08831522
+        }
+      ]
+    },
+    {
+      "texture": "loading_04",
+      "image": "Assets/Resources/Panel/loadingAsset/loading_04.png",
+      "width": 1024,
+      "height": 768,
+      "source_git_blob": "09ecaa864625fe65dd293443b9a433ffe5c64da3",
+      "review": "Visually reviewed artwork only; no embedded Chinese lettering.",
+      "regions": []
+    },
+    {
+      "texture": "loading_05",
+      "image": "Assets/Resources/Panel/loadingAsset/loading_05.png",
+      "width": 1024,
+      "height": 768,
+      "source_git_blob": "3956c841403b29b1cadb38dd49ca5afbd257f854",
+      "review": "Visually reviewed artwork only; no embedded Chinese lettering.",
+      "regions": []
+    }
+  ]
+}

@@ -79,6 +79,7 @@ public class ChatSystemControl : MonoBehaviour
                             GameObject childLabel = NGUITools.AddChild(grid, NormalLabel);
                             childLabel.SetActive(true);
                             UILabel ui = childLabel.transform.Find("Label").GetComponent<UILabel>();
+                            ui.preserveUserText = true;
                             ui.text = c;
                             while ((currentPos.x + ui.relativeSize.x * LabelSize) > maxCharWidth)//通过给label赋值来控制label的长度，可以通过改变gapChar减少遍历次数
                             {
@@ -134,6 +135,7 @@ public class ChatSystemControl : MonoBehaviour
                             GameObject childLink = NGUITools.AddChild(grid, LinkLabel);
                             childLink.SetActive(true);
                             UILabel uiLinkContent = childLink.transform.Find("Label").GetComponent<UILabel>();
+                            uiLinkContent.preserveUserText = true;
                             uiLinkContent.text = cLink;
                             while ((currentPos.x + uiLinkContent.relativeSize.x * LabelSize) > maxCharWidth)
                             {

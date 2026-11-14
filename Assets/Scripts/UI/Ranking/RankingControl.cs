@@ -160,6 +160,8 @@ public class RankingControl : MonoBehaviour, EventManager.EventProcessInterface
     {
         if (roleCapacity == null)
             initRoleLabel();
+        roleName.preserveUserText = true;
+        roleName.MarkAsChanged();
         roleName.text = RoleInfo.roleName;
         roleTitle.text = XMLManager.Titles.GetTitleInfo(RoleInfo.title).Name;
         if (RoleInfo.roleSex == 0)
@@ -364,6 +366,8 @@ public class RankingControl : MonoBehaviour, EventManager.EventProcessInterface
                 childT.Find("icon/roleIcon").GetComponent<UISprite>().spriteName = "photo_player_male";
 
             childT.Find("labels/roleCapacity").GetComponent<UILabel>().text = title.getFightValue().ToString();
+            childT.Find("labels/roleName").GetComponent<UILabel>().preserveUserText = true;
+            childT.Find("labels/roleName").GetComponent<UILabel>().MarkAsChanged();
             childT.Find("labels/roleName").GetComponent<UILabel>().text = title.getName();
             if(XMLManager.Titles.GetTitleInfo(title.getTitle()) != null)
                 childT.Find("labels/roleTitle").GetComponent<UILabel>().text = XMLManager.Titles.GetTitleInfo(title.getTitle()).Name;

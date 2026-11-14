@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--[字段批注]
-No  引导ID
-Type 引导类型  1:出现人物  2:点击引导   3:播放图片  4:拖拽事件
-ObjectUrl   要点击的物体的路径
-SpeakText   NPC讲话内容 
-Pictures     要显示的图片名称   name;name
-IsCircle     是否使用圆圈序列帧 1是需要 0是不需要
-IsFingre     是否需要使用手指特效 1是需要 0是不需要
-MouseIconPic   显示特殊图标或序列帧  0表示手指  1表示拖拽的时候的序列帧 2表示是文字提示 -1表示没有(type1 type3没有鼠标)
-MouseIconPos   特殊图标的相对位置
-CloseActivePanel 1 不关闭 0 关闭
-[结束批注]-->
+<!--[Note to Fields]
+No Lead ID
+Type Type of Type 1_: appearances 2: Click to guide 3: Play pictures 4: Drag incidents
+Path of object Url to click
+SpeechText NPC
+Name of the picture that Pictures want to show
+IsCircle using a circle sequence frame 1 Yes, I do.0 No, I don't.
+IsFingre need to use finger effects 1 Yes, I do.0 No, I don't.
+MouseIconPic displays special icons or serial frames 0 It's a finger.1 This represents the frame of the sequence when dragging 2 Means it's a text tip -1 Not (type)1 type 3 No mouse)
+Relative position of the MouseIconPos special icon
+CloseActivePanel 1 Do Not Close 0 Close
+[Conclusion comment]-->
 <Guide No="" Name="">
-  <Property No="100001" GuideScene="2_GamePVE" NeedItemId="0" Name="战争迷雾引导" Skip="100002" CloseActivePanel="1">
-    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="年轻的勇士，我们等待你很久了，不甘失败的魔族已经潜入恩塔格瑞大陆寻找可以复活魔王的魔晶，请与我们一同挫败魔族的阴谋！" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" isFingre ="0"/>
-    <Property No="2" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="首先，我要告诉你一些地图上的信息，这样才能让你变的更加强大！。" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
-    <Property No="3" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="请点击过会出现的图示位置" Pictures="" MouseIconPic="" MouseIconPos="-1"  AddUIView="" RemoveUIView="13010" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
-    <Property No="4" Type="2" ObjectUrl="EventPoints/410002/410002" EventType="click" IsChild="false" SpeakText="当你移动到资源点位置时，拾取散落在地图上的资源，它们就是你的了，不信你看上方资源栏是不是增加了刚才拾取的资源~" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="130.3,-696.5,-25.0" isRquire ="0"/>
+  <Property No="100001" GuideScene="2_GamePVE" NeedItemId="0" Name="Fog of War Guide" Skip="100002" CloseActivePanel="1">
+    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="Young warrior, we have awaited you for a long time. Refusing to accept defeat, the Demons have infiltrated Entagri in search of a Magic Crystal that can revive their lord. Join us and thwart their plot!" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" isFingre ="0"/>
+    <Property No="2" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="First, let me explain a few things about the map so you can grow stronger!" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="3" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="Tap the indicated position when its icon appears." Pictures="" MouseIconPic="" MouseIconPos="-1"  AddUIView="" RemoveUIView="13010" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="4" Type="2" ObjectUrl="EventPoints/410002/410002" EventType="click" IsChild="false" SpeakText="Move to a resource site to collect the resources scattered across the map. They're yours to keep! Look at the resource bar above to see what you collected." Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="130.3,-696.5,-25.0" isRquire ="0"/>
     <Property No="5" Type="3" ObjectUrl="" EventType="" IsChild="false" SpeakText="" Pictures="hero_xinshouyindao_11" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
     <Property No="6" Type="2" ObjectUrl="EventPoints/410006/410006" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="267.8, -1041.8, -25.0" isRquire ="1"/>
     <Property No="7" Type="2" ObjectUrl="EventPoints/410003/410003" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="634.5, -691.0, -25.0" isRquire ="0"/>
@@ -25,22 +25,22 @@ CloseActivePanel 1 不关闭 0 关闭
     <Property No="10" Type="2" ObjectUrl="EventPoints/410001/410001" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="902.4, -470.0, -25.0" isRquire ="0"/>
   </Property>
   
-  <Property No="100002" GuideScene="2_GamePVE" NeedItemId="0" Name="战争迷雾引导" Skip="100002" CloseActivePanel="1">
+  <Property No="100002" GuideScene="2_GamePVE" NeedItemId="0" Name="Fog of War Guide" Skip="100002" CloseActivePanel="1">
     <Property No="1" Type="2" ObjectUrl="EventPoints/410105/410105" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="593.8, -541.5, -25.0" isRquire ="0"/>
     <Property No="2" Type="2" ObjectUrl="EventPoints/410106/410106" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="934.6, -705.5, -25.0" isRquire ="0"/>
     <Property No="3" Type="2" ObjectUrl="EventPoints/410101/410101" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="1" Position="681.0, -721.5, -25.0" isRquire ="0"/>
   </Property>
 
-  <Property No="100003" GuideScene="2_GamePVE" NeedItemId="0" Name="配兵引导" Skip="100003" CloseActivePanel="0">
-    <Property No="1" Type="2" ObjectUrl="UI/UICamera/fightReady/buzhenBtn" EventType="click" IsChild="false" SpeakText="点击配置部队按钮" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
-    <Property No="2" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="将框内兵种拖动至上方" Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/ArrangArmy/SecondBottom/armys/grid/229001" DragIsChild="false" Drag2="UI/UICamera/ArrangArmy/ArrangArmys/armys/army1" Drag2IsChild="false" DragEvent="ArmyDragType" IsCircle="0" IsFingre ="0"/>
+  <Property No="100003" GuideScene="2_GamePVE" NeedItemId="0" Name="Army Setup Guide" Skip="100003" CloseActivePanel="0">
+    <Property No="1" Type="2" ObjectUrl="UI/UICamera/fightReady/buzhenBtn" EventType="click" IsChild="false" SpeakText="Tap Assign Troops" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
+    <Property No="2" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="Drag the unit from the box to the slots above." Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/ArrangArmy/SecondBottom/armys/grid/229001" DragIsChild="false" Drag2="UI/UICamera/ArrangArmy/ArrangArmys/armys/army1" Drag2IsChild="false" DragEvent="ArmyDragType" IsCircle="0" IsFingre ="0"/>
     <Property No="3" Type="2" ObjectUrl="UI/UICamera/ArrangArmyNumPanel/btns/okBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
-    <Property No="4" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="将框内兵种拖动至上方" Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/ArrangArmy/SecondBottom/armys/grid/220002" DragIsChild="false" Drag2="UI/UICamera/ArrangArmy/ArrangArmys/armys/army2" Drag2IsChild="false" DragEvent="ArmyDragType" IsCircle="0" IsFingre ="0"/>
+    <Property No="4" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="Drag the unit from the box to the slots above." Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/ArrangArmy/SecondBottom/armys/grid/220002" DragIsChild="false" Drag2="UI/UICamera/ArrangArmy/ArrangArmys/armys/army2" Drag2IsChild="false" DragEvent="ArmyDragType" IsCircle="0" IsFingre ="0"/>
     <Property No="5" Type="2" ObjectUrl="UI/UICamera/ArrangArmyNumPanel/btns/buyArmyBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="6" Type="2" ObjectUrl="UI/UICamera/armySetUpRecruitPanel/maxBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="7" Type="2" ObjectUrl="UI/UICamera/armySetUpRecruitPanel/okBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="8" Type="2" ObjectUrl="UI/UICamera/ArrangArmyNumPanel/btns/okBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
-    <Property No="9" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="将框内兵种拖动至上方" Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/ArrangArmy/SecondBottom/armys/grid/220001" DragIsChild="false" Drag2="UI/UICamera/ArrangArmy/ArrangArmys/armys/army3" Drag2IsChild="false" DragEvent="ArmyDragType" IsCircle="0" IsFingre ="0"/>
+    <Property No="9" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="Drag the unit from the box to the slots above." Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/ArrangArmy/SecondBottom/armys/grid/220001" DragIsChild="false" Drag2="UI/UICamera/ArrangArmy/ArrangArmys/armys/army3" Drag2IsChild="false" DragEvent="ArmyDragType" IsCircle="0" IsFingre ="0"/>
     <Property No="10" Type="2" ObjectUrl="UI/UICamera/ArrangArmyNumPanel/btns/buyArmyBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="11" Type="2" ObjectUrl="UI/UICamera/armySetUpRecruitPanel/maxBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="12" Type="2" ObjectUrl="UI/UICamera/armySetUpRecruitPanel/okBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
@@ -48,51 +48,51 @@ CloseActivePanel 1 不关闭 0 关闭
     <Property No="14" Type="2" ObjectUrl="UI/UICamera/ArrangArmy/btns/TopRight/closeBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
   </Property> 
     
-  <Property No="100004" GuideScene="2_GamePVE" NeedItemId="0" Name="配兵引导" Skip="100004" CloseActivePanel="0">
+  <Property No="100004" GuideScene="2_GamePVE" NeedItemId="0" Name="Army Setup Guide" Skip="100004" CloseActivePanel="0">
     <Property No="1" Type="2" ObjectUrl="UI/UICamera/fightReady/enterFight" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
   </Property>
   
-  <Property No="100005" GuideScene="1_GameRun" NeedItemId="0" Name="战斗引导" Skip="100005" CloseActivePanel="1">
+  <Property No="100005" GuideScene="1_GameRun" NeedItemId="0" Name="Battle Guide" Skip="100005" CloseActivePanel="1">
     <Property No="1" Type="3" ObjectUrl="" EventType="" IsChild="false" SpeakText="" Pictures="hero_xinshouyindao_10;hero_xinshouyindao_07;hero_xinshouyindao_08" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
   </Property>
 
-  <Property No="100006" GuideScene="2_GamePVE" NeedItemId="311001" Name="装备引导" Skip="100006" CloseActivePanel="1">
-    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="哇唔！好厉害~打败了拦路的魔族还从敌人那里获得了战利品！" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
-    <Property No="2" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="现在我们打开背包将战利品装备起来吧！" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+  <Property No="100006" GuideScene="2_GamePVE" NeedItemId="311001" Name="Equipment Guide" Skip="100006" CloseActivePanel="1">
+    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="Wow! You defeated the Demons blocking the way and even won some loot!" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
+    <Property No="2" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="Now let's open your inventory and equip the spoils!" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
     <Property No="3" Type="2" ObjectUrl="UI/UICamera/cityPanel/ButtomRightBtns/hengmoveBtns/yingxiongBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="4" Type="2" ObjectUrl="UI/UICamera/HeroBackpackPanel/Backpack/DraggablePanel/Backpack/311001" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="5" Type="2" ObjectUrl="UI/UICamera/TipPanel/UITip/ButtonGroup/Button" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="6" Type="2" ObjectUrl="UI/UICamera/HeroBackpackPanel/CloseButton" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
   </Property>
   
-  <Property No="100007" GuideScene="2_GamePVE" NeedItemId="340013" Name="回城引导" Skip="100007" CloseActivePanel="1">
+  <Property No="100007" GuideScene="2_GamePVE" NeedItemId="340013" Name="Return to City Guide" Skip="100007" CloseActivePanel="1">
     <Property No="1" Type="2" ObjectUrl="UI/UICamera/cityPanel/TopRightBtns/chuchengBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
   </Property>
   
-  <Property No="100008" GuideScene="3_GameCity" NeedItemId="360004" Name="召唤引导" Skip="100008" CloseActivePanel="1">
-    <Property No="1" Type="2" ObjectUrl="UI/UICamera/cityPanel/ButtomRightBtns/hengmoveBtns/yingxiongBtn" EventType="click" IsChild="false" SpeakText="点击打开英雄界面" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
-    <Property No="2" Type="2" ObjectUrl="UI/UICamera/HeroBackpackPanel/Backpack/DraggablePanel/Backpack/360004" EventType="click" IsChild="false" SpeakText="点击打开宝箱" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
+  <Property No="100008" GuideScene="3_GameCity" NeedItemId="360004" Name="Summoning Guide" Skip="100008" CloseActivePanel="1">
+    <Property No="1" Type="2" ObjectUrl="UI/UICamera/cityPanel/ButtomRightBtns/hengmoveBtns/yingxiongBtn" EventType="click" IsChild="false" SpeakText="Tap to open the Hero panel" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
+    <Property No="2" Type="2" ObjectUrl="UI/UICamera/HeroBackpackPanel/Backpack/DraggablePanel/Backpack/360004" EventType="click" IsChild="false" SpeakText="Tap to open the chest" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="3" Type="2" ObjectUrl="UI/UICamera/TipPanel/UITip/ButtonGroup/Button" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="4" Type="2" ObjectUrl="UITips/UICamera/DialogBox/EnsureButton" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="2" MouseIconPos="-114:90:1" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
   </Property>
   
-  <Property No="100009" GuideScene="3_GameCity" NeedItemId="320002" Name="召唤兵种引导" Skip="100009" CloseActivePanel="1">
-    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="战神祝福！让我们获得了传说中的二阶魂石！" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+  <Property No="100009" GuideScene="3_GameCity" NeedItemId="320002" Name="Unit Summoning Guide" Skip="100009" CloseActivePanel="1">
+    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="The War God has blessed us with a legendary Tier Two Soul Stone!" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
     <Property No="2" Type="2" ObjectUrl="UI/UICamera/cityPanel/ButtomRightBtns/hengmoveBtns/bingzhongBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="17000" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
-    <Property No="3" Type="2" ObjectUrl="UI/UICamera/CallOrStarUp/CallButton" EventType="click" IsChild="false" SpeakText="请点击进入兵种召唤界面" Pictures="" MouseIconPic="2" MouseIconPos="-164:-238:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
-    <Property No="4" Type="2" ObjectUrl="UI/UICamera/CallOfArm/Call/Altar/SoulList/SoulItem0" EventType="click" IsChild="false" SpeakText="请选择魂石" Pictures="" MouseIconPic="2" MouseIconPos="-60:-39:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="3" Type="2" ObjectUrl="UI/UICamera/CallOrStarUp/CallButton" EventType="click" IsChild="false" SpeakText="Tap to open Troop Summoning." Pictures="" MouseIconPic="2" MouseIconPos="-164:-238:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="4" Type="2" ObjectUrl="UI/UICamera/CallOfArm/Call/Altar/SoulList/SoulItem0" EventType="click" IsChild="false" SpeakText="Select a Soul Stone." Pictures="" MouseIconPic="2" MouseIconPos="-60:-39:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
     <Property No="5" Type="2" ObjectUrl="UI/UICamera/CallOfArm/Call/CallButton" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="6" Type="2" ObjectUrl="UITips/UICamera/DialogBox/EnsureButton" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="7" Type="2" ObjectUrl="UI/UICamera/cityPanel/TopRightBtns/chuchengBtn" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
     <Property No="8" Type="2" ObjectUrl="UI/UICamera/NewWorldMap/btns/enter" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
   </Property>
   
-  <Property No="100010" GuideScene="3_GameCity:2_GamePVE" NeedItemId="320007" Name="升星引导" Skip="100010" CloseActivePanel="1">
-    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="运气不错！获得了一块升星石，接下来让我们用魂石给兵种增强实力吧！" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="13006" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
-    <Property No="2" Type="2" ObjectUrl="UI/UICamera/CallOrStarUp/ArmStarUpButton" EventType="click" IsChild="false" SpeakText="请点击进入兵种升星界面" Pictures="" MouseIconPic="2" MouseIconPos="-164:-238:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
-    <Property No="3" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="将框内兵种拖动至右方进行升星" Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/StarOfArm/Public/ArmList/ArmInfo0" DragIsChild="false" Drag2="UI/UICamera/StarOfArm/StarUp/ArmAlreadyChoose" Drag2IsChild="false" DragEvent="" IsCircle="0" IsFingre ="0"/>
-    <Property No="4" Type="2" ObjectUrl="UI/UICamera/StarOfArm/StarUp/ItemList/SoulInfo0" EventType="click" IsChild="false" SpeakText="请选择魂石" Pictures="" MouseIconPic="2" MouseIconPos="-60:-39:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+  <Property No="100010" GuideScene="3_GameCity:2_GamePVE" NeedItemId="320007" Name="Star Upgrade Guide" Skip="100010" CloseActivePanel="1">
+    <Property No="1" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="Lucky us! We found a Star Stone. Next, let's use a Soul Stone to strengthen your troops!" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="13006" RemoveUIView="13040" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="2" Type="2" ObjectUrl="UI/UICamera/CallOrStarUp/ArmStarUpButton" EventType="click" IsChild="false" SpeakText="Tap to open Troop Star Upgrades." Pictures="" MouseIconPic="2" MouseIconPos="-164:-238:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="3" Type="4" ObjectUrl="" EventType="" IsChild="false" SpeakText="Drag the unit from the box to the right to upgrade its star level." Pictures="" MouseIconPic="2" MouseIconPos="-89:-89:1"  AddUIView="" RemoveUIView="" Drag1="UI/UICamera/StarOfArm/Public/ArmList/ArmInfo0" DragIsChild="false" Drag2="UI/UICamera/StarOfArm/StarUp/ArmAlreadyChoose" Drag2IsChild="false" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="4" Type="2" ObjectUrl="UI/UICamera/StarOfArm/StarUp/ItemList/SoulInfo0" EventType="click" IsChild="false" SpeakText="Select a Soul Stone." Pictures="" MouseIconPic="2" MouseIconPos="-60:-39:0" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
     <Property No="5" Type="2" ObjectUrl="UI/UICamera/StarOfArm/StarUp/StarUpButton" EventType="click" IsChild="false" SpeakText="" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="1" IsFingre ="0"/>
-    <Property No="6" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="升星完成！愿战神保佑您，我们将会在您的带领下所向披靡！" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
+    <Property No="6" Type="1" ObjectUrl="" EventType="" IsChild="false" SpeakText="Star upgrade complete! May the War God bless you. Under your command, we will be unstoppable!" Pictures="" MouseIconPic="-1" MouseIconPos="" AddUIView="" RemoveUIView="" Drag1="" DragIsChild="" Drag2="" Drag2IsChild="" DragEvent="" IsCircle="0" IsFingre ="0"/>
   </Property>
 </Guide>

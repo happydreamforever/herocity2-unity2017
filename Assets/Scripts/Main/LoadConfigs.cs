@@ -62,6 +62,8 @@ public class LoadConfigs {
 
     private static void ReadMapXml(TextAsset textAsset)
     {
+        if (textAsset != null) textAsset = HeroCityEnglishConfig.Select(textAsset, "Config/Maps/" + textAsset.name);
+
         if (textAsset != null)
         {
             XmlDocument xmlDoc = new XmlDocument();
@@ -203,6 +205,8 @@ public class LoadConfigs {
 
     private static bool ReadErrorCodeXML(TextAsset textAsset)
     {
+        if (textAsset != null) textAsset = HeroCityEnglishConfig.Select(textAsset, "Config/System/" + textAsset.name);
+
         try
         {
             Debug.Log("ReadErrorCodeXML, from assetbundle");
@@ -269,6 +273,8 @@ public class LoadConfigs {
 
     private static bool ReadTextXML(TextAsset textAsset)
     {
+        if (textAsset != null) textAsset = HeroCityEnglishConfig.Select(textAsset, "Config/System/" + textAsset.name);
+
         try
         {
             Debug.Log("ReadTextXML, from assetbundle");

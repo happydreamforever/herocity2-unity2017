@@ -134,7 +134,7 @@ public class FightLevelModel : ModelBase
         HeroInfo heroXmlInfo = XMLManager.HeroInfo.GetHeroInfoByNo(heroInfo.ID);
         if (heroXmlInfo == null)
         {
-            Debug.LogError("LoadHeroAsset Failed! hero.xml中不存在编号:" + heroInfo.ID);
+            Debug.LogError("LoadHeroAsset failed: ID not found in hero.xml: " + heroInfo.ID);
             return;
         }
 
@@ -717,7 +717,7 @@ public class FightLevelModel : ModelBase
     {
         if (!this._landMapData.Goods.ContainsKey(eventPointNo.ToString()))
         {
-            Debug.LogError("eventPoint在地图xml中不存在,编号:" + eventPointNo);
+            Debug.LogError("Event point not found in map XML. ID: " + eventPointNo);
             return;
         }
         ////9.27需求改成通用提示框进行提示

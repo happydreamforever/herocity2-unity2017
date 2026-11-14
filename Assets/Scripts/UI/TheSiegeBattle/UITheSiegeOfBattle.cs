@@ -189,6 +189,8 @@ public class UITheSiegeOfBattle : MonoBehaviour
         {
             VipBuyTime = XMLManager.VipCardInfo.GetVipCardById(RoleInfo.vipNo).AddAttack;
         }
+        mPlayerName.preserveUserText = true;
+        mPlayerName.MarkAsChanged();
         mPlayerName.text = "[ffa800]" + opCastleInfo.getUserName() + "[-]";
         mChangeTime = XMLManager.baseInfo.GetBaseInfo().DaySiginTime + VipBuyTime;
         mChallengeTimes.text = opCastleInfo.getResteDareTime().ToString() + "/" + mChangeTime.ToString();

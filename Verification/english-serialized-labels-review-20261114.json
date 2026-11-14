@@ -1,0 +1,16 @@
+{
+  "reviewed_strings": 387,
+  "reused_manual_system_ui_translations": 298,
+  "manually_reviewed_additional_strings": 89,
+  "chinese_target_strings": 0,
+  "color_tags_preserved": true,
+  "numeric_values_preserved": true,
+  "chinese_tier_numerals_rendered_as_english_digits": true,
+  "newline_tokens_preserved": true,
+  "named_placeholder_exception": {
+    "source": "{\u7235\u4f4d}",
+    "target": "{Title}",
+    "reason": "Legacy serialized sample label only; no exact-token call site exists in active Assets/Scripts or Assets/Resources/Config. Root approved an English placeholder annotation."
+  },
+  "map": "Localization/en/serialized-labels-reviewed.json"
+}

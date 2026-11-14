@@ -158,7 +158,7 @@ public class EventPointManager : MonoBehaviour {
             }
             else
             {
-                Debug.LogError("BaseItem中不存在该item，编号:" + dropItems[i].DropItemNo);
+                Debug.LogError("Item not found in BaseItem. ID: " + dropItems[i].DropItemNo);
             }
         }
         dialog.SetDialogBoxContent(content.ToString());
@@ -195,7 +195,7 @@ public class EventPointManager : MonoBehaviour {
         }
         else
         {
-            Debug.LogError("EventPointManager中不存在该类型:" + BAOXIANG_TYPE);
+            Debug.LogError("Unknown event point type: " + BAOXIANG_TYPE);
         }
     }
 

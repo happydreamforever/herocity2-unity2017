@@ -246,7 +246,7 @@ public class ScientifiCenterControl : MonoBehaviour
             case "OkButton":
                 if (chip.Find("Count").GetComponent<UILabel>().text != "")
                 {
-                    Debug.Log("事件响应了");
+                    Debug.Log("Event handled.");
                     if (chipNumMax > 0)
                         ReceiveMessageOfScientifiCenter.SendChipListReq(int.Parse(currentInfo.ChipId), chipNum);
                     else 

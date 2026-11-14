@@ -1,2 +1,8 @@
-﻿<?xml version="1.0" encoding="UTF-8"?><!--[字段批注]
-字段：No (编号)  字段：Name (大陆名称)  字段：AreaText (区域描述)  字段：AreaImage (区域图块)  [结束批注]--><PlaceArea No="170100" Name="世界地图" WorldAreaText="" WorldMap="map_170100" >	<Property No="170101" Name="奥拉加斯神圣国度" AreaText="" AreaImage="map_170101" /> 	<Property No="170102" Name="哈萨兰德" AreaText="" AreaImage="map_170102" /> 	<Property No="170103" Name="阿萨伊高地" AreaText="" AreaImage="map_170103" /> 	<Property No="170104" Name="安德瑞玛" AreaText="" AreaImage="map_170104" /> 	<Property No="170105" Name="恶魔岛" AreaText="" AreaImage="map_170105" /> </PlaceArea>
+﻿<?xml version="1.0" encoding="UTF-8"?><!--[Note to Fields]
+
+Field: No (number)
+Fields: Name (continental name)
+Field: AreaText (area description)
+Field: AreaImage (area blocks)
+
+[Conclusion comment]--><PlaceArea No="170100" Name="World Map" WorldAreaText="" WorldMap="map_170100" >	<Property No="170101" Name="Holy Realm of Olaragas" AreaText="" AreaImage="map_170101" /> 	<Property No="170102" Name="Hasaland" AreaText="" AreaImage="map_170102" /> 	<Property No="170103" Name="Asai Highlands" AreaText="" AreaImage="map_170103" /> 	<Property No="170104" Name="Andrima" AreaText="" AreaImage="map_170104" /> 	<Property No="170105" Name="Demon Island" AreaText="" AreaImage="map_170105" /> </PlaceArea>

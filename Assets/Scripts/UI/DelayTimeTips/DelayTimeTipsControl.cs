@@ -65,6 +65,8 @@ public class DelayTimeTipsControl : MonoBehaviour {
                     AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_zhuchengshengji);
                     knight.SetActive(true);
                     knight.transform.Find("Label").GetComponent<UILabel>().text = UITextConfig.Instance.GetUIText("KinghtUpText").Replace("{KinghtUp}", XMLManager.Titles.GetTitleInfo(DelayTimeTipsData.KinghtUpLevel).Name);
+                    knight.transform.Find("roleInfo/Label").GetComponent<UILabel>().preserveUserText = true;
+                    knight.transform.Find("roleInfo/Label").GetComponent<UILabel>().MarkAsChanged();
                     knight.transform.Find("roleInfo/Label").GetComponent<UILabel>().text = RoleInfo.roleName;
                     //if (RoleInfo.roleSex == 0)
                     //    knight.transform.FindChild("roleInfo/roleIcon").GetComponent<UISprite>().spriteName = "photo_player_female";

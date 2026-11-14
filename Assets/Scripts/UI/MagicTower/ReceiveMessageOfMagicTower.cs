@@ -100,7 +100,7 @@ public class ReceiveMessageOfMagicTower : ControlBase, EventManager.EventProcess
         //InitToMagicTower.Instance.ShowSkillPanelInfo(resp.getSkills(), resp.getUseSkill());
         //处理玩家所有技能开始
         string useSkills = resp.getUseSkills();//玩家现在所有技能
-        Debug.Log("玩家现在所有技能"+useSkills);
+        Debug.Log("Current player skills"+useSkills);
         //处理玩家装备的技能开始
         string skills = resp.getSkills();
         NewMagicTowerModel.Instance.MagicPool = AnalysisSkills(skills);

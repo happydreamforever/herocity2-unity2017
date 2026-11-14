@@ -525,6 +525,7 @@ public class UISprite : UIWidget
 
 	override public bool OnUpdate ()
 	{
+        EnglishSpriteLabels.Sync(this);
 		if (mChanged || !mSpriteSet)
 		{
 			mSpriteSet = true;
@@ -543,6 +544,7 @@ public class UISprite : UIWidget
 
 	override public void OnFill (BetterList<Vector3> verts, BetterList<Vector2> uvs, BetterList<Color32> cols)
 	{
+        if (EnglishSpriteLabels.IsReplaced(this)) return;
 		switch (type)
 		{
 			case Type.Simple:

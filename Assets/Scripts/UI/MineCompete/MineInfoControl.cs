@@ -73,7 +73,11 @@ public class MineInfoControl : MonoBehaviour
 
     public void SetStatusInfo(int ownerId, string ownerName, string guild, int fightForce, int occupyTime, bool isProtecting, int CooldownTime)
     {
+        oreOwner.preserveUserText = true;
+        oreOwner.MarkAsChanged();
         oreOwner.text = ownerName;
+        this.guild.preserveUserText = true;
+        this.guild.MarkAsChanged();
         this.guild.text = guild;
         this.fightForce.text = fightForce.ToString();
         this.occupyTime.StartCount(occupyTime);

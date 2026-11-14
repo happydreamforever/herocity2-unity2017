@@ -23,6 +23,7 @@ public class UITextConfig{
 
     public void Reload(TextAsset textAsset)
     {
+        textAsset = HeroCityEnglishConfig.Select(textAsset, DOWN_LOAD_XML_URL);
         XmlDocument xmldoc = new XmlDocument();
         xmldoc.LoadXml(textAsset.text);
         if (xmldoc != null)

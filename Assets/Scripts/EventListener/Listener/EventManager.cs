@@ -73,7 +73,7 @@ public static class EventManager
         }
         if (listener.listeners.Contains(processor))
         {
-            Debug.LogError("事件重复添加!" + evt);
+            Debug.LogError("Event listener already registered!" + evt);
         }
         else
         {

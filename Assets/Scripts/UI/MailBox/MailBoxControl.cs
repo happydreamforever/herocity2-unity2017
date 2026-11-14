@@ -342,6 +342,8 @@ public class MailBoxControl : MonoBehaviour {
                     child.transform.Find("fujian").gameObject.SetActive(false);
                 child.name = info.SeqId.ToString();
                 child.transform.localPosition = new Vector3(0f, temp * MailItemHeight * -1, 0f);
+                sendName.preserveUserText = true;
+                sendName.MarkAsChanged();
                 sendName.text = info.SendRoleName;
                 mailDate.text = info.MailTime;
                 //child.transform.FindChild("Checkbox").GetComponent<UICheckbox>().isChecked = false;
@@ -426,6 +428,8 @@ public class MailBoxControl : MonoBehaviour {
                     }
                 }
             }
+            mailContentLabel.preserveUserText = mailDic[id].MailType != 2;
+            mailContentLabel.MarkAsChanged();
             mailContentLabel.text = mailDic[id].MailContext;
             NGUITools.AddWidgetCollider(mailContentLabel.gameObject);
             SpringPanel.Begin(mailContentLabel.transform.parent.gameObject, Vector3.zero, 13f);

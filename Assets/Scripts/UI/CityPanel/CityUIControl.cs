@@ -281,6 +281,8 @@ public class CityUIControl : MonoBehaviour, EventManager.EventProcessInterface
     private void UpdateCityOfRole(bool isTween = true)
     {
         UpdateCityOfRoleResCost(isTween);
+        roleName.preserveUserText = true;
+        roleName.MarkAsChanged();
         roleName.text = RoleInfo.roleName;//玩家名字
 
         //体力值

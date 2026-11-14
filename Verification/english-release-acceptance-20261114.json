@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-14",
+  "passed": true,
+  "scope": "English localization of the shared Unity 2017 client source with focused Linux x64 Development build/runtime acceptance. Android conversion is not part of this update.",
+  "baseline_commit": "966a9eda6e38f32bd138341379824fda72874f96",
+  "coverage": {
+    "xml_files_checked": 158,
+    "translated_xml_values": 12000,
+    "unchanged_non_chinese_values": 157797,
+    "reviewed_game_dictionary_sources": 6036,
+    "runtime_text_dictionary_entries": 7600,
+    "serialized_label_sources": 387,
+    "atlas_sprite_mappings": 288,
+    "standalone_texture_mappings": 17,
+    "reviewed_english_image_regions": 364,
+    "runtime_sprite_rows_including_fallbacks": 551,
+    "runtime_regions_including_fallbacks": 614,
+    "world_city_building_captions_per_style": 6,
+    "world_city_styles": 4,
+    "loading_variants_visually_checked": 6,
+    "source_artwork_files_verified_unchanged": 82
+  },
+  "checks": {
+    "static_xml_contracts": "Verification/english-localization-audit-20261114.json",
+    "native_resources": "Verification/english-native-audit.json",
+    "native_audit_and_build": "Verification/background-english-linux-artwork-20261114-process.json",
+    "bundle_and_catalog_integrity": "Verification/english-player-content-20261114.json",
+    "ui_texture_reference_inventory": "Verification/english-ui-texture-reference-audit-20261114.json",
+    "user_text_preservation": "Verification/english-user-text-preservation-20261114.json",
+    "runtime_and_shutdown_errors": "Verification/english-final-runtime-errors-20261114.json",
+    "loading_capture": "Verification/english-loading-artwork-capture-20261114.json",
+    "source_compile": {
+      "firstpass_sources": 5,
+      "runtime_sources": 1023,
+      "editor_sources": 72,
+      "passed": true,
+      "development_build_branch_also_compiled": true
+    }
+  },
+  "visual_smoke": {
+    "session": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114",
+    "render_size": [
+      1100,
+      700
+    ],
+    "private_display": ":90",
+    "isolated_audio": true,
+    "observations": [
+      "All six original loading backgrounds inspected: English title in every variant; Ghost Knight and Wolf Rider unit/skill columns English; four other variants artwork-only.",
+      "Loading capture restored original background active states and released the original loading coroutine; normal server selector appeared.",
+      "Server selector, English login logo, Account/Password, Remember, Log In and Register captions reviewed; no old Chinese caption bleed-through in checked screens.",
+      "Normal disposable-account login succeeded; typed account retained and password masked.",
+      "Saved resources restored unchanged: 59174 Gold, 50005 Wood, 49865 Ore, 48256 Crystal.",
+      "City world-space building captions and menu buttons English; Heroes button opened English hero details and inventory UI.",
+      "Existing Chinese player name remained unchanged as persisted user identity."
+    ],
+    "screenshots": [
+      {
+        "background": "bg0",
+        "texture": "loading_01",
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/loading-artwork/loading-bg0.png",
+        "sha256": "02e820dd00ada08537dcba7a9d61a33ce5fd61160725c74217bb1bdb86845cc5",
+        "visual_review_passed": true
+      },
+      {
+        "background": "bg1",
+        "texture": "loading",
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/loading-artwork/loading-bg1.png",
+        "sha256": "4dac09f6fc3d6fcd49ec9123cc324ba5fbe6283252a61a682a54dda86326f56b",
+        "visual_review_passed": true
+      },
+      {
+        "background": "bg2",
+        "texture": "loading_02",
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/loading-artwork/loading-bg2.png",
+        "sha256": "9e65226cb3c92dfd379d0d9cfe974e6b7cb330281f8df30f7d7e9b3894d79626",
+        "visual_review_passed": true
+      },
+      {
+        "background": "bg3",
+        "texture": "loading_03",
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/loading-artwork/loading-bg3.png",
+        "sha256": "363e63a6f6b3ba614c9a8521aeceec46cba604b35fd5328a1e36e23282d52035",
+        "visual_review_passed": true
+      },
+      {
+        "background": "bg4",
+        "texture": "loading_04",
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/loading-artwork/loading-bg4.png",
+        "sha256": "275338ae66197f1743954d07f51b3a6ef9af476b49e506828fac350989b102e4",
+        "visual_review_passed": true
+      },
+      {
+        "background": "bg5",
+        "texture": "loading_05",
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/loading-artwork/loading-bg5.png",
+        "sha256": "b2b0de731c645163f523f4beba2b1c33649c79a6be1b8b176a142c61af6d6c8e",
+        "visual_review_passed": true
+      },
+      {
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/english-complete-server-ready.png",
+        "sha256": "a07e6ba3fff75993b6c3e4e8c9a62d166cb676a43a90512174427b4ae61dce77",
+        "visual_review_passed": true
+      },
+      {
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/english-complete-login.png",
+        "sha256": "61abe156b5ab8fae3ffdbb7914d1afb2dfddb67aa58aa4c6fd52fd22741f0d62",
+        "visual_review_passed": true
+      },
+      {
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/english-complete-credentials.png",
+        "sha256": "377c04607e87fdd5e46951443f75d8caff9bc57c37fc19a16aff71c6e7899364",
+        "visual_review_passed": true
+      },
+      {
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/english-complete-city-ready.png",
+        "sha256": "101acd32cb81b1ca8309163548cebec9fb67e7274e8b15743d35fbd71191a7f8",
+        "visual_review_passed": true
+      },
+      {
+        "path": "/home/dev/codes/coh/migration-runtime/english-complete-smoke-20261114/english-complete-heroes.png",
+        "sha256": "6ac6bf74bdb80940b44ec4b6c2a3b1582d52e9d6dfed40d8a8b49275549659a3",
+        "visual_review_passed": true
+      }
+    ],
+    "normal_window_close": true,
+    "player_exit_code": 0,
+    "application_quit_callback_count": 1,
+    "runtime_errors": 0,
+    "shutdown_errors": 0
+  },
+  "preserved": [
+    "XML IDs, schema, gameplay numeric values and formatting tokens",
+    "Asset names, GUIDs, platform bundles and original raster art",
+    "Player input/passwords, user-authored chat/mail and persisted player/guild identities",
+    "Original distribution/server, historical evidence and inactive third-party sources"
+  ],
+  "failed_candidates_retained": [
+    "Verification/english-layout-candidate-20261114.json",
+    "Verification/english-final-candidate-20261114.json",
+    "Verification/english-loading-candidate-20261114.json"
+  ],
+  "limits": [
+    "English update built and runtime-checked on Linux x64 Development; older Windows and Release artifacts need rebuilding to include the update.",
+    "Focused screens and bounded UI-texture inventory do not establish exhaustive late-game, multiplayer or every-pixel coverage.",
+    "Translation received model-assisted editorial/template/proper-name review; professional human linguistic/contextual polishing remains separate.",
+    "User/server-supplied content, original-source dictionary keys, developer comments, internal asset identifiers and historical Chinese evidence are intentionally retained.",
+    "English replacement typography does not recreate original glyph-specific image glow/art.",
+    "Android conversion/build has not started."
+  ]
+}

@@ -59,7 +59,7 @@ public class ClientRpc
         if (!this._conn.isConn())
         {
             Debugging.Log("ClientRpc.OnRead, has error, return.", 3);
-            this.state.ErrMsg = "网络错误:连接已断开。";
+            this.state.ErrMsg = "Network error: disconnected.";
             this.state.ConnState = -1;
             this._conn.Close();
         }
@@ -76,7 +76,7 @@ public class ClientRpc
                 this._offset += num;
                 if (num <= 0)
                 {
-                    this.state.ErrMsg = "网络错误:连接已断开。";
+                    this.state.ErrMsg = "Network error: disconnected.";
                     this.state.ConnState = -1;
                     Debugging.Log("ClientRpc.OnRead, call EndReceive() error!, close!", 3);
                 }
@@ -98,7 +98,7 @@ public class ClientRpc
             {
                 if (IsInactiveSocket(socket)) return;
                 #region exception info
-                this.state.ErrMsg = "网络错误:连接已断开。";
+                this.state.ErrMsg = "Network error: disconnected.";
                 this.state.ConnState = -1;
                 string str = string.Empty;
                 if (exception.InnerException != null)

@@ -1,0 +1,619 @@
+{
+  "passed": true,
+  "files_translated": 121,
+  "attribute_values_translated": 10709,
+  "unique_value_translations": 6036,
+  "comment_translations": 60,
+  "remaining_chinese_in_owned_xml": 0,
+  "nontext_attributes_and_xml_schema_unchanged": true,
+  "original_numeric_tokens_preserved": true,
+  "indexed_placeholder_annotations_translated": true,
+  "placeholder_indices_and_markup_preserved": true,
+  "files": [
+    {
+      "path": "Assets/Resources/Config/Games/AreaMaps.xml",
+      "before_sha256": "bfce42a9d79ddb37a3b9891e02507dd4a3686fdb68292268789a8777098e0e4a",
+      "after_sha256": "984f69e1773e049201f55331a1fb5607ea310c47fec59ca4dda998454314b25c"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/ArmySkill.xml",
+      "before_sha256": "347906536f1a381cf81caf28c29c16ba1b4896bd1162520e076cdfe52aec4c6b",
+      "after_sha256": "128f19c27b7573c286a47f97edf7ec2c352b87d3d8ff35bf970167049892dd90"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Base.xml",
+      "before_sha256": "8f3b63e599c19eebf14ead5efbb6a9dc0501fd3bf9e32572be1c2c8175a74944",
+      "after_sha256": "9c3f89315a456890a52f041ef628bcbfeadb8abe353ee26b98630b5408539aa0"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Chat.xml",
+      "before_sha256": "d0190d37e87e6c33622bf88430fb69006d76ef392437152f4e8c47865d45f9e1",
+      "after_sha256": "aa3195b3b2e290eee6aa7f5c620d925a495aca8345d7e7099b32ee4a6e92ee43"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/ContractShop.xml",
+      "before_sha256": "44220e8da6c4be2deb6a0f8a13d057320e29a6b1cbaa7b29918559982a4486a1",
+      "after_sha256": "efeb8bd56f055e16670dda8714b2e0415e1dd091fa66f799b7806269b37b0150"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Drop.xml",
+      "before_sha256": "c59a3bc3ce7bcb658b16d1df29bb3283d6486ae34240b4dbd9a06bce9dbb0007",
+      "after_sha256": "a1c7e22745402cf83686c2d5b48ff20af7ebbb7bd95ed716c00edbe12085c5cb"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Enhancequality.xml",
+      "before_sha256": "fba0c572e2ea5b4702d407b200ea93770aef001756beecb72e7d53ca927fb22b",
+      "after_sha256": "78086bdcb45fd971861dde81d6494139ca848c3f9338b8aa1d458375c1064935"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/EventPoint.xml",
+      "before_sha256": "0d44a84dd3354bf561df2bd4f416cf34b8a22339aea8ee21519a11e6ee8cc72c",
+      "after_sha256": "12266091f7624d238940d9d72a2539ad74853742955942ca6cb3fff088da916d"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/FightOverText.xml",
+      "before_sha256": "85403b0c945fb87d3e85865e88407fa97a4b0cf5333f0589061be8e9485c607f",
+      "after_sha256": "954780d7e38a41b9497b828cc4705b25c1250db29f7ee2e2dc9651df0ec505ae"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Guide.xml",
+      "before_sha256": "1cbeb05344a9faa33f3de71fd660bd5fe6075f7d3f32d5aba8062969e8c82802",
+      "after_sha256": "8f5ca60400726eed1c7ad24985487ecf26c301e69810cb45abeb1d3fee20a0cb"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Hero.xml",
+      "before_sha256": "8cf0059436863aec703a99ecc8ee1aa8542df832c45fbed85b6bfb759fbb288e",
+      "after_sha256": "d8acd19df8e20f961d1dd849cf5b00b897965766fde1b0ccd718ebef4f60e2c3"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/HeroMagic.xml",
+      "before_sha256": "c13cd580cb18683ea6a281a7abdecdc21838502ff38b192289f230082c423784",
+      "after_sha256": "b907069d2f6e9cf503cb44fa2a23c70359e1cf16f505013fa0cabddc2e8a8de2"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Information.xml",
+      "before_sha256": "52019ef4bbf7be3173e6f41a00433988e874026adcdd549f153143b504af27e9",
+      "after_sha256": "d4f93a55aaf49a0e16ecee2ace56612910f8f0f970dc0255b38805eb5a363bf6"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Loading.xml",
+      "before_sha256": "ab2dcf1c844adc434e46af4f67957d9e49f484debf0bc3ce1c3d0b51629358c7",
+      "after_sha256": "84791797f713b0d63d76f8bb62de43e483f41058e17e2a876f6a22491f06a20b"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/MissionConditions.xml",
+      "before_sha256": "7bc1f6054da2b4c47c631db450c55241bc832190851e061ae56ba3fe913cbc7d",
+      "after_sha256": "6dc3c4f181a839a33d50d9558aef4e4b3d36dd523d95738617b2fbb4725ea65e"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/MissionMap.xml",
+      "before_sha256": "cd57fd346907e5217c67e8e6936b148cac2731e2742b16a5015ed21e0ea87d5d",
+      "after_sha256": "dad53018166a088d89d0b3a6408d8fb77f2feeed58cc90a29be70d41f0c3ee56"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Monster.xml",
+      "before_sha256": "a11517acc775518264eae9bcee5da1b5e002c01f7c80a16f20489983b52a970d",
+      "after_sha256": "5acf6325b5e3d1a5c5bd2b7f57da0657d70879d8706940425587b94df4cf6454"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/MonsterTalk.xml",
+      "before_sha256": "8d98b607cac1a1246d8a7f844f18bedf697defad6a6a2c091285b60b0eb5667e",
+      "after_sha256": "d1fffad110d3e917158f7380bdd01d26cca96c2108cb3d5af62484ff85277a6a"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Ore.xml",
+      "before_sha256": "c154d32b988b28c1701aa80b46c01783991db615209ee1fb81f0953218b43864",
+      "after_sha256": "20fa8674c727faea8c1dd98974abc3d44450d0d56c9582aa71fef7eac6c5bccb"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/PlaceArea.xml",
+      "before_sha256": "e0854ed86775ffde38e2895e66ead925e446628b26ab602982a3613707fbec85",
+      "after_sha256": "801d3503629574118950b8116736f20afa9dcec0a51597a0f58928ac2350519e"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Property.xml",
+      "before_sha256": "e94009a3b387710bda3e7cfe620300fcaf6d9ca33cc62942f4c21e54b5dc282b",
+      "after_sha256": "e44c72438c2e6b4837cab77e3d5b8902eddc959c348adb0b6de2459322777017"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/PveTalk.xml",
+      "before_sha256": "3af71cb7e15423b6e4b5286399619a0e79e5776182e622ce61871d0d8c50ff10",
+      "after_sha256": "a34247bcc79f8f1f11cb8576bad4df6043f2505faff5d37b2f9b49c8d582279c"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/RandText.xml",
+      "before_sha256": "10c1c7a66dd084aadfc33762a1c5e321e713fa5637535025ba2e14ded2ec60b8",
+      "after_sha256": "0743b4e0721e473a9b3b5d01ce371c8ade00c6e04934fcc3c4203769293cb83b"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/RecruitBuild.xml",
+      "before_sha256": "cace3c938b6c1ce2fd2f5097e69a00c2702d4e7b5e0c0ed521107456c02cd469",
+      "after_sha256": "484a64eeffe8a52987c1bbbc6ef1d9b4a6a6344404a39b9e85e1dba5d50c396e"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/ResourcesBuild.xml",
+      "before_sha256": "59ccf6a512811765b928a89d5a4804c75f15a838a023e80e1a4bc8e39722c0a8",
+      "after_sha256": "46253f19f35f26484c63a9ce7f7bee679dd23b20b9aa554cb8ca988cd8cae460"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Shop.xml",
+      "before_sha256": "170a12c884fada5df727c86b2d74a7d935132f725f54b789c746a2f40512ec56",
+      "after_sha256": "b47c2e950d9b9081908d81723991cbecc96a917dc840fc9b05b216e2dcbbb3bc"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Talet.xml",
+      "before_sha256": "0826d5d60225b622d7394fe8f379524e4f30594715e2bd0cdbb10627019e23c8",
+      "after_sha256": "45d66e1b3b55d10ff87b08d2af4c28dd413ffded1e13d81e3ec3b36e2b20de35"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Task.xml",
+      "before_sha256": "7d954540950918231893417190c79be278bf7c388bc712cd9fd57ef9e71fd5c7",
+      "after_sha256": "01a77095ee2132369a98086c5321a8cfcdb249edf1249e10af398122fe575884"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/TrialTower.xml",
+      "before_sha256": "e7a282ef724e8ac219820886eae19311206bd1526d8146a9445ab6afc3fb68bd",
+      "after_sha256": "86b5cf19508ee018929241266922d7745ede2f5431c4fec9f2e9c7ce300d94ac"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/Wall.xml",
+      "before_sha256": "9b2afd449f18cf540a9f765ce4f74f926b2a959c0a6982fa57af9d4b9d89df2e",
+      "after_sha256": "8d52cbe8d477823b82e4dc7af20abe77287ffb3b8e9538befe9e43cdb3d10f59"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/WarCollege.xml",
+      "before_sha256": "0b8bd6be3b29c636beca7158b793b90dbe5e2b7b115a7f038d380fb1eb57356e",
+      "after_sha256": "ace174af29ddf0a0262066be66666f8d5454d6a2e85dcda695e11c94ac5b6bb4"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/WebAddress.xml",
+      "before_sha256": "c798bec72eebb47a0302d1ae69b9d311e248c635aaef4cdd5ecaa21593a35b7a",
+      "after_sha256": "d1592453228179b0e075ed88de08f49c4facd2717bf91836b76029c202a37b7b"
+    },
+    {
+      "path": "Assets/Resources/Config/Games/equipsuit.xml",
+      "before_sha256": "608c8362c5f2453fde0b282923e2752e3f33779676084feb5cefe157a9be3450",
+      "after_sha256": "c9cfa178c41a067e50bc164b0946f3287d94b2f13517b67eda123c964522225a"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180001.xml",
+      "before_sha256": "702b37c0047696e209a11e6d75cae051034f85f8c5913717228e7618a22f2883",
+      "after_sha256": "09ad74a2a0add595d36a07617f09744dbb57f660bbdc060ef5618a99bddbb59f"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180002.xml",
+      "before_sha256": "b8307e7fa06249e38713bb1f13cae963e96cd69151cd7efdb5a5aa0dc377ff12",
+      "after_sha256": "de3f93ede8b328ee28b97bcbedf2878eec9b9f104a05e4c721457f899f62d751"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180003.xml",
+      "before_sha256": "a6c628259f016981680a719365cd44732671e1cbb5f5e7a6c4d03648a6e266a2",
+      "after_sha256": "f94282613fe1f7f80b6256dd07e116780498207a990637e52998c4bf00c3a058"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180004.xml",
+      "before_sha256": "51093ed9f00d4ab7530ac5d5aab9afcc4624ac474db59aaaba6553532f31d988",
+      "after_sha256": "b5316dac032d0e187f572441aa16c395c6719ac8d012b6a1a820ec7bc652f39e"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180005.xml",
+      "before_sha256": "eecae982a8ed389dc0218f7ed870cb85af285d4df27ade3b333a0ccbeabf2a6c",
+      "after_sha256": "78feabbe2199e1cf74ed4ff50d0dc17005b664b9233baaa23c5cc63460fece4e"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180006.xml",
+      "before_sha256": "fef9d8ff7d8d0b43ba4d6cbd781f5496173786e6f38c531962fe5f19c011067d",
+      "after_sha256": "d3a4761fc3c279a77fee746719932f958a3d409a396f79330c052cef103db2e9"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180007.xml",
+      "before_sha256": "9e07353f0782ade2d7178c7ed18b98113c06a22a447bdcba6d90ca609c0cc2ca",
+      "after_sha256": "ef674a5601433ba8b554f5cc9f3826d40a32dad69fe9d4f98a339b81caf9d2b9"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180008.xml",
+      "before_sha256": "385f8edc1bcee54059c913d3b129734d33dbbd44396373b3edf8d01f1538ffeb",
+      "after_sha256": "2b0303fd6e6e38309a2bbd83c84bd2c931c29e4f61ee62ab47b946013bceb4b7"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180009.xml",
+      "before_sha256": "5934ff80260f40caa67b92996fa4397332cfa2f5042d33a45c78dfb4283bac47",
+      "after_sha256": "9e87c0160e4a9a35d70e304952d7e71b6f61803196159c807b33a7ec495f06d0"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180010.xml",
+      "before_sha256": "4cfcfbf610e6daa985869f8f05b426a8554b932d911be82eae8da52e9f645af2",
+      "after_sha256": "4c13825ec5b15cc2383372d1941bbe90473c0bf4a88a56f37960cb93c08b0002"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180011.xml",
+      "before_sha256": "36b4d00dd3fa61400b4e4a6377c942bb2518a977257f37bc32598e7a8f6cab2d",
+      "after_sha256": "e60f4a8ed95d62eedbd1543ad6ee2e2496e8079c3d7dcfc09f0d9227e42ca5e5"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180012.xml",
+      "before_sha256": "dacdb4f2232ae70c6b5fbb77296c2a2448622388d1d36457fb958c05ac89ec04",
+      "after_sha256": "a7837b3cc13380dd625b0cb6b4106f15dac8d4a9ac548489947004f1d233dbd8"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180013.xml",
+      "before_sha256": "7ebcf2ac4f592a8a8c368623bda9eeed5521a0488ca5ea3b42fcb606e82088ee",
+      "after_sha256": "130c04a963a07a50178dff4094bbabcaf886e048cab2ebec0bfea71e264201e0"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180014.xml",
+      "before_sha256": "19dccf78e7faeb990d525bc45189643140093981e1ca78e1c5e4ec68588cbe79",
+      "after_sha256": "77237d149e92925174a1f3f4152a7f47f479a4a58752c12cf5c391d5ff13158a"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180015.xml",
+      "before_sha256": "cfadac15fe48cd592ef7db95c9939812c45e77c7dfa38e8a7818f0b483696edc",
+      "after_sha256": "7a46874929e9b4153d25ed741751a099d341ea9da92928713c7b71de16c7694e"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180016.xml",
+      "before_sha256": "8813ba69e16428fe626473a71b452ab02aca4de083c12a1fe10056810bfc3fcb",
+      "after_sha256": "3f37964c17f7b286a8cfa2e9b98459456053ddc21387f6f01dd7df04821427cf"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180017.xml",
+      "before_sha256": "3db7a91dae1143d8bc7d422c5baab0b2668512f700625a994fe878475a6560e9",
+      "after_sha256": "50255f18765419e00ceaa441ffd0d9f9bf02980d0b2fb8094f864ffcba51a4fb"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180018.xml",
+      "before_sha256": "40ae16fc7b32fd7f1e6cdd6451409ca6cc007b714940227b858e845f88ee85f3",
+      "after_sha256": "aa372075b6b2abf12d883c2deb508cd3f8945972673afa8a5ad83583e6c45dbc"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180019.xml",
+      "before_sha256": "a8a344eca5f87f6f57696c16f6963ba8f73dbccf3951f610c1b5c24a664c483f",
+      "after_sha256": "312a145d5317bc8125340c37dabe8282fc2ea6233cbeae9689e3b270c2d77f51"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180020.xml",
+      "before_sha256": "964e1cba981e216e26f427303bc33f67441b483c56d338eb6379d337bfd2d00a",
+      "after_sha256": "e54de25d277fbc7f91cebe0112a47c40bdb6244e38a7e0e40fdb1107f3f6e67f"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180021.xml",
+      "before_sha256": "699ef227984035ed852e7e68bab9a6cdf5d22dcd76989052f66ed099ea59e672",
+      "after_sha256": "ad38aa878fa3a2e3ca91c111353b42cb09a01d76d99a5b36b0414f91b609ef11"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180022.xml",
+      "before_sha256": "7fcd9b87066173ed328e682f84f87ab6b9ac9ffb1ac50961f1778e8e12e49cc2",
+      "after_sha256": "92d73af6dcc878a4c046d7126cfb817c824a8c9d0877a9cd6c72382f5a212bbd"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180023.xml",
+      "before_sha256": "88ef3bfca21eb53111127659010f42d45e579d7a1550c0b8f4db97c5b72a735c",
+      "after_sha256": "9c5877dae3c3bbf27a693c33306766c1d4545b253b856e72ce2a1513a1c0b658"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180024.xml",
+      "before_sha256": "75ca33259428cb24f0991a0d1db414f7d176e917283c2bb4b01087117e4ebaae",
+      "after_sha256": "8ecdea1890f4c4fcc0fd9041c43411c4fb563a3ddf2f9936dde014efc713e16c"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180025.xml",
+      "before_sha256": "d8bac856e5dc8d0136a8fb377686bb275da3479a6e974a593d6325ded994d61c",
+      "after_sha256": "5e58b10c976240c1cbd876bdceae66b8ec66b687d1be08ee2b7c26af49c9f263"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180026.xml",
+      "before_sha256": "6a63c3d846aa1ba5dc57de2ff768e7bb7e35374041c342c39d38c6aa3f431069",
+      "after_sha256": "0f65bf76caea3e30fc64b4f61dd5bed63a3b21cd6c7363b6c2604a36bd03deb0"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180027.xml",
+      "before_sha256": "f14972e9a5d5d25e4a5abfbe8b14867589b3b7f5803cc6298c17a0102888c84b",
+      "after_sha256": "13c54c1aec8971c95bc424edaad2f162f72270778ed701f5511928307e36ea78"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180028.xml",
+      "before_sha256": "d5744f7433d220169fc6ae119f9501151a0ef1fd5a94bed8ffe6acab5c289719",
+      "after_sha256": "a2e75ee12c48f97445dd0a3f7e3b84af48654dcab5f63931ef8f3cbb952f2720"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180029.xml",
+      "before_sha256": "0418d10a99b99836613432665482cf5075696ce4711a34ea6de71a71f27f576d",
+      "after_sha256": "c3460848750073c523c8e338c8cb66b42cee0062d07e32b908790897f174d21f"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180030.xml",
+      "before_sha256": "590c16d0f2ab2f403b663b266887a54c9e5034c7ee43a8b4aa657e155e0d55f4",
+      "after_sha256": "0ce9c7cdb5e9e7af87784b37acd715be2d9b0109fe0ba9efa9e42416e69f6cf8"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180031.xml",
+      "before_sha256": "16d3500b769d81bbf7b23d9b81280715f07f4fa5d5019d274d7d94e4660d64b6",
+      "after_sha256": "3faaeca05ad409709c6d2f2f7d13d9ca6c1e988440d54d2f892c64155aa3445f"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180032.xml",
+      "before_sha256": "ddeab7ffed63bfd4cb5fe7c0f240b53599460cae525b9f81faa91554326f6a51",
+      "after_sha256": "beeb5b0d4cbc14779fecdfa586fb5c3049acf940b5d087d8a760bd17b8fa889a"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180033.xml",
+      "before_sha256": "89841a07cbe55b02f4fdfb945e1a0a412f3baceaa96d567e1b5f2666a97c6e83",
+      "after_sha256": "bd0dc614664a0ef0f5ce13e0d3699d7444be5d5baed33288d7ddc81ee37b4b37"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180034.xml",
+      "before_sha256": "cfa62d6f7533d14848e55ab81dd54f9305fe6a7e248eaa405ab18c23cc4408f5",
+      "after_sha256": "8d542151bb648342f62f78e6cae970588d367646afce2bb9f6fa31dd09f3c934"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180035.xml",
+      "before_sha256": "a50078a66f883ff71ab557ab2339f7da67954254fe309e5ca14f9ef445aab32c",
+      "after_sha256": "dffed0dac5d5df85e9c3137a9e6e5c138fd37b08d85861848caa11fc3fb2407c"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180036.xml",
+      "before_sha256": "f7dc0f556755cdbaf74ecb20753ef8b4e487ab5e8a93d9a3a9e4bb654091f877",
+      "after_sha256": "1559525504e59e9ccf645cc2ca449b7a5157d6530d9de87c8c6c430cbd7e4c1e"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180037.xml",
+      "before_sha256": "33fbc11ab5c65bd25befbd2f98e058293cc8c05e5f65147161a80248e8c31d41",
+      "after_sha256": "5294db812a6033cd4e0e4a193dc88037af5580d9355d25772420207976f4082d"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180038.xml",
+      "before_sha256": "56f57e607ccea9826f45d60bc560ade4bcd5126c0ab4a1ff389688226e13e8fe",
+      "after_sha256": "6a9072b3c0ca503d4f422898be12269109018e11d250890706ab9a513e8b58f8"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180039.xml",
+      "before_sha256": "dc4e242f845a3fe0eba7cfb7a39f6f85d0a1b01291d49b74d25deacbab304df2",
+      "after_sha256": "6b191657943437073af62282a7e9df11e72c8caaaebab1ad7d6f7c81293ecc71"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180040.xml",
+      "before_sha256": "03cf19bb0c5db90b30cc68e3b01bf6ece4174955c061c7e2295605d0f6ebd970",
+      "after_sha256": "a365e88ecb34e3516b0899eb9a03dfb0e5309ae71455c93c4981aa0003d60f95"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180041.xml",
+      "before_sha256": "9ea9374bfaddc0450f78c3672d1680dfb8ee49cecf2f4e74321286d0e2519db2",
+      "after_sha256": "64356bf48e1e262c72b0e82ed5abb7dc7be16d5cb798c4bbff8812f35c2b2aec"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180042.xml",
+      "before_sha256": "882ebf119ce61871e14f8257e4f3638e73869a2be4ceace1ba29469b5c73dacc",
+      "after_sha256": "7408281871c26cdc3e6d2c75765523ed60dede0a5c3afe20cba5e21e2214b961"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180043.xml",
+      "before_sha256": "ef8a1eeb41318b2018601132aab0dcbf7b4e022c7095a0877e9cc3a574fa1a2a",
+      "after_sha256": "caaa7745106f2a8b8720ca78063f0fcde92b894f7558081ed6a99a5741f911b1"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180044.xml",
+      "before_sha256": "b2bd935b001c3ce41a9c11afda5d703ddd12a6156ea81b474cdedc4086b24907",
+      "after_sha256": "67cc6318eab236d7f923bad230c1b90b23358e834e5a5113e35e9c707f49f18c"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180045.xml",
+      "before_sha256": "3262cefbd814eadfd6a27bd3dd08ca793af98ce8532ad5d3b8193cce3be9cab5",
+      "after_sha256": "f9cdf409f1591ac45ae40c05adb107c823007664e73cc0b26d21b347ae78b522"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180046.xml",
+      "before_sha256": "588fe407f3d32570bfdd3ea010f256723e949ac50d097f5359f18f66b1afb809",
+      "after_sha256": "ea084fb4853a1faf21f004bcc262990d094e469e46762b91480bb4a8281cf12b"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180047.xml",
+      "before_sha256": "88267e6eb5fbadfb9d76c2f0afd830d952e52b6a252b85e987571dcd8d46a100",
+      "after_sha256": "99f8c31ea79237d70f3aaab64c56457b01114b72e5546085ebfcee6c49a5df94"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180048.xml",
+      "before_sha256": "9abb4d1ecd01a87a23a461466c8c3f8b1b9176b10dde4d4cc6f7b21aad7c8541",
+      "after_sha256": "c3bf6e5fd533fa3617bd92ccaaddc5d50dfc70ba5b24120b589cf68cf7401d50"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180049.xml",
+      "before_sha256": "be9b3103c8067a1dd560b66554ca7d87fb6bc1d538e084800998d5fef1581f57",
+      "after_sha256": "645733dfdc9d968f968d2b0b4e555c2728c519528f6a38d0fdba24d047801e62"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_180050.xml",
+      "before_sha256": "81ef382e878b5067f1ae08034403104ff17941ad5a0626557719798789e0eb3b",
+      "after_sha256": "4fccef524e2a5f4a92ce2cb2ef2cea27af10020a49e0ec43ed1fd7d7c272dfa8"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_181001.xml",
+      "before_sha256": "2cc7e9283c65412360714d014b827c3e17f81016704bfee39209382077fbcd94",
+      "after_sha256": "5f726250a8156c48de59812cdba979024d862fd7f012b8d633bcfda86e5df858"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_181002.xml",
+      "before_sha256": "38c859f697a93678baa35de0e49c88d7874ec6c9e06b9af9c3a52f91c5b1a64a",
+      "after_sha256": "74d3cf66f8565aaec4fb25c6c5218e1d566511068469b5614eb16df9ea7ff3d0"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_181003.xml",
+      "before_sha256": "e6efb07a41006a29fe2c0b1646abb0ee37d97491e974f5c5b58c47e4a8382c01",
+      "after_sha256": "74c4d93551800a4c33cbce5f4d476bd7fb7db4e33abfcbdb08e836e407ff8dd6"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185001.xml",
+      "before_sha256": "e122af9d52ac5c613dacf728ce47ca70472a69f8f96cc25822cb13697b9aa9d3",
+      "after_sha256": "b3cf4d44d862744db5008fdae706c9104a6cae0bf46c36a1a04e1c5a6f139689"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185017.xml",
+      "before_sha256": "0876b5ddbba3546803e20bdf80a7bb7825daba4bf683642c84c2bcb25faea1d0",
+      "after_sha256": "73169df5a55301e6a263f1f5ce435eeca8057220403a441b60d467270ca60cf4"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185018.xml",
+      "before_sha256": "aa06e406cd256ce10586ed5e1715247bf70b0b11fbfc5db248131a6de864d9bc",
+      "after_sha256": "8113d17ca19931df27aca7cf511746bc4893176f2db65881b67954e63a1ec6b0"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185019.xml",
+      "before_sha256": "475d0ee4e36cc93a4c466b23408d6de8ba25596284e8a03b9b97c7bc45de84d4",
+      "after_sha256": "1b6546f2baaae0e7d4036bc92889fc1d3461697998a63bbab896c022566d155a"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185020.xml",
+      "before_sha256": "b8b9ef7f7155d662c24c97243f339e3f540814e56ff426597d67538046e4734d",
+      "after_sha256": "67a828d56b945b11bd77ea97bc1a43419b0f77bddae0cbabebc47d75a371d397"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185021.xml",
+      "before_sha256": "48fcaabc4cc9ac96bc250e6d608146d337444400119d0d2c2ce071e6b59be359",
+      "after_sha256": "6e530e888ae57cb94b0cd579fcd373bb378594e6585b7469b58109295cfb37b0"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185022.xml",
+      "before_sha256": "f259b893315a8210184f664176303d7f2dc2b37ad494db42cbcaff1d3e87a939",
+      "after_sha256": "07b13fd4d7948df3087733649dc9bda1ef417cd338e85930902f3aa6a131610e"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185023.xml",
+      "before_sha256": "d7041bf8483509277dabff48160bc27d8b1fcc9af220d4bd971a2303d8cc8067",
+      "after_sha256": "eb4c000f1159f030e89bde50ee60af1f0b581ef61f409f3efc25efdfe5e715a7"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185024.xml",
+      "before_sha256": "0087655737ca3166bb3eacf98e1d10ecd36c0edc48bb9bc201eeaeba0352bffe",
+      "after_sha256": "3ee1cf0d713a97934ffd0c2125447b5499813fe3c526c4f7bf3ffcdfcf3a2030"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185025.xml",
+      "before_sha256": "72b9e7bff5af4324913a85e716e755b278f38c34ad2cfb537dce5f587dbcb1ab",
+      "after_sha256": "0544859e004d0368edd0bcec3b821017813e0dbddbac3b5078d573ca35276b2c"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185026.xml",
+      "before_sha256": "6937a20dee14c112b2aee555aed62dc39a31a6bfdb48228fb8b5f3ed12395d27",
+      "after_sha256": "859e0f651f16b24a1fb76582ec576eeef639d25fa904e38da77a8b79206c536f"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185027.xml",
+      "before_sha256": "01698e25f700ee729d5f402e8b3be24eed4c048469ba1525a00f8853582c473f",
+      "after_sha256": "abcc80a9eac01e7fb222ea0f5750efea5508a4bf5d376b8168dbe48898f07b14"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185028.xml",
+      "before_sha256": "0180af5998ccb6c4f857120800212d9885b5866d52c89fe681842775fd6812ad",
+      "after_sha256": "7dfa7c84d2cf154f62d1c96d3595f83e8c2327e06744d28080299a8ff2b6308d"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185029.xml",
+      "before_sha256": "0f063d8a2b69b64b07dcb15490f99c2761ffcecdaaff5d85b25532504263addf",
+      "after_sha256": "dd9b7a3a9958ef15145f01e48e3462d2dd6ac483a386dfa02251fd8d8734631c"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185030.xml",
+      "before_sha256": "07e715804664dfe1b292fc383b9eb8e6f89aca85eb4ba5de0341c9f83e04d79a",
+      "after_sha256": "8409d897612e4ad4833395957e9a7ae92b07e628744b6dc6cac2c56f5755d7dd"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185031.xml",
+      "before_sha256": "4b36eac0e787af0887570e3003c21e3e30bd83ded11d96c831ec0e4e2fa2cc57",
+      "after_sha256": "20f1043af28d610d54281a08184ea6ca7424a2c36e782e0319a67ad223e98024"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185032.xml",
+      "before_sha256": "12a91f8ffbbe9e294cd17484a08e9d6f1e7f11b53bf9f9c8893612b114f6dae5",
+      "after_sha256": "52156a83993cfbeb036be6f0d1303c89fecb784963a80e52d78c6c87bd1ef8a8"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185033.xml",
+      "before_sha256": "c655ef9d7000f05f959731e927c5dd2ac8e7bf5a143d73dc42fc4bffbe364409",
+      "after_sha256": "3c2d06f48e0a2101386f900f54f6a08ca4a391e2060cb744700ad10f46059826"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185034.xml",
+      "before_sha256": "23a449d10a5c662b6c800154a92c929a59cae743b14c80fd074de50f739a47c9",
+      "after_sha256": "50749c65fbd09d193af9c20e02ca0f6ce50b3f314bff928e9be096019672f4b9"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185035.xml",
+      "before_sha256": "c0dc0f45abb873b9c9e97d6ffbac38abc9d05c7677bf3922fe79ef8ae92d9883",
+      "after_sha256": "57e23d81f48723b160370093c08d2f015bb8988d15d1c5aef13305d93d69386a"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185036.xml",
+      "before_sha256": "430ef066cceb509cfa9b57154d13d0ef1a6422d428ac26bce0fe8b8042cbc6a7",
+      "after_sha256": "71de1610993de96940d7c9091eb150b591d72063e6277d79dc528670fbb4b2a9"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185037.xml",
+      "before_sha256": "3eb89f732ef1126388a9c4d6e832080a34286dcd199ef6cff5ff765390440d79",
+      "after_sha256": "bd441710dbf2102cb1af077d9751615d41d1daef82ae4b87ae75fd8fa7d65c3f"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185038.xml",
+      "before_sha256": "644a819b7b3adbefe48b720b424de778f9d4a080f9cbdb33a771df2e96b3f81b",
+      "after_sha256": "e497a4130c1b437568095eca99713879c3bcbcf2b71dd415b372deb9cc345d37"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185039.xml",
+      "before_sha256": "2f4307eff30a1d939181495fb45d75384f01f4b3c9ac5e218f1bd019dde185f4",
+      "after_sha256": "b6e8cd16a85e75e37a37ba686410fc17f00569fd1f3cbdd9e0db9535e9593f64"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185040.xml",
+      "before_sha256": "e3553784c6091ab68957075501efac7f74e691865647a2c5fc7ec953dffd7800",
+      "after_sha256": "ca43e9eb048eee33a4a85365e92d93419c9fc626cd285e6c7db6b0773a085c57"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185041.xml",
+      "before_sha256": "e537d0a531fdbcbfd74a5fac7da52e77ec56af5f4de55cd23b4747efe8b92735",
+      "after_sha256": "a92adeb9ffeb2ec4cef4ddc53c8d8c77e5666ca484c4d877aa8b5ba799a4522d"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185042.xml",
+      "before_sha256": "88f664622851f524f51eb687b42d9bcf8ac1c1d75156a236d7824656170db61c",
+      "after_sha256": "1aae7800b3ad7c342e0f1d58d47f7bfb38bf80f564c7dbe910e725ba3a619543"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185043.xml",
+      "before_sha256": "e068345e45a28b9de06a8ba18530050156f323f51e8145a1c6b8229c156f7a87",
+      "after_sha256": "6982be695a8a2abc073b117aa01c2ba374a81e1a68098b21e28cb722d5e45fd0"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185044.xml",
+      "before_sha256": "cd16c07258b435b0867e305a57fd0c84e0aa183c449a0207ced900a40f68aa15",
+      "after_sha256": "477cf1ffbd786f72f3ef0e93c5acea1546d9fa1e51fb31c418022c15955fa892"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185045.xml",
+      "before_sha256": "0a8c6bdc479586942cfdab402d32260fbb6b050706f922eee36d214b64ee40c4",
+      "after_sha256": "0e19aaf2d9d47061dd802d9960e897cbda554999e6654eb530e649167b331d50"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185046.xml",
+      "before_sha256": "2172ccf142081eaf55da14e74b5ad9c36c5b782dc3027d2366d7dd43d1b0faba",
+      "after_sha256": "0ce8b76752cc95baca58921ca1ff3f4d6ca5a327557e64db9919b1ad2cc558de"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185047.xml",
+      "before_sha256": "2950b800cfb5db68cdec6cdb6c8df9427bb43c17989ac2814d7d5fe5a4c0e51c",
+      "after_sha256": "92a815c1d2c959da4d500da23b5d94b425dd97b0ec4bc6bd19161b9c79d25bb7"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185048.xml",
+      "before_sha256": "a4d39865c6e9dc097daadaf245b4250fd0c7392cbeab5a2cf8748d351f9322f4",
+      "after_sha256": "be3e04200768971a3e3542af68d533e909e66ea35d0bf62c2eb87291cf17aa6e"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185049.xml",
+      "before_sha256": "9c2b31f67ea1972e12936f65d73d3502a9e7fe8a8e2be3091a8a2b8613a23481",
+      "after_sha256": "446d51dcc8cc0c7f809188dcdba654dd31bf98deddb708932a5315762db74162"
+    },
+    {
+      "path": "Assets/Resources/Config/Maps/map_185050.xml",
+      "before_sha256": "75220d741f6ff95e0dd40bad4cf8a9887975181b20afa52f5a6ba84626086e49",
+      "after_sha256": "0389024c3f284e9c1a33289fb3f348759c4ec1b4e89f038f739f0586e05f51f4"
+    }
+  ]
+}

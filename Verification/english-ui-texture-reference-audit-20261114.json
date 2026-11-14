@@ -1,0 +1,2132 @@
+{
+  "status": "PASS_WITHIN_BOUNDED_AUDIT_SCOPE",
+  "scope": "Read-only audit of serialized UITexture image references and the complete Texture/ dynamic UI bundle manifest. Ordinary terrain and 3D model skin textures are excluded. The loading artwork was separately audited by the UI art agent.",
+  "generated_utc": "2026-11-14T09:36:56.347861+00:00",
+  "counts": {
+    "ui_texture_components": 47,
+    "prefabs_with_ui_texture": 22,
+    "serialized_nonnull_texture_references": 33,
+    "serialized_null_texture_references": 14,
+    "unique_serialized_texture_images": 26,
+    "nonnull_ui_texture_material_overrides": 0,
+    "loading_images_delegated": 8,
+    "static_nonloading_images_ocr_scanned": 18,
+    "dynamic_texture_bundles": 39,
+    "dynamic_images_ocr_scanned_additional": 38,
+    "total_unique_nonloading_images_ocr_scanned": 56,
+    "images_with_chinese_ocr_regions": 14,
+    "chinese_ocr_regions": 57,
+    "new_standalone_texture_mapping_omissions_discovered": 3,
+    "unresolved_positive_images_after_ui_agent_fixes": 0
+  },
+  "method": {
+    "guid": "ed15335698ac8f54588f1cdeb4121cdf",
+    "serialized_scan": "All Assets .prefab, .unity and .asset YAML were searched for the UITexture MonoBehaviour script GUID; mTexture/mMat GUIDs were resolved through asset metadata. Fourteen null texture fields are expected dynamic assignments rather than unresolved GUIDs.",
+    "dynamic_scan": "All 39 Texture/ entries in Migration/bundles.json; one image overlaps the static scan. This includes guide/unlock instructions, all four role-creation city backgrounds, main-city upgrade artwork and full/half portraits including uppercase .PNG filenames.",
+    "ocr": "RapidOCR locally over original image pixels after RGBA compositing onto RGB (24,24,24). Chinese-range detection uses U+3400..U+9FFF. No uploads or remote OCR.",
+    "rapidocr_version": "1.4.4",
+    "pillow_version": "13.0.0",
+    "overlay_validation": "Every OCR-positive nonloading image resolves to a nonempty exact texture-name mapping in EnglishSpriteLabels.json; atlas/sprite mappings alone do not satisfy this check.",
+    "assets_changed_by_this_audit": false
+  },
+  "dynamic_assignment_controls": [
+    "Assets/Scripts/UI/CreactRole/CreactRoleControl.cs",
+    "Assets/Scripts/UI/DelayTimeTips/DelayTimeTipsControl.cs",
+    "Assets/Scripts/UI/Guide/GuideControl.cs",
+    "Assets/Scripts/UI/OpenTower/OpenTowerTipsPanel.cs",
+    "Assets/Scripts/UI/TheSiegeBattle/UITheSiegeOfBattle.cs"
+  ],
+  "loading_images_delegated": [
+    "Assets/Resources/Panel/loadingAsset/loading-di.png",
+    "Assets/Resources/Panel/loadingAsset/loading-logo.png",
+    "Assets/Resources/Panel/loadingAsset/loading.PNG",
+    "Assets/Resources/Panel/loadingAsset/loading_01.png",
+    "Assets/Resources/Panel/loadingAsset/loading_02.png",
+    "Assets/Resources/Panel/loadingAsset/loading_03.png",
+    "Assets/Resources/Panel/loadingAsset/loading_04.png",
+    "Assets/Resources/Panel/loadingAsset/loading_05.png"
+  ],
+  "loading_coverage_report": "Verification/english-ui-art-coverage-20261114.json",
+  "input_provenance": [
+    {
+      "path": "Migration/bundles.json",
+      "sha256": "7ebabf6e9bed6a1729866abf95fb9d220c5ddcfbdfe22de8e85a0a4e6dc72703"
+    },
+    {
+      "path": "Localization/en/ui-inventory.json",
+      "sha256": "7ed9514565b729e2cb26340c57f772db5a1c8e5892d720c2563703d17859e081"
+    },
+    {
+      "path": "Localization/en/ui-ocr-refined.json",
+      "sha256": "21bb441707582d0ea589b2a2f784632207b567a743a490201f22867072230efc"
+    },
+    {
+      "path": "Assets/Resources/Localization/EnglishSpriteLabels.json",
+      "sha256": "9afe9fd8bcbfff98ef375757eb016cc653c277eb0128c39c3dff09208334e54e"
+    }
+  ],
+  "limitations": [
+    "OCR can miss stylized, small or low-contrast captions; a negative OCR result is not proof that an image contains no Chinese.",
+    "This verifies bounded source-art inventory and texture lookup coverage. It does not claim all game screens have been exercised, or that every overlay has passed rendered layout acceptance.",
+    "Loading backgrounds and all atlas sprite overlays are covered in the separate UI art report; this audit independently covers standalone static and dynamic UITexture image sources."
+  ],
+  "unresolved_positive_images": [],
+  "images": [
+    {
+      "image": "Assets/Resources/UI/Atlas/NewWorldMap/hero_guanqia_00.png",
+      "texture": "hero_guanqia_00",
+      "width": 1024,
+      "height": 768,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/NewWorldMap.prefab"
+      ],
+      "sha256": "a5ee7eb80a84aae9f70539eb4dbfd64fc660514d9b09f096d95743656906842d",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongjitanbeijing_02.png",
+      "texture": "hero_bingzhongjitanbeijing_02",
+      "width": 349,
+      "height": 438,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/CallOfArm.prefab"
+      ],
+      "sha256": "bc7d8db66ebf4eaced6a2524c8f611e068605a1d4b1317e903dc0d044436fd2c",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongshengxing_up_04.png",
+      "texture": "hero_bingzhongshengxing_up_04",
+      "width": 280,
+      "height": 460,
+      "chinese_regions": [
+        {
+          "source": "兵种升星",
+          "confidence": 0.9979572147130966,
+          "box": [
+            [
+              68.0,
+              23.0
+            ],
+            [
+              215.0,
+              22.0
+            ],
+            [
+              215.0,
+              56.0
+            ],
+            [
+              68.0,
+              56.0
+            ]
+          ]
+        }
+      ],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/CallOrStarUp.prefab"
+      ],
+      "sha256": "73fe083db0aeb82a1352ea6d40bd9f7f18c1a1c48f7e374cbdf349a007b45962",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 1,
+      "discovered_omission": true,
+      "intended_caption_english": "Unit Star Upgrade"
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongwupindi_00.png",
+      "texture": "hero_bingzhongwupindi_00",
+      "width": 323,
+      "height": 227,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/CallOfArm.prefab"
+      ],
+      "sha256": "810caef0ef4264e84332e71c21e19803bf3adfafbd37de199753b08b2540b700",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongzhaohuan_up_06.png",
+      "texture": "hero_bingzhongzhaohuan_up_06",
+      "width": 280,
+      "height": 460,
+      "chinese_regions": [
+        {
+          "source": "兵种召唤",
+          "confidence": 0.9985679537057877,
+          "box": [
+            [
+              69.0,
+              23.0
+            ],
+            [
+              215.0,
+              24.0
+            ],
+            [
+              215.0,
+              56.0
+            ],
+            [
+              68.0,
+              55.0
+            ]
+          ]
+        }
+      ],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/CallOrStarUp.prefab"
+      ],
+      "sha256": "f4e59ecaff4d8a85bbbeca23c4d023b1bdeca9f8d6483fc7065349cd4800df0c",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 1,
+      "discovered_omission": true,
+      "intended_caption_english": "Summon Units"
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_di_00.png",
+      "texture": "hero_di_00",
+      "width": 733,
+      "height": 343,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/StarUpAfter.prefab"
+      ],
+      "sha256": "24db06ed1dd9547a67c2a74eb53f0ba7d46cda07b667ff32ec3119ac909d6706",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/battleFinish/hero_zhanqianjiesunui_10.png",
+      "texture": "hero_zhanqianjiesunui_10",
+      "width": 434,
+      "height": 204,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/DelayTimeTipsPanel.prefab"
+      ],
+      "sha256": "c2c33ede4b3d4f898e461d013d2a86dce6627a3b0a3d9d732cb03bb8d7d3380a",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/battleFinish/hero_zhanqianjiesunui_11.png",
+      "texture": "hero_zhanqianjiesunui_11",
+      "width": 164,
+      "height": 53,
+      "chinese_regions": [
+        {
+          "source": "获得奖励",
+          "confidence": 0.9975162297487259,
+          "box": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              163.0,
+              0.0
+            ],
+            [
+              163.0,
+              52.0
+            ],
+            [
+              0.0,
+              52.0
+            ]
+          ]
+        }
+      ],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/DelayTimeTipsPanel.prefab"
+      ],
+      "sha256": "5e6aacca2f79969188ee0bb4f1107d04410978a1f59a75098b191fb8bbf4567e",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 1,
+      "discovered_omission": true,
+      "intended_caption_english": "Rewards"
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/login/hero_login04.png",
+      "texture": "hero_login04",
+      "width": 770,
+      "height": 472,
+      "chinese_regions": [
+        {
+          "source": "英雄之城",
+          "confidence": 0.9967552572488785,
+          "box": [
+            [
+              112.0,
+              19.0
+            ],
+            [
+              679.0,
+              25.0
+            ],
+            [
+              677.0,
+              204.0
+            ],
+            [
+              110.0,
+              198.0
+            ]
+          ]
+        }
+      ],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/loginPanel.prefab"
+      ],
+      "sha256": "98afb39b4e30a7df0350abfe1358836b3ccba9301a653a2f68af178fb00e89fc",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 1,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Atlas/login/loginBG.jpg",
+      "texture": "loginBG",
+      "width": 1024,
+      "height": 768,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/ServerOptionPanel.prefab",
+        "Assets/Resources/UI/Prefab/loginPanel.prefab"
+      ],
+      "sha256": "2a8db7e40cae5ef1004777828e46f7f6c5a9617fcac0a4b84cc468f261817765",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_dadi_00.png",
+      "texture": "hero_dadi_00",
+      "width": 512,
+      "height": 234,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/NewMogicTowerPanel.prefab"
+      ],
+      "sha256": "91b30948acc8a7c164057983153aeb3e9a068cd6125040882b731f0effb277e3",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_qiyueshangcheng.png",
+      "texture": "hero_qiyueshangcheng",
+      "width": 354,
+      "height": 61,
+      "chinese_regions": [
+        {
+          "source": "契约商城",
+          "confidence": 0.9938973933458328,
+          "box": [
+            [
+              111.0,
+              2.0
+            ],
+            [
+              247.0,
+              1.0
+            ],
+            [
+              247.0,
+              45.0
+            ],
+            [
+              112.0,
+              46.0
+            ]
+          ]
+        }
+      ],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/ContractShopPanel.prefab"
+      ],
+      "sha256": "44da8776869de92bd97373f2edbdc8c32ffe20d306e70c6d5e0bdf4ddbb41aad",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 1,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_shangcheng_01.png",
+      "texture": "hero_shangcheng_01",
+      "width": 354,
+      "height": 61,
+      "chinese_regions": [
+        {
+          "source": "商城",
+          "confidence": 0.9988631308078766,
+          "box": [
+            [
+              140.0,
+              5.0
+            ],
+            [
+              218.0,
+              4.0
+            ],
+            [
+              218.0,
+              48.0
+            ],
+            [
+              141.0,
+              49.0
+            ]
+          ]
+        }
+      ],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/ShopPanel.prefab"
+      ],
+      "sha256": "b2299d582b5e9fac35b0399bd8b850b9eed45f4b8b2ce1dccfb72e8988f748cb",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 1,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_shilian_00.png",
+      "texture": "hero_shilian_00",
+      "width": 934,
+      "height": 455,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/TowerOfTryInfo.prefab"
+      ],
+      "sha256": "8224c3f286cd86f74ffbacfb47a51a6677e032ffd1d017d46bbcbd75e70fa21a",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_xiaodi_03.png",
+      "texture": "hero_xiaodi_03",
+      "width": 200,
+      "height": 200,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/NewMogicTowerPanel.prefab"
+      ],
+      "sha256": "c8e266af4a2721c64e42e2797e263cde8f9b862238c36f481d43e32fe9781c31",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_xinshouyindao_08.png",
+      "texture": "hero_xinshouyindao_08",
+      "width": 655,
+      "height": 496,
+      "chinese_regions": [
+        {
+          "source": "兵种的攻击",
+          "confidence": 0.9983497500419617,
+          "box": [
+            [
+              261.0,
+              30.0
+            ],
+            [
+              402.0,
+              30.0
+            ],
+            [
+              402.0,
+              59.0
+            ],
+            [
+              261.0,
+              59.0
+            ]
+          ]
+        },
+        {
+          "source": "当与敌人兵种靠近至攻击范围内，便可进行攻击",
+          "confidence": 0.9918554652304876,
+          "box": [
+            [
+              46.0,
+              338.0
+            ],
+            [
+              472.0,
+              338.0
+            ],
+            [
+              472.0,
+              361.0
+            ],
+            [
+              46.0,
+              361.0
+            ]
+          ]
+        },
+        {
+          "source": "，可攻击的敌人底部会出现红色边框",
+          "confidence": 0.9603902157396078,
+          "box": [
+            [
+              43.0,
+              367.0
+            ],
+            [
+              353.0,
+              367.0
+            ],
+            [
+              353.0,
+              390.0
+            ],
+            [
+              43.0,
+              390.0
+            ]
+          ]
+        },
+        {
+          "source": ".攻击后自动结束该兵种的当前回合",
+          "confidence": 0.9907558299601078,
+          "box": [
+            [
+              40.0,
+              396.0
+            ],
+            [
+              351.0,
+              398.0
+            ],
+            [
+              351.0,
+              420.0
+            ],
+            [
+              40.0,
+              418.0
+            ]
+          ]
+        }
+      ],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/Guide.prefab"
+      ],
+      "sha256": "9648433c19fc9ef0e25670865d7a2ca7d62530568a30eb8bf8d2d2eec9fa89a9",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 4,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_zhandouhuihe_di.png.png",
+      "texture": "hero_zhandouhuihe_di.png",
+      "width": 671,
+      "height": 147,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/BattleRoundPanel.prefab"
+      ],
+      "sha256": "5ae4a0529e7846b1610584bb5629d259f07e56d42d1935decfed7150054950e4",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/vs_di.png",
+      "texture": "vs_di",
+      "width": 960,
+      "height": 437,
+      "chinese_regions": [],
+      "prefabs": [
+        "Assets/Resources/UI/Prefab/fightReady.prefab"
+      ],
+      "sha256": "fb22f885d915f73061678c89eafc08097232d972b20579d3d17aab0245dea981",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_demonnan_00.png",
+      "texture": "half_demonnan_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/E185628D4BFE364018FAE0631C349558.assetBundle"
+      ],
+      "sha256": "7786d6e1062fbcd3ae77dab866b709a5f64157b15fa0c4a2b5d5412454395ae8",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_humannan_00.png",
+      "texture": "half_humannan_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/D7A3752B9C5FDD4DD310B4AD7563F5F.assetBundle"
+      ],
+      "sha256": "65958faec3c18aab8ac8d18027ed63dfc77cb2528230c2eb15e3fbb087dcbd00",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_humannv_00.png",
+      "texture": "half_humannv_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/995E06111AFDF39393EF8B36646662.assetBundle"
+      ],
+      "sha256": "f3d4088c96522a7d1504d072e0e6587ef191af1d5f8cd77b9a3fb48871eb2dde",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_numennan_00.png",
+      "texture": "half_numennan_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/6BC682D57BE51F3F5E4E0376527A170.assetBundle"
+      ],
+      "sha256": "d17a9d9f048f8c5949bef0c9db418957d93460bf3db2844d0df1b3edc6452381",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_numennv_00.png",
+      "texture": "half_numennv_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/7A2345A623653F4FBC399F665BBA540.assetBundle"
+      ],
+      "sha256": "38ba2ddfee8d559da17b6f9548aff1b47c215413aa39a13e5528bf5dfd95ba6f",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_numennv_01.png",
+      "texture": "half_numennv_01",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/B88A8252556241E87F5BE1247C1AEA69.assetBundle"
+      ],
+      "sha256": "b1bb6d355af2b91cda744c99e7780995e3219ce6db7172e8e8b7c03778d863d4",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_orcnan_00.png",
+      "texture": "half_orcnan_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/687DB52CF5F0DC5AE22622ECEDB298.assetBundle"
+      ],
+      "sha256": "3422c7341cd374e31ef5a398be8c6926667b69665430879b0115b4771de7fa6d",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_orcnv_00.png",
+      "texture": "half_orcnv_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/45567ADA21A017791CD771BB4BE925.assetBundle"
+      ],
+      "sha256": "c47f5caaa9e46da13a754f9b194c8f5740461f5ab605f63c9f6f26ba13434e42",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_undeadnan_00.png",
+      "texture": "half_undeadnan_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/7C6E4D1A4BC7D241434CECF1ADEDB1D.assetBundle"
+      ],
+      "sha256": "082bfeef85b2328a4ad61baa1e54a2affae24bdee79c9232e2691f281ef9cab0",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/half_undeadnv_00.png",
+      "texture": "half_undeadnv_00",
+      "width": 350,
+      "height": 320,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/C15C2BD46C6959E3E9560415C8EBC93.assetBundle"
+      ],
+      "sha256": "f99f870e93ab53a7da4001a015e415c831dd1387ccb2d4f12152aedc65ada0c6",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_jingling_11.png",
+      "texture": "hero_jingling_11",
+      "width": 339,
+      "height": 298,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/68D4F9366A6459EE44C94127E548D6E3.assetBundle"
+      ],
+      "sha256": "b5fe8f27a438cc3d18b899b856279a205d7eb9d9ad253bf33830bfe9b89105d3",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_jinglingnv_29.PNG",
+      "texture": "hero_jinglingnv_29",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/DCF9319BDBD2219F1B3CE96399DD4AE.assetBundle"
+      ],
+      "sha256": "63069dae1783daa68f1735d74b65b201c579ac520107acfd214f5879ea2e9258",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_jinglinnan_30.PNG",
+      "texture": "hero_jinglinnan_30",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/F95EA22EC95488D245F7816094A5C.assetBundle"
+      ],
+      "sha256": "3e29575adbf7755afb77de4bfef1be9f8f1b5d178450a9b66c04cfaa2f8ab041",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_renlei_12.png",
+      "texture": "hero_renlei_12",
+      "width": 371,
+      "height": 311,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/E446A6FBBDF2BD6A7E85F5E7685EBC75.assetBundle"
+      ],
+      "sha256": "3a0737ecd7c2e328729be72289428ec5e9e71fa1ab02bedcaa8cc81adffdbf44",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_renwu_nan_16.png",
+      "texture": "hero_renwu_nan_16",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/4B9A2E5FA39354A96B98670C327D12.assetBundle"
+      ],
+      "sha256": "beffffb2a233e7a15b903fcfc914f113ed2b78eb26d5bf1a05ca31fa406f7775",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_renwu_nv_17.png",
+      "texture": "hero_renwu_nv_17",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/5CA8BC5E1C9E8EC42A20C1CDE7CB8CF0.assetBundle"
+      ],
+      "sha256": "9ce9b757f03ada58703e41c2c1f7e1ae3c3d71fe0e4f099fea0df5939e64b441",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_shouren_13.png",
+      "texture": "hero_shouren_13",
+      "width": 360,
+      "height": 263,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/3693D75ED26DA5FB3C43523D624CB0CF.assetBundle"
+      ],
+      "sha256": "5abf3c5a990c6c2b19edf507c54cbde43f8d8ca47f0fb0478bb5bb86d26d9f90",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_shourennan_31.PNG",
+      "texture": "hero_shourennan_31",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/A977654EA4F9E4CBBF09C143050CC3.assetBundle"
+      ],
+      "sha256": "4f1680b6da2917be2fcc0d075236be6de46e28f9a69510ba6410a6f4a72ac638",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_shourennv_32.PNG",
+      "texture": "hero_shourennv_32",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/ED77E4AE9FA67E6C7832521322BA64E0.assetBundle"
+      ],
+      "sha256": "2128c7cd5773da710a37825a30cf1fc83d1bcc525eb045ac2d23c4426993b344",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_wangling_14.png",
+      "texture": "hero_wangling_14",
+      "width": 429,
+      "height": 317,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/4D6853AADB8A262BCD5DA17149A757.assetBundle"
+      ],
+      "sha256": "0dcecc9f0a3907fd07a75caf4e43074898fc9f9055b44a7023d255276f2bd4ab",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_wanglingnan_33.PNG",
+      "texture": "hero_wanglingnan_33",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/8A4399993FE2C3BAF05DEB477EB7DA6.assetBundle"
+      ],
+      "sha256": "c9f1e27ae1f25baa9564c77ca6a12d0b9f56cb2d32e659311de8d4d873184f1b",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_wanglingnv_34.PNG",
+      "texture": "hero_wanglingnv_34",
+      "width": 804,
+      "height": 640,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/1F14D1CA842480E9794E13755A293F.assetBundle"
+      ],
+      "sha256": "52bfaf157125c4065d0da4350389a1987f52b11217343f58def71ceebc359171",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_xinshouyindao_07.png",
+      "texture": "hero_xinshouyindao_07",
+      "width": 655,
+      "height": 496,
+      "chinese_regions": [
+        {
+          "source": "兵种的移动",
+          "confidence": 0.9989033460617065,
+          "box": [
+            [
+              261.0,
+              29.0
+            ],
+            [
+              402.0,
+              29.0
+            ],
+            [
+              402.0,
+              61.0
+            ],
+            [
+              261.0,
+              61.0
+            ]
+          ]
+        },
+        {
+          "source": "不可移动区域",
+          "confidence": 0.9884844124317169,
+          "box": [
+            [
+              40.0,
+              163.0
+            ],
+            [
+              152.0,
+              163.0
+            ],
+            [
+              152.0,
+              185.0
+            ],
+            [
+              40.0,
+              185.0
+            ]
+          ]
+        },
+        {
+          "source": "可移动区域",
+          "confidence": 0.9866174340248108,
+          "box": [
+            [
+              276.0,
+              200.0
+            ],
+            [
+              370.0,
+              200.0
+            ],
+            [
+              370.0,
+              221.0
+            ],
+            [
+              276.0,
+              221.0
+            ]
+          ]
+        },
+        {
+          "source": "，每个兵种根据移动力的不同，有不同的移动距离",
+          "confidence": 0.9873250208117745,
+          "box": [
+            [
+              144.0,
+              290.0
+            ],
+            [
+              597.0,
+              290.0
+            ],
+            [
+              597.0,
+              316.0
+            ],
+            [
+              144.0,
+              316.0
+            ]
+          ]
+        },
+        {
+          "source": "在战斗过程中，点击兵种后便会出现其的可移动范",
+          "confidence": 0.9961014796387065,
+          "box": [
+            [
+              150.0,
+              333.0
+            ],
+            [
+              592.0,
+              333.0
+            ],
+            [
+              592.0,
+              353.0
+            ],
+            [
+              150.0,
+              353.0
+            ]
+          ]
+        },
+        {
+          "source": "围（绿色框体代表可移动范围）",
+          "confidence": 0.9967078225953239,
+          "box": [
+            [
+              153.0,
+              356.0
+            ],
+            [
+              424.0,
+              357.0
+            ],
+            [
+              424.0,
+              377.0
+            ],
+            [
+              153.0,
+              377.0
+            ]
+          ]
+        },
+        {
+          "source": "战斗场景中会存在树木、石头等无法移动的区域",
+          "confidence": 0.9919105342456273,
+          "box": [
+            [
+              148.0,
+              394.0
+            ],
+            [
+              573.0,
+              394.0
+            ],
+            [
+              573.0,
+              416.0
+            ],
+            [
+              148.0,
+              416.0
+            ]
+          ]
+        },
+        {
+          "source": "英雄无法进行移动",
+          "confidence": 0.9969067424535751,
+          "box": [
+            [
+              143.0,
+              427.0
+            ],
+            [
+              312.0,
+              427.0
+            ],
+            [
+              312.0,
+              450.0
+            ],
+            [
+              143.0,
+              450.0
+            ]
+          ]
+        }
+      ],
+      "bundles": [
+        "Texture/3D62312A480F33DB937C5C3F744F63.assetBundle"
+      ],
+      "sha256": "e32fb770e875c4df9444894e46833e0d52c91939c26a7754e72c7a2b2a03ae09",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 8,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_xinshouyindao_09.png",
+      "texture": "hero_xinshouyindao_09",
+      "width": 655,
+      "height": 496,
+      "chinese_regions": [
+        {
+          "source": "英雄的技能",
+          "confidence": 0.9989964246749878,
+          "box": [
+            [
+              261.0,
+              29.0
+            ],
+            [
+              403.0,
+              29.0
+            ],
+            [
+              403.0,
+              61.0
+            ],
+            [
+              261.0,
+              61.0
+            ]
+          ]
+        },
+        {
+          "source": "当英雄的“怒气槽”到达满值之后，英雄即可释放英雄技能",
+          "confidence": 0.9937176062510564,
+          "box": [
+            [
+              68.0,
+              148.0
+            ],
+            [
+              591.0,
+              148.0
+            ],
+            [
+              591.0,
+              174.0
+            ],
+            [
+              68.0,
+              174.0
+            ]
+          ]
+        },
+        {
+          "source": "自动战斗",
+          "confidence": 0.9884256422519684,
+          "box": [
+            [
+              522.0,
+              285.0
+            ],
+            [
+              599.0,
+              284.0
+            ],
+            [
+              600.0,
+              304.0
+            ],
+            [
+              522.0,
+              305.0
+            ]
+          ]
+        },
+        {
+          "source": "防御",
+          "confidence": 0.9997782707214355,
+          "box": [
+            [
+              438.0,
+              321.0
+            ],
+            [
+              478.0,
+              319.0
+            ],
+            [
+              479.0,
+              339.0
+            ],
+            [
+              439.0,
+              341.0
+            ]
+          ]
+        },
+        {
+          "source": "撤退",
+          "confidence": 0.9683643877506256,
+          "box": [
+            [
+              416.0,
+              432.0
+            ],
+            [
+              452.0,
+              432.0
+            ],
+            [
+              452.0,
+              449.0
+            ],
+            [
+              416.0,
+              449.0
+            ]
+          ]
+        }
+      ],
+      "bundles": [
+        "Texture/AEAB5A8164022C27ED0F3A4333E09B.assetBundle"
+      ],
+      "sha256": "49eb9f8c726c9de161e17aa96f21b614cd244c488e83d3052f46b90539495129",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 5,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_xinshouyindao_10.png",
+      "texture": "hero_xinshouyindao_10",
+      "width": 655,
+      "height": 496,
+      "chinese_regions": [
+        {
+          "source": "兵种的战斗顺序",
+          "confidence": 0.9915406363351005,
+          "box": [
+            [
+              222.0,
+              30.0
+            ],
+            [
+              416.0,
+              30.0
+            ],
+            [
+              416.0,
+              59.0
+            ],
+            [
+              222.0,
+              59.0
+            ]
+          ]
+        },
+        {
+          "source": ".根据兵种的速度决定兵种的战斗顺序",
+          "confidence": 0.9628019665970522,
+          "box": [
+            [
+              42.0,
+              217.0
+            ],
+            [
+              396.0,
+              217.0
+            ],
+            [
+              396.0,
+              241.0
+            ],
+            [
+              42.0,
+              241.0
+            ]
+          ]
+        },
+        {
+          "source": "可通过战斗界面左下角的顺序条查看战斗顺序",
+          "confidence": 0.9908993542194366,
+          "box": [
+            [
+              42.0,
+              247.0
+            ],
+            [
+              452.0,
+              247.0
+            ],
+            [
+              452.0,
+              270.0
+            ],
+            [
+              42.0,
+              269.0
+            ]
+          ]
+        }
+      ],
+      "bundles": [
+        "Texture/7ECCFFF4870C82BC37DFFE69ACBC60.assetBundle"
+      ],
+      "sha256": "fe415e745285b9824ed24538a6465eee51bc7bee2528d031b2be53f131d29871",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 3,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_xinshouyindao_11.png",
+      "texture": "hero_xinshouyindao_11",
+      "width": 806,
+      "height": 609,
+      "chinese_regions": [
+        {
+          "source": "地图的元素",
+          "confidence": 0.9991556644439697,
+          "box": [
+            [
+              331.0,
+              23.0
+            ],
+            [
+              474.0,
+              23.0
+            ],
+            [
+              474.0,
+              56.0
+            ],
+            [
+              331.0,
+              56.0
+            ]
+          ]
+        },
+        {
+          "source": "传送门一·允许将您的部队从两个传送门之间互相传送位置",
+          "confidence": 0.9695782386339628,
+          "box": [
+            [
+              156.0,
+              95.0
+            ],
+            [
+              681.0,
+              87.0
+            ],
+            [
+              682.0,
+              125.0
+            ],
+            [
+              157.0,
+              133.0
+            ]
+          ]
+        },
+        {
+          "source": "主动靠近后将触发战斗，战",
+          "confidence": 0.9930170923471451,
+          "box": [
+            [
+              464.0,
+              166.0
+            ],
+            [
+              710.0,
+              166.0
+            ],
+            [
+              710.0,
+              188.0
+            ],
+            [
+              464.0,
+              188.0
+            ]
+          ]
+        },
+        {
+          "source": "斗胜利将获得战利品，包括",
+          "confidence": 0.9767583211263021,
+          "box": [
+            [
+              470.0,
+              190.0
+            ],
+            [
+              710.0,
+              190.0
+            ],
+            [
+              710.0,
+              213.0
+            ],
+            [
+              470.0,
+              213.0
+            ]
+          ]
+        },
+        {
+          "source": "金币",
+          "confidence": 0.9936865568161011,
+          "box": [
+            [
+              219.0,
+              204.0
+            ],
+            [
+              264.0,
+              204.0
+            ],
+            [
+              264.0,
+              229.0
+            ],
+            [
+              219.0,
+              229.0
+            ]
+          ]
+        },
+        {
+          "source": "装备、兵种图鉴等",
+          "confidence": 0.9932438135147095,
+          "box": [
+            [
+              468.0,
+              212.0
+            ],
+            [
+              632.0,
+              214.0
+            ],
+            [
+              632.0,
+              239.0
+            ],
+            [
+              468.0,
+              237.0
+            ]
+          ]
+        },
+        {
+          "source": "木材",
+          "confidence": 0.9720145165920258,
+          "box": [
+            [
+              198.0,
+              255.0
+            ],
+            [
+              246.0,
+              258.0
+            ],
+            [
+              244.0,
+              286.0
+            ],
+            [
+              196.0,
+              283.0
+            ]
+          ]
+        },
+        {
+          "source": "怪物",
+          "confidence": 0.9990969598293304,
+          "box": [
+            [
+              652.0,
+              249.0
+            ],
+            [
+              693.0,
+              249.0
+            ],
+            [
+              693.0,
+              275.0
+            ],
+            [
+              652.0,
+              275.0
+            ]
+          ]
+        },
+        {
+          "source": "地图上的资源点，靠",
+          "confidence": 0.9988677899042765,
+          "box": [
+            [
+              305.0,
+              267.0
+            ],
+            [
+              487.0,
+              267.0
+            ],
+            [
+              487.0,
+              290.0
+            ],
+            [
+              305.0,
+              290.0
+            ]
+          ]
+        },
+        {
+          "source": "石料",
+          "confidence": 0.9969899356365204,
+          "box": [
+            [
+              152.0,
+              284.0
+            ],
+            [
+              194.0,
+              284.0
+            ],
+            [
+              194.0,
+              309.0
+            ],
+            [
+              152.0,
+              309.0
+            ]
+          ]
+        },
+        {
+          "source": "水晶",
+          "confidence": 0.9982526004314423,
+          "box": [
+            [
+              243.0,
+              290.0
+            ],
+            [
+              287.0,
+              290.0
+            ],
+            [
+              287.0,
+              311.0
+            ],
+            [
+              243.0,
+              311.0
+            ]
+          ]
+        },
+        {
+          "source": "近后获得对应的资源",
+          "confidence": 0.9955621427959866,
+          "box": [
+            [
+              306.0,
+              291.0
+            ],
+            [
+              487.0,
+              291.0
+            ],
+            [
+              487.0,
+              314.0
+            ],
+            [
+              306.0,
+              314.0
+            ]
+          ]
+        },
+        {
+          "source": "拾取后能获得随机奖励",
+          "confidence": 0.9860895276069641,
+          "box": [
+            [
+              489.0,
+              434.0
+            ],
+            [
+              690.0,
+              434.0
+            ],
+            [
+              690.0,
+              456.0
+            ],
+            [
+              489.0,
+              456.0
+            ]
+          ]
+        },
+        {
+          "source": "宝箱",
+          "confidence": 0.9995629489421844,
+          "box": [
+            [
+              413.0,
+              449.0
+            ],
+            [
+              459.0,
+              449.0
+            ],
+            [
+              459.0,
+              473.0
+            ],
+            [
+              413.0,
+              473.0
+            ]
+          ]
+        },
+        {
+          "source": "您需要将一张地图上的所有元素（宝箱、怪物、资源点、建筑物等）全部占领",
+          "confidence": 0.9955736977212569,
+          "box": [
+            [
+              54.0,
+              506.0
+            ],
+            [
+              767.0,
+              506.0
+            ],
+            [
+              767.0,
+              534.0
+            ],
+            [
+              54.0,
+              533.0
+            ]
+          ]
+        },
+        {
+          "source": "拥有或消灭后，才能激活进入下一张地图的资格",
+          "confidence": 0.9977847791853405,
+          "box": [
+            [
+              56.0,
+              534.0
+            ],
+            [
+              479.0,
+              534.0
+            ],
+            [
+              479.0,
+              558.0
+            ],
+            [
+              56.0,
+              558.0
+            ]
+          ]
+        }
+      ],
+      "bundles": [
+        "Texture/A78E314D5CFD8F382C6C329DFCA1A54.assetBundle"
+      ],
+      "sha256": "7c74036e805582f4047d689cace4e799424212b4f2dd4e351500cd486f4d66bc",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 16,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_zhuchengshengji_diguang_00.png",
+      "texture": "hero_zhuchengshengji_diguang_00",
+      "width": 128,
+      "height": 57,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/2F5FDB8B8D9AF682A8229A0CE9E9B53.assetBundle"
+      ],
+      "sha256": "31534c903ec88641d85844d13f55cea028ca616ccc51004b26108e41ee549883",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_zhuchengshengji_jingling_02.png",
+      "texture": "hero_zhuchengshengji_jingling_02",
+      "width": 224,
+      "height": 234,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/485FF9F138AC77D4DFDF4C949766032.assetBundle"
+      ],
+      "sha256": "68ae91660d44e4e5501bb7bb03b58e5e7f052d17589658b7709c7e1b2aa39e2c",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_zhuchengshengji_renlei_03.png",
+      "texture": "hero_zhuchengshengji_renlei_03",
+      "width": 247,
+      "height": 234,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/108CFDBC2F4D84F39AFC4BE7AC2A8993.assetBundle"
+      ],
+      "sha256": "e8cafb840f056cf4a1ab3c6d3bff87cf263eb61e2f7ddb3f26da9f8cfc4752eb",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_zhuchengshengji_wangling_04.png",
+      "texture": "hero_zhuchengshengji_wangling_04",
+      "width": 224,
+      "height": 234,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/812DC596289FDFA66723FEB48F4B0.assetBundle"
+      ],
+      "sha256": "d1b743d1d88ae8642439469246ca44ea31899b9f6fd854a45c3b02ada6943ecb",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/hero_zhuchengshengji_yaman_05.png",
+      "texture": "hero_zhuchengshengji_yaman_05",
+      "width": 374,
+      "height": 234,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/4D15CFA7D06131144A2A4E854143A5A.assetBundle"
+      ],
+      "sha256": "aede99a2198a9f09ea55e12e93f83ee079e52100bd80b48edd378113476c120d",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/jingjichangkaiqi.png",
+      "texture": "jingjichangkaiqi",
+      "width": 655,
+      "height": 496,
+      "chinese_regions": [
+        {
+          "source": "竞技场开启",
+          "confidence": 0.9950954437255859,
+          "box": [
+            [
+              257.0,
+              31.0
+            ],
+            [
+              395.0,
+              31.0
+            ],
+            [
+              395.0,
+              61.0
+            ],
+            [
+              257.0,
+              61.0
+            ]
+          ]
+        },
+        {
+          "source": ".与其他玩家同场竞技，排名越高奖励越高",
+          "confidence": 0.9882942845946864,
+          "box": [
+            [
+              70.0,
+              80.0
+            ],
+            [
+              463.0,
+              83.0
+            ],
+            [
+              463.0,
+              115.0
+            ],
+            [
+              70.0,
+              112.0
+            ]
+          ]
+        },
+        {
+          "source": "竞技场",
+          "confidence": 0.9939407308896383,
+          "box": [
+            [
+              145.0,
+              137.0
+            ],
+            [
+              251.0,
+              137.0
+            ],
+            [
+              251.0,
+              177.0
+            ],
+            [
+              145.0,
+              177.0
+            ]
+          ]
+        },
+        {
+          "source": "竞技场",
+          "confidence": 0.9925309618314108,
+          "box": [
+            [
+              413.0,
+              133.0
+            ],
+            [
+              521.0,
+              133.0
+            ],
+            [
+              521.0,
+              174.0
+            ],
+            [
+              413.0,
+              174.0
+            ]
+          ]
+        },
+        {
+          "source": "竞技场",
+          "confidence": 0.9909270405769348,
+          "box": [
+            [
+              129.0,
+              334.0
+            ],
+            [
+              234.0,
+              334.0
+            ],
+            [
+              234.0,
+              373.0
+            ],
+            [
+              129.0,
+              373.0
+            ]
+          ]
+        },
+        {
+          "source": "竞技场",
+          "confidence": 0.9885077277819315,
+          "box": [
+            [
+              420.0,
+              350.0
+            ],
+            [
+              526.0,
+              350.0
+            ],
+            [
+              526.0,
+              390.0
+            ],
+            [
+              420.0,
+              390.0
+            ]
+          ]
+        }
+      ],
+      "bundles": [
+        "Texture/255E3547C6EC1512233947F6586E54.assetBundle"
+      ],
+      "sha256": "85aa4fbcf173915ce6691307b0bd8a6de26f9b81cd7a514f6ca7f25f25020ef6",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 6,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/shiliantakaiqi.png",
+      "texture": "shiliantakaiqi",
+      "width": 655,
+      "height": 496,
+      "chinese_regions": [
+        {
+          "source": "试炼场开启",
+          "confidence": 0.9908219933509826,
+          "box": [
+            [
+              257.0,
+              31.0
+            ],
+            [
+              396.0,
+              31.0
+            ],
+            [
+              396.0,
+              61.0
+            ],
+            [
+              257.0,
+              61.0
+            ]
+          ]
+        },
+        {
+          "source": "成功挑战越高难度的试炼塔，获得奖励越丰厚",
+          "confidence": 0.9871916711330414,
+          "box": [
+            [
+              50.0,
+              93.0
+            ],
+            [
+              459.0,
+              93.0
+            ],
+            [
+              459.0,
+              115.0
+            ],
+            [
+              50.0,
+              115.0
+            ]
+          ]
+        },
+        {
+          "source": "试炼塔",
+          "confidence": 0.992362360159556,
+          "box": [
+            [
+              53.0,
+              223.0
+            ],
+            [
+              158.0,
+              223.0
+            ],
+            [
+              158.0,
+              263.0
+            ],
+            [
+              53.0,
+              263.0
+            ]
+          ]
+        },
+        {
+          "source": "试炼塔",
+          "confidence": 0.9973922173182169,
+          "box": [
+            [
+              188.0,
+              218.0
+            ],
+            [
+              295.0,
+              218.0
+            ],
+            [
+              295.0,
+              258.0
+            ],
+            [
+              188.0,
+              258.0
+            ]
+          ]
+        },
+        {
+          "source": "试炼塔",
+          "confidence": 0.9955683946609497,
+          "box": [
+            [
+              336.0,
+              243.0
+            ],
+            [
+              442.0,
+              243.0
+            ],
+            [
+              442.0,
+              283.0
+            ],
+            [
+              336.0,
+              283.0
+            ]
+          ]
+        },
+        {
+          "source": "试炼塔",
+          "confidence": 0.9970064560572306,
+          "box": [
+            [
+              508.0,
+              257.0
+            ],
+            [
+              615.0,
+              257.0
+            ],
+            [
+              615.0,
+              297.0
+            ],
+            [
+              508.0,
+              297.0
+            ]
+          ]
+        },
+        {
+          "source": ".挑战试炼塔会损失兵力，请记得补充兵力",
+          "confidence": 0.9783445784920141,
+          "box": [
+            [
+              212.0,
+              375.0
+            ],
+            [
+              609.0,
+              375.0
+            ],
+            [
+              609.0,
+              400.0
+            ],
+            [
+              212.0,
+              400.0
+            ]
+          ]
+        }
+      ],
+      "bundles": [
+        "Texture/591F668F64AEAE135898F9ED9FCDF89F.assetBundle"
+      ],
+      "sha256": "e7ba938263440cb59b33fcdcddf1c2ca74d6d6c7323567f71260a56cb8997aaf",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 7,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Resources/UI/Texture/showPic.jpg",
+      "texture": "showPic",
+      "width": 960,
+      "height": 640,
+      "chinese_regions": [
+        {
+          "source": "英雄之城Ⅱ",
+          "confidence": 0.997439956665039,
+          "box": [
+            [
+              303.0,
+              5.0
+            ],
+            [
+              697.0,
+              10.0
+            ],
+            [
+              695.0,
+              107.0
+            ],
+            [
+              301.0,
+              102.0
+            ]
+          ]
+        },
+        {
+          "source": "正在加载中.",
+          "confidence": 0.9875912268956503,
+          "box": [
+            [
+              448.0,
+              570.0
+            ],
+            [
+              538.0,
+              570.0
+            ],
+            [
+              538.0,
+              591.0
+            ],
+            [
+              448.0,
+              591.0
+            ]
+          ]
+        }
+      ],
+      "bundles": [
+        "Texture/D4476372D19871C2926FC5822D21C5B.assetBundle"
+      ],
+      "sha256": "45e4fb6ddd173afc16ecae588ae8ba0ff80ce709d720c26b5a01b2677cdb49ea",
+      "texture_overlay_present_at_final_audit": true,
+      "texture_overlay_region_count": 2,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Textures/Act/City/BrutehoodCity/yemanbeijing.jpg",
+      "texture": "yemanbeijing",
+      "width": 1905,
+      "height": 800,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/4B626F8E717B59D58AE769A243712EB.assetBundle"
+      ],
+      "sha256": "1bdfb1d9609164e5de594cf74c2f0f346cbf8ad5d64df247db5de66bd4c5dbcc",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Textures/Act/City/DeathCity/wanglingbeijing.jpg",
+      "texture": "wanglingbeijing",
+      "width": 1905,
+      "height": 800,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/AA44FC49E3F15DF0D35FABD93FC3A655.assetBundle"
+      ],
+      "sha256": "fd65321f6061e633bac720edf87b0e88c70bb3a75c20051f8ae85f3740f89ffa",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Textures/Act/City/EidolonCity/eidolonCityBG.jpg",
+      "texture": "eidolonCityBG",
+      "width": 1905,
+      "height": 800,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/C7655F33F032AF9DFD602E702C9A7819.assetBundle"
+      ],
+      "sha256": "c0d318c129a641e1061c8720b39ca071984889be3e950c1e18aece58e9f61af8",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    },
+    {
+      "image": "Assets/Textures/Act/City/HumanCity/heroCityBG.png",
+      "texture": "heroCityBG",
+      "width": 1905,
+      "height": 800,
+      "chinese_regions": [],
+      "bundles": [
+        "Texture/93FFF33B8D27E0A3CD5DD3EF31B1383C.assetBundle"
+      ],
+      "sha256": "bdb4b32cd457f6fa9230b3cd63175b4fa7f3f20f1bfa6a47117147e451065e49",
+      "texture_overlay_present_at_final_audit": false,
+      "texture_overlay_region_count": 0,
+      "discovered_omission": false
+    }
+  ]
+}

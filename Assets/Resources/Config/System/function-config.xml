@@ -1,695 +1,695 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config>
 	
-<!-- 整个消息的长度是4个字节是Int型 length表示该字段后的消息长度 -->
-<!-- 协议长度的 length的字节型必须注明 0(big-endian) 1(little-endian),不可缺少-->
-<!-- 协议头中必须存在 协议标识 -->
-<!-- 设置消息头协议字段顺序中,必须有一个字段是Length 如果没有协议字段顺序,length从第0个索引开始 -->
-<!-- 当消息头中的class不存在时,消息将转入<accept-handle>的配置类或者默认类处理-->
-<!-- 当消息不存在消息头时,<filter>将失效,必须配置<accept-handle>-->
+<!-- The first field is a four-byte integer. Length denotes the message size following that field. -->
+<!-- The Length field must specify byte order: 0 (big-endian) or 1 (little-endian). -->
+<!-- A protocol identifier must be present in the header. -->
+<!-- The header field order must include Length. Without an explicit header order, Length starts at index 0. -->
+<!-- If the header class is absent, dispatch the message to the configured accept-handle class or the default class. -->
+<!-- Without a message header, filter is inactive and accept-handle must be configured. -->
 	<protocols>
 	 	<protocol-processors>
-			<!-- 用户验证不登录(响应) -->
+			<!-- Verify user without login (response) -->
 			<processor-mapping>
 				<protocolId>0xA002</protocolId>
 				<message-body>RoleVerifyResp</message-body>
 			</processor-mapping>
   
-      <!-- 用户下线(响应) -->
+      <!-- User logout (response) -->
       <processor-mapping>
         <protocolId>0xA010</protocolId>
         <message-body>UserLogoutResp</message-body>
       </processor-mapping>
       
-			<!-- 用户登录(响应) -->
+			<!-- User login (response) -->
 			<processor-mapping>
 				<protocolId>0xA006</protocolId>
 				<message-body>UserLoginResp</message-body>
 			</processor-mapping>
 
-      <!-- 心跳处理(响应) -->
+      <!-- Heartbeat (response) -->
       <processor-mapping>
         <protocolId>0xFF04</protocolId>
         <message-body>ServerTimeResp</message-body>
       </processor-mapping>
       
-      <!-- 获取英雄列表(响应) -->
+      <!-- Hero list (response) -->
       <processor-mapping>
         <protocolId>0xA020</protocolId>
         <message-body>GetHeroListResp</message-body>
       </processor-mapping>
       
-      <!-- 布阵(响应) -->
+      <!-- Formation (response) -->
       <processor-mapping>
         <protocolId>0xA102</protocolId>
         <message-body>ListArmyResp</message-body>
       </processor-mapping>
-      <!-- 布阵完成(响应) -->
+      <!-- Formation complete (response) -->
       <processor-mapping>
         <protocolId>0xA104</protocolId>
         <message-body>RoleAssignResp</message-body>
       </processor-mapping>
-      <!-- 买兵(响应) -->
+      <!-- Recruit troops (response) -->
       <processor-mapping>
         <protocolId>0xA106</protocolId>
         <message-body>BuySoldierResp</message-body>
       </processor-mapping>
 
-			<!-- 通用错误返回接口(响应) -->
+			<!-- General error response -->
 			<processor-mapping>
 				<protocolId>0xFF08</protocolId>
 				<message-body>ResultResp</message-body>
 			</processor-mapping>
 
-      <!-- 获取背包信息(响应) -->
+      <!-- Inventory information (response) -->
       <processor-mapping>
         <protocolId>0xA062</protocolId>
         <message-body>RoleBackpackResp</message-body>
       </processor-mapping>
 
-      <!-- 整理背包(响应) -->
+      <!-- Sort inventory (response) -->
       <processor-mapping>
         <protocolId>0xA064</protocolId>
         <message-body>RoleBackpackResp</message-body>
       </processor-mapping>
       
-      <!-- 扩展背包(响应) -->
+      <!-- Expand inventory (response) -->
       <processor-mapping>
         <protocolId>0xA066</protocolId>
         <message-body>BackpackExpendResp</message-body>
       </processor-mapping>
       
-      <!-- 出售物品(响应) -->
+      <!-- Sell item (response) -->
       <processor-mapping>
         <protocolId>0xA068</protocolId>
         <message-body>BpSingleItemOperResp</message-body>
       </processor-mapping>
       
-      <!-- 使用物品(响应) -->
+      <!-- Use item (response) -->
       <processor-mapping>
         <protocolId>0xA070</protocolId>
         <message-body>BpSingleItemOperResp</message-body>
       </processor-mapping>
 
-      <!-- 打开宝箱(响应) -->
+      <!-- Open chest (response) -->
       <processor-mapping>
         <protocolId>0xA214</protocolId>
         <message-body>GetRewardBoxResp</message-body>
       </processor-mapping>
 
-      <!-- 使用临时兵种道具(响应) -->
+      <!-- Use temporary troop item (response) -->
       <processor-mapping>
         <protocolId>0xA132</protocolId>
         <message-body>GiveArmyResp</message-body>
       </processor-mapping>
       
-      <!-- 使用战斗勋章恢复道具(响应) -->
+      <!-- Use battle-medal restoration item (response) -->
       <processor-mapping>
         <protocolId>0xA238</protocolId>
         <message-body>BattleCostItemUseResp</message-body>
       </processor-mapping>
 
-      <!-- 使用VIP卡道具(响应) -->
+      <!-- Use VIP Card (response) -->
       <processor-mapping>
         <protocolId>0xA942</protocolId>
         <message-body>VipCardResp</message-body>
       </processor-mapping>
       
-			<!-- 开始战斗(响应) -->	
+			<!-- Start battle (response) -->	
 			<processor-mapping>
 				<protocolId>0xB002</protocolId>
 				<message-body>StartFightResponse</message-body>
 			</processor-mapping>
 
-			<!-- 当前允许移动部队(响应) -->	
+			<!-- Currently active troop stack (response) -->	
 			<processor-mapping>
 				<protocolId>0xB056</protocolId>
 				<message-body>GroupTurnResponse</message-body>
 			</processor-mapping>
 			
-			<!-- 角色移动(响应) -->
+			<!-- Character movement (response) -->
 			<processor-mapping>
 				<protocolId>0xB058</protocolId>
 				<message-body>GroupMoveResponse</message-body>
 			</processor-mapping>
 
-			<!-- 角色攻击(响应) -->
+			<!-- Character attack (response) -->
 			<processor-mapping>
 				<protocolId>0xB060</protocolId>
 				<message-body>GroupAttackResponse</message-body>
 			</processor-mapping>
 
-      <!-- 角色防御(响应) -->
+      <!-- Character defense (response) -->
       <processor-mapping>
         <protocolId>0xB068</protocolId>
         <message-body>GroupDefenseResponse</message-body>
       </processor-mapping>
 
-      <!-- 角色战斗类型切换(自动/手动)(响应) -->
+      <!-- Switch battle mode between automatic and manual (response) -->
       <processor-mapping>
         <protocolId>0xB070</protocolId>
         <message-body>RoleAutoChangeResponse</message-body>
       </processor-mapping>
 
-      <!-- 角色使用技能(响应) -->
+      <!-- Character skill use (response) -->
       <processor-mapping>
         <protocolId>0xB072</protocolId>
         <message-body>RoleSkillAttackResponse</message-body>
       </processor-mapping>
 
-      <!-- 角色怒气值刷新(响应) -->
+      <!-- Character rage update (response) -->
       <processor-mapping>
         <protocolId>0xB074</protocolId>
         <message-body>RoleAngerValueResponse</message-body>
       </processor-mapping>
       
-      <!-- 战斗回合(响应) -->
+      <!-- Battle round (response) -->
       <processor-mapping>
         <protocolId>0xB076</protocolId>
         <message-body>FightCountResponse</message-body>
       </processor-mapping>
 
-      <!-- 战斗回合(响应) -->
+      <!-- Battle round (response) -->
       <processor-mapping>
         <protocolId>0xB080</protocolId>
         <message-body>HeroSkillResponse</message-body>
       </processor-mapping>
 
-      <!-- 战斗回合(响应) -->
+      <!-- Battle round (response) -->
       <processor-mapping>
         <protocolId>0xB082</protocolId>
         <message-body>HeroSkillClearRespone</message-body>
       </processor-mapping>
       
-			<!-- 战斗结束(响应) -->
+			<!-- Battle end (response) -->
 			<processor-mapping>
 				<protocolId>0xB004</protocolId>
 				<message-body>EndFightResponse</message-body>
 			</processor-mapping>
       
-      <!-- 刷新英雄信息(主动推送响应) -->
+      <!-- Hero information update (server push) -->
       <processor-mapping>
         <protocolId>0xA852</protocolId>
         <message-body>RefreshHeroInfoResp</message-body>
       </processor-mapping>
 
-      <!-- 设为出战英雄(响应) -->
+      <!-- Deploy hero (response) -->
       <processor-mapping>
         <protocolId>0xA130</protocolId>
         <message-body>HeroSetToFightResp</message-body>
       </processor-mapping>
       
-      <!-- 英雄穿上装备(响应) -->
+      <!-- Equip hero item (response) -->
       <processor-mapping>
         <protocolId>0xA856</protocolId>
         <message-body>PutOnEquipForHeroResp</message-body>
       </processor-mapping>
 
-      <!-- 英雄卸下装备(响应) -->
+      <!-- Unequip hero item (response) -->
       <processor-mapping>
         <protocolId>0xA858</protocolId>
         <message-body>TakeOffEquipForHeroResp</message-body>
       </processor-mapping>
 
-      <!-- 酒馆英雄刷新(响应) -->
+      <!-- Tavern hero refresh (response) -->
       <processor-mapping>
         <protocolId>0xA860</protocolId>
         <message-body>TavernRefreshResp</message-body>
       </processor-mapping>
 
-      <!-- 英雄训练信息(响应) -->
+      <!-- Hero training information (response) -->
       <processor-mapping>
         <protocolId>0xA864</protocolId>
         <message-body>HeroTrainingResp</message-body>
       </processor-mapping>
 
-      <!-- 开始训练(响应) -->
+      <!-- Start training (response) -->
       <processor-mapping>
         <protocolId>0xA866</protocolId>
         <message-body>StartTrainResp</message-body>
       </processor-mapping>
 
-      <!-- 增加英雄训练位(响应) -->
+      <!-- Add hero training slot (response) -->
       <processor-mapping>
         <protocolId>0xA868</protocolId>
         <message-body>IncreaseTrainNumResp</message-body>
       </processor-mapping>
 
-      <!-- 碎片列表(响应) -->
+      <!-- Fragment list (response) -->
       <processor-mapping>
         <protocolId>0xA932</protocolId>
         <message-body>QueryChipResp</message-body>
       </processor-mapping>
       
-      <!-- 立即完成训练(响应) -->
+      <!-- Finish training immediately (response) -->
       <processor-mapping>
         <protocolId>0xA870</protocolId>
         <message-body>ImmediatelyTrainFinishResp</message-body>
       </processor-mapping>
 
-      <!-- 中断训练(响应) -->
+      <!-- Stop training (response) -->
       <processor-mapping>
         <protocolId>0xA872</protocolId>
         <message-body>InterruptTrainingResp</message-body>
       </processor-mapping>
 
-      <!-- 英雄传承(响应) -->
+      <!-- Hero experience transfer (response) -->
       <processor-mapping>
         <protocolId>0xA874</protocolId>
         <message-body>InheritHeroResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种融合属性(响应) -->
+      <!-- Troop fusion attributes (response) -->
       <processor-mapping>
         <protocolId>0xA108</protocolId>
         <message-body>ArmyFuseInfoResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种融合后的属性(响应) -->
+      <!-- Post-fusion troop attributes (response) -->
       <processor-mapping>
         <protocolId>0xA110</protocolId>
         <message-body>ArmyCompoundResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种升星的信息(响应) -->
+      <!-- Troop star-upgrade information (response) -->
       <processor-mapping>
         <protocolId>0xA114</protocolId>
         <message-body>QueryArmyResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种升星的信息(响应) -->
+      <!-- Troop star-upgrade information (response) -->
       <processor-mapping>
         <protocolId>0xA116</protocolId>
         <message-body>StrengthenResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种升星的信息(响应) -->
+      <!-- Troop star-upgrade information (response) -->
       <processor-mapping>
         <protocolId>0xA118</protocolId>
         <message-body>SoulRockNotifyResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种升星的信息(响应) -->
+      <!-- Troop star-upgrade information (response) -->
       <processor-mapping>
         <protocolId>0xA120</protocolId>
         <message-body>GetAllSoulRockResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种升星的信息(响应) -->
+      <!-- Troop star-upgrade information (response) -->
       <processor-mapping>
         <protocolId>0xA122</protocolId>
         <message-body>NewArmyFuseInfoResp</message-body>
       </processor-mapping>
 
-      <!-- 得到兵种升星的信息(响应) -->
+      <!-- Troop star-upgrade information (response) -->
       <processor-mapping>
         <protocolId>0xA124</protocolId>
         <message-body>NewArmyCompoundResp</message-body>
       </processor-mapping>
 
-      <!-- 得到技能的信息(响应) -->
+      <!-- Skill information (response) -->
       <processor-mapping>
         <protocolId>0xA902</protocolId>
         <message-body>ShowSkillResp</message-body>
       </processor-mapping>
 
-      <!-- 得到技能升级信息(响应) -->
+      <!-- Skill upgrade information (response) -->
       <processor-mapping>
         <protocolId>0xA904</protocolId>
         <message-body>SkillUpgradeResp</message-body>
       </processor-mapping>
 
-      <!-- 得到技能装备信息(响应) -->
+      <!-- Skill equipment information (response) -->
       <processor-mapping>
         <protocolId>0xA906</protocolId>
         <message-body>UseSkillResp</message-body>
       </processor-mapping>
 
-      <!-- 学习技能(响应) -->
+      <!-- Learn skill (response) -->
       <processor-mapping>
         <protocolId>0xA908</protocolId>
         <message-body>StudySkillResp</message-body>
       </processor-mapping>
 
-      <!-- 分解技能(响应) -->
+      <!-- Dismantle skill (response) -->
       <processor-mapping>
         <protocolId>0xA910</protocolId>
         <message-body>QueryUpgradeCostResp</message-body>
       </processor-mapping>
       
-      <!-- 兵种布置界面开始(响应) -->
+      <!-- Open troop setup (response) -->
 
-      <!-- 聊天消息(响应) -->
+      <!-- Chat message (response) -->
       <processor-mapping>
         <protocolId>0xA704</protocolId>
         <message-body>ChatResp</message-body>
       </processor-mapping>
 
-      <!-- 任务列表(响应) -->
+      <!-- Quest list (response) -->
       <processor-mapping>
         <protocolId>0xA952</protocolId>
         <message-body>GetTaskListResp</message-body>
       </processor-mapping>
 
-      <!-- 单任务操作 接取/放弃(响应) -->
+      <!-- Accept or abandon quest (response) -->
       <processor-mapping>
         <protocolId>0xA954</protocolId>
         <message-body>AcceptTaskResp</message-body>
       </processor-mapping>
 
-      <!-- 单任务操作 完成(响应) -->
+      <!-- Complete quest (response) -->
       <processor-mapping>
         <protocolId>0xA956</protocolId>
         <message-body>CompleteTaskResp</message-body>
       </processor-mapping>
 
-      <!-- 任务进度刷新，主动响应 -->
+      <!-- Quest progress update (server push) -->
       <processor-mapping>
         <protocolId>0xA958</protocolId>
         <message-body>RefreshTaskResp</message-body>
       </processor-mapping>
 
-      <!-- 刷新玩家资源(响应) -->
+      <!-- Player resource update (response) -->
       <processor-mapping>
         <protocolId>0xA022</protocolId>
         <message-body>RoleRefreshResp</message-body>
       </processor-mapping>
       
       
-      <!--  获取通关进度(响应) -->
+      <!-- Stage completion progress (response) -->
       <processor-mapping>
         <protocolId>0xA202</protocolId>
         <message-body>UnlockedAreaResp</message-body>
       </processor-mapping>
 
-      <!--  关卡扫荡(响应) -->
+      <!-- Stage sweep (response) -->
       <processor-mapping>
         <protocolId>0xA204</protocolId>
         <message-body>CleanMonstersResp</message-body>
       </processor-mapping>
 
-      <!--  关卡扫荡状态(响应) -->
+      <!-- Stage sweep status (response) -->
       <processor-mapping>
         <protocolId>0xA224</protocolId>
         <message-body>CleanMonstersStateResp</message-body>
       </processor-mapping>
 
-      <!-- PVE场景事件处理(响应) -->
+      <!-- PvE scene event (response) -->
       <processor-mapping>
         <protocolId>0xA802</protocolId>
         <message-body>EventResp</message-body>
       </processor-mapping>
 
-      <!-- 切换PVE副本场景(响应) -->
+      <!-- Switch PvE instance scene (response) -->
       <processor-mapping>
         <protocolId>0xA804</protocolId>
         <message-body>ShiftSeceneResp</message-body>
       </processor-mapping>
       
-      <!-- 请求进行PVE副本场景(响应) -->
+      <!-- Enter PvE instance scene (response) -->
       <processor-mapping>
         <protocolId>0xA206</protocolId>
         <message-body>IntoPveLevelResp</message-body>
       </processor-mapping>
 
-      <!-- 建筑事件 - 兵种加入 (响应) -->
+      <!-- Building event: troops joining (response) -->
       <processor-mapping>
         <protocolId>0xA208</protocolId>
         <message-body>ArmyJoinResp</message-body>
       </processor-mapping>
 
-      <!-- PVE副本探索通关奖励(响应) -->
+      <!-- PvE exploration completion reward (response) -->
       <processor-mapping>
         <protocolId>0xA806</protocolId>
         <message-body>PassRewardResp</message-body>
       </processor-mapping>
 
-      <!-- PVE副本目标达成通关奖励(响应) -->
+      <!-- PvE objective completion reward (response) -->
       <processor-mapping>
         <protocolId>0xA216</protocolId>
         <message-body>PassTargetRewardResp</message-body>
       </processor-mapping>
 
-      <!-- PVE英雄移动行动力扣除(响应) -->
+      <!-- Deduct PvE hero movement action points (response) -->
       <processor-mapping>
         <protocolId>0xA812</protocolId>
         <message-body>CoordinateRecordResp</message-body>
       </processor-mapping>
       
-      <!-- 竞技场信息(响应) -->
+      <!-- Arena information (response) -->
       <processor-mapping>
         <protocolId>0xA602</protocolId>
         <message-body>QueryRankResp</message-body>
       </processor-mapping>
 
-      <!-- 挑战(响应) -->
+      <!-- Challenge (response) -->
       <processor-mapping>
         <protocolId>0xA604</protocolId>
         <message-body>DareResp</message-body>
       </processor-mapping>
 
-      <!-- 挑战(响应) -->
+      <!-- Challenge (response) -->
       <processor-mapping>
         <protocolId>0xA606</protocolId>
         <message-body>DareWinResp</message-body>
       </processor-mapping>
 
-      <!-- 挑战(响应) -->
+      <!-- Challenge (response) -->
       <processor-mapping>
         <protocolId>0xA608</protocolId>
         <message-body>BuyTimeResp</message-body>
       </processor-mapping>
       
-      <!-- 挑战(响应) -->
+      <!-- Challenge (response) -->
       <processor-mapping>
         <protocolId>0xA610</protocolId>
         <message-body>QueryBuyTimeResp</message-body>
       </processor-mapping>
 
-      <!-- 挑战(响应) -->
+      <!-- Challenge (response) -->
       <processor-mapping>
         <protocolId>0xA612</protocolId>
         <message-body>ClearCDResp</message-body>
       </processor-mapping>
       
-      <!-- 收获资源返回(响应) -->
+      <!-- Resource collection result (response) -->
       <processor-mapping>
         <protocolId>0xA154</protocolId>
         <message-body>HarvestInfoResp</message-body>
       </processor-mapping>
       
-      <!-- 初始化爵位界面(响应) -->
+      <!-- Initialize title panel (response) -->
       <processor-mapping>
         <protocolId>0xA152</protocolId>
         <message-body>GetTitleInfoResp</message-body>
       </processor-mapping>
       
-      <!-- 刷新动态资源的response(响应) -->
+      <!-- Dynamic resource update (response) -->
       <processor-mapping>
         <protocolId>0xA156</protocolId>
         <message-body>RefreshDynamicInfoResp</message-body>
       </processor-mapping>
 
-      <!-- 爵位升级(响应) -->
+      <!-- Title upgrade (response) -->
       <processor-mapping>
         <protocolId>0xA158</protocolId>
         <message-body>RoleUpgradeResp</message-body>
       </processor-mapping>
 
-      <!-- 初始化邮件(响应) -->
+      <!-- Initialize mail (response) -->
       <processor-mapping>
         <protocolId>0xA716</protocolId>
         <message-body>MailListResp</message-body>
       </processor-mapping>
 
-      <!-- 读邮件(响应) -->
+      <!-- Read mail (response) -->
       <processor-mapping>
         <protocolId>0xA714</protocolId>
         <message-body>MailReadResp</message-body>
       </processor-mapping>
-      <!-- 删除邮件(响应) -->
+      <!-- Delete mail (response) -->
       <processor-mapping>
         <protocolId>0xA718</protocolId>
         <message-body>MailDeleteResp</message-body>
       </processor-mapping>
-      <!-- 接取邮件附件(响应) -->
+      <!-- Claim mail attachments (response) -->
       <processor-mapping>
         <protocolId>0xA720</protocolId>
         <message-body>MailAttachmentGetResp</message-body>
       </processor-mapping>
-      <!-- 接取邮件附件(响应) -->
+      <!-- Claim mail attachments (response) -->
       <processor-mapping>
         <protocolId>0xA712</protocolId>
         <message-body>MailSendResp</message-body>
       </processor-mapping>
-      <!-- 有新邮件(响应) -->
+      <!-- New mail (response) -->
       <processor-mapping>
         <protocolId>0xA722</protocolId>
         <message-body>MailTransferInfo</message-body>
       </processor-mapping>
-      <!-- 提示有新邮件(响应) -->
+      <!-- New-mail notice (response) -->
       <processor-mapping>
         <protocolId>0xA032</protocolId>
         <message-body>EventNotifyResp</message-body>
       </processor-mapping>
-      <!--排行榜(响应) -->
+      <!-- Rankings (response) -->
       <processor-mapping>
         <protocolId>0xA172</protocolId>
         <message-body>ToptenzResp</message-body>
       </processor-mapping>
-      <!--排行榜(响应) -->
+      <!-- Rankings (response) -->
       <processor-mapping>
         <protocolId>0xA024</protocolId>
         <message-body>BuyActionResp</message-body>
       </processor-mapping>BuyChallengeTimeResp
-      <!--试练塔(响应) -->
+      <!-- Trial Tower (response) -->
       <processor-mapping>
         <protocolId>0xA662</protocolId>
         <message-body>NewIntoTrialTowerResp</message-body>
       </processor-mapping>
-      <!--挑战(响应) -->
+      <!-- Challenge (response) -->
       <processor-mapping>
         <protocolId>0xA664</protocolId>
         <message-body>NewChallengeResp</message-body>
       </processor-mapping>
-      <!--扫荡(响应) -->
+      <!-- Sweep (response) -->
       <processor-mapping>
         <protocolId>0xA666</protocolId>
         <message-body>BuyChallengeTimeResp</message-body>
       </processor-mapping>
-      <!--获取强化石和幸运符/购买幸运符刷新(响应) -->
+      <!-- Enhancement Stone and Lucky Charm information or purchase refresh (response) -->
       <processor-mapping>
         <protocolId>0xA182</protocolId>
         <message-body>GetStoneLuckResp</message-body>
       </processor-mapping>
-      <!--获取背包中装备(响应) -->
+      <!-- Inventory equipment (response) -->
       <processor-mapping>
         <protocolId>0xA184</protocolId>
         <message-body>EnhanceItemListResp</message-body>
       </processor-mapping>
-      <!--强化装备(响应) -->
+      <!-- Enhance equipment (response) -->
       <processor-mapping>
         <protocolId>0xA186</protocolId>
         <message-body>EnhanceItemResp</message-body>
       </processor-mapping>
 
 
-      <!--新手引导(响应) -->
+      <!-- Tutorial (response) -->
       <processor-mapping>
         <protocolId>0xA222</protocolId>
         <message-body>NewFishGuideResp</message-body>
       </processor-mapping>
 
-      <!--在线奖励(查询)-->
+      <!-- Online rewards (query) -->
       <processor-mapping>
         <protocolId>0xA210</protocolId>
         <message-body>QueryActionTimeResp</message-body>
       </processor-mapping>
 
-      <!--每日奖励(查询)-->
+      <!-- Daily rewards (query) -->
       <processor-mapping>
         <protocolId>0xA304</protocolId>
         <message-body>SuccessionGiftInfoResp</message-body>
       </processor-mapping>
       
 
-      <!--等级奖励(查询)-->
+      <!-- Level rewards (query) -->
       <processor-mapping>
         <protocolId>0xA312</protocolId>
         <message-body>QueryCanGetGiftResp</message-body>
       </processor-mapping>
       
-      <!--GM命令(查询)-->
+      <!-- GM command (query) -->
       <processor-mapping>
         <protocolId>0xA302</protocolId>
         <message-body>GMCmdResp</message-body>
       </processor-mapping>
 
-      <!--保存兵种配置信息-->
+      <!-- Save troop formation configuration -->
       <processor-mapping>
         <protocolId>0xA128</protocolId>
         <message-body>ArmyPlanResp</message-body>
       </processor-mapping>
 
-      <!--查询兵种配置信息-->
+      <!-- Query troop formation configuration -->
       <processor-mapping>
         <protocolId>0xA126</protocolId>
         <message-body>QueryPlanResp</message-body>
       </processor-mapping>
 
-      <!-- 创建人物错误(响应) -->
+      <!-- Character creation error (response) -->
       <processor-mapping>
         <protocolId>0xA004</protocolId>
         <message-body>ResultResp</message-body>
       </processor-mapping>
 
-      <!--查询战斗勋章&行动力点数-->
+      <!-- Query battle medals and action points -->
       <processor-mapping>
         <protocolId>0xA232</protocolId>
         <message-body>QueryMFPointResp</message-body>
       </processor-mapping>
 
-      <!--购买战斗勋章&行动力点数-->
+      <!-- Purchase battle medals and action points -->
       <processor-mapping>
         <protocolId>0xA234</protocolId>
         <message-body>BuyMFPointResp</message-body>
       </processor-mapping>
 
-      <!--商城获取购买次数限制-->
+      <!-- Query shop purchase limits -->
       <processor-mapping>
         <protocolId>0xA244</protocolId>
         <message-body>GetBuyTimesResp</message-body>
       </processor-mapping>
       
-      <!--商城购买商品-->
+      <!-- Shop item purchase -->
       <processor-mapping>
         <protocolId>0xA242</protocolId>
         <message-body>BuyGoodsResp</message-body>
       </processor-mapping>
 
-      <!--商城充值结果返回（成功|失败）-->
+      <!-- Shop payment result (success or failure) -->
       <processor-mapping>
         <protocolId>0xA888</protocolId>
         <message-body>APPVerifyResp</message-body>
       </processor-mapping>
 
-      <!--商城生成充值订单-->
+      <!-- Generate shop payment order -->
       <processor-mapping>
         <protocolId>0xA246</protocolId>
         <message-body>ChargeServiceResp</message-body>
       </processor-mapping>
       
-      <!--IAP充值计费返回-->
+      <!-- In-app purchase billing result -->
       <processor-mapping>
         <protocolId>0xA272</protocolId>
         <message-body>APPVerifyResp</message-body>
       </processor-mapping>
       
-      <!--剧情对话-->
+      <!-- Story dialogue -->
       <processor-mapping>
         <protocolId>0xA800</protocolId>
         <message-body>PveTalkResp</message-body>
       </processor-mapping>
 
-      <!--战争学院查询科技列表-->
+      <!-- Query War College research list -->
       <processor-mapping>
         <protocolId>0xA926</protocolId>
         <message-body>QueryEnhanceResp</message-body>
       </processor-mapping>
 
-      <!--科技升级-->
+      <!-- Research upgrade -->
       <processor-mapping>
         <protocolId>0xA928</protocolId>
         <message-body>EnhanceTownResp</message-body>
       </processor-mapping>
 
-      <!--防沉迷-->
+      <!-- Playtime restrictions -->
       <processor-mapping>
         <protocolId>0xA016</protocolId>
         <message-body>AddicitionPrevention</message-body>
       </processor-mapping>
 
-      <!--攻城-->
+      <!-- Siege -->
       <processor-mapping>
         <protocolId>0xA502</protocolId>
         <message-body>CastleBattleDareResp</message-body>
@@ -700,37 +700,37 @@
         <message-body>CastleBuyResp</message-body>
       </processor-mapping>
 
-      <!--查询-->
+      <!-- Query -->
       <processor-mapping>
         <protocolId>0xA506</protocolId>
         <message-body>OpenCastleBattleResp</message-body>
       </processor-mapping>
       
-      <!--查询-->      //由于504和506得到的结果都一样所以共用一个MessageBody
+      <!-- Query -->      //Protocol IDs 504 and 506 return the same result, so they share one MessageBody.
       <processor-mapping>
         <protocolId>0xA504</protocolId>
         <message-body>OpenCastleBattleResp</message-body>
       </processor-mapping>
     
-      <!--怪物入侵信息列表-->
+      <!-- Monster invasion information list -->
       <processor-mapping>
         <protocolId>0xA218</protocolId>
         <message-body>MonsterInvadeResp</message-body>
       </processor-mapping>
 
-      <!--怪物入侵信息移除-->
+      <!-- Remove monster invasion information -->
       <processor-mapping>
         <protocolId>0xA220</protocolId>
         <message-body>MonsterInvadeRemove</message-body>
       </processor-mapping>
 
-      <!--激活码礼包领取响应-->
+      <!-- Activation-code gift claim response -->
       <processor-mapping>
         <protocolId>0xA552</protocolId>
         <message-body>ActiveCodeResp</message-body>
       </processor-mapping>
 
-      <!--自推广礼包查询响应-->
+      <!-- Referral gift query response -->
       <processor-mapping>
         <protocolId>0xA992</protocolId>
         <message-body>SpreadGiftQueryResp</message-body>

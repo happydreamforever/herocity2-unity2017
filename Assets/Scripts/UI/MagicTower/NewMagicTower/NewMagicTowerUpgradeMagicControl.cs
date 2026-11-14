@@ -432,7 +432,7 @@ public class NewMagicTowerUpgradeMagicControl : MonoBehaviour {
                 skillExpLabel.GetComponent<UILabel>().text = "";
                 nextLvLabel.text = "";
                 nextNameLabel.text = "";
-                nextBuffLabel.text = "魔法等级已达满级";
+                nextBuffLabel.text = "This spell is already at maximum level.";
                 return;
             }
         }

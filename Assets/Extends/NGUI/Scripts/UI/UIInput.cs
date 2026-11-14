@@ -200,6 +200,8 @@ public class UIInput : MonoBehaviour
 
 			if (label != null)
 			{
+				if (!useLabelTextAtStart && !label.preserveUserText) label.text = HeroCityEnglish.Translate(label.text);
+                label.preserveUserText = true;
 				if (useLabelTextAtStart) mText = label.text;
 				mDefaultText = label.text;
 				mDefaultColor = label.color;

@@ -94,7 +94,7 @@ public class ReceiveMessageOfScientifiCenter : ControlBase, EventManager.EventPr
         //    ScientifiCenterControl contrl = GUIManager.Instance.GetUIView(UIConfig.ScientificCenterPanel).GetComponent<ScientifiCenterControl>();
         //    contrl.InitChipList();
         //}
-        Debug.Log("魔法开始了。。。");
+        Debug.Log("Magic started.");
         GameObject.Find("ScientificCenterPanel").SendMessage("ShowEffect", SendMessageOptions.DontRequireReceiver);
     }
 

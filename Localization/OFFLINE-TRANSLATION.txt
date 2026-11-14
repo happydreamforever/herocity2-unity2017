@@ -1,0 +1,34 @@
+Offline English translation tooling
+====================================
+The shipped English game uses the curated dictionaries under Localization/en.
+Building or playing the client does not require the Python translator or model.
+Chinese dictionary keys intentionally retain original text for exact runtime
+fallback lookup; translated values are English. Do not rename IDs or paths.
+
+Tools/translate_offline.py translates an extracted JSON array/object-key list
+into a source-to-English JSON map. It runs locally, protects formatting and
+original numeric tokens, and needs glossary/editorial review. A model returning
+English text does not establish an accurate translation. The game dictionary
+includes reviewed unit/hero/spell names, combat/item templates and deterministic
+romanization of otherwise unreviewed generated-name components.
+
+This workspace's isolated interpreter:
+  /home/dev/tools/coh-english-translation/venv/bin/python
+Model directory:
+  /home/dev/tools/coh-english-translation/models/translate-zh_en-1_9
+
+Dependencies: ctranslate2==4.9.0, sentencepiece==0.2.3, pypinyin==0.55.0.
+The model comes from the official Argos package index/download recorded in
+Verification/english-offline-translation-provenance-20261114.json. Its host
+required a normal browser User-Agent header for download. No game strings were
+sent to an external translation service. Translator/model binaries are not
+versioned in the client repository.
+
+Tools/localize_game_data.py applies game-data.json and game-comments.json to
+Games/Maps XML. It validates schemas, all non-Chinese attribute values, original
+numeric tokens, markup and indexed placeholder contracts before writing files.
+Descriptive annotations inside {@0:...} may be English: StrUtil uses the numeric
+index and ignores that annotation. Native XML IDs and numeric parameters stay
+unchanged. Verification/english-game-data-20261114.json records the applied pass.
+Remaining offline draft prose and its editorial-review limit are recorded in
+Verification/english-game-translation-review-20261114.json.

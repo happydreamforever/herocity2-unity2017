@@ -278,7 +278,11 @@ public class KnightControl : MonoBehaviour, EventManager.EventProcessInterface
     /// </summary>
     private void updatePanel()
     {
+        roleNameLabel.preserveUserText = true;
+        roleNameLabel.MarkAsChanged();
         roleNameLabel.text = roleName;
+        roleNameLabel2.preserveUserText = true;
+        roleNameLabel2.MarkAsChanged();
         roleNameLabel2.text = roleName;
         Vector3 iconPosition = roleIcon.transform.localPosition;
         //if (roleSex == 0)

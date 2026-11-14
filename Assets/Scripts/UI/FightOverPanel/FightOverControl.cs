@@ -242,7 +242,7 @@ public class FightOverControl : MonoBehaviour {
         fightIsWin = iswin;
         transform.Find("jingyanLabel").GetComponent<UILabel>().text = expNum.ToString();
         transform.Find("shengwangLabel").GetComponent<UILabel>().text = reputeNum.ToString();
-        Debug.Log("荣誉值" + reputeNum);
+        Debug.Log("Honor" + reputeNum);
       
         if (Application.loadedLevelName.Equals("2_GamePVE"))
         {

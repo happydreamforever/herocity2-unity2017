@@ -1,14 +1,14 @@
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<Chat MaxNum="50" MaxChar="50" NormalInterval="1000" WorldInterval="60000" AssistantInterval="20000" MySelf="我" Welcome="欢迎进入《英雄之城2》{@0:服务器名称}，祝您游戏愉快！" DisableTalkAlway="您已被永久禁言" DisableTalkTimer="您已被禁言。剩余时间：{@0:剩余时间}" DisableTalkInterval="您发送消息太快，还有 {@0:剩余时间} 才能发送该频道的下一条消息。" SelfFormat="[00ff00]{@0:内容}[-]" GMFormat="[2a87ff]{@0:内容}[-]" CannotSendURL="不能发送疑似网址的内容！">
-	<item name="World" format="[ffffff][综合][-][56f8ad]{@0:发送者}[-]说：{@1:内容}"/>
-	<item name="Privately" format="[56f8ad][私聊][-][56f8ad]{@0:发送者}[-]对[56f8ad]{@1:接收者}[-]说：{@2:内容}"/>
-	<item name="Kingdom" format="[ff644f][公会][-][56f8ad]{@0:发送者}[-]说：{@1:内容}"/>
-	<item name="System" format="[ff2f32][系统][-]：[ffff00]{@0:内容}[-]"/>
-	<item name="Notice" format="[fdf2b2][公告]：{@0:内容}[-]"/>
-	<item name="GameMaster" format="[fefffe][客服]说：{@0:内容}[-]"/>
-	<item name="FriendActive" format="[65ff32]{@0:提示内容}[-]"/>
-	<item name="Bulletin" format="[65ff32]{@0:通报内容}[-]"/>
-	<item name="Command" format="[fdf2b2][调试]：{@0:提示内容}[-]"/>
-	<item name="GMCC" format="[fefffe][客服][56f8ad]{@0:发送者}[-]说：{@1:内容}[-]"/>
+<!--Edit with XMLSpy v 2006 U (http://www.altova.com) by any (any)-->
+<!--Edit with XMLSpy v 2006 U (http://www.altova.com) by any (any)-->
+<Chat MaxNum="50" MaxChar="50" NormalInterval="1000" WorldInterval="60000" AssistantInterval="20000" MySelf="Me" Welcome="Welcome to Hero City 2 - {@0:ServerName}. Enjoy your adventure!" DisableTalkAlway="You have been permanently muted." DisableTalkTimer="You have been muted. Time remaining: {@0:TimeRemaining}" DisableTalkInterval="You are sending messages too quickly. Wait {@0:TimeRemaining} before posting again in this channel." SelfFormat="[00ff00]{@0:Content}[-]" GMFormat="[2a87ff]{@0:Content}[-]" CannotSendURL="Messages containing URLs cannot be sent.">
+	<item name="World" format="[ffffff][Global][-][56f8ad]{@0:Sender}[-] says: {@1:Content}"/>
+	<item name="Privately" format="[56f8ad][Whisper][-][56f8ad]{@0:Sender}[-] to [56f8ad]{@1:Recipient}[-]: {@2:Content}"/>
+	<item name="Kingdom" format="[ff644f][Guild][-][56f8ad]{@0:Sender}[-] says: {@1:Content}"/>
+	<item name="System" format="[ff2f32][System][-]: [ffff00]{@0:Content}[-]"/>
+	<item name="Notice" format="[fdf2b2][Notice]: {@0:Content}[-]"/>
+	<item name="GameMaster" format="[fefffe][Support] says: {@0:Content}[-]"/>
+	<item name="FriendActive" format="[65ff32]{@0:Message}[-]"/>
+	<item name="Bulletin" format="[65ff32]{@0:Report}[-]"/>
+	<item name="Command" format="[fdf2b2][Debug]: {@0:Message}[-]"/>
+	<item name="GMCC" format="[fefffe][Support][56f8ad]{@0:Sender}[-] says: {@1:Content}[-]"/>
 </Chat>

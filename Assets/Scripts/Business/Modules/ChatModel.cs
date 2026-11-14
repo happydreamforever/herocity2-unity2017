@@ -105,20 +105,20 @@ public class ChatModel : ModelBase {
                     gmcc.AppendChatInfo(message);
                 break;
             case ChatType.FriendActive:
-                Debug.Log(string.Format("聊天框内收到信息,信息类型:{0},内容：{1}", channel, message));
+                Debug.Log(string.Format("Chat message received. Type: {0}, content: {1}", channel, message));
                 break;
 
             case ChatType.Bulletin:
             case ChatType.Notice:
                 BroadcastNotice(message);
-                Debug.Log(string.Format("滚动公告内收到信息,信息类型:{0},内容：{1}", channel, message));
+                Debug.Log(string.Format("Announcement received. Type: {0}, content: {1}", channel, message));
                 break;
             case ChatType.System:
                 BroadcastSystemInfo(message);
-                Debug.Log(string.Format("系统弹框内收到信息,信息类型:{0},内容：{1}", channel, message));
+                Debug.Log(string.Format("System dialog message received. Type: {0}, content: {1}", channel, message));
                 break;
             default:
-                Debug.Log(string.Format("收到未知信息,信息类型:{0},内容：{1}", channel, message));
+                Debug.Log(string.Format("Unknown message received. Type: {0}, content: {1}", channel, message));
                 break;
         }
     }

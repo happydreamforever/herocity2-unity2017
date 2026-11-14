@@ -184,7 +184,7 @@ public class GlobalUI
         return _list;
     }
 
-    [Obsolete("获得资源服务器路径，已过期。")]
+    [Obsolete("The resource-server path is obsolete.")]
     public static string GetServerURL()
     { 
         string m_ServerRootPath = "";

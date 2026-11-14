@@ -1,0 +1,22 @@
+{
+  "status": "finished",
+  "project": "/home/dev/codes/coh/coh2/herocity2-unity2017",
+  "target": "StandaloneLinux64",
+  "launcher_pid": 465335,
+  "steps": [
+    {
+      "method": "HeroCity2017EnglishAudit.Run",
+      "pid": 465342,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-english-linux-acceptance-20261114-process-0.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentPlayerOnly",
+      "pid": 465882,
+      "log": "/home/dev/codes/coh/coh2/herocity2-unity2017/Verification/background-english-linux-acceptance-20261114-process-1.log",
+      "exit_code": 0
+    }
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 231.3
+}

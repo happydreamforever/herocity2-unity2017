@@ -1,0 +1,73 @@
+{
+    "scope": "Development-only rendered LoadingPanel artwork capture; no gameplay or translation-quality assertion.",
+    "passed": true,
+    "width": 1100,
+    "height": 700,
+    "originalBackgroundParentActive": true,
+    "originalBackgroundStatesRestored": true,
+    "originalLoadingCoroutineReleased": true,
+    "elapsedSeconds": 6.277951240539551,
+    "captures": [
+        {
+            "background": "bg0",
+            "texture": "loading_01",
+            "originalActive": false,
+            "screenshot": "loading-bg0.png",
+            "captured": true,
+            "settledFrames": 8,
+            "settledSeconds": 0.7057790756225586,
+            "error": ""
+        },
+        {
+            "background": "bg1",
+            "texture": "loading",
+            "originalActive": false,
+            "screenshot": "loading-bg1.png",
+            "captured": true,
+            "settledFrames": 8,
+            "settledSeconds": 0.7159271240234375,
+            "error": ""
+        },
+        {
+            "background": "bg2",
+            "texture": "loading_02",
+            "originalActive": true,
+            "screenshot": "loading-bg2.png",
+            "captured": true,
+            "settledFrames": 9,
+            "settledSeconds": 0.5937490463256836,
+            "error": ""
+        },
+        {
+            "background": "bg3",
+            "texture": "loading_03",
+            "originalActive": false,
+            "screenshot": "loading-bg3.png",
+            "captured": true,
+            "settledFrames": 8,
+            "settledSeconds": 0.7617149353027344,
+            "error": ""
+        },
+        {
+            "background": "bg4",
+            "texture": "loading_04",
+            "originalActive": false,
+            "screenshot": "loading-bg4.png",
+            "captured": true,
+            "settledFrames": 8,
+            "settledSeconds": 0.5023393630981445,
+            "error": ""
+        },
+        {
+            "background": "bg5",
+            "texture": "loading_05",
+            "originalActive": false,
+            "screenshot": "loading-bg5.png",
+            "captured": true,
+            "settledFrames": 8,
+            "settledSeconds": 0.5437030792236328,
+            "error": ""
+        }
+    ],
+    "errors": []
+}

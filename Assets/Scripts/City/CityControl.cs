@@ -21,6 +21,7 @@ public class CityControl : MonoBehaviour, EventManager.EventProcessInterface
         buildColliders = transform.Find("City/CityBG/_building").GetComponentsInChildren<Collider>(true);
         drag = transform.Find("City/Camera").GetComponent<DragRecognizer>();
         Transform bg = transform.Find("City/CityBG");
+        EnglishCityBuildingLabels.Install(bg, drag.GetComponent<Camera>());
         // Restore the source city prefab's camera boundary after loading the
         // shipped graph, whose serialized moveArea reference is empty.
         TBPan cameraPan = drag.GetComponent<TBPan>();

@@ -114,7 +114,7 @@ public class FlagBundles : BaseBundles
             case 8:
                 return Color.black;
         }
-        Debug.LogError("帮旗颜色索引错误" + index);
+        Debug.LogError("Invalid guild flag color index" + index);
         return Color.white;
     }
 

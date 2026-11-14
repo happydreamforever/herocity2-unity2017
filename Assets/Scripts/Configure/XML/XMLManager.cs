@@ -104,7 +104,7 @@ public class XMLManager
     {
         if (xmlFileIndex != null && xmlFileIndex.ContainsKey(fileName))
         {
-            TextAsset textAsset = xmlFileIndex[fileName];
+            TextAsset textAsset = HeroCityEnglishConfig.Select(xmlFileIndex[fileName], "Config/Games/" + fileName);
             XmlDocument xmlDoc = new XmlDocument();
             xmlDoc.LoadXml(textAsset.text);
 

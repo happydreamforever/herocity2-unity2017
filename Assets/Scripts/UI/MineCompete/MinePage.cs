@@ -46,6 +46,8 @@ public class MinePage : MonoBehaviour {
     {
         if (oreIndex < minePoints.Length)
         {
+            minePoints[oreIndex].owner.preserveUserText = true;
+            minePoints[oreIndex].owner.MarkAsChanged();
             minePoints[oreIndex].owner.text = owner;
             minePoints[oreIndex].progress.sliderValue = restTime / Totaltime;
             

@@ -256,14 +256,14 @@ public class PlayerControl : MonoBehaviour
                     }
                     else
                     {
-                        Debug.Log("不可攻击！");
+                        Debug.Log("Cannot attack!");
                     }
                 }
                 mAroundInfoList.Clear();
             }
             else
             {
-                Debug.Log("不可攻击！");
+                Debug.Log("Cannot attack!");
             }
         }
     }

@@ -1,0 +1,27 @@
+{
+  "passed": false,
+  "scope": "Focused visual English-localization candidate, superseded before publication.",
+  "session": "/home/dev/codes/coh/migration-runtime/english-final-smoke-20261114",
+  "observed_passes": [
+    "English server selector header, current-server label and button captions",
+    "English standalone login logo without original Chinese artwork",
+    "Single-line Account/Password and shortened Remember captions",
+    "Typed username preserved; password masked; normal login succeeded",
+    "Saved resources 59174,50005,49865,48256 restored",
+    "City world-space building names English; hero menu opened with English copy",
+    "Persisted player name retained as account identity"
+  ],
+  "failure": "Separate loading-logo texture still rendered original Chinese title during login transition; corrected source mapping requires fresh player retest.",
+  "screenshots": [
+    "english-final-server-ready.png",
+    "english-final-login.png",
+    "english-final-credentials.png",
+    "english-final-city.png",
+    "english-final-city-ready.png",
+    "english-final-heroes.png"
+  ],
+  "normal_shutdown": true,
+  "exit_code": 0,
+  "application_quit_count": 1,
+  "runtime_report": "Verification/english-final-candidate-runtime-errors-20261114.json"
+}

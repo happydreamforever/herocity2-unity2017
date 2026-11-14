@@ -1,7 +1,20 @@
 Hero City 2 — Unity 2017.4.40f1 migration
 ======================================
 
-Current status (2026-11-12)
+English localization update (2026-11-14)
+----------------------------------------
+The shared client now includes English configuration tables, runtime text
+fallback and English overlays for reviewed Chinese image captions. IDs, asset
+references, numeric gameplay data and the original source images are retained.
+Player input/passwords/chat and persisted player/guild names are preserved. See Localization/ENGLISH.txt and the
+english-* reports in Verification for the update's exact scope and checks.
+English build validation targets Linux x64 Development. Existing Windows and
+Release outputs belong to the older desktop baseline and need rebuilding to
+include this update. Verification/english-release-acceptance-20261114.json records
+the final English-specific checks and remaining coverage limits.
+Android conversion has not started; it is separate from this language change.
+
+Desktop migration baseline (2026-11-12)
 ---------------------------
 Migration implementation and the documented local acceptance plan are complete.
 Linux x64 and Windows x64 development/release players all build successfully.

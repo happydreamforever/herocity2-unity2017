@@ -1,394 +1,197 @@
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
-<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- Edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
 <Language>
-	<String Name="Prompt_ThisFunctionNotOpen" Text="此功能暂未开放,敬请期待!!!" />
-	<String Name="Prompt_ConnectionTimeOutFailure" Text="服务器连接超时,请稍后重试！"/>
-  <String Name="Prompt_ConnectionErrorTryReConnect" Text="与服务器的连接断开，请重新连接一下"/>
-	<String Name="Prompt_ConnectionClosedQuitGame" Text="与服务器的连接断开，请重新登录！"/>
-	<String Name="Prompt_ReleaseDistanceFar" Text="目标太远了,请靠近点再攻击"/>
-	<String Name="Prompt_ExistBufferProhibitMove" Text="技能Buffer中，无法移动"/>
-	<String Name="Prompt_SkillNeedTarget" Text="该技能需要先选中目标!"/>
-	<String Name="Prompt_ItemsHaveBeenSold" Text="该物品已卖出!"/>
-  <String Name="Prompt_TransactSuccess" Text="充值成功！"/>
-  <String Name="Prompt_TransactFailed" Text="充值过程出现问题，如您已成功付费，请重登游戏后查看钻石数量，或者联系客服。"/>
+	<String Name="Prompt_ThisFunctionNotOpen" Text="This feature is not available yet. Stay tuned!" />
+	<String Name="Prompt_ConnectionTimeOutFailure" Text="Server connection timed out. Please try again later."/>
+  <String Name="Prompt_ConnectionErrorTryReConnect" Text="Disconnected from the server. Please reconnect."/>
+	<String Name="Prompt_ConnectionClosedQuitGame" Text="Disconnected from the server. Please log in again."/>
+	<String Name="Prompt_ReleaseDistanceFar" Text="The target is too far away. Move closer to attack."/>
+	<String Name="Prompt_ExistBufferProhibitMove" Text="A skill effect prevents movement."/>
+	<String Name="Prompt_SkillNeedTarget" Text="Select a target for this skill first!"/>
+	<String Name="Prompt_ItemsHaveBeenSold" Text="This item has already been sold!"/>
+  <String Name="Prompt_TransactSuccess" Text="Purchase successful!"/>
+  <String Name="Prompt_TransactFailed" Text="A problem occurred during payment. If you have already paid, log in again to check your diamonds or contact support."/>
   
-  <String Name="Prompt_RankTooLow" Text="您的爵位等级不够!"/>
-  <String Name="Prompt_LevelTooLow" Text="当前英雄等级不够!"/>
-  <String Name="Prompt_PackageIsFull" Text="背包已满，请先清理包裹!"/>
-  <String Name="Prompt_HeroLastOne" Text="不能解雇最后一个英雄！"/>
-  <String Name="Prompt_HeroIsBusy" Text="英雄正在忙碌，不能解雇！"/>
-  <String Name="Prompt_HeroEquipSomething" Text="英雄未卸下所有装备，不能解雇！"/>
+  <String Name="Prompt_RankTooLow" Text="Your title level is too low!"/>
+  <String Name="Prompt_LevelTooLow" Text="The current hero's level is too low!"/>
+  <String Name="Prompt_PackageIsFull" Text="Your inventory is full. Clear some space first!"/>
+  <String Name="Prompt_HeroLastOne" Text="You cannot dismiss your last hero!"/>
+  <String Name="Prompt_HeroIsBusy" Text="The hero is busy and cannot be dismissed!"/>
+  <String Name="Prompt_HeroEquipSomething" Text="Remove all equipment before dismissing this hero!"/>
 
-  <String Name="Prompt_HeroRecruitOK" Text="招募英雄成功!"/>
-  <String Name="Prompt_HeroCantRepeat" Text="不可重复招募!"/>
+  <String Name="Prompt_HeroRecruitOK" Text="Hero recruited successfully!"/>
+  <String Name="Prompt_HeroCantRepeat" Text="You cannot recruit this hero again!"/>
   
-  <String Name="Prompt_JewelNotEnough" Text="钻石币不足，请充值后再试!"/>
-  <String Name="Prompt_GoldNotEnough" Text="黄金不足！"/>
-  <String Name="Prompt_ContractNotEnough" Text="主城契约不足！"/>
+  <String Name="Prompt_JewelNotEnough" Text="Not enough diamonds. Purchase more and try again!"/>
+  <String Name="Prompt_GoldNotEnough" Text="Not enough gold!"/>
+  <String Name="Prompt_ContractNotEnough" Text="Not enough City Contracts!"/>
   
-  <String Name="Prompt_SeatFull" Text="训练位已满不可继续训练，可花费[00FF00]{diamond}钻石币[-]购买[00FF00]1个[-]训练位"/>
-  <String Name="Prompt_CanntTrain" Text="出战英雄不能进行训练，请选择其他英雄"/>
-  <String Name="Prompt_CoinNotEnough" Text="金币不足"/>
-  <String Name="Prompt_HeroBusy" Text="该英雄正在出战中，不可进行传承"/>
-  <String Name="Prompt_HeroInheritHasEquip" Text="用于传承英雄未卸下所有装备，不可进行传承"/>
-  <String Name="Prompt_HeroNoExp" Text="用于传承英雄没有经验值，不可进行传承"/>
+  <String Name="Prompt_SeatFull" Text="All training slots are occupied. Spend [00FF00]{diamond} diamonds[-] to unlock [00FF00]1[-] training slot."/>
+  <String Name="Prompt_CanntTrain" Text="A deployed hero cannot train. Select another hero."/>
+  <String Name="Prompt_CoinNotEnough" Text="Not enough gold."/>
+  <String Name="Prompt_HeroBusy" Text="This hero is deployed and cannot transfer experience."/>
+  <String Name="Prompt_HeroInheritHasEquip" Text="Remove all equipment from the donor hero before transferring experience."/>
+  <String Name="Prompt_HeroNoExp" Text="The donor hero has no experience to transfer."/>
 
-  <String Name="Prompt_HeroInheritSuccess" Text="传承成功！"/>
-  <String Name="Prompt_HeroStatusFight" Text="当前英雄已经是出战状态"/>
+  <String Name="Prompt_HeroInheritSuccess" Text="Experience transferred successfully!"/>
+  <String Name="Prompt_HeroStatusFight" Text="This hero is already deployed."/>
 
-  <String Name="Prompt_ActionNotEnough" Text ="移动失败，行动值不足"/>  
-  <String Name="Question_EnsureTrain" Text="是否确定选择[00FF00]{time}小时[-]训练？"/>
-  <String Name="Question_AddSeat" Text="本次增加训练位需花费[00FF00]{diamond}钻石币[-]，确认增加？"/>
-  <String Name="Question_QuickTrain" Text="是否确定消耗[00FF00]{diamond}钻石币[-]立即完成训练？"/>
-  <String Name="Question_InterruptTrain" Text="中断训练可获得已训练时间的经验，确定中断训练？"/>
+  <String Name="Prompt_ActionNotEnough" Text ="Movement failed: not enough action points."/>  
+  <String Name="Question_EnsureTrain" Text="Train for [00FF00]{time} hours[-]?"/>
+  <String Name="Question_AddSeat" Text="Spend [00FF00]{diamond} diamonds[-] to unlock this training slot?"/>
+  <String Name="Question_QuickTrain" Text="Spend [00FF00]{diamond} diamonds[-] to finish training immediately?"/>
+  <String Name="Question_InterruptTrain" Text="Stopping training grants experience for the time already spent. Stop training?"/>
 
-  <String Name="Question_EnsureGiveupMine" Text="放弃后会根据放弃时占领的时间将资源发放给您，但需要等待10分钟后才可以重新占矿，是否要放弃本矿？"/>
-  <String Name="Question_EnsureBuyAOccupyChance" Text="是否消耗[FF0000]{diamond}钻石币[-]购买一次占领次数？"/>
+  <String Name="Question_EnsureGiveupMine" Text="Abandoning this mine grants resources for the time you occupied it. You must wait 10 minutes before occupying another mine. Abandon this mine?"/>
+  <String Name="Question_EnsureBuyAOccupyChance" Text="Spend [FF0000]{diamond} diamonds[-] to buy one occupation attempt?"/>
 
-  <String Name="Question_EnsureHeroSetToFight" Text="确定将英雄{@0:英雄名}设为出战英雄吗？"/>
+  <String Name="Question_EnsureHeroSetToFight" Text="Deploy {@0:hero name} as your battle hero?"/>
 
-  <String Name="Question_EnsureBuyFightPoint" Text="      是否消耗{@0:钻石}钻石币购买{@1:个数}个战斗勋章？\n      剩余购买次数{@2:次数}\n\n"/>
-  <String Name="Question_EnsureBuyMovePoint" Text="      是否消耗{@0:钻石}钻石币购买{@1:个数}点行动力？\n      剩余购买次数{@2:次数}\n\n"/>
-  <String Name="Prompt_BuyFightPointTip" Text="*每次关卡战斗消耗{@0:个数}个战斗勋章，每{@1:时间}分钟自动恢复1个战斗勋章，预计在{@2:时间段}后恢复满"/>
-  <String Name="Prompt_BuyMovePointTip" Text="*英雄移动需要消耗行动力，每分钟自动恢复{@0:点数}点行动力，预计在{@1:时间段}后恢复满"/>
-  <String Name="Question_EnsureGetFightPointAward" Text="             是否领取赠送的{@0:个数}个战斗勋章?\n \n "/>
-  <String Name="Prompt_FightPointAwardTip" Text="*每日的{@0:时间}时、{@1:时间}时，系统将会赠送您{@2:个数}个战斗勋章，请及时领取！"/>
-  <String Name="Prompt_FightPointFull" Text="战斗勋章已满"/>
-  <String Name="Prompt_MovePointFull" Text="行动力已满"/>
-  <String Name="Prompt_NotEnoughBuyTime" Text="今日购买次数已用完"/>
-  <String Name="Question_EnsureBuyMallGoods" Text="      购买此道具需要消耗{@0:货币数量}{@1:货币单位}\n      是否需要购买？"/>
-  <String Name="Prompt_GetArmy" Text="获得{@0:数量}个{@1:兵种}！"/>
-  <String Name="Prompt_BattleMedal" Text="获得{@0:数量}个战斗勋章！"/>
+  <String Name="Question_EnsureBuyFightPoint" Text="      Spend {@0:diamonds} diamonds to buy {@1:count} battle medals?\n      Purchases remaining: {@2:attempts}\n\n"/>
+  <String Name="Question_EnsureBuyMovePoint" Text="      Spend {@0:diamonds} diamonds to buy {@1:count} action points?\n      Purchases remaining: {@2:attempts}\n\n"/>
+  <String Name="Prompt_BuyFightPointTip" Text="*Each stage battle costs {@0:count} battle medals. 1 medal regenerates every {@1:time} minutes. Full recovery in {@2:duration}."/>
+  <String Name="Prompt_BuyMovePointTip" Text="*Hero movement costs action points. {@0:points} points regenerate each minute. Full recovery in {@1:duration}."/>
+  <String Name="Question_EnsureGetFightPointAward" Text="             Claim your gift of {@0:count} battle medals?\n \n "/>
+  <String Name="Prompt_FightPointAwardTip" Text="*Claim {@2:count} free battle medals each day at {@0:time}:00 and {@1:time}:00!"/>
+  <String Name="Prompt_FightPointFull" Text="Battle medals are full."/>
+  <String Name="Prompt_MovePointFull" Text="Action points are full."/>
+  <String Name="Prompt_NotEnoughBuyTime" Text="You have used all purchases for today."/>
+  <String Name="Question_EnsureBuyMallGoods" Text="      This item costs {@0:amount}{@1:currency}.\n      Purchase it?"/>
+  <String Name="Prompt_GetArmy" Text="Received {@0:count} {@1:troop type}!"/>
+  <String Name="Prompt_BattleMedal" Text="Received {@0:count} battle medals!"/>
   
-  <String Name="Question_IsNeedRevive" Text="你已经死亡,需要原地复活吗？" />
-	<String Name="Question_DeleteItem" Text="您确定删除该物品吗？"/>
-	<String Name="Question_ExitGame" Text="您确定要退出游戏吗？"/>
-	<String Name="Question_ItemsForSale" Text="确定要出售该物品吗？"/>
+  <String Name="Question_IsNeedRevive" Text="You have died. Revive here?" />
+	<String Name="Question_DeleteItem" Text="Delete this item?"/>
+	<String Name="Question_ExitGame" Text="Exit the game?"/>
+	<String Name="Question_ItemsForSale" Text="Sell this item?"/>
 
-  <String Name="Question_BackpackExpend0" Text="你将扩充"/>
-  <String Name="Question_BackpackExpend1" Text="格包裹，将花费你"/>
-  <String Name="Question_BackpackExpend2" Text="钻石"/>
+  <String Name="Question_BackpackExpend0" Text="You will unlock "/>
+  <String Name="Question_BackpackExpend1" Text=" inventory slots for "/>
+  <String Name="Question_BackpackExpend2" Text="Diamonds"/>
 
-  <String Name="Question_BackpackSell0" Text="你确定卖出物品"/>
-  <String Name="Question_BackpackSell1" Text="吗？你将得到"/>
+  <String Name="Question_BackpackSell0" Text="Sell the item "/>
+  <String Name="Question_BackpackSell1" Text="? You will receive "/>
 
-  <String Name="Question_HeroDismissal0" Text="确定解雇英雄"/>
-  <String Name="Question_HeroDismissal1" Text="吗？"/>
+  <String Name="Question_HeroDismissal0" Text="Dismiss hero "/>
+  <String Name="Question_HeroDismissal1" Text="?"/>
 
-  <String Name="Question_EnsureGiveupTask" Text="放弃任务会导致任务进度重置，是否确认放弃？"/>
+  <String Name="Question_EnsureGiveupTask" Text="Abandoning this quest resets its progress. Abandon it?"/>
 
-  <String Name="Arm_FuseSucceed" Text="恭喜你！融合成功！"/>
-  <String Name="Sure_LevelUp" Text="技能"/>
-  <String Name="Sure_LevelUp0" Text="提升到"/>
-  <String Name="Stuff_NO" Text="        材料不足！"/>
-  <String Name="titleofnobility_NO" Text="        爵位不足！"/>
+  <String Name="Arm_FuseSucceed" Text="Congratulations! Fusion successful!"/>
+  <String Name="Sure_LevelUp" Text="Skill"/>
+  <String Name="Sure_LevelUp0" Text="increased to "/>
+  <String Name="Stuff_NO" Text="        Not enough materials!"/>
+  <String Name="titleofnobility_NO" Text="        Your title rank is too low!"/>
   
-  <String Name="All_Army" Text="全部状态"/>
-  <String Name="All_ArmyRace" Text="全部种族"/>
-  <String Name="All_ArmyClass" Text="全部等阶"/>
-  <String Name="CanFuse_Army" Text="可融合"/>
-  <String Name="NOCanFuse_Army" Text="不可融合"/>
-  <String Name="Fuse_Army" Text="拖动到此处进行融合"/>
-  <String Name="StarUp_Army" Text="拖动到此处进行升星"/>
-  <String Name="ArmyFuse" Text="兵种融合"/>
-  <String Name="ArmyStarUp" Text="兵种升星"/>
-  <String Name="SoulStoneNum" Text="魂石数量："/>
+  <String Name="All_Army" Text="All statuses"/>
+  <String Name="All_ArmyRace" Text="All races"/>
+  <String Name="All_ArmyClass" Text="All tiers"/>
+  <String Name="CanFuse_Army" Text="Available for fusion"/>
+  <String Name="NOCanFuse_Army" Text="Unavailable for fusion"/>
+  <String Name="Fuse_Army" Text="Drag here to fuse"/>
+  <String Name="StarUp_Army" Text="Drag here to increase star level"/>
+  <String Name="ArmyFuse" Text="Troop Fusion"/>
+  <String Name="ArmyStarUp" Text="Troop Star Upgrade"/>
+  <String Name="SoulStoneNum" Text="Soul Stones:"/>
   
   
-  <String Name="LevelRewardRes"  Text="通关后每日可获得资源"/>
-  <String Name="LevelWipe"  Text="扫荡"/>
-  <String Name="LevelWipeing"  Text="扫荡中.."/>
-  <String Name="LevelFight"  Text="战斗"/>
-  <String Name="LevelProgress"  Text="当前关卡进度:"/>
-  <String Name="LevelWipeNeedAction"  Text="消耗行动力:"/>
-  <String Name="LevelSetWipeNum"  Text="扫荡次数:"/>
-  <String Name="CuiTuiIcon"  Text="撤退将会保留剩余的兵种退出战斗，是否撤退？"/>
+  <String Name="LevelRewardRes"  Text="Daily resource yield after completion"/>
+  <String Name="LevelWipe"  Text="Sweep"/>
+  <String Name="LevelWipeing"  Text="Sweeping..."/>
+  <String Name="LevelFight"  Text="Battle"/>
+  <String Name="LevelProgress"  Text="Current stage progress:"/>
+  <String Name="LevelWipeNeedAction"  Text="Action-point cost:"/>
+  <String Name="LevelSetWipeNum"  Text="Sweep attempts:"/>
+  <String Name="CuiTuiIcon"  Text="Retreating ends the battle while preserving your surviving troops. Retreat?"/>
 
-  <String Name="SportOfAward"  Text="本轮竞技场结束时间："/>
-  <String Name="SportOfAward1"  Text="奖励发送中，20:10开始下一场竞技场"/>
-  <String Name="Rank"  Text="排名："/>
-  <String Name="MyRank"  Text="我的排名："/>
-  <String Name="Challenge"  Text="挑战"/>
-  <String Name="BeatBack"  Text="反击"/>
-  <String Name="AdjustArmy"  Text="调整部队"/>
-  <String Name="BoolBuy"  Text="是否花费              消除冷却时间？"/>
-  <String Name="IsSure"  Text="是否花费"/>
-  <String Name="GetOneTime"  Text="钻石回复一次次数？"/>
-  <String Name="human"  Text="人 类"/>
-  <String Name="spirit"  Text="精 灵"/>
-  <String Name="ghost"  Text="亡 灵"/>
-  <String Name="brutal"  Text="野蛮人"/>
-  <String Name="near"  Text="近战"/>
-  <String Name="far"  Text="远程"/>
-  <String Name="First"  Text="一 阶"/>
-  <String Name="Second"  Text="二 阶"/>
-  <String Name="Third"  Text="三 阶"/>
-  <String Name="Fourth"  Text="四 阶"/>
-  <String Name="Fifth"  Text="五 阶"/>
-  <String Name="Sixth"  Text="六 阶"/>
-  <String Name="YetHave"  Text="已拥有"/>
-  <String Name="NoYetHave"  Text="未拥有"/>
-  <String Name="DareWin"  Text="对方没有部队，挑战直接胜利!"/>
-  <String Name="Courage"  Text="勇气试炼:"/>
-  <String Name="Faith"  Text="信仰试炼:"/>
-  <String Name="Clean"  Text="扫  荡"/>
-  <String Name="MopUp"  Text="开始挑战"/>
-  <String Name="Cleaning"  Text="正在扫荡中..."/>
-  <String Name="SurPlusOfClean"  Text="剩余扫荡次数："/>
-  <String Name="SoulRock"  Text="魂石"/>
-  <String Name="ArmyUnLock"  Text="兵种未解锁，请获取"/>
-  <String Name="ArmyUnLock1"  Text="魂石解锁兵种!"/>
-  <String Name="ArmyUnLock2"  Text="或"/>
-  <String Name="ArmyUnLock3"  Text="你获得了"/>
-  <String Name="ArmyUnLock4"  Text="魂石，解锁了下列兵种！"/>
-  <String Name="SkillDes"  Text="技能效果："/>
-  <String Name="MopUpOfSweepTime"  Text=" 扫荡中...剩余"/>
-  <String Name="MopUpOfTitle"  Text=" 恭喜！扫荡已完成......"/>
-  <String Name="TitleOfNobility"  Text="爵位："/>
-  <String Name="Reputation"  Text="声望"/>
-  <String Name="Experience"  Text="经验"/>
-  <String Name="StartMopUp"  Text="开始扫荡"/>
-  <String Name="ReseleMopUp"  Text="重    置"/>
-  <String Name="CallArmNoYet"  Text="恭喜你！召唤出新的兵种："/>
-  <String Name="CallArmYet0"  Text="再次召唤出"/>
-  <String Name="CallArmYet1"  Text="本兵种可携带数"/>
-  <String Name="ChallengeNum"  Text="剩余挑战次数："/>
-  <String Name="ArmChooseTip"  Text="*点击下方兵种可以重新选择"/>
-  <String Name="ArmAlreadyChoose"  Text="*点住左侧兵种，待弹起后拖动到此处进行升星"/>
-  <String Name="BuyChallengeNumTip"  Text="是否消耗"/>
-  <String Name="BuyChallengeNumTip1"  Text="钻石购买一次挑战次数？"/>
-  <String Name="BuyChallengeNumTip2"  Text="钻石购买一次挑战次数？\n剩余购买次数为："/>
-  <String Name="BuyChallengeNumTip3"  Text="钻石消除冷却时间？"/>
-  <String Name="IntoTryTowerOfCityLevel"  Text="主城等级需达到"/>
-  <String Name="IntoTryTowerOfCityLevel1"  Text="级才能进入！"/>
-  <String Name="UnLockSkillTip"  Text="*解锁突破技能"/>
-  <String Name="StarLevel"  Text="星级:"/>
-  <String Name="StarHP"  Text="血量:"/>
-  <String Name="StarAttack"  Text="攻击:"/>
-  <String Name="StarDefense"  Text="防御:"/>
-  <String Name="StarCarry"  Text="可携带数:"/>
-  <String Name="StopNet"  Text="由于您的网络原因，现已掉线，战斗已自动结束，是否退出战斗返回登录界面？"/>
-  <String Name="CurServer"  Text="当前服务器："/>
-  <String Name="GameSetLabel"  Text="游戏设置"/>
-  <String Name="GameSetMusic"  Text="游戏音乐"/>
-  <String Name="MusicEffect"  Text="游戏音效"/>
-  <String Name="ChangeUser"  Text="切换账号"/>
-  <String Name="FlexibleNotice"  Text="礼包激活"/>
-  <String Name="GameHelp"  Text="游戏帮助"/>
-  <String Name="VersionLog"  Text="客户服务"/>
-  <String Name="BackToLogin"  Text="是否返回到登陆界面？"/>
-  <String Name="SoulNumGreaterThan"  Text="您的魂石数量即将达到上限，请及时使用魂石！"/>
-  <String Name="EnsureEnhance"  Text="下一级{@0:描述}，确认升级？"/>
-  <String Name="SharePlatform_Title"  Text="英雄之城2"/>
-  <String Name="SharePlatform_Content"  Text="我正在玩国内首款战棋策略手游：英雄之城2，让我们一起重温当年玩英雄无敌的岁月，快来加入我们吧！"/>
-  <String Name="WipeCancel_Content"  Text="你确定要终止扫荡吗？"/>
-  <String Name="Prompt_AddicitionPrevention" Text="尊敬的用户,经系统判定，您的账号为防沉迷游戏账号。您今天的累计在线时间为“{@0:小时}小时{@1:分钟}分钟”，{@2:不同提示内容}如若您是因为还未填写防沉迷信息资料而被纳入防沉迷系统请至www.woniu.com补填防沉迷资料。" />
-  <String Name="Anti_addiction1"  Text="目前处于健康游戏时间。"/>
-  <String Name="Anti_addiction3"  Text="请您下线休息，做适当身体活动。"/>
-  <String Name="Anti_addiction4"  Text="您已经进入疲劳游戏时间，您的游戏收益将降为正常值的50％，为了您的健康，请尽快下线休息，做适当身体活动，合理安排学习生活。"/>
-  <String Name="Anti_addiction5"  Text="您已进入不健康游戏时间，为了您的健康，请您立即下线休息。如不下线，您的身体将受到损害，您的收益已降为零，直到您的累计下线时间满5小时后，才能恢复正常。"/>
-  <String Name="Register_Agreement_Content" Text="第一部分 重要提示
-本《网络游戏最终用户使用许可协议》（以下简称'协议'）是用户（个人或单一实体，以下或称'用户'）与苏州蜗牛数字科技股份有限公司 （以下简称'蜗牛'、'运营商'）之间有关蜗牛旗下网络游戏（亦应包括该网络游戏之任何修改、更新、全部前期版本及后续版本及其附随的蜗牛下载器等软件， 以下简称'网络游戏'）使用的法律协议。
-1.协议内容
-1.1主要内容：
-第一部分重要提示；第二部分权利声明；第三部分必备条款；第四主要条款；第五部分用户守则；
-1.2变更内容：
-上述内容之全部，蜗牛保留根据运营需要进行更改的权利所有更改、更新后的内容将在蜗牛指定的异议期间结束后立即生效；
-1.3新增内容：
-蜗牛根据运营需要定期或不定期发布的其他规则，包括但不限于游戏论坛的论坛守则、行为规范、活动规则、定义解释等其他官方信息。
-请注意：鉴于用户使用网络游戏服务之习惯，用户有义务自使用蜗牛服务之日起每月自行主动对本最终用户使用许可协议之全部内容进行 重新阅读，鉴于上述约定，用户因自身怠于履行该等义务的，无权以未获知上述内容而对相关条款的法律效力提出异议。
-2.蜗牛的义务
-2.1法定的蜗牛采取合理的方式提请用户注意的义务将通过如下方式实现： 在本协议中蜗牛以明确的足以引 起用户注意的下划线、红色标记等合理方式提醒用户注意相关条款 （需要强调的是，还包括但不限于用户应特别 注意任何未明确标记的含有“不承担”、“免责”、“不得”“拒绝”等类似形式用语的条款）， 这些条款应在 中国法律所允许的范围内最大程度地适用于本协议。 除非用户接受本协议的全部条款，否则无权安装、复制、访 问蜗牛相关网站、充值、运行客户端软件或以其它方式使用网络游戏。
-2.2法定的蜗牛向用户说明这些条款的义务将通过如下方式实现： 用户如有任何需要说明条款的要求，立即 停止安装、使用游戏，并请自条款公布之日起30日内致电0512-67630383，否则视为蜗牛已履行说明义务。
-3.用户的权利
-对以上所述相关条款及本协议任何内容有异议时，用户有权利拒绝点击同意或在任何协议更新、变更、修改后30日内以致电或发送邮件形式向蜗牛表示异议。
-用户的以下任一行为将视为用户对协议完全的认可，本用户协议将立即生效并全面地对蜗牛及用户产生法律约束力：（1）在注册、下载、使用等任一环节点击“同意”；（2）以任何可能或已经与网络游戏发生交互的方式使用蜗牛提供的网络游戏产品及服务的；（3）未在协议、规则等更新、变更、修改后30日内以致电或发送邮件形式向蜗牛表示异议的。
-4.用户的认可
-鉴于蜗牛已依法履行了格式条款制订方的义务，用户以上行为将被视为且应当被视为用户已经完全注意并同 意了本协议所有条款尤其是提醒用户注意的条款的合法性及有效性，用户不应当以蜗牛未对格式条款以合理方式 提醒用户注意或未根据用户要求尽到说明义务为理由而声称或要求法院或其它任何第三方机构确认相关条款非法 或无效。
-5.未成年人注意条款
-未成年人应在法定监护人的陪同下审阅和接受本协议。对于未满十四周岁的未成年人，必须由其法定监护人以法定监护人的名义申请注册。未成年人用户应当在合理程度内使用“网络游戏”及进行网络游戏，蜗牛有权依法进行相关限制。
-第二部分 权利声明
-1．知识产权
-本产品及使用说明书均受版权法保护，所有程序及图文内容非经授权方及运营商书面许可，不得以任何方式做全部或局部复制、转载或修改。本产品及包装、手册上的所有相关产品名称、商标、品牌、画面均归授权方或蜗牛拥有，是属于其各自所有者的财产。
-网络游戏之全部内容（包括但不仅限于任何计算机代码、游戏角色、游戏角色名称、游戏角色资料信息、故事背景、情节语言、地名设置、任务设计、经济系统、交易系统、生产建设系统、社交系统、对抗功能、角色形象、声音效果、地图道具、动作呈现、团队系统、游戏概念、美术作品、音效、音乐、音像、文档以及游戏客户端和服务器软件）的知识产权归授权方所有，运营方基于授权而依法享有履行本协议之全部权利。
-2．游戏账号
-网络游戏用户账号的所有权归蜗牛所有，用户注册成功后获得的是网络游戏用户账号的使用权，相应地基于该游戏账号产生并储存于蜗牛数据库的任何数据信息（包括但不限于账号数据信息、角色数据信息等）的所有权均属于蜗牛。用户在完全遵守协议的前提下，在正常使用网络游戏的过程中对属于其用户账号的数据信息享有协议规定的使用权。
-3. 虚拟物品
-网络游戏产品和服务中的虚拟物品，包括但不限于元宝、金币、黄金、游戏币、虚拟装备、虚拟道具等，由蜗牛享有其所有权， 相应地基于该虚拟物品产生并储存于蜗牛数据库的任何数据信息（包括但不限于虚拟物品数据信息、等级物品数据信息等）的所有权均属于蜗牛。 用户在完全遵守协议的前提下，在正常使用网络游戏的过程中对属于其虚拟物品的数据信息享有协议规定的使用权。
-第三部分 必备条款
-1.账号注册
-1.1 用户承诺以其真实身份注册成为蜗牛的用户，并保证所提供的个人身份资料信息真实、完整、有效，依据法律规定和必备条款约定对所提供的信息承担相应的法律责任。
-1.2 用户以其真实身份注册成为蜗牛用户后，需要修改所提供的个人身份资料信息的，蜗牛应当及时、有效地为其提供该项服务。
-2.用户账号使用与保管
-2.1 根据必备条款的约定，蜗牛有权审查用户注册所提供的身份信息是否真实、有效，并应积极地采取技术与管理等合理措施保障用户账号的安全、有效；用户有义务妥善保管其账号及密码，并正确、安全地使用其账号及密码。任何一方未尽上述义务导致账号密码遗失、账号被盗等情形而给用户和他人的民事权利造成损害的，应当承担由此产生的法律责任。
-2.2用户对登录后所持账号产生的行为依法享有权利和承担责任。
-2.3 用户发现其账号或密码被他人非法使用或有使用异常的情况的，应及时根据蜗牛公布的处理方式通知蜗牛，并有权通知蜗牛采取措施暂停该账号的登录和使用。
-2.4 蜗牛根据用户的通知采取措施暂停用户账号的登录和使用的，蜗牛应当要求用户提供并核实与其注册身份信息相一致的个人有效身份信息。
-2.4.1 蜗牛核实用户所提供的个人有效身份信息与所注册的身份信息相一致的，应当及时采取措施暂停用户账号的登录和使用。
-2.4.2 蜗牛违反2.4.1款项的约定，未及时采取措施暂停用户账号的登录和使用，因此而给用户造成损失的，应当承担其相应的法律责任。
-2.4.3 用户没有提供其个人有效身份证件或者用户提供的个人有效身份证件与所注册的身份信息不一致的，蜗牛有权拒绝用户上述请求。
-2.5 用户为了维护其合法权益，向蜗牛提供与所注册的身份信息相一致的个人有效身份信息时，蜗牛应当为用户提供账号注册人证明、原始注册信息等必要的协助和支持，并根据需要向有关行政机关和司法机关提供相关证据信息资料。
-3.服务的中止与终止
-3.1用户有发布违法信息、严重违背社会公德、以及其他违反法律禁止性规定的行为，蜗牛应当立即终止对用户提供服务。
-3.2用户在接受蜗牛服务时实施不正当行为的，蜗牛有权终止对用户提供服务。该不正当行为的具体情形应当在本协议中有明确约定或属于蜗牛事先明确告知的应被终止服务的禁止性行为，否则，蜗牛不得终止对用户提供服务。
-3.3用户提供虚假注册身份信息，或实施违反本协议的行为，蜗牛有权中止对用户提供全部或部分服务；蜗牛采取中止措施应当通知用户并告知中止期间，中止期间应该是合理的，中止期间届满蜗牛应当及时恢复对用户的服务。
-3.4 蜗牛根据本条约定中止或终止对用户提供部分或全部服务的，蜗牛应负举证责任。
-4.用户信息保护
-4.1 蜗牛要求用户提供与其个人身份有关的信息资料时，应当事先以明确而易见的方式向用户公开其隐私权保护政策和个人信息利用政策，并采取必要措施保护用户的个人信息资料的安全。
-4.2未经用户许可蜗牛不得向任何第三方提供、公开或共享用户注册资料中的姓名、个人有效身份证件号码、联系方式、家庭住址等个人身份信息，但下列情况除外：
-4.2.1 用户或用户监护人授权蜗牛披露的；
-4.2.2 有关法律要求蜗牛披露的；
-4.2.3 司法机关或行政机关基于法定程序要求蜗牛提供的；
-4.2.4 蜗牛为了维护自己合法权益而向用户提起诉讼或者仲裁时；
-4.2.5 应用户监护人的合法要求而提供用户个人身份信息时。
-第四部分 主要条款
-1. 权利的许可
-1.1用户可在许可生效的时间内将网络游戏户端软件安装在自己使用的联网计算机上，并以客户端软件指定的方式运行本“网络游戏”的一份副本。其他任何形式的未经许可的安装、使用、访问、显示、运行以及转让，都将被视为对协议的违反。
-1.2依本协议规定，著作权人及运营商许可用户可以通过官方网站许可的方式获取仅授权本产品的客户端软件在一台计算机上使用。产品可以载入个人电脑或永久存取装置的方式使用。本产品可由一部个人电脑移转到另一部个人电脑使用，但不得同时存在于两部电脑中。依本协议约定移转给他人时，使用者载入个人电脑的部分应予以删除，不得留存使用。
-2. 账号的维护
-2.1 账号责任
-2.1.1若用户所提供的资料与事实不符或所提供的资料已变更而未更新或有任何误导之嫌导致蜗牛无法为用户提供或进一步提供服务，蜗牛不因此承担任何责任。
-2.1.2鉴于网络服务的特殊性，蜗牛无义务审核是否用户本人使用该组账号及密码，仅审核账号及密码是否与数据库中保存的一致，只要任何人输入的账号及密码与数据库中保存的一致，即可凭借该组账号及密码登陆游戏，所以即使用户认为其所有的账号登陆游戏的行为并非其本人所为，蜗牛将不承担因此而产生的任何责任。
-2.2 禁止转让
-网络游戏的用户账号的使用权属于最先注册人，任何用户不得以任何形式转让（包括但不限于买卖、赠与、互易、租赁、继承等）用户账号或密码。如果蜗牛发现使用者并非账号最先注册人，蜗牛可以不经通知该账户使用人而直接回收该账号，同时不承担任何由此产生的法律责任，用户违反本条款规定而遭致的任何损失均由用户自行承担。
-2.3 账号更新
-蜗牛在为用户提供相关服务的前提是用户能表明用户是账号的使用权人，这必须用户提供经蜗牛认可有效的相关信息（包括但不限于注册信息、历史密码等），如果用户没有牢记自己填写的注册资料及相关历史信息或未及时更新相关注册资料，用户的相关问题（包括但不限于密码找回等）将得不到解决，用户应当自行承担相应损失。
-3. 行为的禁止
-3.1 禁止用户进行以下侵害本网络游戏公平性的行为，包括但不限于：
-3.1.1 利用反向工程、编译或反向编译、反汇编等技术手段制作软件对游戏进行分析、修改、攻击，最终达到作弊的目的；
-3.1.2 使用任何外挂程序或游戏修改程序（本协议所称“外挂程序”是指独立于游戏软件之外的，能够在游戏运行的同时影响游戏操作的所有程序，包括但不限于模拟键盘鼠标操作、改变操作环境、修改数据等一切类型。如国家有管法律、法规及政府主管部门的规章或规范性文件规定的外挂定义与本协议有冲突，则以法律、法规、部门规章或规范性文件规定的为准），对本网络游戏软件进行还原工程、编译、译码或修改，包括但不限于修改本软件所使用的任何专有通讯协议、对动态随机存取内存（RAM）中资料进行修改或锁定；
-3.1.3 使用异常的方法登录游戏、使用网络加速器等外挂软件或机器人程式等恶意破坏服务设施、扰乱正常服务秩序的行为；
-3.1.4 制作、传播或使用外挂、封包、加速软件，及其它各种作弊程序，或组织、教唆他人使用此类软件程序，或销售此类软件程序而为私人或组织谋取经济利益；
-3.1.5 使用任何方式或方法，试图攻击提供游戏服务的相关服务器、路由器、交换机以及其他设备，以达到非法获得或修改未经授权的数据资料、影响正常游戏服务，以及其他危害性目的的任何行为；
-3.1.6 利用网络游戏系统可能存在的技术缺陷或漏洞而以各种形式为自己及他人牟利（包括但不限于复制游戏中的虚拟物品等）。
-3.2 禁止用户进行以下侵害本网络游戏合规性的行为，包括但不限于：
-3.2.1 违反宪法确定的基本原则的；
-3.2.2 危害国家统一、主权和领土完整的；
-3.2.3 泄露国家秘密、危害国家安全或者损害国家荣誉和利益的；
-3.2.4 煽动民族仇恨、民族歧视，破坏民族团结，或者侵害民族风俗、习惯的；
-3.2.5 宣扬邪教、迷信的；
-3.2.6 散布谣言，扰乱社会秩序，破坏社会稳定的；
-3.2.7 宣扬淫秽、色情、赌博、非法彩票、暴力，或者教唆犯罪的；
-3.2.8 侮辱、诽谤他人，侵害他人合法权益的；
-3.2.9 违背社会公德的；
-3.2.10 有法律、行政法规和国家规定禁止的其他内容的。
-3.3 禁止用户进行以下侵害本网络游戏安全性的行为，包括但不限于：
-3.3.1 以任何形式违反网络游戏管理规则或诚实信用原则，直接或间接采取组织、教唆、窃取、占有、使用、捡取、购买、转卖等手段侵犯任何第三方拥有使用权的账号、角色、虚拟货币、虚拟物品、虚拟道具等权益；
-3.3.2 以任何积极或消极的形式协助他人侵犯第三方权益的；
-3.4 禁止用户利用网络游戏进行与游戏无关的行为，包括但不限于：
-3.4.1 为任何非法目的及与蜗牛提供服务或产品未有直接关系而使用网络服务系统；包括但不限于买卖账号、角色、虚拟货币、虚拟道具、虚拟物品，宣传赌博、非法彩票等；
-3.4.2 未经蜗牛授权访问或试图访问和网络游戏及蜗牛提供的相关网络服务相关的任何帐户、计算机或网络；
-3.4.3 未经蜗牛授权利用网络游戏及蜗牛提供的相关网络服务以任何方式收集任何其它用户的信息，包括但不限于用户的个人身份信息和通讯信息；
-3.4.4 下载、安装或使用未经蜗牛授权开发并正式发布的其它任何由网络游戏衍生的软件；
-3.4.5 接收或下载由其他网络游戏用户传输的用户所知道或应当知道不能以此方式合法传播的任何材料；
-3.4.6 利用网络游戏及蜗牛提供的相关网络服务进行任何可能对互联网的正常运转造成不利影响的行为，包括但不限于以任何方式传输含有计算机病毒、破坏性程序的文件或其他任何可能对他人计算机或互联网的正常运转造成不利影响的软件或程序；
-3.4.7 利用网络游戏及蜗牛提供的相关网络服务传输任何骚扰性的、中伤他人的、辱骂性的、恐吓性的、庸俗淫秽的或其他任何非法的信息资料；
-3.4.8 利用网络游戏及蜗牛提供的相关网络服务进行任何不利于蜗牛的行为；
-3.4.9 就蜗牛及合作商业伙伴的服务、产品、业务咨询应采取相应机构提供的沟通渠道，在公众场合发布有关蜗牛及相关服务的负面宣传。
-3.5 禁止用户进行以下侵害本网络游戏知识产权权益的行为，包括但不限于：
-3.5.1复制、翻拷、传播和在网络上陈列本产品的程序、使用手册和其它图文音像资料的全部或部分内容。
-3.5.2 公开展示和播放本产品的全部或部分内容。
-3.5.3 出租本产品于他人。
-3.5.4 对本产品的程序、图像、动画和音乐进行还原、反编译、反汇编、剪辑、翻译和改编等任何修改行为。
-3.5.5 修改或遮盖本产品程序、图像、动画、包装和手册等内容上的产品名称、公司标志、版权信息等内容。
-3.5.6 用户不得对本网络游戏进行反向工程(Reverse Engineering)、反向编译(Decompile)或反汇编(Disassemble)等任何技术性的与合理使用游戏无关的行为。
-3.5.7 以本产品作为营业使用；
-3.5.8其它违反著作权法、计算机软件保护条例和相关法规的行为。
-4.信息的搜集
-4.1 用户同意在蜗牛与第三方合作向用户提供相关网络服务，且该第三方同意承担与蜗牛同等的保护用户隐私的责任的情况下，允许蜗牛将用户的注册资料等信息提供给该第三方。
-4.2 在不透露单个用户隐私资料的前提下，蜗牛有权对整个用户数据库进行技术分析并对已进行分析、整理后的用户数据库进行商业上的利用。尽管蜗牛对用户的隐私权保护做了极大的努力，但是仍然不能保证现有的安全技术措施使用户的技术信息等不受任何形式的损失。
-4.3 用户理解并同意，蜗牛有权利向用户搜集必要的数据，以了解用户需求，不断提升服务质量
-5. 信息的发送
-5.1 鉴于双方协议关系的达成，用户同意蜗牛有权自主决定定期或不定期的向用户的电子邮箱、手机号码等任何已知的信息媒介发送蜗牛判断为对向用户进一步提供服务有积极影响的信息。
-5.2 蜗牛的服务或产品上可能刊登商业广告、或其它活动促销的广告。这些内容系广告商或商品服务提供者所为，蜗牛仅提供刊登内容的媒介。用户通过蜗牛或其所链接的网站所购买的服务或商品，其交易行为仅存于用户与该商品或服务的提供者之间，与蜗牛无关，蜗牛不承担用户与该商品或服务的提供者之间所产生的任何法律责任
-6. 变更与终止
-6.1 用户在接受蜗牛服务时实施不正当行为的，蜗牛有权终止对用户提供服务，该不当行为包括但不限于违约、违法、违反公序良俗、侵犯蜗牛或任何第三方之权益等。
-6.2 发生下列情形之一时，蜗牛有权停止或中断网络游戏，并且不向任何人承担因此产生的任何责任：
-6.2.1 对于蜗牛的网络设备进行必要的保养及施工；
-6.2.2其它合作厂商或相关电信业者网络系统软硬件设备的故障、失灵、或人为操作的疏失而全部或一部分中断、暂时无法使用、迟延或因他人侵入蜗牛系统篡改或伪造变造资料等，造成网络游戏的停止或中断者；
-6.2.3 由于蜗牛所用的网络通信设备由于任何原因停止，无法提供服务时；
-6.2.4 由于不可抗力因素致使蜗牛无法提供网络游戏服务；
-6.2.5 在根据用户使用游戏时间和/或道具作为收费项目的情况下，用户连续180天没有上线游戏（包括但不限于虽然上线游戏但只在免费期内游戏或未有消耗），则自第180天当天的24时起，蜗牛有权采取措施取消该用户至最后一次游戏当日止账号上剩余的游戏时间和价值，被取消的游戏时间和价值将不予任何补偿。但如果用户在蜗牛取消上述游戏时间之日起的1个月内向其用户账号充值人民币30元以上，则该账号除拥有按照蜗牛业务公告规定等同于该面额的相应之游戏时间和价值外，蜗牛将另外赠送和上述取消措施中该用户被取消的游戏时间相等额的游戏时间或价值。
-6.2.6 用户连续360天没有上线游戏，则自第360天当天的24时起，蜗牛有权采取措施删除该用户账号在游戏数据库中的任何纪录（包括但不限于注册信息、角色信息、等级物品信息等）。
-6.2.7 在以用户购买虚拟道具的使用权或者以接受其他增值服务作为收费项目的情况下，如超出该虚拟道具的有效使用期限或增值服务的有效服务期限（不管用户是否已经实际使用或者享受服务），或者超出有效使用或服务次数，蜗牛均有权采取措施取消用户对上述虚拟道具的使用权或者取消继续提供增值服务。上述虚拟道具的使用权以及增值服务的具体收费标准均由蜗牛在其相关网站上颁布，用户有义务在选择前仔细阅读并确认理解，一旦用户选择购买相关虚拟道具使用权或者接受相关服务，则表明用户已经充分理解上述虚拟道具使用权或者相关增值服务的具体收费标准，并接受其价格。
-特别的，用户在此同意，任何标注为“永久性”、“长期性”“持续性”使用等类似描述的虚拟道具及其服务，其使用期限不得被理解、解释、推理为永远不会停止，应当被理解为其到期期限为蜗牛宣布停止网络游戏的运营之日，蜗牛将没有任何义务再继续提高任何后续相关服务，用户亦没有任何权利要求蜗牛继续提高该道具或服务或要求蜗牛以任何形式补偿、赔偿相关服务或道具。
-6.2.8 收费项目的改变是一种正常的商业行为，用户不得因为收费项目的改变而要求终止本协议。在蜗牛收费项目发生改变后，用户按照一种项目预先支付但尚未消费完毕的金额，蜗牛有权提供转换方式将上述金额转换成相应能够支付其他收费项目的金额，而用户不能因此而要求终止本协议或返还上述尚未消费完毕的金额。例如蜗牛原来采取根据用户使用游戏时间作为收费项目，而用户已经预先支付人民币35元购买120小时游戏时间，在用户实际使用60小时后，蜗牛改变收费项目为购买虚拟道具的使用权或者以接受其他增值服务，则蜗牛有权将剩余60小时所对应的对价人民币17.5元转换为能够购买相应金额的虚拟道具的使用权或者以接受其他增值服务的金额，用户对此无异议。
-6.3 任何时候（包括但不限于用户正在注册账号或已经在游戏中运行等），如蜗牛发现用户在游戏中注册或使用的账号、角色、行会等一切自定义名称与其他用户相同而导致无法识别，蜗牛有权要求用户修改上述名称，如用户在蜗牛要求的时限内未予修改，则蜗牛有权在用户自定义的名称后加注识别符号予以区别以确保游戏正常运行（例如用户希望或正在使用的角色名称为“潇洒”，但在同一组服务器中同样存在另外一个用户角色名为“潇洒”，则在用户不愿意修改名称的情况下，蜗牛有权不经用户同意的情况在用户名称后加注识别符号后成为“潇洒1”、“潇洒2”等），用户保证无条件同意上述修改。
-6.4 用户了解并同意，网络游戏作为一款网络游戏，必然有全面终止运营的情况发生，蜗牛在发生以下情况下会终止运营网络游戏（1）应政府机关的命令终止运营；（2）游戏软件本身的技术问题导致无法继续运营；（3）蜗牛决定停止运营。不管由于任何原因终止运营，蜗牛均会提前60日通知用户，用户应依照蜗牛指示采取相应措施自行处理游戏账号（包括注销或停止使用该账号）、游戏内虚拟物品等相关事宜。用户不得以任何原因要求蜗牛不得全面终止运营。
-7. 安全责任
-7.1用户同意使用蜗牛网络游戏软件网络游戏是出于用户个人意愿，用户完全凭借于自身的意愿与判断使用了蜗牛的产品和服务，蜗牛给了用户完全的缔约与否的选择权，基于此用户自负任何风险，用户应自行承担使用执行网络游戏所有的风险及因此可能致生的损害，包括但不限于其因执行网络游戏或自行由网络游戏官方网站下载游戏或资料图片而导致用户或其所使用的计算机系统损害，或发生任何资料的流失等、游戏账号、虚拟货币、虚拟道具的丢失或分散等，用户认可蜗牛已经为客户相关的信息数据的安全性依法完全履行了相应义务且蜗牛无须再履行任何证明义务，除非可证明的蜗牛过错引起了用户且同时亦造成了全部蜗牛用户的共同损失的发生，否则用户认可任何损失与蜗牛无关。
-7.2蜗牛对任何直接、间接、偶然、特殊及继起的损害不负责任，这些损害可能来自：不正当使用网络服务，非法使用网络服务或用户传送的信息有所变动、因违反本协议而承担违约责任等方面。用户明确同意其安装、复制、访问网站、充值、运行客户端软件或以其它方式使用“网络游戏”及/或接受蜗牛提供的相关服务所存在的风险将完全由其自己承担。因其安装、复制、访问网站、充值、运行客户端软件或以其它方式使用“网络游戏”及/或接受蜗牛提供的相关服务而产生的一切后果也由其自己承担，蜗牛对用户不承担任何责任。
-7.3 用户应就其在网络游戏的行为或活动自负责任，蜗牛仅提供网络游戏予用户自行执行或与其它用户依照游戏设定的方式进行竞赛或游戏。考虑到网络的复杂性和特殊性、虚拟物品与现实财产之间的交易存在巨大风险（包括但不限于虚拟物品因系复制物品而可被删除、国家法律对虚拟物品的价值认定存在空白等），蜗牛在此提醒用户须特别慎重对待网络游戏的行为或活动或交易，蜗牛申明对用户在网络游戏的行为或活动或交易不负任何责任。在任何情况下，用户不得以从其他用户处获得虚拟物品或货币所付出的真实货币或财物金额要求蜗牛赔偿。
-7.4 若用户发现其使用的账号或密码遭他人非法使用或有异常使用的情形，应立即通知蜗牛并寻求可能的帮助，但前提条件是用户有义务提交国家有权机关出具的明确要求蜗牛采取针对其它账号、角色、虚拟货币、虚拟道具、虚拟装备等进行限制、冻结、删除等任何权利限制的指示，否则鉴于是否用户本人使用其账号、用户权利要求是否正当等难于判断，蜗牛在无法确认时将有权拒绝用户相关帮助请求，对此用户同意认同蜗牛行为的合理性，放弃此情况下针对蜗牛的任何权利诉求，蜗牛亦无义务承担任何相关后续损失。
-7.5 若用户发现其使用的账号或密码遭他人非法使用或有异常使用的情形，有可能通知蜗牛并寻求可能的帮助，要求蜗牛采取针对任何用户的账号、角色、虚拟货币、虚拟道具、虚拟装备等进行限制、冻结、删除等任何权利限制，蜗牛基于正常运营之需，有权利根据用户或国家有权机关指示，对特定用户的相关权利进行限制、取消，对此权利受到影响的用户应当同意认同蜗牛行为的合理性，放弃此情况下针对蜗牛的任何权利诉求，蜗牛亦无义务承担任何相关后续损失，蜗牛可根据情况为用户之间的相关争议处理作出协助。
-7.6 拒绝提供担保。
-用户个人对网络服务的使用承担风险。蜗牛对以下事宜不作任何类型的担保，不论是明确的或隐含的：
-本协议项下的“网络游戏”及蜗牛提供的相关服务将符合用户的要求；
-本协议项下的“网络游戏”及蜗牛提供的相关服务将不受不可抗力、计算机病毒、黑客攻击、系统不稳定、用户所在位置、用户关机、电信部门原因及其他任何网络、技术、通信线路等外界或人为因素的影响；
-安装、复制、访问网站、充值、运行客户端软件或以其它方式使用“网络游戏”及/或接受蜗牛提供的相关服务与任何其他软件不存在任何冲突；
-通过蜗牛网站、游戏官方网站及其他相关网络上的链接和标签所指向的第三方的商业信誉及其提供服务的质量。
-7.7 链接
-蜗牛在其网络游戏官方网站的所有网页上所提供的所有链接，可能链接到其它个人、公司或组织的网站，提供该等网站的目的，是便利用户自行搜寻或取得信息，蜗牛对于被链接的个人、公司或组织的网站所提供的产品、服务或信息，不担保其真实性、完整性、实时性或可信度。蜗牛不承担用户与该等网站之间产生的任何法律责任。
-7.8 强制对战
-如果用户选择进入能够进行自由对战的服务器，视为用户同意在该游戏区中进行自由对战，并同意遵守自由对战的游戏规则。
-7.9 蜗牛下载器
-每个用户在安装网络游戏客户端时，一旦选择“使用下载器免维护自动更新功能”，即视为用户同意安装并使用蜗牛下载器，为用户提供免费增值服务，包括但不限于提供蜗牛其他游戏客户端、自动更新并安装网络游戏最新版本、广告促销信息。
-8. 违约责任
-8.1 用户同意保障和维护蜗牛及其他用户的利益，如因用户违反有关法律、法规或本协议项下的任何条款而给蜗牛造成损害，用户同意承担由此造成的损害赔偿责任，该等责任包括但不限于给蜗牛造成的任何直接或间接损失。
-8.2 因用户违反有关法律、法规或本协议项下的任何条款导致任何第三方向蜗牛主张任何索赔、要求或损失的，用户同意赔偿蜗牛由此产生的任何直接或间接损失。
-8.3因用户违反本协议约定之任意内容时，包括但不限于蜗牛通过内部的监测程序发现或经其他用户举报而发现用户有可能或已出现违约、违法、违反公序良俗、侵犯任何一方权益时，则蜗牛有权采取如下措施：包括但不限于限制用户账号和游戏中角色的登陆、限制用户在游戏中的活动、删除与账号或角色相关的虚拟货币及虚拟物品、删除用户的账号和要求用户赔偿因用户从事上述行为而给蜗牛造成的损失（包括但不限于人力成本损失、运营成本损失、商誉损失、维权损失等）、单方面解除本协议、要求用户支付违约金（违约金应当与用户账号和角色内的全部款项相等），用户在此明确同意承担上述违约责任。
-8.4 赔偿责任的排除及限制
-蜗牛对于用户使用网络游戏网络游戏或无法使用网络游戏所致生的任何直接、间接、衍生的损害或所失利益不负任何损害赔偿责任。若依法无法完全排除损害赔偿责任时，用户认可虚拟物品价值无法确定的虚拟性，并不得以账号或账号内虚拟物品或者用户使用蜗牛服务所投入的现金款项等作为赔偿标准，且在任何时候蜗牛应当承担的责任，均不得超过现存虚拟物品的实际价值，亦仅限于蜗牛过错引起的直接的金钱利益损失。
-9. 争议解决
-9.1 本协议的订立、履行、解释及争议的解决均应适用中国法律。
-9.2本协议的订立、履行、解释及争议的解决均应以蜗牛所提供之任何形式之电子数据、书面数据等相关内容为准，用户在此确认该等数据的准确性、有效性、合法性。
-9.3如各方就本协议内容或其执行发生任何争议，应尽量友好协商解决；协商不成时，任何一方均应提交苏州仲裁委员会，按照申请仲裁时该会现行有效的仲裁规则进行仲裁。仲裁的受理费用及处理费用将由提起仲裁一方独立全部承担。
-10. 通知和送达。本协议项下蜗牛的所有通知均可通过页面公告、电子邮件或常规的信件传送、页面弹窗等方式进行；该等通知以上述任何一种形式发送之日视为已送达用户。
-第五部分 用户守则
-请相信，因为用户违反下述守则而对用户的游戏角色采取限制措施，也是为了广大用户的最大利益。
-                                                                                                                                   ——网络游戏管理小组
-1. GM（系指游戏管理人员）对用户违规行为的基本处理方法的释义
-1.1关闭聊天功能：强制暂停用户角色的在线对话功能，使用户角色无法与其它用户对话，直到本次处罚到期或取消
-1.2强制离线：强制将用户账号注销，结束用户游戏程序的执行
-1.3监禁：强制将用户角色移置于独立不可出入的地图中直到本次处罚到期或取消
-1.4删除角色：强制删除用户的特定角色
-1.5删除游戏账号：强制删除用户游戏账号及其游戏权利
-2. 正确处理好用户和用户之间的关系
-2.1行为：辱骂、人身攻击其它用户，妨碍其他用户正常游戏。
-处罚措施：情节较轻者采取禁言，情节严重者监禁，再犯者暂停其账号及各项服务。
-2.2行为：不断吵闹、重复发言多次、不断打广告、恶意刷屏等侵犯大多数用户权益；恶意封堵狭窄的路口给其他用户造成行动不便，以及其他恶意连续骚扰或影响其它用户正常游戏，包括且不限于持续进行恶意PK行为者其它他人而影响他人进行游戏，不听劝阻。
-处罚措施：将被关闭聊天功能、监禁直至封账号。
-2.3行为：以骚扰其它用户为目的而持续进行恶意PK行为且劝阻不听者。
-处罚措施：强行退出游戏并暂时封账号。
-3. 正确处理用户和游戏本身的关系
-3.1行为：使用违反命名规则之角色名称：包括但不限于含有人身攻击、淫秽、辱骂、反动及其他危害本游戏形象、同GM服务角色名故意相似扰乱正常服务秩序以及国家利益和社会公德性质的文字。
-处罚措施：一经发现，立刻删除该角色，请用户谨慎选择自己的角色名！
-3.2行为：利用各种方式攻击或入侵游戏服务器，或使用异常的方法登录网络游戏服务。
-处罚措施：直接删除该用户账号，同时保留对此行为之一切法律追诉权。
-3.3行为：恶性破坏我们的服务设施，包括但不限于：利用编译或反编译程序修改游戏资料、使用异常的方法登录游戏、使用网络加速器等外挂软件或机器人程式等恶意破坏服务设施、扰乱正常服务秩序的行为。
-处罚措施：违反者将被取消继续进行游戏的权利。同时保留对此行为之一切法律追诉权
-3.4行为：利用系统的BUG、漏洞为自己及他人牟利。
-处罚措施：一经发现或经用户举报查证属实后，提出严厉警告；经警告后再犯者停止其账号
-3.5行为：利用游戏提供的功能进行非法实物交易等违反国家法律法规的行为。
-处罚措施：上述行为一经发现，立即注销账号，并交由国家有关机构处理。
-4. 正确处理用户和GM的关系：
-4.1行为：在游戏中无故呼叫管理员（GM），并且频繁地发骚扰信息给GM。
-处罚措施：处以该用户关闭聊天功能、监禁、暂停账号。
-4.2行为：不服从管理员安排、对管理员辱骂
-处罚措施：处以监禁、停止账号等处罚。
-4.3行为：在游戏中假冒GM或其他客户服务人员。
-处罚措施：给予严重警告并做注销角色处理，如果多次发现将注销该账号。
-5. 为了保证游戏公平性，“游戏名”管理将不会介入到任何用户之间纠纷中去。
-6. 每个用户均有请求游戏管理人员帮助的权利，但是，为了能够让更多的人获得帮助，每个用户应该自觉不与“游戏名”管理人员闲聊。“游戏名”管理人员有权利不回答与工作无关的闲聊话题。
-7. 每个用户均有监督“游戏名”管理人员的权利，如果用户发现游戏管理人员任何违规行为，均可以采用游戏提供的截图方式（保障图片真实性）获取现场，并将投诉内容通过email提交到tousu@snailgame.net，我们的纪律检查部门将会对该名游戏管理员进行检查。
-8. GM将有权立即暂停任何可能危害游戏系统的游戏账号的权利，所有GM都将严格按照中立和公正原则，不偏袒、不徇私，所有GM都将严格按照本守则的规定，考量实际违规情况，对用户的违规行为进行处罚。
-苏州蜗牛数字科技股份有限公司
-二零一二年二月十五日
-" />
+  <String Name="SportOfAward"  Text="This arena round ends at:"/>
+  <String Name="SportOfAward1"  Text="Rewards are being distributed. The next arena round starts at 20:10."/>
+  <String Name="Rank"  Text="Rank:"/>
+  <String Name="MyRank"  Text="My rank:"/>
+  <String Name="Challenge"  Text="Challenge"/>
+  <String Name="BeatBack"  Text="Retaliate"/>
+  <String Name="AdjustArmy"  Text="Adjust Army"/>
+  <String Name="BoolBuy"  Text="Spend              to reset the cooldown?"/>
+  <String Name="IsSure"  Text="Spend "/>
+  <String Name="GetOneTime"  Text=" diamonds to restore one attempt?"/>
+  <String Name="human"  Text="Human"/>
+  <String Name="spirit"  Text="Elf"/>
+  <String Name="ghost"  Text="Undead"/>
+  <String Name="brutal"  Text="Barbarian"/>
+  <String Name="near"  Text="Melee"/>
+  <String Name="far"  Text="Ranged"/>
+  <String Name="First"  Text="Tier 1"/>
+  <String Name="Second"  Text="Tier 2"/>
+  <String Name="Third"  Text="Tier 3"/>
+  <String Name="Fourth"  Text="Tier 4"/>
+  <String Name="Fifth"  Text="Tier 5"/>
+  <String Name="Sixth"  Text="Tier 6"/>
+  <String Name="YetHave"  Text="Owned"/>
+  <String Name="NoYetHave"  Text="Not owned"/>
+  <String Name="DareWin"  Text="The opponent has no troops. You win automatically!"/>
+  <String Name="Courage"  Text="Trial of Courage:"/>
+  <String Name="Faith"  Text="Trial of Faith:"/>
+  <String Name="Clean"  Text="Sweep"/>
+  <String Name="MopUp"  Text="Start Challenge"/>
+  <String Name="Cleaning"  Text="Sweeping..."/>
+  <String Name="SurPlusOfClean"  Text="Sweep attempts remaining:"/>
+  <String Name="SoulRock"  Text="Soul Stone"/>
+  <String Name="ArmyUnLock"  Text="Troop type locked. Obtain a "/>
+  <String Name="ArmyUnLock1"  Text=" Soul Stone to unlock it!"/>
+  <String Name="ArmyUnLock2"  Text="or"/>
+  <String Name="ArmyUnLock3"  Text="You received a "/>
+  <String Name="ArmyUnLock4"  Text=" Soul Stone and unlocked these troops!"/>
+  <String Name="SkillDes"  Text="Skill effect:"/>
+  <String Name="MopUpOfSweepTime"  Text=" Sweeping... Remaining: "/>
+  <String Name="MopUpOfTitle"  Text=" Congratulations! Sweep complete."/>
+  <String Name="TitleOfNobility"  Text="Title:"/>
+  <String Name="Reputation"  Text="Reputation"/>
+  <String Name="Experience"  Text="Experience"/>
+  <String Name="StartMopUp"  Text="Start Sweep"/>
+  <String Name="ReseleMopUp"  Text="Reset"/>
+  <String Name="CallArmNoYet"  Text="Congratulations! You summoned a new troop type: "/>
+  <String Name="CallArmYet0"  Text="Summoned again: "/>
+  <String Name="CallArmYet1"  Text="Troop capacity"/>
+  <String Name="ChallengeNum"  Text="Challenge attempts remaining:"/>
+  <String Name="ArmChooseTip"  Text="*Tap a troop type below to choose again."/>
+  <String Name="ArmAlreadyChoose"  Text="*Hold a troop icon on the left, then drag it here when it rises to increase its star level."/>
+  <String Name="BuyChallengeNumTip"  Text="Spend "/>
+  <String Name="BuyChallengeNumTip1"  Text=" diamonds to buy one challenge attempt?"/>
+  <String Name="BuyChallengeNumTip2"  Text=" diamonds to buy one challenge attempt?\nPurchases remaining: "/>
+  <String Name="BuyChallengeNumTip3"  Text=" diamonds to reset the cooldown?"/>
+  <String Name="IntoTryTowerOfCityLevel"  Text="Your city must reach level "/>
+  <String Name="IntoTryTowerOfCityLevel1"  Text=" to enter!"/>
+  <String Name="UnLockSkillTip"  Text="*Unlocks the breakthrough skill"/>
+  <String Name="StarLevel"  Text="Star level:"/>
+  <String Name="StarHP"  Text="HP:"/>
+  <String Name="StarAttack"  Text="Attack:"/>
+  <String Name="StarDefense"  Text="Defense:"/>
+  <String Name="StarCarry"  Text="Troop capacity:"/>
+  <String Name="StopNet"  Text="You were disconnected and the battle has ended automatically. Leave the battle and return to login?"/>
+  <String Name="CurServer"  Text="Current server:"/>
+  <String Name="GameSetLabel"  Text="Settings"/>
+  <String Name="GameSetMusic"  Text="Music"/>
+  <String Name="MusicEffect"  Text="Sound Effects"/>
+  <String Name="ChangeUser"  Text="Switch Account"/>
+  <String Name="FlexibleNotice"  Text="Redeem Gift"/>
+  <String Name="GameHelp"  Text="Game Help"/>
+  <String Name="VersionLog"  Text="Customer Support"/>
+  <String Name="BackToLogin"  Text="Return to the login screen?"/>
+  <String Name="SoulNumGreaterThan"  Text="Your Soul Stones are almost at their limit. Use some soon!"/>
+  <String Name="EnsureEnhance"  Text="Next level: {@0:description}. Upgrade?"/>
+  <String Name="SharePlatform_Title"  Text="Hero City 2"/>
+  <String Name="SharePlatform_Content"  Text="I'm playing Hero City 2, a tactical strategy game for mobile! Relive the days of Heroes of Might and Magic with us. Join the adventure!"/>
+  <String Name="WipeCancel_Content"  Text="Stop sweeping?"/>
+  <String Name="Prompt_AddicitionPrevention" Text="Your account is subject to playtime restrictions. Your total playtime today is {@0:hours} hours and {@1:minutes} minutes. {@2:notice} If this restriction is due to missing identity information, complete your details at www.woniu.com." />
+  <String Name="Anti_addiction1"  Text="You are currently within the recommended playtime limit."/>
+  <String Name="Anti_addiction3"  Text="Please log out, rest, and get some exercise."/>
+  <String Name="Anti_addiction4"  Text="You have exceeded the recommended playtime. Your game rewards are reduced to 50%. For your health, log out and rest, get some exercise, and balance play with study and daily life."/>
+  <String Name="Anti_addiction5"  Text="You have exceeded the healthy playtime limit. Please log out and rest immediately. Your game rewards are reduced to zero until you have spent a total of 5 hours offline."/>
+  <String Name="Register_Agreement_Content" Text="PART ONE: IMPORTANT NOTICE This Online Game End User License Agreement (the Agreement) is a legal agreement between the user, whether an individual or a single entity, and Suzhou Snail Digital Technology Co., Ltd. (Snail or the Operator), concerning use of Snail's online game. The Online Game includes modifications, updates, all previous and subsequent versions, and accompanying software such as the Snail Downloader. 1. Contents of the Agreement 1.1 Principal contents: Part One, Important Notice; Part Two, Statement of Rights; Part Three, Mandatory Terms; Part Four, Principal Terms; and Part Five, User Rules. 1.2 Changes: Snail reserves the right to change any of these contents for operational reasons. Changes and updates take effect immediately after the objection period specified by Snail ends. 1.3 Additional terms: Snail may periodically or otherwise publish additional rules for operational purposes, including forum rules, codes of conduct, event rules, definitions, explanations, and other official information. Users must, on their own initiative, reread the entire Agreement each month from the date they begin using Snail's services. A user who neglects this obligation may not challenge the legal effect of a provision on the ground that the user did not know about it. 2. Snail's obligations 2.1 Snail draws attention to relevant terms through clear, reasonable means, including underlining and red highlighting. Users should also pay particular attention to unmarked terms containing expressions such as no liability, exemption, prohibition, or refusal. These terms apply to the greatest extent permitted by Chinese law. Unless the user accepts every term, the user has no right to install, copy, access related Snail websites, make payments, run the client, or otherwise use the Online Game. 2.2 A user who needs an explanation of any term must stop installing or using the game immediately and call 0512-67630383 within 30 days of the term's publication. Otherwise, Snail is deemed to have fulfilled its duty to explain. 3. Users' rights A user who objects to any part of the Agreement may refuse to accept it, or notify Snail by telephone or email within 30 days of an update, change, or amendment. Any of the following constitutes full acceptance and makes the Agreement immediately binding on both parties: (1) selecting Agree during registration, download, use, or another step; (2) using Snail's Online Game products or services in a way that interacts or may interact with the game; or (3) failing to notify Snail of an objection by telephone or email within 30 days of an update, change, or amendment to the Agreement or rules. 4. User acknowledgment As Snail has fulfilled its obligations as the drafter of standard terms, the above conduct means that the user has noticed and accepted the legality and validity of every term, particularly those highlighted for attention. The user may not claim, or ask a court or another third party to declare, that a term is unlawful or invalid because Snail allegedly failed to draw reasonable attention to it or explain it on request. 5. Minors Minors must review and accept this Agreement together with their legal guardians. A minor under fourteen must be registered by the legal guardian in the guardian's name. Minors must use and play the Online Game reasonably, and Snail may impose restrictions as required by law. PART TWO: STATEMENT OF RIGHTS 1. Intellectual property This product and its manual are protected by copyright law. No program, text, or graphic may be copied, reproduced, or modified in whole or in part without written permission from the licensor and Operator. Product names, trademarks, brands, and images on the product, packaging, and manuals belong to the licensor, Snail, or their respective owners. Intellectual property in all Online Game content, including code, characters, character names and information, background stories, dialogue, locations, quests, economic and trading systems, production and construction systems, social and competitive functions, character images, sound effects, maps and items, animations, teams, concepts, artwork, music, audiovisual material, documents, and client and server software, belongs to the licensor. The Operator is authorized to exercise the rights required to perform this Agreement. 2. Game accounts Snail owns Online Game accounts. Registration grants the user a right to use an account, not ownership. Snail also owns all resulting data stored in its databases, including account and character data. A user who complies fully with this Agreement may use the data associated with the account as provided by the Agreement during normal gameplay. 3. Virtual items Snail owns virtual items supplied through its game products and services, including ingots, gold, currencies, equipment, and other items, together with all resulting database information, including virtual-item and level-related data. A fully compliant user may use the associated virtual-item data as provided by this Agreement during normal gameplay. PART THREE: MANDATORY TERMS 1. Account registration 1.1 Users promise to register under their true identities and to provide truthful, complete, and valid identity information. Users bear the corresponding legal responsibility for the information under the law and these mandatory terms. 1.2 If a user registered under a true identity needs to amend identity information, Snail must provide an effective and timely means to do so. 2. Account use and security 2.1 Snail may check whether registration identity information is truthful and valid, and must actively adopt reasonable technical and administrative measures to protect account security and validity. Users must safeguard their accounts and passwords and use them correctly and securely. A party whose failure to fulfill these obligations causes password loss, account theft, or harm to the civil rights of the user or others bears the resulting legal responsibility. 2.2 Users enjoy the rights and bear the legal responsibility arising from actions performed through their logged-in accounts. 2.3 Users who discover illegal or abnormal use of their accounts or passwords must promptly notify Snail through its published procedures and may request suspension of account login and use. 2.4 When suspending an account following such notice, Snail must request and verify valid identity information matching the registered identity. 2.4.1 Once matching valid identity information is verified, Snail must promptly suspend login and use. 2.4.2 If Snail breaches clause 2.4.1 by failing to suspend promptly and thereby causes loss, it bears the corresponding legal responsibility. 2.4.3 If the user fails to provide valid identity documents, or the documents do not match the registered identity, Snail may refuse the request. 2.5 When a user supplies matching valid identity information to protect lawful rights, Snail must provide necessary assistance, including proof of account registration and original registration information, and must provide relevant evidence to administrative or judicial authorities as required. 3. Suspension and termination of service 3.1 Snail must terminate service immediately if a user publishes unlawful information, seriously violates public morality, or engages in other legally prohibited conduct. 3.2 Snail may terminate service for improper conduct while receiving its services. Such conduct must be expressly identified in this Agreement or previously and clearly notified as conduct requiring termination; otherwise Snail may not terminate service on that basis. 3.3 Snail may suspend some or all services for false registration identity information or breach of this Agreement. Snail must notify the user of the suspension and its reasonable duration, and promptly restore service when that period expires. 3.4 Snail bears the burden of proving grounds for a suspension or termination under this section. 4. Protection of user information 4.1 Before collecting personal identity information, Snail must clearly and conspicuously publish its privacy and personal-information-use policies and take necessary measures to safeguard that information. 4.2 Without the user's consent, Snail may not provide, publish, or share with a third party the user's registered name, valid identity document number, contact details, home address, or other identity information, except: 4.2.1 with authorization from the user or guardian; 4.2.2 as required by law; 4.2.3 when judicial or administrative authorities require it through legal procedures; 4.2.4 when Snail brings litigation or arbitration against the user to protect its lawful rights; or 4.2.5 in response to a lawful request from the user's guardian. PART FOUR: PRINCIPAL TERMS 1. License 1.1 During the license period, the user may install the client on an internet-connected computer the user uses and run one copy of the Online Game in the manner specified by the client. Any other unauthorized installation, use, access, display, operation, or transfer breaches this Agreement. 1.2 The copyright holder and Operator authorize the user to obtain the client through officially approved methods for use on one computer. The product may be loaded onto a personal computer or permanent storage device and moved between computers, but may not exist on two computers at once. When transferred to another person as permitted by the Agreement, the transferring user's installed copy must be deleted and may not be retained. 2. Account maintenance 2.1 Account responsibility 2.1.1 Snail is not responsible if inaccurate, outdated, or misleading information prevents it from providing or continuing service. 2.1.2 Because of the nature of network services, Snail only checks whether an entered account and password match its database, and need not verify whether the person entering them is the account holder. Anyone entering matching credentials can log in. Snail is not responsible for resulting loss even if the user claims the login was performed by someone else. 2.2 No transfer The account-use right belongs to the original registrant. Users must not transfer accounts or passwords by sale, gift, barter, lease, inheritance, or any other means. If Snail discovers that the user is not the original registrant, it may reclaim the account without notice and without resulting liability. The user bears losses caused by breach of this clause. 2.3 Account updates To receive account-related assistance, users must establish their right to use the account through information accepted by Snail, including registration information and previous passwords. Forgotten registration or historical information, or failure to update registration details, may prevent resolution of issues such as password recovery. The user bears the resulting loss. 3. Prohibited conduct 3.1 Users must not undermine game fairness, including: 3.1.1 using reverse engineering, compilation, decompilation, disassembly, or similar techniques to analyze, modify, or attack the game for cheating; 3.1.2 using cheats or game-modification programs to reverse engineer, compile, decode, or modify the game, its proprietary communication protocols, or data in random-access memory. A cheat is any program independent of the game that affects gameplay while it runs, including simulated keyboard or mouse input, altered operating environments, and modified data. Where applicable laws or official regulations define cheats differently, those legal definitions prevail; 3.1.3 using abnormal login methods, network accelerators, bots, or other tools to damage service facilities or disrupt normal service; 3.1.4 creating, distributing, using, organizing, encouraging, or selling cheats, packet tools, acceleration tools, or other cheating programs for private or organizational financial gain; 3.1.5 attempting to attack game servers, routers, switches, or other equipment to obtain or modify unauthorized data, disrupt service, or cause other harm; or 3.1.6 exploiting possible technical defects or vulnerabilities, including duplication of virtual items, for anyone's benefit. 3.2 Users must not engage in noncompliant conduct, including: 3.2.1 violating fundamental constitutional principles; 3.2.2 endangering national unity, sovereignty, or territorial integrity; 3.2.3 disclosing state secrets, endangering national security, or damaging national honor or interests; 3.2.4 inciting ethnic hatred or discrimination, undermining ethnic solidarity, or infringing ethnic customs; 3.2.5 promoting cults or superstition; 3.2.6 spreading rumors, disrupting public order, or undermining social stability; 3.2.7 promoting obscenity, pornography, gambling, illegal lotteries, violence, or crime; 3.2.8 insulting or defaming others or infringing their lawful rights; 3.2.9 violating public morality; or 3.2.10 publishing other content prohibited by law, administrative regulation, or national rules. 3.3 Users must not undermine game security, including: 3.3.1 violating game-management rules or good faith by directly or indirectly organizing, encouraging, stealing, possessing, using, collecting, buying, or reselling accounts, characters, virtual currency, items, or equipment in which another party holds use rights; or 3.3.2 actively or passively assisting infringement of another party's rights. 3.4 Users must not use the game for unrelated activities, including: 3.4.1 using network services for unlawful purposes or purposes unrelated to Snail's products and services, including account, character, currency, equipment, or item trading, or promotion of gambling or illegal lotteries; 3.4.2 accessing or attempting to access any related account, computer, or network without Snail's authorization; 3.4.3 collecting another user's identity, contact, or other information without authorization; 3.4.4 downloading, installing, or using unofficial derivative software not developed and formally released with Snail's authorization; 3.4.5 receiving or downloading material from another game user that the user knows or should know cannot lawfully be distributed in that manner; 3.4.6 transmitting computer viruses, destructive software, or other files or programs that may harm another computer or the normal operation of the internet; 3.4.7 transmitting harassing, defamatory, abusive, threatening, vulgar, obscene, or other unlawful information; 3.4.8 taking any action detrimental to Snail; or 3.4.9 using public venues to publish negative publicity about Snail or its related services rather than using the appropriate communication channels for inquiries about Snail or its commercial partners' products, services, and business. 3.5 Users must not infringe game intellectual property, including: 3.5.1 copying, reproducing, distributing, or displaying online any part of the programs, manuals, text, graphics, audio, or video; 3.5.2 publicly displaying or playing any part of the product; 3.5.3 renting the product to others; 3.5.4 reverse engineering, decompiling, disassembling, editing, translating, adapting, or otherwise modifying its programs, images, animation, or music; 3.5.5 modifying or obscuring product names, company logos, copyright information, or similar information on programs, images, animation, packaging, or manuals; 3.5.6 performing reverse engineering, decompilation, disassembly, or other technical activities unrelated to reasonable gameplay; 3.5.7 using the product commercially; or 3.5.8 otherwise violating copyright law, software-protection regulations, or related law. 4. Collection of information 4.1 Where Snail cooperates with a third party to provide services and that party accepts privacy obligations equivalent to Snail's, users permit Snail to provide registration and related information to that party. 4.2 Snail may technically analyze the overall user database and commercially use analyzed and organized data without revealing individual private information. Despite efforts to protect privacy, existing security technology cannot guarantee against every loss of technical information. 4.3 Users agree that Snail may collect necessary data to understand user needs and improve service quality. 5. Communications 5.1 By entering this Agreement, users agree that Snail may send information it considers helpful for further service, periodically or otherwise, through known channels including email and mobile numbers. 5.2 Services and products may carry commercial advertisements or promotional notices supplied by advertisers or merchants. Snail only provides the publishing medium. Purchases through Snail or linked websites are transactions solely between the user and the supplier; Snail bears no legal responsibility for those transactions. 6. Changes and termination 6.1 Snail may terminate service for improper conduct, including breach of contract, unlawful conduct, violations of public order or morality, or infringement of Snail's or another party's rights. 6.2 Snail may stop or interrupt the Online Game without liability in any of the following circumstances: 6.2.1 necessary maintenance or construction involving Snail's network equipment; 6.2.2 hardware or software faults, failures, or human error in partner or telecommunications networks, or unauthorized intrusion that tampers with, fabricates, or alters data, causing interruption, delay, or unavailability; 6.2.3 communication equipment used by Snail stops operating for any reason; 6.2.4 force majeure prevents service; 6.2.5 where charges are based on playtime or items, the user does not log in for 180 consecutive days, including use only during free periods or without consumption. From 24:00 on day 180, Snail may cancel unused game time and value remaining as of the last day played without compensation. However, if the user adds more than RMB 30 to the account within 1 month after cancellation, Snail will grant, in addition to the normal purchased time or value, a gift equal to the cancelled time or value; 6.2.6 the user does not log in for 360 consecutive days. From 24:00 on day 360, Snail may delete all account records, including registration, character, level, and item information; 6.2.7 where charges purchase virtual-item use rights or value-added services, the applicable duration or usage count expires, whether or not the user has actually used the item or service. Snail may cancel the use right or discontinue the service. Prices and terms are published on Snail's related websites. Users must read and understand them before purchasing; a purchase confirms acceptance. Descriptions such as permanent, long-term, or continuous do not mean service will never end. Their term ends when Snail announces termination of the Online Game. Snail need not provide later services or compensate the user for the item or service; or 6.2.8 charge categories change in the ordinary course of business. Users may not terminate the Agreement solely because of such a change. Snail may convert an unused prepaid balance into a balance usable for another charge category without providing a refund or permitting termination. For example, if RMB 35 bought 120 hours of playtime, the user used 60 hours, and charging changed to items or value-added services, Snail may convert the remaining 60 hours, worth RMB 17.5, to an equivalent item or service balance. The user accepts this arrangement. 6.3 If identical custom account, character, guild, or other names make users indistinguishable, Snail may require a name change at any time. If the user does not comply within the stated period, Snail may add identifying symbols without consent to maintain operation. For example, two characters named Stylish may become Stylish1 and Stylish2. The user agrees unconditionally to such changes. 6.4 Users acknowledge that all online games eventually cease operation. Snail may terminate operation following (1) a government order; (2) technical problems preventing further operation; or (3) its own decision. Whatever the reason, Snail will give 60 days' notice. Users must follow its instructions to deal with accounts, including cancellation or discontinued use, virtual items, and related matters. Users may not require Snail to continue operating for any reason. 7. Security and liability 7.1 Users choose to use the game by their own will and judgment and may freely choose whether to enter this Agreement. Users therefore bear the risks of use and resulting harm, including computer damage, data loss, or loss or dispersal of accounts, virtual currency, or items caused by running the game or downloading games, information, or images from its official website. Users acknowledge that Snail has fulfilled its legal duties concerning data security without further proof. Unless proven fault by Snail causes a loss to the user that is also suffered by all Snail users, users acknowledge that their losses are unrelated to Snail. 7.2 Snail is not liable for direct, indirect, incidental, special, or consequential damage arising from improper or unlawful use of services, changes to transmitted information, breach of this Agreement, or similar causes. Users expressly accept all risks and consequences of installing, copying, visiting websites, making payments, running the client, or otherwise using the game or related services. 7.3 Users are responsible for their own in-game conduct, activities, and transactions. Snail provides the game for users to play or compete under its rules. Online transactions between virtual items and real property carry significant risks, including deletion of duplicated items and uncertainty in legal recognition of virtual-item value. Users must exercise particular care. Snail disclaims liability for those activities and transactions. Users may not claim compensation based on real money or property paid to another user for virtual items or currency. 7.4 Users discovering illegal or abnormal account use should notify Snail immediately and seek assistance. Before Snail restricts, freezes, or deletes another account, character, currency, equipment, or item, the requesting user must submit an explicit instruction from a competent authority requiring that action. Because account ownership and the legitimacy of requests may be difficult to establish, Snail may refuse assistance when uncertain. Users accept that refusal, waive related claims against Snail in those circumstances, and acknowledge that Snail need not bear resulting subsequent losses. 7.5 Users may report suspected illegal or abnormal use and request restrictions, freezing, or deletion affecting any user's account, characters, currency, items, or equipment. For normal operation, Snail may restrict or cancel particular user rights following instructions from users or competent authorities. Affected users accept the reasonableness of such action, waive related claims against Snail, and acknowledge that Snail need not bear resulting subsequent losses. Snail may assist in resolving disputes between users. 7.6 No warranties Users use network services at their own risk. Snail gives no express or implied warranty that the game or services meet user requirements; remain unaffected by force majeure, viruses, hacking, instability, location, power-off, telecommunications issues, technical or communication-line problems, or other outside or human factors; do not conflict with other software; or that third parties reached through links on Snail or related websites have a particular reputation or service quality. 7.7 Links Links from official game websites may lead to individuals', companies', or organizations' websites for convenient information access. Snail does not warrant the truth, completeness, timeliness, or reliability of their products, services, or information and assumes no legal responsibility arising between users and those websites. 7.8 Unrestricted combat Entering a server with unrestricted player combat constitutes acceptance of such combat and its rules in that game region. 7.9 Snail Downloader Selecting the Downloader's automatic-update option during installation constitutes consent to install and use the Snail Downloader and its free value-added services, including other Snail game clients, automatic updates and installation of the latest game version, and promotional advertising. 8. Breach of Agreement 8.1 Users agree to protect Snail's and other users' interests. A user whose breach of law, regulation, or this Agreement harms Snail must compensate resulting direct and indirect losses. 8.2 If such a breach leads a third party to bring a claim, demand, or loss against Snail, the user must compensate Snail's resulting direct and indirect losses. 8.3 If internal monitoring or user reports indicate an actual or possible breach, unlawful conduct, violation of public order or morality, or infringement of anyone's rights, Snail may restrict account or character login or activities; delete related virtual currency and items; delete accounts; demand compensation, including staffing, operational, reputation, and enforcement costs; terminate the Agreement unilaterally; and require a contractual penalty equal to all funds in the user's account and characters. Users expressly accept this liability. 8.4 Exclusion and limitation of compensation Snail is not liable for direct, indirect, consequential, or lost-profit damage arising from use or inability to use the game. Where liability cannot lawfully be excluded, users acknowledge the uncertain value of virtual items. The account, its contents, or the user's cash spending may not be used as the measure of compensation. Any liability is limited to the actual value of existing virtual items and to direct monetary loss caused by Snail's fault. 9. Disputes 9.1 Chinese law governs formation, performance, interpretation, and dispute resolution. 9.2 Relevant electronic, written, and other data provided by Snail forms the basis for those matters. Users acknowledge its accuracy, validity, and legality. 9.3 The parties should seek amicable resolution. If unsuccessful, either party shall submit the dispute to the Suzhou Arbitration Commission under its rules effective when arbitration is requested. The party initiating arbitration bears all acceptance and processing fees. 10. Notices and delivery Snail may give notices through website announcements, email, ordinary mail, or pop-up windows. A notice is deemed delivered on the day it is sent by any of those means. PART FIVE: USER RULES Restrictions for violations of these rules protect the interests of all users. - Online Game Management Team 1. Definitions of basic GM enforcement measures 1.1 Mute: suspend the character's online chat with other users until the penalty expires or is cancelled. 1.2 Forced logout: disconnect the account and end the user's game session. 1.3 Imprisonment: move the character to an isolated map that cannot be entered or left until the penalty expires or is cancelled. 1.4 Character deletion: permanently remove the specified character. 1.5 Account deletion: permanently remove the game account and its game rights. 2. Relations between users 2.1 Conduct: insulting or personally attacking other users and interfering with normal play. Penalties: a mute for minor cases, imprisonment for serious cases, and account and service suspension for repeat offenses. 2.2 Conduct: disruptive noise, repeated messages, advertisements, flooding, maliciously blocking narrow routes, persistent harassment, repeated malicious player-killing that interferes with play, or similar conduct despite warnings. Penalties: muting, imprisonment, or account suspension. 2.3 Conduct: persistent malicious player-killing intended to harass others despite warnings. Penalties: forced logout and temporary account suspension. 3. Relations between users and the game 3.1 Conduct: using names that violate naming rules, including abusive, obscene, insulting, politically prohibited, or other wording harmful to the game's reputation, public morality, or national interests, or names deliberately resembling GM service characters to disrupt support. Penalty: immediate character deletion. Choose names carefully. 3.2 Conduct: attacking or intruding into game servers or using abnormal login methods. Penalty: account deletion, with all legal rights reserved. 3.3 Conduct: malicious damage to service facilities, including compiled or decompiled modifications to game data, abnormal login, accelerators, cheats, or bots that damage facilities or disrupt service. Penalty: loss of the right to continue playing, with all legal rights reserved. 3.4 Conduct: exploiting bugs or vulnerabilities for anyone's benefit. Penalties: a severe warning after verification, followed by account suspension for repeat offenses. 3.5 Conduct: using game functions for unlawful real-world trading or other violations of national law. Penalties: immediate account cancellation and referral to the authorities. 4. Relations between users and GMs 4.1 Conduct: repeatedly contacting GMs without reason or sending harassing messages. Penalties: muting, imprisonment, or account suspension. 4.2 Conduct: refusing GM instructions or insulting GMs. Penalties: imprisonment or account suspension. 4.3 Conduct: impersonating a GM or support employee. Penalties: a severe warning and character cancellation, with account cancellation for repeated offenses. 5. To maintain fairness, the GameName management team does not intervene in disputes between users. 6. Every user may ask game management for help. To allow more users to receive assistance, users should avoid idle conversation with staff. Staff may decline unrelated conversation. 7. Every user may monitor staff conduct. If a staff member violates rules, preserve authentic screenshots and email a complaint to tousu@snailgame.net. The disciplinary department will investigate. 8. GMs may immediately suspend accounts that may endanger the game system. They must act neutrally, fairly, without favoritism, and in strict accordance with these rules, considering the actual violation when imposing penalties. Suzhou Snail Digital Technology Co., Ltd. The fifteenth of February, two thousand and twelve." />
 </Language>

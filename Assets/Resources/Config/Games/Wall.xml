@@ -1,2 +1,8 @@
-﻿<?xml version="1.0" encoding="UTF-8"?><!--[字段批注]
-字段：No (编号)  字段：Name (名称)  字段：FullState (完整状态文件)  字段：CollapseState (倒塌状态文件)  [结束批注]--><Wall><Property No="11" Name="箭塔" FullState="FULL_wall_12" CollapseState="wall_12" /> <Property No="12" Name="城墙" FullState="FULL_wall_13" CollapseState="wall_13" /> <Property No="13" Name="城墙" FullState="FULL_wall_13" CollapseState="wall_13" /> <Property No="14" Name="城门" FullState="FULL_wall_14" CollapseState="wall_14" /> <Property No="15" Name="城门" FullState="FULL_wall_14" CollapseState="wall_14" /> <Property No="16" Name="城墙" FullState="FULL_wall_15" CollapseState="wall_15" /> <Property No="17" Name="城墙" FullState="FULL_wall_15" CollapseState="wall_15" /> <Property No="18" Name="箭塔" FullState="FULL_wall_16" CollapseState="wall_16" /> <Property No="19" Name="投石车" FullState="Catapult" CollapseState="Catapult" /> </Wall>
+﻿<?xml version="1.0" encoding="UTF-8"?><!--[Note to Fields]
+
+Field: No (number)
+Fields: Name
+Field: Fullstate (complete status file)
+Field: Collapsestate (Crash Status File)
+
+[Conclusion comment]--><Wall><Property No="11" Name="Arrow Tower" FullState="FULL_wall_12" CollapseState="wall_12" /> <Property No="12" Name="City Wall" FullState="FULL_wall_13" CollapseState="wall_13" /> <Property No="13" Name="City Wall" FullState="FULL_wall_13" CollapseState="wall_13" /> <Property No="14" Name="City Gate" FullState="FULL_wall_14" CollapseState="wall_14" /> <Property No="15" Name="City Gate" FullState="FULL_wall_14" CollapseState="wall_14" /> <Property No="16" Name="City Wall" FullState="FULL_wall_15" CollapseState="wall_15" /> <Property No="17" Name="City Wall" FullState="FULL_wall_15" CollapseState="wall_15" /> <Property No="18" Name="Arrow Tower" FullState="FULL_wall_16" CollapseState="wall_16" /> <Property No="19" Name="Catapult" FullState="Catapult" CollapseState="Catapult" /> </Wall>

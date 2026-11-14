@@ -64,5 +64,12 @@
     "Build Server.xml uses the local gate 127.0.0.1:9090. A client on another host needs a reachable server profile.",
     "The final code/wall Windows development siege ended in normal defeat; earlier victory/reward scenarios are recorded separately. The bounded Linux chapter-one battle session establishes lighting/startup, not a completed battle or normal shutdown."
   ],
-  "implementation_history": "Verification/status-before-final-signoff-20261112.json"
+  "implementation_history": "Verification/status-before-final-signoff-20261112.json",
+  "english_localization": {
+    "date": "2026-11-14",
+    "complete_within_documented_scope": true,
+    "acceptance": "Verification/english-release-acceptance-20261114.json",
+    "built_target": "StandaloneLinux64/Development",
+    "android_conversion_started": false
+  }
 }

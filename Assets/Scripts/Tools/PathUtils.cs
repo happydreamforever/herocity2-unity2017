@@ -92,13 +92,13 @@ public class PathUtils
     public static void FindPath(string mapId, int startX, int startZ, int endX, int endZ, out List<Step> steps)
     {
         steps = FindPath(mapId, startX, startZ, endX, endZ);
-        Debug.Log("找到路咯~~~喵喵喵，成功咯");
+        Debug.Log("Path found successfully.");
     }
 
     public static void FindPath(string mapId, int startX, int startZ, int endX, int endZ, out List<Step> steps, AutoResetEvent autoEvent)
     {
         steps = FindPath(mapId, startX, startZ, endX, endZ);
-        Debug.Log("找到路咯~~~喵喵喵，成功咯");
+        Debug.Log("Path found successfully.");
         autoEvent.Set();
     }
 

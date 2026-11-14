@@ -46,6 +46,8 @@ public class CreactRoleControl : MonoBehaviour , EventManager.EventProcessInterf
         phyleChoiceParent = transform.Find("castleStyle").gameObject;
         roleSex = RoleSexType.male;
         phyleChoice = PhyleChoiceType.renlei;
+        transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().preserveUserText = true;
+        transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().MarkAsChanged();
         transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().text = RandomRoleName();
         //nan = transform.FindChild("sex/nan").gameObject;
         //nv = transform.FindChild("sex/nv").gameObject;
@@ -318,6 +320,8 @@ public class CreactRoleControl : MonoBehaviour , EventManager.EventProcessInterf
     private void changeRoleSex()
     {
         updatePanel();
+        transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().preserveUserText = true;
+        transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().MarkAsChanged();
         transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().text = RandomRoleName();
     }
     private bool CanCreateRole = true;
@@ -374,6 +378,8 @@ public class CreactRoleControl : MonoBehaviour , EventManager.EventProcessInterf
                 }
                 break;
             case "shaiziBtn"://筛子
+                transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().preserveUserText = true;
+                transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().MarkAsChanged();
                 transform.Find("name/Input/Label").gameObject.GetComponent<UILabel>().text = RandomRoleName();
                 break;
             case "okBtn"://发送创建人物信息

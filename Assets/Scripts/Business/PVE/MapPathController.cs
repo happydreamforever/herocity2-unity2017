@@ -96,7 +96,7 @@ public class MapPathController : MonoBehaviour {
             //
             this._moveNeedAction = this._dotsNumber * XMLManager.baseInfo.GetBaseInfo().ConsumeMove;//增加每个移动点消耗行动力点数
             this._dotsLeft = this._dotsNumber;
-            Debug.Log("初始的this._dotsLeft = " + this._dotsLeft);
+            Debug.Log("Initial this._dotsLeft = " + this._dotsLeft);
             float num2 = this._dottedPathLength - (this._dotsNumber * this.dotStride);
             float num3 = num2 / ((float)this._dotsNumber);
             float num4 = this.dotStride + num3;

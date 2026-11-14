@@ -1,0 +1,87 @@
+English UI artwork localization
+================================
+
+Chinese captions embedded in atlases and standalone diagrams are localized at
+runtime, preserving exact sprite IDs and keeping the original source raster art.
+EnglishSpriteLabels.json contains reviewed normalized text rectangles and English
+captions. Text-only sprites use English typography. Compound artwork is captured
+from the original OnFill quads, with only reviewed text rectangles geometrically
+removed. This guarantees Chinese texels cannot render over neutral patches when
+legacy NGUI batches draw calls by material. All surrounding icons, borders and
+illustrations retain their original UVs and color. Short captions fit one line.
+Text-animation frames keep their original identifiers/timing, including faint
+frames OCR could not read. Their Chinese glyph artwork is replaced by English
+labels; the original glyph-specific glow/fade artwork is not reconstructed.
+
+The runtime hooks in UISprite/UITexture create child labels and mask quads with
+no colliders or event handlers. An inverse-scale container lets NGUI wrap text in
+pixels while original widgets, parent sibling indices, transforms and alpha remain
+owned by the game. Exact text dictionary lookups do not alter unknown strings.
+Password, player-input and chat exclusions are handled by the UILabel/UIInput
+integration. Asset names, atlas entries, font resources and network IDs stay stable.
+
+Evidence:
+  Verification/english-ui-art-coverage-20261114.json
+  Localization/en/ui-assets-review.json
+  Localization/en/ui-inventory.json
+  Localization/en/ui-ocr-refined.json
+  Localization/en/ui-assets.json
+  Localization/en/ui-texture-translations.json
+
+Optional maintenance tools (gameplay does not depend on Python or OCR):
+  inventory_english_ui.py: source atlas/serialized label inventory, local OCR
+  refine_english_ui_ocr.py: recognition-only batching of individual sprite crops
+  build_english_ui_resource.py: reviewed mappings to the runtime JSON resource
+Run these from the repository root with a Python environment providing Pillow,
+PyYAML, NumPy and rapidocr-onnxruntime. All OCR runs locally; no game images are
+uploaded. Preserve exact string sprite names: YAML's generic integer conversion
+must not normalize frame names such as 0_00007 into numeric values.
+
+Coverage includes the 62 source atlases and seventeen standalone textures with
+recognized/reviewed Chinese, including the logo, loading art, tutorial diagrams
+and unlock notices. OCR is an inventory aid, not proof of every pixel or every
+native-only texture. Check actual login/city/map/battle screenshots and remaining
+screens when assessing complete visual coverage. Historical Chinese source and
+provenance entries remain in translation maps deliberately.
+
+World-space city captions
+-------------------------
+City building captions are separate MeshRenderer objects, not NGUI sprites.
+EnglishCityBuildingLabels installs six replacements for Town Hall, War Academy,
+Research Center, Arena, Trial Tower and Magic Tower across the four city styles.
+Only dedicated nameplate renderers are disabled; building art, collider objects,
+active/unlock state and original transform identities are preserved. Camera-facing
+TextMesh children fit the original world-space mesh bounds with a black shadow.
+Persisted player names remain user identity and are not rewritten by localization.
+
+Rendered-layout evidence
+-------------------------
+The first private player screenshot exposed that material batching could draw
+original Chinese above a depth-based mask. That candidate remains failed evidence.
+The retained-art geometry cutout and one-line short-caption fitting supersede that
+renderer. The final private Linux player passed review of all six loading
+backgrounds, server/login, city and hero menu. See
+Verification/english-release-acceptance-20261114.json for exact screenshots, hashes
+and limitations; this does not claim exhaustive late-game layout acceptance.
+
+Dedicated loading title coverage
+---------------------------------
+The login logo and loading title are different textures. The loading title is
+Assets/Resources/Panel/loadingAsset/loading-logo.png, referenced by LoadingPanel's
+title UITexture. It now has a text-only English replacement; the independent battle
+background illustrations are preserved. The generator consumes curated game-data.json
+and includes Resources/Panel images in future OCR maintenance inventories.
+
+Loading background and standalone variant coverage
+---------------------------------------------------
+All six randomly selected LoadingPanel backgrounds were visually reviewed and
+locally OCR-scanned. loading, loading_01, loading_04 and loading_05 contain artwork
+only. loading_02 and loading_03 contain seven reviewed unit/skill regions each.
+The English descriptions preserve the ranged-damage bonuses (50% and 30%),
+paralysis immunity, and 2% attack-damage increase per moved tile for the rest of
+the battle. Their original image files remain byte-identical. See
+Localization/en/loading-background-reviewed.json and loading-background-ocr.json.
+Standalone UITexture variants of the Unit Star Upgrade, Summon Units and Rewards
+headers have separate texture-name mappings; atlas sprite mappings alone do not
+cover these components. Their reviewed regions are stored in
+Localization/en/ui-standalone-reviewed.json and consumed by the generator.

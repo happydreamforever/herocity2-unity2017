@@ -342,6 +342,8 @@ public class NewRankingControl : MonoBehaviour, EventManager.EventProcessInterfa
     {
         if (roleCapacity == null)
             initRoleLabel();
+        roleName.preserveUserText = true;
+        roleName.MarkAsChanged();
         roleName.text = RoleInfo.roleName;
         roleTitle.text = XMLManager.Titles.GetTitleInfo(RoleInfo.title).Name;
         //if (RoleInfo.roleSex == 0)

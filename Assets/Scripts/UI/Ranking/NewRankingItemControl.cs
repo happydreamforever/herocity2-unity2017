@@ -234,6 +234,8 @@ public class NewRankingItemControl : MonoBehaviour {
         position.z = z;
         child.Find("icon/roleIcon").localPosition = position;
         child.Find("labels/roleCapacity").GetComponent<UILabel>().text = title.getFightValue().ToString();
+        child.Find("labels/roleName").GetComponent<UILabel>().preserveUserText = true;
+        child.Find("labels/roleName").GetComponent<UILabel>().MarkAsChanged();
         child.Find("labels/roleName").GetComponent<UILabel>().text = title.getName();
         if (XMLManager.Titles.GetTitleInfo(title.getTitle()) != null)
             child.Find("labels/roleTitle").GetComponent<UILabel>().text = XMLManager.Titles.GetTitleInfo(title.getTitle()).Name;

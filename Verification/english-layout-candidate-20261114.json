@@ -1,0 +1,24 @@
+{
+  "session": "/home/dev/codes/coh/migration-runtime/english-layout-smoke-20261114",
+  "passed": false,
+  "normal_login_passed": true,
+  "restored_resources": [
+    59174,
+    50005,
+    49865,
+    48256
+  ],
+  "user_input_unchanged": true,
+  "password_masked": true,
+  "visual_issues": [
+    "Chinese glyphs could render over separate image masks due to legacy per-material draw calls",
+    "Several captions wrapped inside words",
+    "City building-name textures outside NGUI overlay path require coverage"
+  ],
+  "evidence": [
+    "english-loading-check.png",
+    "english-login-form.png",
+    "english-city-check.png"
+  ],
+  "status": "Failed visual candidate retained; fixes pending final build and retest."
+}

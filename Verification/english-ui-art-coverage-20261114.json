@@ -1,0 +1,489 @@
+{
+  "passed": true,
+  "atlas_inventory": 62,
+  "serialized_chinese_label_sources": 387,
+  "reviewed_sprite_rows": 288,
+  "standalone_texture_rows": 17,
+  "english_text_regions": 364,
+  "safe_sprite_fallback_rows": 246,
+  "additional_faint_animation_frames": 19,
+  "duplicate_runtime_keys": 0,
+  "chinese_target_strings": 0,
+  "missing_english_translations": 0,
+  "source_raster_files_checked": 82,
+  "source_raster_files_unchanged": true,
+  "source_art_checks": [
+    {
+      "path": "Assets/Resources/Panel/DownLoadAsset/DownLoadAtlas.png",
+      "git_blob": "15bcd78b9b24f3aceca95f8defac95c67e2621c6",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/LoadAssetAtlas.png",
+      "git_blob": "fb4c186729876a0e8cdec5aaa305c3c5417f7d20",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/Chat/ChatAtlas.png",
+      "git_blob": "c9ba932701df16020d6611494675c615776ad209",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.png",
+      "git_blob": "4c36ff12bf7ffd13ca8b05f564bf36497f77a112",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/Guide/GuideOtherAtlas.png",
+      "git_blob": "31ec80a0fce5c6b16d3dcc7dff68627286336dbf",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/KinghtUp/KinghtUpAtlas.png",
+      "git_blob": "c1a56bb0e0189fa6a4af2dea2a9756b3d0e7582e",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "git_blob": "fcbf51b9623f0d1adfde81853f27641b0f172f5a",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/NewWorldMap/NewWorldAtlas.png",
+      "git_blob": "e8900bb361ecf493ff9baea82eb95b8264305cf8",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/NewWorldMap/NewWorldMinMapAtlas.png",
+      "git_blob": "8af3bf6000e8af6f2ec7e203ae4a26e16d897106",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/ScientificCenter/ScientificCenter.png",
+      "git_blob": "8fba66ccc660982d607c2103bbea7ff89e037623",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/Skill/MagicSkillAtlas.png",
+      "git_blob": "d9eaa519c9281669d20af9ed07ee45f75ae741b3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/armtofuseandmagictower/ArmToFuseAtlas.png",
+      "git_blob": "e57ad0e036ea3a81ebb27f85765393b4ebbb06ec",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/army/Army.png",
+      "git_blob": "926422aa6f642b698dde2bc6b5f3bfae1a0ada9f",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/arrangArmy/ArrangAtlas.png",
+      "git_blob": "ba199505cef9268569be05dcf90393ea42327822",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/backpack/Backpack.png",
+      "git_blob": "60d22732b9108692ef2e1077daa3ce599d2ce6c7",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/battle/BattleAtlas.png",
+      "git_blob": "c56f725b435fbbeaa9c6f0038fb0a87d0e7679e0",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/battle/BattleRoundAtlas.png",
+      "git_blob": "1a3b655d7d4c407c7a5805d4b6f228839a2d50a3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/battleFinish/BattleFinish.png",
+      "git_blob": "f283a8f505f952cc48c323bf1fc1de0d32321649",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/battleFinish/BattleFinishOtherAtlas.png",
+      "git_blob": "8764544d8a3d79f744d93ac3ac8bffe41d0c3a1e",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/city/CityAtlas.png",
+      "git_blob": "2959b4b7289305e425eef665b461255b054ccf99",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/city/Numbers.png",
+      "git_blob": "cc7e8f88773b6f74d8298574836f1649b7ee4261",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/city/zhangjiekaiqiAtlas.png",
+      "git_blob": "2ea32774ef9a2fa75f6f55821d641cbc27cb4516",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "git_blob": "b65dcd3c1aa968800cb000fbddd43c9da67099c5",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleOtherAtlas.png",
+      "git_blob": "8a20be4ffa6fbc7bc5f475dffc67fb72e995e9db",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/effectAtlas/HeroLevelUpEffect.png",
+      "git_blob": "162540ce930da46b95033dbf8ad3d53b4e502380",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/effectAtlas/KnightUpEffect.png",
+      "git_blob": "a7bf24012759093ca3f1f16fd91f8b84656a6804",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/effectAtlas/MissionCompleteEffect.png",
+      "git_blob": "5202c751027f28b9212fcbf10c9253ebdbeb0b78",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/equipEnhance/EquipEnhance.png",
+      "git_blob": "fa33a151a8a3b433c0d267395450d1aef2d1e12d",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/figthLevel/FightLevelAtlas.png",
+      "git_blob": "722edfc0057041475c037dc4300b256574fb11e4",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/gift/Gift.png",
+      "git_blob": "7b284524b19a3c0e3b8f1393841058e1a7773443",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/hero/HeroHalfImage.png",
+      "git_blob": "cb1a0e63b9ba3ed4296d2abe0fc4cd005028d668",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/hero/HeroTower.png",
+      "git_blob": "6d1e963f7fcdc510297071f5063a416884b4dce5",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/hero/hero.png",
+      "git_blob": "b49470b0717025a899b10e427bc0444ebdf1d177",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/login/LoginScreenAtlas.png",
+      "git_blob": "35e1229f5658e037912bd35358d34eb489c43601",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/login/hero_login04.png",
+      "git_blob": "df1c34273fac460c36cc4274024a8fff23f7febd",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/mineCompete/MineCompete.png",
+      "git_blob": "67c7421f346088a56bf823c18ece913b45995378",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/mission/mission.png",
+      "git_blob": "75a390f0050fcfbb7c7ac285504f8c0963186595",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/other/OtherAtlas.png",
+      "git_blob": "5db02e61c5fef6c5663f2c4d1b5668c279b5a8f6",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/publicAtlas/PublicAtlas.png",
+      "git_blob": "81515419d0bf304563b21c520e338c1d1c4ac7a8",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/publicAtlas/PublicSceneAtlas.png",
+      "git_blob": "511daf472cb4d926592fc6c2817e8902c1f67430",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dBuilding/Atlas/2d_building_atlas.png",
+      "git_blob": "b57bd7d639d715158525662d236fdf108a9b9dc0",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210009/210009_Atlas.png",
+      "git_blob": "4227b6714570f75e8100e43bb5318bdb9ce56472",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210010/210010_Atlas.png",
+      "git_blob": "83d70b98d97afe6fc28f418c3407df19c5595b4a",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210011/210011_Atlas.png",
+      "git_blob": "72ef9509b4e4143bff47720b427d225d13fbabf2",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.png",
+      "git_blob": "918d43b26bc428fc217af1ebacf22a33140e3c89",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210013/210013_Atlas.png",
+      "git_blob": "eedd00bd58ca9fe923dbca6aa7c2f2c295ee1d5c",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.png",
+      "git_blob": "5ea35c775282a0a2a59908b09b7f3d957fd9290f",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210015/210015_Atlas.png",
+      "git_blob": "bf6a15fde1b82a2b5e6de006ecf4c4835cdbb797",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.png",
+      "git_blob": "41c7900fc7e1f8e75595bc7955f745c9821f5df3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210017/210017_Atlas.png",
+      "git_blob": "f9166390ca02fcda23ba1217cd86d748182a8feb",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210018/210018_Atlas.png",
+      "git_blob": "36e2d51712c9456d299651e3ea78fe894b42d67a",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dOther/Atlas/2d_PVE_Other_Atlas.png",
+      "git_blob": "9581ebc476fcc8249e518b004e1f9fe88f583d7f",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dOther/Atlas/PVETip.png",
+      "git_blob": "08e505436400f54df38c3540f041e35700463fbd",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dOther/Atlas/PVEWord.png",
+      "git_blob": "db76d5e713639c540426f70999ea5f35209117e5",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dSource/HeroEffect.png",
+      "git_blob": "10607b928407bc5747c08f3410f20325c7b04923",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dSource/MonsterEffect.png",
+      "git_blob": "863bf0e1625f060f9d52f809578f0f8dd58f2feb",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/2dSource/ResourceEffect.png",
+      "git_blob": "6e9ae196828a6fc84684e0977d6bdaafbdfde591",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/pveMaps/talk/PVETalk.png",
+      "git_blob": "63950eade3a41bf8930c61b1bff362d455f3cda1",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/rank/RankAtlas.png",
+      "git_blob": "fb6a17c0afef8f5d7cb3a1fe959c524004821ab9",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/register/User_Register_Atlas.png",
+      "git_blob": "ea26f8911f089bdf43bc3725ae86f534e0393729",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+      "git_blob": "5f963cf122dd20e59931a557ecd632b4f3c6aeff",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/warcollege/WarCollegeAtlas.png",
+      "git_blob": "467d1eba49128ba02dde0a1f8456d46ea5eeb104",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/hero_qiyueshangcheng.png",
+      "git_blob": "866f46e4662bc38240f558c7151b988d31c33672",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/hero_shangcheng_01.png",
+      "git_blob": "267dc52789a36d3f6cf5d232b55359847dad7492",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/hero_xinshouyindao_07.png",
+      "git_blob": "14d765941ed3e6a54bceb29b328191e5c5e36956",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/hero_xinshouyindao_08.png",
+      "git_blob": "2de1aa6818694af2fb571fc9c6367330ea3a34b8",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/hero_xinshouyindao_09.png",
+      "git_blob": "326d38dc8ed83cc177786efb77276f97f105cabf",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/hero_xinshouyindao_10.png",
+      "git_blob": "1c1f88de5cd816b1891136a04bdff4c6b802a9c6",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/hero_xinshouyindao_11.png",
+      "git_blob": "b4a7f74dd1147686ca069873b80c424bd020d41d",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/jingjichangkaiqi.png",
+      "git_blob": "8e7196f8742b77a1631b8753c74ec1149fa6a0e3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/shiliantakaiqi.png",
+      "git_blob": "95481d06f3012379b6245150e336b423ac8f6f3d",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Texture/showPic.jpg",
+      "git_blob": "f616a4714bb2294959e2b543e58433007764e1fd",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/loading-logo.png",
+      "git_blob": "252a040a8259bd2e1cf7a2241d2bc3210595b1d3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/loading.PNG",
+      "git_blob": "7f49f713d85f3253fc9ff1be22d90d59596c419f",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/loading_01.png",
+      "git_blob": "22d048674553eaf27ee985f09876735a3ca0e0c2",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/loading_02.png",
+      "git_blob": "8c005b6f437c5936a032b5d05365efce9b1d47b0",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/loading_03.png",
+      "git_blob": "c4adbc6b015dc6525cb2bcaf749ebfc2f3a91d91",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/loading_04.png",
+      "git_blob": "09ecaa864625fe65dd293443b9a433ffe5c64da3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/Panel/loadingAsset/loading_05.png",
+      "git_blob": "3956c841403b29b1cadb38dd49ca5afbd257f854",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongshengxing_up_04.png",
+      "git_blob": "0bc49a787a9d39fc56df130d4adf0ea9171b3536",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongzhaohuan_up_06.png",
+      "git_blob": "6404722aa7ed6a0bfdef15d541e9ac1b14219a30",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Resources/UI/Atlas/battleFinish/hero_zhanqianjiesunui_11.png",
+      "git_blob": "4023192e14f9aab5064aa1f4fbddc8df99b93299",
+      "unchanged": true
+    }
+  ],
+  "runtime_data": "Assets/Resources/Localization/EnglishSpriteLabels.json",
+  "review_provenance": "Localization/en/ui-assets-review.json",
+  "scope": "Localized game UI labels and reviewed text regions in 62 source atlases and 17 standalone textures. All six LoadingPanel background variants were visually reviewed and locally OCR-scanned; four contain artwork only. OCR is an inventory aid; rendered screenshots remain the visual acceptance gate.",
+  "rendering": "All localized original widget meshes are suppressed. Compound artwork is captured from the original OnFill quads and copied with reviewed text rectangles geometrically removed; neutral background quads are cosmetic, not the mechanism hiding original Chinese. Text-only glyph sprites use English labels. Short captions are one-line fitted; long captions wrap inside original bounds.",
+  "normalized_region_bounds_valid": true,
+  "outside_widget_regions": 0,
+  "reviewed_pve_names_pinned": true,
+  "pve_name_provenance": "Localization/en/pve-sprite-source-names.json",
+  "rendered_layout_verified": true,
+  "render_fix_pending_visual_retest": false,
+  "initial_render_failure": "/home/dev/codes/coh/migration-runtime/english-layout-smoke-20261114/english-loading-check.png",
+  "world_city_captions": {
+    "dedicated_objects_per_style": 6,
+    "styles": 4,
+    "captions": [
+      "Town Hall",
+      "War Academy",
+      "Research Center",
+      "Arena",
+      "Trial Tower",
+      "Magic Tower"
+    ],
+    "replacement": "Dedicated caption renderers only are disabled; camera-facing English TextMesh children fit original mesh bounds. Building art and interaction colliders unchanged."
+  },
+  "standalone_logo_text_only": true,
+  "opaque_logo_mask_removed": true,
+  "dedicated_loading_logo": {
+    "texture": "loading-logo",
+    "source": "Assets/Resources/Panel/loadingAsset/loading-logo.png",
+    "mode": "English typography only; original logo suppressed, surrounding separately-rendered battle artwork untouched",
+    "target": "Hero City II",
+    "rendered_retest_pending": true
+  },
+  "loading_backgrounds": {
+    "variants_reviewed": 6,
+    "artwork_only": [
+      "loading",
+      "loading_01",
+      "loading_04",
+      "loading_05"
+    ],
+    "text_variants": [
+      "loading_02",
+      "loading_03"
+    ],
+    "english_regions": 14,
+    "reviewed_descriptions": "Ghost Knight: +50% damage to ranged units, immune to paralysis. Wolf Rider: +30% attack damage to ranged units, +2% attack damage per moved tile for the rest of the battle.",
+    "review_provenance": "Localization/en/loading-background-reviewed.json",
+    "rendered_retest_pending": true
+  },
+  "standalone_texture_aliases": {
+    "reviewed_sources": 3,
+    "source": "Localization/en/ui-standalone-reviewed.json",
+    "captions": [
+      "Unit Star Upgrade",
+      "Summon Units",
+      "Rewards"
+    ],
+    "compound_panel_art_preserved": true
+  },
+  "rendered_layout_scope": "Focused 1100x700 Linux Development player review of all six loading backgrounds, server/login, city and hero menu. Not exhaustive late-game screen coverage.",
+  "rendered_layout_evidence": "Verification/english-release-acceptance-20261114.json"
+}

@@ -363,9 +363,9 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
         }
 
         child.name = type2Target.name;
-        Debug.Log("需要超链接的父物体的对象：" + type2Target + "位置为：" + type2Target.transform.lossyScale);
-        Debug.Log("嫁接过来的子对象:" + child + "位置为：" + child.transform.lossyScale);
-        Debug.Log("需要嫁接到的父物体的游戏对象 : " + parent + "位置为：" + parent.transform.lossyScale);
+        Debug.Log("Hyperlink parent object: " + type2Target + "Position: " + type2Target.transform.lossyScale);
+        Debug.Log("Attached child object: " + child + "Position: " + child.transform.lossyScale);
+        Debug.Log("Target parent game object: " + parent + "Position: " + parent.transform.lossyScale);
         //if (child.name == "311001")//特殊处理背包
         //    Destroy(child.GetComponent<UIBackpackItem>());
         if(child.GetComponent<UIBackpackItem>() != null)
@@ -1001,7 +1001,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
     /// </summary>
     public void SendMessage()
     {
-        Debug.Log("当前引导号：" + mGuideNo);
+        Debug.Log("Current guide ID: " + mGuideNo);
         NewFishGuideReq req = new NewFishGuideReq();
         req.setStep(int.Parse(mGuideNo));
         req.setSkipFlag(0);

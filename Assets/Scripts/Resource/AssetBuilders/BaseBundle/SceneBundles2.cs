@@ -45,7 +45,7 @@ public class SceneBundles2 : BaseBundles
 
     public override UnityEngine.Object _build()
     {
-        throw new InvalidOperationException("使用 LoadLevel");
+        throw new InvalidOperationException("Using LoadLevel");
     }
 
     protected override bool CheckDone()

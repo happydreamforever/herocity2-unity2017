@@ -194,7 +194,7 @@ public class NetConnect
         Debugging.Log("socket err");
 
         this._isTryConnecting = false;
-        this._clientRpc.state.ErrMsg = "网络错误:连接已断开。";
+        this._clientRpc.state.ErrMsg = "Network error: disconnected.";
         this._clientRpc.state.ConnState = -1;
         if (this._isConn)
         {

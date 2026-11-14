@@ -10,13 +10,13 @@ public class PVETalkControl : MonoBehaviour {
         if (mInstance == null)
         {
             mInstance = UnityEngine.Object.FindObjectOfType(typeof(PVETalkControl)) as PVETalkControl;
-            Debug.Log("已经有了哦对话panel");
+            Debug.Log("Dialogue panel already exists.");
         }
         if (mInstance == null)
         {
            GUIManager.Instance.AddUIView(UIConfig.PVETalkPanel);
            mInstance = GUIManager.Instance.GetUIView(UIConfig.PVETalkPanel).GetComponent<PVETalkControl>();
-           Debug.Log("加上panel！重新加的 ");
+           Debug.Log("Recreating dialogue panel. ");
         }
         return mInstance;
     }
@@ -75,6 +75,8 @@ public class PVETalkControl : MonoBehaviour {
         Debug.Log("talkNo = " + talkNo);
         talkQueue = new Queue<PveTalkInfo>(XMLManager.PVETalk.GetNPCTalkListByNo(talkNo));
         StartCoroutine(LoadAndSetHeroImage(HeroListManager.mHeroList[0].HalfImage));
+        heroName.preserveUserText = true;
+        heroName.MarkAsChanged();
         heroName.text = RoleInfo.roleName;
         ShowTalk();
     }

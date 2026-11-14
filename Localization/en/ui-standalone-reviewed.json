@@ -1,0 +1,53 @@
+{
+  "scope": "Standalone UITexture sources that also have atlas sprite variants. Exact texture-name aliases are required because these panels do not use UISprite. Compound artwork is preserved outside reviewed text rectangles.",
+  "textures": [
+    {
+      "texture": "hero_bingzhongshengxing_up_04",
+      "image": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongshengxing_up_04.png",
+      "width": 280,
+      "height": 460,
+      "regions": [
+        {
+          "source": "兵种升星",
+          "target": "Unit Star Upgrade",
+          "x": 0.22857142857142856,
+          "y": 0.0391304347826087,
+          "width": 0.5535714285714286,
+          "height": 0.09130434782608696
+        }
+      ]
+    },
+    {
+      "texture": "hero_bingzhongzhaohuan_up_06",
+      "image": "Assets/Resources/UI/Atlas/armtofuseandmagictower/hero_bingzhongzhaohuan_up_06.png",
+      "width": 280,
+      "height": 460,
+      "regions": [
+        {
+          "source": "兵种召唤",
+          "target": "Summon Units",
+          "x": 0.22857142857142856,
+          "y": 0.041304347826086954,
+          "width": 0.5535714285714286,
+          "height": 0.09130434782608696
+        }
+      ]
+    },
+    {
+      "texture": "hero_zhanqianjiesunui_11",
+      "image": "Assets/Resources/UI/Atlas/battleFinish/hero_zhanqianjiesunui_11.png",
+      "width": 164,
+      "height": 53,
+      "regions": [
+        {
+          "source": "获得奖励",
+          "target": "Rewards",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        }
+      ]
+    }
+  ]
+}

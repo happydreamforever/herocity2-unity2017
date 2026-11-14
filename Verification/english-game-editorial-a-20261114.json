@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "scope": "Model-assisted manual English editorial review of game-editorial-input rows 0..406; no claim of professional human linguistic certification or exhaustive in-game context QA.",
+  "reviewed": 407,
+  "changed_from_machine_draft": 404,
+  "all_assigned_sources_covered": true,
+  "missing_sources": 0,
+  "unexpected_sources": 0,
+  "chinese_targets": 0,
+  "empty_targets": 0,
+  "numeric_token_errors": 0,
+  "format_or_color_errors": 0,
+  "newline_errors": 0,
+  "numbers_formats_colors_newlines_preserved": true,
+  "Assets_changed": false,
+  "map": "Localization/en/game-editorial-a.json",
+  "input": "Localization/en/game-editorial-input.json",
+  "input_sha256": "1e0488ca698730a76e6502bfebbce706850e48dd7e0d93e62b9e769b1e6bd480",
+  "map_sha256": "e36d94590752e2d784259741c0992d07d99c7c708a14075297cc8f830a5e21b7",
+  "reviewed_entries_match_integrated_game_dictionary": true,
+  "integrated_entry_mismatches": 0,
+  "terminology": {
+    "world": "Entagri",
+    "elven_kingdom": "Hasaland",
+    "human_queen": "Elia",
+    "alliance": "Alliance of Light",
+    "capital": "Sevis",
+    "map_room": "Map Room"
+  }
+}

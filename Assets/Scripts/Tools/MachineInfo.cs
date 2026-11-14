@@ -75,14 +75,14 @@ public class MachineInfo
 
     public static string GetDebugInfo()
     {
-        Debug.Log("处理器：" + SystemInfo.operatingSystem);
+        Debug.Log("Processor: " + SystemInfo.operatingSystem);
         string processorType = SystemInfo.processorType;
         int processorCount = SystemInfo.processorCount;
-        Debug.Log("核数" + processorCount.ToString());
+        Debug.Log("Cores" + processorCount.ToString());
         int systemMemorySize = SystemInfo.systemMemorySize;
-        Debug.Log("内存" + systemMemorySize.ToString());
+        Debug.Log("Memory" + systemMemorySize.ToString());
         int graphicsMemorySize = SystemInfo.graphicsMemorySize;
-        Debug.Log("显存" + graphicsMemorySize.ToString());
+        Debug.Log("Video memory" + graphicsMemorySize.ToString());
         string graphicsDeviceName = SystemInfo.graphicsDeviceName;
         int graphicsShaderLevel = SystemInfo.graphicsShaderLevel;
         Debug.Log("graphicsShaderLevel" + graphicsShaderLevel.ToString());
@@ -92,9 +92,9 @@ public class MachineInfo
         bool supportsImageEffects = SystemInfo.supportsImageEffects;
         bool supportsRenderTextures = SystemInfo.supportsRenderTextures;
         string str5 = string.Empty;
-        str5 = (str5 + "处理器：" + processorType + " " + processorCount.ToString() + "核\r\n") + "内存：" + systemMemorySize.ToString() + "\r\n";
-        object[] objArray1 = new object[] { str5, "显卡：", graphicsDeviceName, " 显存", graphicsMemorySize, " 像素填充率", graphicsPixelFillrate.ToString(), "\r\n" };
-        return (((((((string.Concat(objArray1) + "Shader Level: " + graphicsShaderLevel.ToString() + "\r\n") + "支持阴影: " + supportsShadows.ToString() + "\r\n") + "支持相机效果: " + supportsImageEffects.ToString() + "\r\n") + "支持RenderTextures: " + supportsRenderTextures.ToString() + "\r\n") + "质量: " + QualitySettings.names[QualitySettings.GetQualityLevel()] + "\r\n") + "最终填充率:" + _fillrate.ToString() + "\r\n") + "各等级需求填充率：108, 648, 1728, 2808, 4320, 6912\r\n");
+        str5 = (str5 + "Processor: " + processorType + " " + processorCount.ToString() + " cores\r\n") + "Memory: " + systemMemorySize.ToString() + "\r\n";
+        object[] objArray1 = new object[] { str5, "Graphics: ", graphicsDeviceName, " Video memory", graphicsMemorySize, " Pixel fill rate", graphicsPixelFillrate.ToString(), "\r\n" };
+        return (((((((string.Concat(objArray1) + "Shader Level: " + graphicsShaderLevel.ToString() + "\r\n") + "Shadows supported: " + supportsShadows.ToString() + "\r\n") + "Image effects supported: " + supportsImageEffects.ToString() + "\r\n") + "RenderTextures supported: " + supportsRenderTextures.ToString() + "\r\n") + "Quality: " + QualitySettings.names[QualitySettings.GetQualityLevel()] + "\r\n") + "Final fill rate: " + _fillrate.ToString() + "\r\n") + "Required fill rates by quality level: 108, 648, 1728, 2808, 4320, 6912\r\n");
     }
 }
 

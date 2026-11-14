@@ -197,8 +197,15 @@ public class UITexture : UIWidget
 	/// Virtual function called by the UIScreen that fills the buffers.
 	/// </summary>
 
+    public override bool OnUpdate()
+    {
+        EnglishSpriteLabels.Sync(this);
+        return base.OnUpdate();
+    }
+
 	public override void OnFill (BetterList<Vector3> verts, BetterList<Vector2> uvs, BetterList<Color32> cols)
 	{
+        if (EnglishSpriteLabels.IsReplaced(this)) return;
 		Color colF = color;
 		colF.a *= mPanel.alpha;
 		Color32 col = premultipliedAlpha ? NGUITools.ApplyPMA(colF) : colF;

@@ -1,2 +1,13 @@
-﻿<?xml version="1.0" encoding="UTF-8"?><!--[字段批注]
-字段：No (等级)  字段：Name (名字)  字段：IconResource (图标资源)  作者:VIP卡使用后显示在内城主角头像边的标识图片资源字段：TimeLiness (作用时间)  作者:作用时间以天为单位，可以不同种类的VIP卡可以叠加字段：AllResourceUp (资源增长速率)  作者:资源增长速率，百分比计算，%字段：AddCombat (增加每次免费领取勋章数)  作者:增加每日固定12点和20点免费领取战斗勋章的数量字段：AddTrialTower (增加试练塔上限)  字段：AddCourageTower (增加勇气塔上限)  字段：AddAttack (增加攻每日攻城次数上限)  [结束批注]--><VipCard No="" Name=""><Property No="700001" Name="VIP体验卡" IconResource="hero_mainui_72" TimeLiness="1" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> <Property No="700002" Name="7天VIP卡" IconResource="hero_mainui_61" TimeLiness="7" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> <Property No="700003" Name="30天VIP卡" IconResource="hero_mainui_63" TimeLiness="30" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> <Property No="700004" Name="90天VIP卡" IconResource="hero_mainui_65" TimeLiness="90" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> </VipCard>
+﻿<?xml version="1.0" encoding="UTF-8"?><!--[Note to Fields]
+
+Field: No (level)
+Fields: Name
+Fields: IconResource (Imagine Resources) Author: ViP card used to display image resources on the side of a leading actor in the inner city
+Field: TimesLinness (acting time) Author: Activation time is in the sky and can be superseded by different types of VIP cards
+Field: AllResourceUp (Resource Growth Rate) Author: Resource Growth Rate, Percentage Calculated, %
+Fields: AddCombat (increase in the number of medals received free of charge per day) Author: increase in fixed daily 12 Point and 20 Number of combat medals paid free of charge.
+Field: AddTralTower (addition of test tower ceiling)
+Field: AddCourageTower
+Field: AddAttack (additional maximum number of daily attacks)
+
+[Conclusion comment]--><VipCard No="" Name=""><Property No="700001" Name="VIP Trial Card" IconResource="hero_mainui_72" TimeLiness="1" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> <Property No="700002" Name="7-Day VIP Card" IconResource="hero_mainui_61" TimeLiness="7" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> <Property No="700003" Name="30-Day VIP Card" IconResource="hero_mainui_63" TimeLiness="30" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> <Property No="700004" Name="90-Day VIP Card" IconResource="hero_mainui_65" TimeLiness="90" AllResourceUp="10" AddCombat="5" AddTrialTower="5" AddCourageTower="5" AddAttack="5" /> </VipCard>

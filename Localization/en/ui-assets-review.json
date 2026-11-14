@@ -1,0 +1,195 @@
+{
+  "scope": "Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. Original raster files are unchanged.",
+  "sprite_rows": 288,
+  "texture_rows": 17,
+  "translated_regions": 364,
+  "fallback_sprite_rows": 246,
+  "additional_animation_frames": 19,
+  "ocr_corrections": [
+    {
+      "atlas": "zhangjiekaiqiAtlas",
+      "sprite": "0_00007",
+      "ocr": "新章节开后",
+      "reviewed": "新章节开启！"
+    },
+    {
+      "atlas": "ArmToFuseAtlas",
+      "sprite": "hero_bingzhongzhaomu_yizhaohuan_08",
+      "ocr": "已召膜",
+      "reviewed": "已召唤"
+    },
+    {
+      "atlas": "HeroLevelUpEffect",
+      "sprite": "0_00004",
+      "ocr": "英雄升级",
+      "reviewed": "英雄升级！"
+    },
+    {
+      "atlas": "KnightUpEffect",
+      "sprite": "0_00006",
+      "ocr": "主城工级！",
+      "reviewed": "主城升级！"
+    },
+    {
+      "atlas": "KnightUpEffect",
+      "sprite": "0_00007",
+      "ocr": "主城升级",
+      "reviewed": "主城升级！"
+    },
+    {
+      "atlas": "MissionCompleteEffect",
+      "sprite": "0_00006",
+      "ocr": "任务定藏！",
+      "reviewed": "任务完成！"
+    },
+    {
+      "atlas": "MissionCompleteEffect",
+      "sprite": "0_00007",
+      "ocr": "任务完威！",
+      "reviewed": "任务完成！"
+    },
+    {
+      "atlas": "MissionCompleteEffect",
+      "sprite": "0_00005",
+      "ocr": "任物完！",
+      "reviewed": "任务完成！"
+    },
+    {
+      "atlas": "PublicAtlas",
+      "sprite": "hero_fanhui_up_11",
+      "ocr": "返",
+      "reviewed": "返回"
+    },
+    {
+      "atlas": "PVEWord",
+      "sprite": "hero_name_02",
+      "ocr": "丽腰",
+      "reviewed": "骷髅"
+    },
+    {
+      "atlas": "PVEWord",
+      "sprite": "hero_name_13",
+      "ocr": "精灵厅候",
+      "reviewed": "精灵斥候"
+    },
+    {
+      "atlas": "PVEWord",
+      "sprite": "hero_name_15",
+      "ocr": "告",
+      "reviewed": "苦工"
+    },
+    {
+      "atlas": "PVEWord",
+      "sprite": "hero_name_22",
+      "ocr": "户巫",
+      "reviewed": "尸巫"
+    },
+    {
+      "atlas": "PVEWord",
+      "sprite": "hero_name_07",
+      "ocr": "户巫王",
+      "reviewed": "尸巫王"
+    },
+    {
+      "atlas": "PVEWord",
+      "sprite": "hero_name_31",
+      "ocr": "狮鸢",
+      "reviewed": "狮鹫"
+    },
+    {
+      "atlas": "PVEWord",
+      "sprite": "hero_name_20",
+      "ocr": "务",
+      "reviewed": "祭司"
+    }
+  ],
+  "excluded_nontext": [
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00011",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00008",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00010",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00005",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00014",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00006",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00007",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00003",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00004",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00013",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00000",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00012",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "PublicSceneAtlas",
+      "sprite": "0_00009",
+      "reason": "Decorative arrows/buttons and star-burst icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "Army",
+      "sprite": "hero_xing_01",
+      "reason": "Army icons mistaken for lettering."
+    },
+    {
+      "atlas": "Army",
+      "sprite": "hero_xing_06",
+      "reason": "Army icons mistaken for lettering."
+    },
+    {
+      "atlas": "ChatAtlas",
+      "sprite": "hero_beibaoxiao_up_01",
+      "reason": "Arrow and face icons, visually reviewed; no Chinese writing."
+    },
+    {
+      "atlas": "ResourceEffect",
+      "sprite": "0_00000",
+      "reason": "Animated resource icons mistaken for lettering."
+    }
+  ],
+  "missing_translations": [],
+  "passed": true
+}

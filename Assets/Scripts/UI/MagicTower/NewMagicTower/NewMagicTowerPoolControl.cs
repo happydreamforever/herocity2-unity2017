@@ -258,7 +258,7 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
                         if (info.No == skillInfo.No)
                         {
                             Debug.Log(info.Name);
-                            Debug.Log("同志们，向我开炮。 。。");
+                            Debug.Log("Target this position.");
                             //Debug.Log(MagicPoolParent.transform.FindChild(info.No + "").gameObject);
                             GameObject temp = MagicPoolParent.transform.Find(info.No + "").gameObject;
                             temp.transform.Find("new").gameObject.SetActive(true);

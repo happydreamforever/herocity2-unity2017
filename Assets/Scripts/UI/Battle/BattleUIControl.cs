@@ -191,7 +191,11 @@ public class BattleUIControl : MonoBehaviour
         {
             myHeroIcon.gameObject.SetActive(false);
         }
+        transform.Find("topLeft/topLeft/Name").GetComponent<UILabel>().preserveUserText = true;
+        transform.Find("topLeft/topLeft/Name").GetComponent<UILabel>().MarkAsChanged();
         transform.Find("topLeft/topLeft/Name").GetComponent<UILabel>().text = leftPlayerName;
+        transform.Find("topLeft/topLeft/GongHuiName").GetComponent<UILabel>().preserveUserText = true;
+        transform.Find("topLeft/topLeft/GongHuiName").GetComponent<UILabel>().MarkAsChanged();
         transform.Find("topLeft/topLeft/GongHuiName").GetComponent<UILabel>().text = leftPlayerGuideName;
 
         //if (rightPlayerHeadImage == 0)
@@ -215,7 +219,11 @@ public class BattleUIControl : MonoBehaviour
         {
             rightHeroIcon.gameObject.SetActive(false);
         }
+        transform.Find("topRight/topRight/Name").GetComponent<UILabel>().preserveUserText = true;
+        transform.Find("topRight/topRight/Name").GetComponent<UILabel>().MarkAsChanged();
         transform.Find("topRight/topRight/Name").GetComponent<UILabel>().text = rightPlayerName;
+        transform.Find("topRight/topRight/GongHuiName").GetComponent<UILabel>().preserveUserText = true;
+        transform.Find("topRight/topRight/GongHuiName").GetComponent<UILabel>().MarkAsChanged();
         transform.Find("topRight/topRight/GongHuiName").GetComponent<UILabel>().text = rightPlayerGuideName;
     }
 

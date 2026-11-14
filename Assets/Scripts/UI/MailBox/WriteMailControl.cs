@@ -29,6 +29,8 @@ public class WriteMailControl : MonoBehaviour {
     {
         if (!address.Equals(""))
         {
+            mailAddress.preserveUserText = true;
+            mailAddress.MarkAsChanged();
             mailAddress.text = address;
         }
     }

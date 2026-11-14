@@ -86,7 +86,7 @@ public class FightLevelControl : ControlBase, EventManager.EventProcessInterface
                 //战斗完成后的剧情对话
                 if (PVETalkControl.DelayTalkNo != -1 && PVETalkControl.DelayTalkNo != 0)
                 {
-                    Debug.Log("延迟触发~~喵对话");
+                    Debug.Log("Delayed dialogue triggered.");
                     PVETalkControl ptc = PVETalkControl.GetInstance();
                     ptc.StartTalk();
                 }
@@ -363,7 +363,7 @@ public class FightLevelControl : ControlBase, EventManager.EventProcessInterface
     public void OnArmyJionResp(MessageBody messagebody)
     {
         ArmyJoinResp resp = messagebody as ArmyJoinResp;
-        Debug.Log("城堡占领 ---- 喵");
+        Debug.Log("Castle occupied.");
         if (resp != null)
         {
             Debug.Log("OnArmyJionResp: " + resp.getEventId());
@@ -468,7 +468,7 @@ public class FightLevelControl : ControlBase, EventManager.EventProcessInterface
 
             return;
 
-        Debug.Log(string.Format("服务器返回数据不正确,该消息被抛弃。areaMapNo:{0}, missionNo:{1}, progress:{2}",areaMapNo,missionNo, progress));
+        Debug.Log(string.Format("Invalid server data; message discarded. areaMapNo:{0}, missionNo:{1}, progress:{2}",areaMapNo,missionNo, progress));
     }
 
     public void OnClearMonstersStateResp(MessageBody messageBody)
@@ -714,7 +714,7 @@ public class FightLevelControl : ControlBase, EventManager.EventProcessInterface
 
         if (response != null)
         {
-            Debug.Log("通关啦啦啦");
+            Debug.Log("Map completed!");
             //string rewards = response.getReward();
             //DelayTimeTipsData.DelayTimeTipsType = DelayTimeTipsData.DelayTimeType.AchieveTarget;
             //AchieveTargetPanelControl uiPanelControl = GUIManager.Instance.AddAndGetUIView(UIConfig.AchieveTargetPanel).GetComponent<AchieveTargetPanelControl>();
@@ -741,7 +741,7 @@ public class FightLevelControl : ControlBase, EventManager.EventProcessInterface
                 return;
             if (Application.loadedLevelName.Equals("2_GamePVE"))
             {
-                Debug.Log("自动的对话触发哦~~~喵" + response.getPveTalk());
+                Debug.Log("Automatic dialogue triggered." + response.getPveTalk());
                 int talkNo = response.getPveTalk();
                 Debug.Log("talkNo = " + talkNo);
                 PVETalkControl ptc = PVETalkControl.GetInstance();
@@ -749,7 +749,7 @@ public class FightLevelControl : ControlBase, EventManager.EventProcessInterface
             }
             else
             {
-                Debug.Log("自动的对话触发哦~~~喵");
+                Debug.Log("Automatic dialogue triggered.");
                 PVETalkControl.DelayTalkNo = response.getPveTalk();
             }
         }

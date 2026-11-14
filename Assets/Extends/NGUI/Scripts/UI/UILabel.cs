@@ -137,6 +137,9 @@ public class UILabel : UIWidget
 	/// Text that's being displayed by the label.
 	/// </summary>
 
+	// User input and chat must never be changed by display localization.
+    [System.NonSerialized] public bool preserveUserText;
+
 	public string text
 	{
 		get
@@ -464,7 +467,8 @@ public class UILabel : UIWidget
 		mChanged = true;
 		hasChanged = false;
 		mLastText = mText;
-		mProcessedText = mText.Replace("\\n", "\n");
+		string displayText = (!preserveUserText && !mPassword) ? HeroCityEnglish.Translate(mText) : mText;
+		mProcessedText = displayText.Replace("\\n", "\n");
 
 		if (mPassword)
 		{

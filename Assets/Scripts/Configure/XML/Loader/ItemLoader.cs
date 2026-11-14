@@ -62,7 +62,7 @@ public class ItemLoader : XMLBaseProcessor
                     EquipFragment ef = XMLManager.EquipFragment.GetItemById(no);
                     if (ef == null)
                     {
-                        Debug.LogError("EquipFragment中不存在该No:" + no);
+                        Debug.LogError("ID not found in EquipFragment: " + no);
                         continue;
                     }
                     equipment.Name = ef.Name;
