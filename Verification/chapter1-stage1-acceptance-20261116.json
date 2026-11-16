@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "status": "PASS_STAGE1_COMPLETE_STAGE2_READY_AND_FINAL_RESTARTS",
+  "passed": true,
+  "scope": "Normal GUI Chapter1Stage1 completion, Stage2 entry/return at0/20, and final corrected Development/Release normal-quit persistence on local Wine/software rendering.",
+  "parent_client_commit": "c87329044cba1ce56c4a72f6fc5e4751e8afbd55",
+  "automated_record": "chapter1-stage1-automated-20261116.json",
+  "final_builds": {
+    "Development_managed_sha256": "6d46016cabaf4d41e6584a74ab004764932e730a26d33e564568e344b617cbae",
+    "Release_managed_sha256": "a762db55262258b15207bcaeec1e8fa8504799be0a6c191b0e2221ae3458a1be"
+  },
+  "stage1": {
+    "mission": 180001,
+    "title": "Stage 1: Human Prologue",
+    "initial": "0/20",
+    "final": "20/20",
+    "countable_categories": {
+      "field_fight_wins": 6,
+      "pickups": 11,
+      "resource_buildings": 2,
+      "city_capture": 1
+    },
+    "completed_ids": [
+      400001,
+      400002,
+      400003,
+      400004,
+      400005,
+      400006,
+      400009,
+      400010,
+      400011,
+      400012,
+      400013,
+      400014,
+      400015,
+      400016,
+      400017,
+      400018,
+      400019,
+      400020,
+      400021,
+      400022
+    ],
+    "flags": {
+      "400001": [
+        3
+      ],
+      "400002": [
+        3
+      ],
+      "400003": [
+        3
+      ],
+      "400004": [
+        3
+      ],
+      "400005": [
+        3
+      ],
+      "400006": [
+        3
+      ],
+      "400009": [
+        2
+      ],
+      "400010": [
+        2
+      ],
+      "400011": [
+        2
+      ],
+      "400012": [
+        2
+      ],
+      "400013": [
+        2
+      ],
+      "400014": [
+        2
+      ],
+      "400015": [
+        2
+      ],
+      "400016": [
+        2
+      ],
+      "400017": [
+        2
+      ],
+      "400018": [
+        2
+      ],
+      "400019": [
+        2
+      ],
+      "400020": [
+        0
+      ],
+      "400021": [
+        0
+      ],
+      "400022": [
+        1,
+        4
+      ]
+    },
+    "portals_excluded_from_twenty": [
+      400007,
+      400008
+    ],
+    "unique_battle_wins": 7,
+    "defeats": 0,
+    "city_capture_flags": [
+      1,
+      4
+    ],
+    "reward_flag": 1,
+    "condition_gold_earned": 800,
+    "exploration_item_earned": {
+      "item": 360005,
+      "count": 1,
+      "total_in_package_including_prior_reward": 2
+    },
+    "resource_buildings": [
+      {
+        "event": 400020,
+        "base_gold_per_hour": 120
+      },
+      {
+        "event": 400021,
+        "base_wood_per_hour": 120
+      }
+    ],
+    "resource_rate_scope": "Owned flags are durable. These are primary base contributions; no harvest or forced harvest was performed and no effective live-memory production rate is claimed."
+  },
+  "stage2": {
+    "mission": 180002,
+    "title": "Stage 2: An Unexpected Incident",
+    "chapter_unlock_persisted": [
+      {
+        "place_id": 170101,
+        "area_id": 170001,
+        "mission_id": 180002
+      }
+    ],
+    "objective_count": 0,
+    "required": 20,
+    "entry_and_return": {
+      "passed": true,
+      "actual_spawn": [
+        17,
+        4
+      ],
+      "exploration": "0/20",
+      "objective_events_created": 0,
+      "resource_or_Action_entry_cost": 0,
+      "returned_to_city": true,
+      "coordinate_persisted_in_DB": true
+    },
+    "objectives_to_remain_untouched": true
+  },
+  "earned_state": {
+    "city_level": 3,
+    "reputation_before": 660,
+    "reputation_after": 1420,
+    "reputation_gain": 760,
+    "hero_before": {
+      "level": 3,
+      "EXP": 198
+    },
+    "hero_after": {
+      "level": 4,
+      "EXP": 166
+    },
+    "hero_EXP_earned": 1600,
+    "level3_threshold": 1632,
+    "resources_after_stage1": {
+      "gold": 59083,
+      "wood": 49924,
+      "rock": 49589,
+      "crystal": 45056,
+      "diamonds": 1000
+    },
+    "formation": {
+      "Pikeman220001": 56,
+      "Centaur220002": 56,
+      "temporary_Dragon229001": 24,
+      "total": 136
+    },
+    "normal_Dragon_assignment": {
+      "earned_city_reserve": 10,
+      "assigned_before": 15,
+      "assigned_after": 25,
+      "reserve_after": 0,
+      "currency_cost": 0
+    },
+    "battle_casualties": {
+      "Centaur220002": 105,
+      "temporary_Dragon229001": 1
+    },
+    "auto_replenishment_total_cost": {
+      "gold": 210,
+      "wood": 210,
+      "rock": 210,
+      "crystal": 0
+    },
+    "ordinary_pile_loot": {
+      "gold": 210,
+      "wood": 205
+    },
+    "currency_reconciliation": {
+      "gold": "58283+210+800-210=59083",
+      "wood": "49929+205-210=49924",
+      "rock": "49799-210=49589",
+      "crystal": "45056 unchanged",
+      "diamonds": "1000 unchanged"
+    },
+    "new_equipment_items": [
+      {
+        "item": 314001,
+        "count": 1
+      },
+      {
+        "item": 312001,
+        "count": 1
+      }
+    ],
+    "Tier1_star_stone_before": 1,
+    "Tier1_star_stone_after": 6,
+    "Archer220006_EXP_retained": 800,
+    "permanent_Dragon_ownership_claim": false,
+    "PveTalk_after_normal_story": 101,
+    "GuideFlag": 1,
+    "MoveAction": 200,
+    "Action_at_reward_checkpoint": 26
+  },
+  "runtime_repair": {
+    "file": "Assets/Scripts/UI/PveMaps/MonsterTalkPanelControl.cs",
+    "source_sha256": "9ebb6b9c75304889d7de6bdb60aee8b052cd439341b4b74c3c45442b00385ab2",
+    "problem": "NPC speech could dereference an unavailable scene prefab/child; fallback also used lowercase text rather than the retained Text child.",
+    "fix": "Reuse and safely bind the normal prefab, bounded late-binding retry, exact Text/Background names, generation and owner/panel lifetime guards. Original offset/font/background sizing and gameplay remain unchanged.",
+    "cache_race_scope": "Source and transition context are consistent with temporary cache loss; exact live cache state at C12 failure was not instrumented.",
+    "production_body_cases": 39,
+    "real_Unity_cases": 12,
+    "natural_live_speech": {
+      "shown": true,
+      "hidden_after_normal_timer": true,
+      "shown_again": true,
+      "forced_timer_or_direct_game_method_call": false,
+      "pixel_limit": "Text can clip/overlap the upper-right HUD; full message readability is not claimed."
+    }
+  },
+  "historical_failed_run": {
+    "run": "C-v12",
+    "partial_progress": "9/20 legitimately earned and preserved",
+    "managed_sha256": "9b3a1e32cf847b9044c57b03d3050f3a6e6236a071a017ff55884a3b4a8f2b6b",
+    "runtime_errors": 2,
+    "type": "NullReferenceException",
+    "old_call_sites": [
+      "MonsterTalkPanelControl.Awake:30",
+      "MonsterTalkPanelControl.SetData:44 via EventPointManager.TimeFinished:95"
+    ],
+    "normal_exit_code": 0,
+    "shutdown_errors": 0,
+    "runtime_acceptance": false,
+    "error_record": "chapter1-stage1-C-v12-errors-20261116.json",
+    "partial_DB_state_sections_passed": 14
+  },
+  "final_validation": {
+    "C13_Development_normal_quit": {
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 2996,
+      "OnApplicationQuit_count": 1,
+      "stop_signal": null,
+      "runtime_errors": 0,
+      "post_quit_errors": 0,
+      "persistence_sections": 14,
+      "exact_exceptions": {
+        "login_status": "1 to0 on normal logout",
+        "Action": "26 to27 scheduled recovery",
+        "production_state.action_epoch_s": "+1800 seconds"
+      },
+      "all_other_fields_strict": true,
+      "raw_strict_difference_preserved": true,
+      "adjusted_comparison_sha256": "9ab29586b6ef8b71c91c96c37682688653c231058b506331ab4931d7ab26a31b"
+    },
+    "final_Release_C_relogin_normal_quit": {
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 847,
+      "OnApplicationQuit_count": 1,
+      "stop_signal": null,
+      "managed_sha256": "a762db55262258b15207bcaeec1e8fa8504799be0a6c191b0e2221ae3458a1be",
+      "runtime_errors": 0,
+      "post_quit_errors": 0,
+      "read_only_WorldMap_Stage1_Finish_and_Stage2_enabled_observed": true,
+      "extra_objectives_battles_or_paid_actions": 0,
+      "strict_logged_out_persistence": {
+        "scope": "FinalfixedDevelopmentC13\u2192ReleaseC14logged-out14-sectioncomparisonincludingallLoginStatus/Action/productionclocks; no ignoredfields.",
+        "utc": "2026-11-16T11:26:41.478937+00:00",
+        "before": "fresh-C/C-v13-after-normal-quit.json",
+        "after": "fresh-C/C-v14-after-normal-quit.json",
+        "sections": 14,
+        "ignored_fields": [],
+        "section_equal": {
+          "roles": true,
+          "chapters": true,
+          "events": true,
+          "rewards": true,
+          "coordinates": true,
+          "army": true,
+          "formation": true,
+          "hero": true,
+          "equipment": true,
+          "inventory": true,
+          "souls": true,
+          "chips": true,
+          "tasks": true,
+          "production_state": true
+        },
+        "both_LoginStatus": [
+          0,
+          0
+        ],
+        "both_Action": [
+          27,
+          27
+        ],
+        "passed": true
+      }
+    },
+    "snapshot_sections": 14,
+    "source_justified_clock_policy": "Preserve raw strict comparisons. Only actual scheduled Action/ActionTime recovery may be excepted by named fields with source/observed reason; PreHarvestTime/ActionRefreshTime/VIP remain strict absent an actual action.",
+    "agent_tooling_interruption": {
+      "type": "Bad Request",
+      "duration_approximately_minutes": 12,
+      "detached_player_remained_running": true,
+      "fresh_screenshot_inspected_before_continuing": true,
+      "blind_action_retry": false,
+      "separate_from_client_error_audit": true
+    },
+    "final_Action": 27
+  },
+  "portal_limitation": {
+    "fixed_in_this_task": false,
+    "observed_C12_visual_arrival": [
+      14,
+      54
+    ],
+    "C12_DB_after_quit": [
+      50,
+      32
+    ],
+    "C13_resumed": [
+      50,
+      32
+    ],
+    "normal_South_movement_then_durable_DB": [
+      19,
+      60
+    ],
+    "scope": "The retained transmit updates the in-memory coordinate, but DB persistence occurs on normal movement end. No coordinate was edited manually."
+  },
+  "server": {
+    "unchanged_runtime_source_configuration": true,
+    "overlay_sha256": "6496303042d2e4490a455cf5c8ec5171c9be3f04a9bf72dcd6985a0a671f8bb1",
+    "profile": "herocity.compatibility.incompleteConfig=true",
+    "authentic_balance_recovery_claim": false,
+    "operation_errors_to_current": 0,
+    "diagnostic_limit": "Retained monitor/gate/shutdown diagnostics remain documented separately; this is not a zero-server-error claim."
+  },
+  "discipline": {
+    "normal_GUI_only": true,
+    "read_only_numeric_DB_snapshots": true,
+    "manual_live_progress_resource_config_edits": false,
+    "synthetic_packets_or_direct_live_game_method_calls": false,
+    "premium_refills_harvest_payments_registration_or_social_share": false,
+    "private_displays_and_silent_audio": true,
+    "raw_logs_screenshots_account_names_or_profiles_committed": false
+  },
+  "known_limits": [
+    "NPC bubble right-side clipping/HUD overlap remains cosmetic.",
+    "Portal arrival is not durable until a normal movement-end record; this separate gap was intentionally not patched.",
+    "Configured NPC Implosion410006 is not wired to the retained normal auto-cast path; no live execution claim.",
+    "No harvested production, whole integer-star advancement, exhaustive late-game/multiplayer or native Windows GPU performance claim.",
+    "This repair was built for Windows x64; Android/Linux retain prior checkpoints."
+  ],
+  "private_evidence_sha256": {
+    "fresh-C/C-v13-all20-reward-observation-1.json": "973c1a17a47760b63ff45df976f3113a6c9b946c526df199681f8875c5b840dd",
+    "C-v12-legitimate-progress-and-failure.json": "1815a62f05c70c8faecb91dbc9a1fba04d4e2a84554228a4653d71c4f2e61cae",
+    "monster-talk-fix-provenance.json": "6497b948ceaf58cef3bfebedbf311f216df5524db32f068bc9013abc10839ccd",
+    "enemy-implosion-readonly-trace.json": "63b68e8e387246ec3e7b813f8f73cc87a10ace57193a4f6c02bec407d5791c30",
+    "root-C13-after-three-South-battles-errors.json": "81d9c03a128618ed8a20f3b7dccd9de57ed86cf1dae718de942b3e20001bc448",
+    "C-v13-errors-after-normal-quit.json": "81d9c03a128618ed8a20f3b7dccd9de57ed86cf1dae718de942b3e20001bc448",
+    "fresh-C/C-v13-before-normal-quit.json": "345c69af560aec32db7248970fe112e9e2605689fc00a38221fb4c53c6cef3eb",
+    "fresh-C/C-v13-after-normal-quit.json": "815515cd02b25497f7ba5ee0855893a61681a8f839028e505b2d9da011f149d6",
+    "fresh-C/C-v13-normal-quit-natural-recovery.json": "9ab29586b6ef8b71c91c96c37682688653c231058b506331ab4931d7ab26a31b",
+    "fresh-C/C-v13-Stage2-entry-return-delta.json": "f55a4d73a014a23fe8f306f03cb82e6145ca5b1e69764fe05a9a71343165253f",
+    "C-v14-errors-after-normal-quit.json": "d34581c9c97bc6d6cb0bd90eb55308803b9d3a84efe4f4d41d6a8a07e50896da",
+    "fresh-C/C-v14-after-normal-quit.json": "ce1370d39edd952e3928a384e0541ab7e1a9032af768f4c12708f401869e73b6",
+    "fresh-C/C-v14-strict-after-quits-persistence.json": "a29f8d5f15afa31d353a28c5e32a2ef9beb9b43c9cbd69c3e682be17708509e1",
+    "battle-casualty-screenshot-ledger.json": "64e3e03233970c7374d0e2cac370d3709c006365299f3427252adbd5a9ff0e47",
+    "C-v13-tooling-interruption.json": "75a815a17f9f2a2bda6f23b5426f5353e8b1ae3f0ea1e435f4b9043425f24a55"
+  },
+  "private_GUI_sha256": {
+    "C-v13-057-last-npc-natural-pause.png": "04652cf6d6571eb8175ff2406eb90a7f157b61f5d1056d92f5a5b0b37173b4fe",
+    "C-v13-058-last-npc-speech-hidden.png": "b7cf7f99ac267c7057329378715243d428681e26ab593e9c06f0c8e99f2bc2a4",
+    "C-v13-059-skeleton-prebattle.png": "725a65b644047d9969e716072efe2ba53617519073ad2929be2fe7adb8e2ebbf",
+    "C-v13-063-skeleton-victory.png": "f1130f0ab156ccc7711bf5a4dadeb0af31e5f5b2cbabe7993ee57d360e4aa58e",
+    "C-v13-067-stage1-twenty-complete.png": "8064fab03b5eb5b87f89e11afb3b453689e795fdc90d0b539037ae7ff682baaf",
+    "C-v13-068-stage1-objective-complete.png": "8e6c425f9aba46df8315f959fddbf0d200ca1672a4a183ed6eff977263b0dde8",
+    "C-v13-069-stage1-exploration-ready.png": "86174b1fe56d09e84a6f4d55f0402112832bf967d6de802ffabc63e4f37365a7",
+    "C-v13-070-stage1-rewards-confirmed.png": "622d09a67bc94791b9387eeb22a33a311b47c48aa04cdeafbf8be35eb5c1f1d7",
+    "C-v13-072-worldmap-stage1-finish.png": "96e24b18afc0c49d9069ab90a936e3dddd5a122482224788b91bb7da31c578cc"
+  },
+  "completed_utc": "2026-11-16T11:28:39.474871+00:00"
+}

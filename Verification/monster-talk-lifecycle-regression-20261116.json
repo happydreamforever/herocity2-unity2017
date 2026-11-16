@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "case_count": 39,
+  "passed_cases": [
+    "native prefab binds uppercase Text and Background",
+    "native prefab starts hidden at retained offset and scale",
+    "bind applies current global UI font",
+    "reuses existing exact-case child without duplicate",
+    "missing prefab Awake returns without timer or child",
+    "non-GameObject cache value cannot instantiate",
+    "valid speech is visible with exact content",
+    "background autosize retains label geometry plus padding",
+    "valid speech hides after requested duration",
+    "zero duration schedules next-frame hide safely",
+    "negative duration remains normal timer semantics",
+    "null content is no-op",
+    "empty content is no-op",
+    "null content preserves currently displayed message",
+    "nonempty whitespace retains previous content eligibility",
+    "older hide cannot hide newer message",
+    "repeated identical message renews hide lifetime",
+    "late cached prefab retries and displays full duration",
+    "missing prefab retry is bounded",
+    "later ordinary request recovers after exhausted retry",
+    "latest missing-prefab request invalidates prior retry",
+    "null pending content call does not invalidate real request",
+    "disabled controller rejects new speech",
+    "inactive owner rejects new speech",
+    "disable hides current speech and invalidates hide",
+    "disable cancels pending binding without new callbacks",
+    "destroyed controller retry does not access owner",
+    "destroyed owner retry does not bind",
+    "destroyed owner hide does not touch panel",
+    "destroyed panel hide is safe",
+    "destroyed panel recreated on next ordinary request",
+    "destroyed label rebinding finds replacement component",
+    "missing uppercase Text cannot dereference lowercase sibling",
+    "missing Background can arrive before retry",
+    "missing UILabel can arrive before retry",
+    "re-enabled controller ignores old retry and accepts new request",
+    "scene cache cleared after binding keeps valid child speech",
+    "font refresh applies to reused current label",
+    "destroyed controller OnDisable remains safe with dead panel"
+  ],
+  "scope": "Complete unmodified production controller plus complete UnityTimer, deterministic scheduler delivering stale callbacks, and native descriptor-derived speech prefab names/scales/components.",
+  "source_sha256": {
+    "Assets/Scripts/UI/PveMaps/MonsterTalkPanelControl.cs": "9ebb6b9c75304889d7de6bdb60aee8b052cd439341b4b74c3c45442b00385ab2",
+    "Assets/Scripts/Tools/UnityTimer.cs": "9a636f290da9bcccc6f3cf987d682b5ba72a4645461ccf74c60b41a1491fc57b",
+    "Assets/Resources/Prefabs/PVE/Single/monsterTalkPanel.prefab": "40fdb58d23a4c8a4ae45ae442dbe67d913df48bc24325058cadd67a7c525edd7"
+  },
+  "test_tool_sha256": "cf38a588d999e7ef00404e1d693eaa24c4f6646b5eee1b7c71ee15eb25176513",
+  "native_prefab": {
+    "bundle_sha256": "43fba79bc5e3a0254877d62407db1c66846404b5cd774ba4863faec56d0a63ca",
+    "legacy_path": "PVE/Other/8816EF91F9A892D9FBD23048EDF59B34.assetBundle",
+    "rows": [
+      {
+        "path": "",
+        "name": "monsterTalkPanel",
+        "active": true,
+        "scripts": [
+          "UIPanel"
+        ],
+        "scale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      {
+        "path": "Background",
+        "name": "Background",
+        "active": true,
+        "scripts": [
+          "UISprite"
+        ],
+        "scale": {
+          "x": 98.0,
+          "y": 75.0,
+          "z": 1.0
+        }
+      },
+      {
+        "path": "Text",
+        "name": "Text",
+        "active": true,
+        "scripts": [
+          "UILabel"
+        ],
+        "scale": {
+          "x": 16.0,
+          "y": 16.0,
+          "z": 1.0
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Unity native rendering/font/atlas validity and actual random NPC speech timing require live verification; doubles model component binding and destroyed-object lifetime semantics."
+  ]
+}

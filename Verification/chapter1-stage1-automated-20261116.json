@@ -1,0 +1,152 @@
+{
+  "status": "PASS_FOCUSED_NATIVE_AND_BOTH_PLAYER_BUILDS",
+  "scope": "New NPC speech lifecycle repair; Stage1 live completion/restarts are recorded separately.",
+  "parent_commit": "c87329044cba1ce56c4a72f6fc5e4751e8afbd55",
+  "source_inputs": {
+    "baseline_43_record": "tutorial-creation-automated-20261116.json",
+    "baseline_record_sha256": "bcf537cb227a503475c3c650b1c054d019994b6d79ee6226aa1872b18e269140",
+    "all_43_baseline_inputs_rechecked_unchanged": true,
+    "additional_assets": [
+      {
+        "file": "Assets/Editor/HeroCity2017MonsterTalkProbe.cs",
+        "sha256": "f0913006643b9f52dae3212a8911ddaf464ea7bfbf2420cad137a6fec0639c0b"
+      },
+      {
+        "file": "Assets/Editor/HeroCity2017MonsterTalkProbe.cs.meta",
+        "sha256": "ff6b6cc98eea5ca97b74b77ac76242fe9ba0c0446b8ee39397a542a092324a51"
+      },
+      {
+        "file": "Assets/Scripts/UI/PveMaps/MonsterTalkPanelControl.cs",
+        "sha256": "9ebb6b9c75304889d7de6bdb60aee8b052cd439341b4b74c3c45442b00385ab2"
+      }
+    ],
+    "total_frozen_assets": 46,
+    "complete_private_manifest_sha256": "744380d819197aa682445ac24acf4f6390a3bd7432b393b2216602f0b0262f00"
+  },
+  "production_body_tests": {
+    "report": "monster-talk-lifecycle-regression-20261116.json",
+    "cases": 39,
+    "passed": true,
+    "test_tool_sha256": "cf38a588d999e7ef00404e1d693eaa24c4f6646b5eee1b7c71ee15eb25176513",
+    "python_environment": "Migration tools Python with UnityPy; Unity2017 Mono compiler/runtime."
+  },
+  "native": {
+    "report": "monster-talk-native-regression-20261116.json",
+    "cases": 12,
+    "passed": true,
+    "errors": [],
+    "private_report_sha256": "4cfa59abd53bb7527ca2e017667a6dd5bd3a04f2c6959a326d3ce6adfd2859f1"
+  },
+  "build": {
+    "methods": [
+      "HeroCity2017Build.BatchDevelopmentPlayerOnly",
+      "HeroCity2017Build.BatchReleasePlayerOnly"
+    ],
+    "exit_codes": [
+      0,
+      0
+    ],
+    "elapsed_seconds": 392.5,
+    "passed": true
+  },
+  "players": [
+    {
+      "flavor": "Development",
+      "artifacts": {
+        "managed": {
+          "sha256": "6d46016cabaf4d41e6584a74ab004764932e730a26d33e564568e344b617cbae"
+        },
+        "resources": {
+          "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+        },
+        "exe": {
+          "sha256": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe"
+        }
+      },
+      "bundle_count": 493,
+      "catalog_count": 434,
+      "talk_compiled_checks": {
+        "cache_lookup_and_safe_gameobject_type_binding_are_compiled": true,
+        "exact_native_Background_and_Text_names_are_compiled": true,
+        "native_label_component_and_global_font_binding_are_compiled": true,
+        "bounded_eight_quarter_second_retry_is_compiled": true,
+        "owner_lifetime_and_revision_gate_precede_prefab_binding": true,
+        "retry_closure_keeps_request_revision_and_increments_attempt": true,
+        "hide_closure_checks_owner_revision_and_exact_owned_panel": true,
+        "disable_invalidates_request_and_hides_owned_panel": true,
+        "speech_controller_does_not_add_a_resource_loader": true
+      },
+      "retained_battle_and_name_compiled_checks": {
+        "attachment_find_receiver_is_captured_actual_skill_caster": true,
+        "generated_name_helper_has_string_length_seven_guard": true,
+        "optional_attachment_find_guarded_before_game_object_dereference": true,
+        "optional_caption_view_guarded_before_component_lookup": true,
+        "optional_caption_component_guarded_before_use": true,
+        "skill_callback_checks_live_owner_and_current_battle_actor": true,
+        "each_scheduled_skill_captures_record_caster_and_base_attack_length": true,
+        "nested_skill_audio_has_live_owner_battle_actor_guards": true,
+        "generated_name_fix_still_present_in_player": true
+      }
+    },
+    {
+      "flavor": "Release",
+      "artifacts": {
+        "managed": {
+          "sha256": "a762db55262258b15207bcaeec1e8fa8504799be0a6c191b0e2221ae3458a1be"
+        },
+        "resources": {
+          "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+        },
+        "exe": {
+          "sha256": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+        }
+      },
+      "bundle_count": 493,
+      "catalog_count": 434,
+      "talk_compiled_checks": {
+        "cache_lookup_and_safe_gameobject_type_binding_are_compiled": true,
+        "exact_native_Background_and_Text_names_are_compiled": true,
+        "native_label_component_and_global_font_binding_are_compiled": true,
+        "bounded_eight_quarter_second_retry_is_compiled": true,
+        "owner_lifetime_and_revision_gate_precede_prefab_binding": true,
+        "retry_closure_keeps_request_revision_and_increments_attempt": true,
+        "hide_closure_checks_owner_revision_and_exact_owned_panel": true,
+        "disable_invalidates_request_and_hides_owned_panel": true,
+        "speech_controller_does_not_add_a_resource_loader": true
+      },
+      "retained_battle_and_name_compiled_checks": {
+        "attachment_find_receiver_is_captured_actual_skill_caster": true,
+        "generated_name_helper_has_string_length_seven_guard": true,
+        "optional_attachment_find_guarded_before_game_object_dereference": true,
+        "optional_caption_view_guarded_before_component_lookup": true,
+        "optional_caption_component_guarded_before_use": true,
+        "skill_callback_checks_live_owner_and_current_battle_actor": true,
+        "each_scheduled_skill_captures_record_caster_and_base_attack_length": true,
+        "nested_skill_audio_has_live_owner_battle_actor_guards": true,
+        "generated_name_fix_still_present_in_player": true
+      }
+    }
+  ],
+  "proof_hashes": {
+    "dialogue_IL": "de510177e8996610be2a12e87242709575f8aa99d06da4864bac6c509c60998c",
+    "retained_battle_name_IL": "1f9188ea788e247249182f67cc5f04b65144fa71f3b95795eaaa8f3536e51b13",
+    "publication": "c6cb5100f257ee763a46a850951ca899a4bf76bf359b69e6d3811e74efe6b199"
+  },
+  "preserved_intermediate_failure": {
+    "scope": "New Editor test harness compilation only; no live/runtime change",
+    "issue": "Project Path type shadowed System.IO.Path in probe output helper.",
+    "correction": "Fully qualify System.IO.Path, refresh probe freeze, rerun native checks before building.",
+    "failed_process_evidence": "talk-final-native-process.json",
+    "successful_process_evidence": "talk-final-native-process-v2.json"
+  },
+  "unchanged": [
+    "Server runtime/source/configuration",
+    "Resource bundles and catalog",
+    "Combat/economy/progression/network scheduling"
+  ],
+  "limitations": [
+    "Controlled/native tests exercise the real controller/prefab/timers; natural random NPC speech pixels and live transition acceptance require separate GUI evidence.",
+    "Windows x64 builds only; Android/Linux retain earlier checkpoints.",
+    "No claim of live NPC Implosion410006 execution; the retained normal NPC auto-cast path is disabled."
+  ]
+}

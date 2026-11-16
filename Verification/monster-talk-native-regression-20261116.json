@@ -1,0 +1,55 @@
+{
+    "passed": true,
+    "scope": "Isolated native Play-mode regression using the actual Single/monsterTalkPanel prefab, MonsterTalkPanelControl, UILabel, UISprite and UnityTimer. Controlled cache/lifetime changes only; no account, network, input, DB or game progress.",
+    "checks": [
+        {
+            "name": "actual shipped prefab has case-sensitive Background sprite and Text label",
+            "passed": true
+        },
+        {
+            "name": "Awake safely tolerates an unavailable scene prefab cache",
+            "passed": true
+        },
+        {
+            "name": "SetData retains a pending request without inventing a fallback prefab",
+            "passed": true
+        },
+        {
+            "name": "real retry binds the late prefab and renders uppercase Text with font and fitted background",
+            "passed": true
+        },
+        {
+            "name": "older real timer cannot hide newer content or create duplicate panel clones",
+            "passed": true
+        },
+        {
+            "name": "current message hides after its own real UnityTimer deadline",
+            "passed": true
+        },
+        {
+            "name": "component disable immediately hides speech and invalidates delayed work",
+            "passed": true
+        },
+        {
+            "name": "destroyed owned panel rebinds one actual prefab clone",
+            "passed": true
+        },
+        {
+            "name": "destroyed panel timer cannot hide its replacement",
+            "passed": true
+        },
+        {
+            "name": "destroying an NPC owner before its timer produces no Unity errors",
+            "passed": true
+        },
+        {
+            "name": "pending cache retry is safe when its owner is destroyed",
+            "passed": true
+        },
+        {
+            "name": "complete native lifecycle leaves one hidden owned panel",
+            "passed": true
+        }
+    ],
+    "errors": []
+}

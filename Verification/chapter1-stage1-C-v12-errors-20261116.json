@@ -1,0 +1,51 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-C-v12/player.log",
+  "exception_count": 2,
+  "exception_types": [
+    "NullReferenceException"
+  ],
+  "exceptions": [
+    {
+      "type": "NullReferenceException",
+      "line": 16333,
+      "stack": [
+        "at MonsterTalkPanelControl.Awake () [0x000ab] in /home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Assets/Scripts/UI/PveMaps/MonsterTalkPanelControl.cs:30"
+      ],
+      "after_application_quit": false
+    },
+    {
+      "type": "NullReferenceException",
+      "line": 16353,
+      "stack": [
+        "at MonsterTalkPanelControl.SetData (System.String content, System.Single destoryTime) [0x00023] in /home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Assets/Scripts/UI/PveMaps/MonsterTalkPanelControl.cs:44",
+        "at EventPointManager.TimeFinished () [0x0003d] in /home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Assets/Scripts/Business/PVE/EventPointManager.cs:95"
+      ],
+      "after_application_quit": false
+    }
+  ],
+  "logged_error_count": 0,
+  "logged_errors": [],
+  "native_error_count": 0,
+  "native_errors": [],
+  "severity_error_count": 2,
+  "severity_errors": [
+    {
+      "type": "Exception",
+      "sequence": 1,
+      "fingerprint": "c9dd3fe403c01fe5",
+      "line": 16318,
+      "after_application_quit": false
+    },
+    {
+      "type": "Exception",
+      "sequence": 2,
+      "fingerprint": "c9dd3fe403c01fe5",
+      "line": 16343,
+      "after_application_quit": false
+    }
+  ],
+  "severity_capture_enabled": true,
+  "runtime_error_count": 2,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

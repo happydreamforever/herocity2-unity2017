@@ -1,6 +1,47 @@
 Hero City 2 — Unity 2017.4.40f1 migration
 ======================================
 
+Chapter 1 Stage 1 completion (2026-11-16)
+----------------------------------------
+Normal GUI play completed all 20 Human Prologue objectives: six field victories,
+eleven pickups, two resource captures and the City of Hope siege/capture. The
+800 Gold objective reward and one Soul Stone Chest Lv.2 were awarded normally.
+Stage 2, An Unexpected Incident, opened at 0/20 and returned to the city without
+another objective or cost. Hero level is 4 (166 EXP), city level 3, reputation
+1,420, and formation 136: 56 Pikemen, 56 Centaurs and 24 temporary Dragons.
+The city-earned 10 Dragon reserve was assigned normally at zero currency cost.
+Total replenishment cost was 210 each of Gold/Wood/Rock; no premium refill or
+manual progress/resource edit was used.
+
+A long run exposed two NPC speech NullReferenceExceptions during a scene
+transition. MonsterTalkPanelControl now binds the normal prefab safely, uses the
+actual Text child, retries briefly when the cache is unavailable, and protects
+new speech from stale timers. No preload, resource bundle, economy or server
+change was needed. The full-controller suite passes 39 cases; the actual Unity
+prefab/timer probe passes 12 checks. Both rebuilt Windows players verify all
+493 bundles/434 catalog entries and compiled new/retained fixes. Natural speech
+show/hide was also captured in the clean Development continuation.
+Final Development and Release sessions both exited normally with zero client
+runtime/shutdown errors. All 14 tracked sections matched exactly between their
+logged-out states, including Action 27 and all production clocks. The earlier
+C13 prequit recovery tick is documented separately with its exact exceptions.
+
+Verification/chapter1-stage1-acceptance-20261116.json records the live results,
+version and restart bindings, the preserved C12 failure, and exact balances.
+Verification/chapter1-stage1-automated-20261116.json records source/build proof.
+The remaining NPC text clipping near the right HUD is cosmetic. The retained
+portal updates its DB coordinate on a subsequent normal movement end; that
+separate gap was not patched. Configured NPC Implosion auto-casting remains
+disabled in the retained server and is not claimed exercised here.
+
+The new focused test requires the migration Python environment with UnityPy:
+  /home/dev/tools/coh-migration-tools/bin/python Tools/test_monster_talk_panel_lifecycle.py \
+    --bundle /absolute/path/to/StreamingAssets/PVE/Other/8816EF91F9A892D9FBD23048EDF59B34.assetBundle \
+    --output-dir Builds/Tests/monster-talk
+Use a fresh output directory and the Single bundle from a verified Windows build.
+The test compiles the full production controller with controlled lifetimes; it
+starts no live game, server or database connection.
+
 Tutorial/maps and fresh character creation (2026-11-16)
 ------------------------------------------------------
 Generated default names now fit the retained server's limit of seven UTF16 units,
