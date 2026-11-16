@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "scope": "Actual production generator/helper bodies and complete production RandomNameLoader, compiled with bounded deterministic Unity Random and XMLManager doubles.",
+  "methods": [
+    "private string RandomRoleName()",
+    "private static string RandomNamePart(Dictionary<string, string> names)",
+    "private static string FitGeneratedRoleName(string name)"
+  ],
+  "counts": {
+    "shipped_combinations": 149040,
+    "legacy_overlength_combinations": 149040,
+    "fallback_results_both_sexes": 1800,
+    "assertions": 603488
+  },
+  "source_sha256": {
+    "Assets/Scripts/UI/CreactRole/CreactRoleControl.cs": "e6e444100551c2d55cd1b603f511465ecbb0cdc6ffda07e1dfecba753725d984",
+    "Assets/Scripts/Configure/XML/Loader/RandomNameLoader.cs": "97cdb4b877227614a5c6493103f164128afcf09a9ba80f82abf956931bef0028",
+    "Assets/Resources/Config/Games/RandomName.xml": "2fdea19363773d64fce677fb32b9c022470f4aa5327265d98729655e5ad33f2d"
+  },
+  "test_tool_sha256": "22d8c80906b6e5f962745ebfcd2fde38e287041e34ddef7272f2c6f4912cb1ca",
+  "coverage": [
+    "Every shipped female/male first-name and family-name combination; UTF-16 length and intended server character set.",
+    "Both first and last selection entries, sparse/non-numeric keys, singleton dictionaries, missing/null/empty dictionaries and loader.",
+    "Seven/eight-unit ASCII and CJK boundaries, whitespace/punctuation/supplementary Unicode, null entries and every fallback random result."
+  ],
+  "limitations": [
+    "Does not submit a creation request or prove name uniqueness/prohibited-word acceptance.",
+    "Manual input, role-creation protocol and server rules are unchanged; normal GUI creation and relogin require live verification."
+  ]
+}

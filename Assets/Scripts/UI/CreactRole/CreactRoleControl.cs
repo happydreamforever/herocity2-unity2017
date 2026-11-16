@@ -305,38 +305,51 @@ public class CreactRoleControl : MonoBehaviour , EventManager.EventProcessInterf
 
     private string RandomRoleName()
     {
-        string name = "";
-        Dictionary<string, string> familyNameDic = XMLManager.RandomPlayerName.GetFamilyName();
-        Dictionary<string, string> femaleFirstNameDic = XMLManager.RandomPlayerName.GetFemalFirstName();
-        Dictionary<string, string> maleFirstNameDic = XMLManager.RandomPlayerName.GetMalFirstName();
+        Dictionary<string, string> familyNames = null;
+        Dictionary<string, string> firstNames = null;
+        if (XMLManager.RandomPlayerName != null)
+        {
+            familyNames = XMLManager.RandomPlayerName.GetFamilyName();
+            firstNames = roleSex == RoleSexType.female
+                ? XMLManager.RandomPlayerName.GetFemalFirstName()
+                : XMLManager.RandomPlayerName.GetMalFirstName();
+        }
+        string familyName = RandomNamePart(familyNames);
+        string firstName = RandomNamePart(firstNames);
+        return FitGeneratedRoleName(firstName + familyName);
+    }
 
-        string familyName = "";
-        string femaleFirstName = "";
-        string maleFirstname = "";
-        if (familyNameDic != null && familyNameDic.Count > 0)
-        { 
-            string key = ((int)Random.Range(1, familyNameDic.Count)).ToString();
-            familyName = familyNameDic[key];
-        }
-        if (roleSex == null)
+    private static string RandomNamePart(Dictionary<string, string> names)
+    {
+        if (names == null || names.Count == 0) return "";
+        int index = Random.Range(0, names.Count);
+        foreach (string name in names.Values)
         {
-            return "";
+            if (index-- == 0) return name ?? "";
         }
-        else if(roleSex == RoleSexType.female)//女
-        { 
-            string key = ((int)Random.Range(1, femaleFirstNameDic.Count)).ToString();
-            femaleFirstName = femaleFirstNameDic[key];
-            //name = familyName + "·" + femaleFirstName;
-            name = femaleFirstName + familyName;
-        }
-        else if (roleSex == RoleSexType.male)//男
+        return "";
+    }
+
+    private static string FitGeneratedRoleName(string name)
+    {
+        // Match the server's seven UTF-16-unit limit for generated suggestions only.
+        // The name field and user-entered creation request remain unchanged.
+        string result = "";
+        if (name != null)
         {
-            string key = ((int)Random.Range(1, maleFirstNameDic.Count)).ToString();
-            maleFirstname = maleFirstNameDic[key];
-            //name = familyName + "·" + maleFirstname;
-            name = maleFirstname + familyName;
+            foreach (char value in name)
+            {
+                if ((value >= '0' && value <= '9') ||
+                    (value >= 'a' && value <= 'z') ||
+                    (value >= 'A' && value <= 'Z') ||
+                    (value >= '\u4e00' && value <= '\u9fa5'))
+                {
+                    result += value;
+                    if (result.Length == 7) break;
+                }
+            }
         }
-        return name;
+        return result.Length > 0 ? result : "Hero" + Random.Range(100, 1000).ToString();
     }
     private void changeRoleSex()
     {

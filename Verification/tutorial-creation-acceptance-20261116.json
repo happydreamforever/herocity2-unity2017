@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "status": "PASS_TUTORIAL_PROLOGUE_FRESH_CREATION_AND_FINAL_RESTARTS",
+  "passed": true,
+  "scope": "Normal GUI continuation of the remaining tutorial/Prologue maps plus fresh character creation and persistence on local Wine/Xvfb, including both corrected final-player restart checks. No all-game acceptance claim.",
+  "builds": {
+    "automated_record": "tutorial-creation-automated-20261116.json",
+    "final_development_managed_sha256": "9b3a1e32cf847b9044c57b03d3050f3a6e6236a071a017ff55884a3b4a8f2b6b",
+    "final_release_managed_sha256": "99a1e08cc5bb5dd1176db0be830d3b43417b1b431b4e6675a4f556c25b398d92"
+  },
+  "fixes": {
+    "generated_default_names": {
+      "source": "Assets/Scripts/UI/CreactRole/CreactRoleControl.cs",
+      "sha256": "e6e444100551c2d55cd1b603f511465ecbb0cdc6ffda07e1dfecba753725d984",
+      "problem": "All149040 shipped first/family combinations exceeded the retained server maximum7.",
+      "result": "Generated suggestions use actual dictionary values, include the final entry, handle missing data, and fit allowed characters/seven UTF16 units. Manual input and server validation are unchanged.",
+      "controlled_assertions": 603488
+    },
+    "delayed_battle_effects": {
+      "source": "Assets/Scripts/Battle/AttackToFight.cs",
+      "sha256": "b950dbee3c767a10ea782080ed94c6467a49921e111aa47d69d86d1967d23f3e",
+      "result": "Each delayed effect captures its record/caster; dragon particles use that caster. Optional caption/attachment and stale owner/actor/caster/battle are guarded. Base action timing and all damage helpers remain unchanged.",
+      "controlled_production_body_cases": 42,
+      "live_distinct_caster_vs_base_mismatch_exercised": false,
+      "original_and_native_dragon_attachment_present": true
+    }
+  },
+  "historical_failure": {
+    "run": "C-v8",
+    "runtime_error_count": 1,
+    "exception": "NullReferenceException",
+    "fault": "Old AttackToFight.cs:602 unguarded dragon attachment dereference.",
+    "specific_faulting_actor_or_counterattack_cause": "UNPROVEN",
+    "runner_status": "captured_for_review",
+    "elapsed_seconds": 3601,
+    "player_exit_code": null,
+    "normal_shutdown_pass": false,
+    "error_record": "tutorial-C-v8-errors-20261116.json",
+    "earned_progress_preserved": true,
+    "guard_only_candidate": "Superseded before publication; final code uses the actual skill-record caster."
+  },
+  "existing_character_C": {
+    "initial_checkpoint": {
+      "guide": 100007,
+      "Map1": "5/5 already completed/claimed before this task",
+      "Map2": "4/6",
+      "resources_or_progress_seeded_or_reset": false
+    },
+    "prologue_final": {
+      "guide_flag": 1,
+      "completed_maps": [
+        {
+          "mission": 181001,
+          "completed": 5,
+          "required": 5,
+          "reward_state": "claimed"
+        },
+        {
+          "mission": 181002,
+          "completed": 6,
+          "required": 6,
+          "reward_state": "claimed"
+        },
+        {
+          "mission": 181003,
+          "completed": 9,
+          "required": 9,
+          "reward_state": "claimed"
+        }
+      ],
+      "map3_city_flags": [
+        1,
+        4
+      ],
+      "map3_reward": {
+        "item": 360005,
+        "count": 1
+      },
+      "chapter": {
+        "place": 170101,
+        "area": 170001,
+        "mission": 180001,
+        "normal_stage_entry_and_return": true,
+        "entered_exploration": "0/20",
+        "spawn": [
+          16,
+          4
+        ],
+        "extra_resource_cost": 0,
+        "extra_battles": 0
+      }
+    },
+    "ordinary_summon": {
+      "opened_chest": 360004,
+      "soul_consumed": 320002,
+      "new_owned_army": 220006,
+      "reserve": 1,
+      "gold_cost": 636,
+      "crystal_cost": 2544
+    },
+    "final_tutorial_strengthen": {
+      "successful_requests": 1,
+      "earned_stone": 320007,
+      "stones_consumed": 1,
+      "army": 220006,
+      "EXP_before": 0,
+      "EXP_after": 800,
+      "star_before": 0,
+      "star_after": 0,
+      "gold_cost": 800,
+      "crystal_cost": 3200,
+      "wood_cost": 0,
+      "rock_cost": 0,
+      "reopened_display": "4%",
+      "remaining_Tier1_stone": 1,
+      "full_integer_star_gain_claim": false
+    },
+    "final_siege": {
+      "run": "C-v10",
+      "mission_event": 410209,
+      "result": "VICTORY",
+      "enemy_defeated": {
+        "229001": 5,
+        "220001": 20,
+        "220003": 10
+      },
+      "own_casualties": {
+        "229001": 1,
+        "220001": 54,
+        "220002": 56
+      },
+      "auto_replenishment_costs": {
+        "gold": 76,
+        "wood": 76,
+        "rock": 76,
+        "crystal": 0
+      },
+      "reputation_gain": 110,
+      "hero_EXP_gain": 250,
+      "formation_after": {
+        "229001": 15,
+        "220001": 56,
+        "220002": 56
+      },
+      "formation_total": 127,
+      "new_temporary_Elven_units": {
+        "army": 220008,
+        "reserve": 10,
+        "OwnFlag": 0
+      },
+      "server_Frost_Breath_procs": 2,
+      "consistent_numeric_context_count": 2,
+      "visuals": "Cyan/blue particles and closer framing, wall collapse, Assault caption, Victory, then9/9 reward were inspected.",
+      "visual_limits": "Stills do not identify the exact particle caster or prove the camera tween. Both observed Frost Breath casters matched their base action groups. F8 audio was NOT_OBSERVED; no audio failure is inferred.",
+      "errors_after_final_normal_quit": 0
+    },
+    "final_numeric_state": {
+      "resources": {
+        "gold": 58283,
+        "wood": 49929,
+        "rock": 49799,
+        "crystal": 45056,
+        "diamonds": 1000
+      },
+      "reputation": 660,
+      "hero": [
+        {
+          "hero_id": 210089,
+          "level": 3,
+          "exp": 198,
+          "status": 1,
+          "fight_type": null
+        }
+      ],
+      "archer": [
+        {
+          "army_id": 220006,
+          "reserve": 1,
+          "star": 0,
+          "exp": 800,
+          "owned": 1,
+          "limit_bonus": 0,
+          "break_flag": 0
+        }
+      ],
+      "chapter": [
+        {
+          "place_id": 170101,
+          "area_id": 170001,
+          "mission_id": 180001
+        }
+      ]
+    },
+    "normal_sessions": [
+      {
+        "run": "C-v9",
+        "method": "WM_DELETE_WINDOW",
+        "exit_code": 0,
+        "OnApplicationQuit_count": 1,
+        "elapsed_seconds": 1377,
+        "runtime_errors": 0,
+        "shutdown_errors": 0,
+        "error_audit_sha256": "6ea513a62d2a2fa904ece3053eae07287df62907c25f80d287f1ea78829f0d79",
+        "managed_sha256": "32ef32b30f68af69af74d08e1a11c7b411fa6b3aa7a0f374e6f16319fbe4a7a7"
+      },
+      {
+        "run": "C-v10",
+        "method": "WM_DELETE_WINDOW",
+        "exit_code": 0,
+        "OnApplicationQuit_count": 1,
+        "elapsed_seconds": 1286,
+        "runtime_errors": 0,
+        "shutdown_errors": 0,
+        "error_audit_sha256": "c10cf4dbbdb923dcebca952e80b762e7f80b15a313ff80acef22247ded38e844",
+        "managed_sha256": "9b3a1e32cf847b9044c57b03d3050f3a6e6236a071a017ff55884a3b4a8f2b6b"
+      },
+      {
+        "run": "C-v11",
+        "method": "WM_DELETE_WINDOW",
+        "exit_code": 0,
+        "OnApplicationQuit_count": 1,
+        "elapsed_seconds": 626,
+        "managed_sha256": "9b3a1e32cf847b9044c57b03d3050f3a6e6236a071a017ff55884a3b4a8f2b6b",
+        "runtime_errors": 0,
+        "shutdown_errors": 0,
+        "error_audit_sha256": "74359ee394f72d602b42dc73db9490eb71e2738f7455271345a5b50603b9cd44"
+      }
+    ],
+    "C10_shutdown_persistence": {
+      "sections": 13,
+      "passed": true,
+      "ignored_role_fields": [
+        "login_status"
+      ],
+      "changes": {},
+      "after_login_status": 0
+    },
+    "natural_action_regeneration": "Documented Action28->29 during the build interval and again after the siege. Initial strict differences are retained; only the observed Action increment is excepted in those comparisons. Resource/EXP/event/reward changes are checked separately.",
+    "C11_final_cached_relogin": {
+      "status": "PASS",
+      "same_final_development_build": true,
+      "restored_City_and_unlocked_Chapter1_WorldMap_observed": true,
+      "extra_battle_or_paid_actions": 0,
+      "persistence": {
+        "scope": "Final corrected Development cached-only replay: strict13-section equality between C10 and C11 normal quits, including LoginStatus0 and Action, with no ignored fields.",
+        "utc": "2026-11-16T08:24:41.717890+00:00",
+        "before": "fresh-C/C-v10-after-normal-quit.json",
+        "after": "fresh-C/C-v11-after-normal-quit.json",
+        "section_count": 13,
+        "ignored_fields": [],
+        "section_equal": {
+          "roles": true,
+          "chapters": true,
+          "events": true,
+          "rewards": true,
+          "coordinates": true,
+          "army": true,
+          "formation": true,
+          "hero": true,
+          "equipment": true,
+          "inventory": true,
+          "souls": true,
+          "chips": true,
+          "tasks": true
+        },
+        "first_login_status": 0,
+        "final_login_status": 0,
+        "first_Action": 29,
+        "final_Action": 29,
+        "passed": true
+      },
+      "normal_quit": {
+        "run": "C-v11",
+        "method": "WM_DELETE_WINDOW",
+        "exit_code": 0,
+        "OnApplicationQuit_count": 1,
+        "elapsed_seconds": 626,
+        "managed_sha256": "9b3a1e32cf847b9044c57b03d3050f3a6e6236a071a017ff55884a3b4a8f2b6b",
+        "runtime_errors": 0,
+        "shutdown_errors": 0,
+        "error_audit_sha256": "74359ee394f72d602b42dc73db9490eb71e2738f7455271345a5b50603b9cd44"
+      }
+    }
+  },
+  "fresh_creation": {
+    "E_manual_name": {
+      "profile": "New unseeded private profile/empty cache",
+      "creation": {
+        "account_roles_before_login": 0,
+        "matching_role_names_before_login": 0,
+        "role_count_after_create": 1,
+        "successful_create_responses_total": 1,
+        "normal_local_login_then_create_character_ui": true,
+        "external_registration_or_sms": false,
+        "private_user_entered_name_length": 6,
+        "race": "Human",
+        "sex": "male",
+        "starter_resources_each": 50000,
+        "starter_diamonds": 1000,
+        "new_hero_level": 1,
+        "new_owned_troop_stacks": 2,
+        "new_owned_troops_per_stack": 10,
+        "initial_map_id": 181001,
+        "initial_exploration": {
+          "completed": 0,
+          "required": 5
+        },
+        "fresh_tutorial_dialog_observed": true
+      },
+      "opening_tutorial": {
+        "dialogues_advanced_normally": true,
+        "first_resource_collected_via_normal_map_click": true,
+        "first_completed_event_id": 410002,
+        "persisted_event_flag": 2,
+        "gold_before": 50000,
+        "gold_after": 50065,
+        "gold_earned": 65,
+        "observed_exploration_after": {
+          "completed": 1,
+          "required": 5
+        },
+        "map_objects_help_dismissed_normally": true,
+        "controllable_map_observed": true
+      },
+      "sessions": [
+        {
+          "id": "fresh-E-v1",
+          "flavor": "Release",
+          "private_display": ":91",
+          "fresh_profile_without_seed": true,
+          "seeded_only_from_previous_stopped_fresh_session": false,
+          "isolated_player_snapshot": true,
+          "artifact_sha256": {
+            "managed": "fbed6085281e37e9024ad54216c45b1c6f8640bda2d89a3c9c4213a60e4de1d4",
+            "resources": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+            "exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+          },
+          "normal_close": "WM_DELETE_WINDOW",
+          "player_exit_code": 0,
+          "on_application_quit_markers": 1,
+          "stop_signal": null,
+          "elapsed_seconds": 834,
+          "error_report": "creation-runtime-errors.json",
+          "error_report_sha256": "3554cad469a1ce14f4e51d2bf21bf611937d795a2ddbea56b95a5f69db3b2411",
+          "whole_session_errors": 0,
+          "after_quit_errors": 0
+        },
+        {
+          "id": "fresh-E-v2",
+          "flavor": "Release",
+          "private_display": ":91",
+          "fresh_profile_without_seed": false,
+          "seeded_only_from_previous_stopped_fresh_session": true,
+          "isolated_player_snapshot": true,
+          "artifact_sha256": {
+            "managed": "fbed6085281e37e9024ad54216c45b1c6f8640bda2d89a3c9c4213a60e4de1d4",
+            "resources": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+            "exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+          },
+          "normal_close": "WM_DELETE_WINDOW",
+          "player_exit_code": 0,
+          "on_application_quit_markers": 1,
+          "stop_signal": null,
+          "elapsed_seconds": 311,
+          "error_report": "relogin-runtime-errors.json",
+          "error_report_sha256": "9e5cf9ffdaf712b7d89d6ab8a0d02dd3e70b615028ec440dd091481b454ead0b",
+          "whole_session_errors": 0,
+          "after_quit_errors": 0
+        }
+      ],
+      "logged_out_restart_equality": {
+        "sections": 13,
+        "ignored_fields": [],
+        "passed": true
+      },
+      "historical_creation_managed_sha256": "fbed6085281e37e9024ad54216c45b1c6f8640bda2d89a3c9c4213a60e4de1d4"
+    },
+    "F_untouched_generated_default": {
+      "profile": "New account/role using stopped E cache; E separately proves cold-cache startup.",
+      "creation": {
+        "matching_account_roles_before_login": 0,
+        "matching_account_roles_before_create": 0,
+        "matching_role_names_before_create": 0,
+        "observed_default_utf16_length": 7,
+        "name_field_clicked_or_edited": false,
+        "dice_clicked": false,
+        "sex_or_race_changed": false,
+        "normal_Create_button_clicked_once": true,
+        "persisted_role_matches_exact_untouched_default": true,
+        "matching_created_roles": 1,
+        "successful_create_responses_since_F_boundary": 1,
+        "initial_race": "Human",
+        "initial_sex": "male",
+        "starter_resources_each": 50000,
+        "starter_diamonds": 1000,
+        "starter_hero_level": 1,
+        "starter_owned_troop_stacks": 2,
+        "starter_units_per_stack": 10,
+        "new_scene_and_initial_tutorial_observed": true
+      },
+      "opening_tutorial": {
+        "map_id": 181001,
+        "first_completed_event_id": 410002,
+        "persisted_event_flag": 2,
+        "gold_before": 50000,
+        "gold_after": 50070,
+        "gold_earned": 70,
+        "observed_exploration": {
+          "completed": 1,
+          "required": 5
+        },
+        "help_dismissed_back_to_controllable_map": true
+      },
+      "sessions": [
+        {
+          "id": "fresh-F-v1",
+          "flavor": "Release",
+          "private_display": ":91",
+          "seed_profile": "session-fresh-E-v2",
+          "isolated_player_snapshot": true,
+          "artifact_sha256": {
+            "managed": "d8d5b58e20f1c24b2368f52e3d71204aa5217476ff26aff410c4d95f012a74f7",
+            "resources": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+            "exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+          },
+          "normal_close": "WM_DELETE_WINDOW",
+          "player_exit_code": 0,
+          "on_application_quit_markers": 1,
+          "stop_signal": null,
+          "elapsed_seconds": 927,
+          "error_report": "creation-runtime-errors.json",
+          "error_report_sha256": "a10f7bffb68c0fba717c10d3e3b29c830138ebb24aed9e1c74f8f80c28d62372",
+          "whole_session_errors": 0,
+          "after_quit_errors": 0
+        },
+        {
+          "id": "fresh-F-v2",
+          "flavor": "Release",
+          "private_display": ":91",
+          "seed_profile": "session-fresh-F-v1",
+          "isolated_player_snapshot": true,
+          "artifact_sha256": {
+            "managed": "d8d5b58e20f1c24b2368f52e3d71204aa5217476ff26aff410c4d95f012a74f7",
+            "resources": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+            "exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+          },
+          "normal_close": "WM_DELETE_WINDOW",
+          "player_exit_code": 0,
+          "on_application_quit_markers": 1,
+          "stop_signal": null,
+          "elapsed_seconds": 524,
+          "error_report": "relogin-runtime-errors.json",
+          "error_report_sha256": "293cba5b49c64538eeafdd21f8226be272587de7b4c85b38371dafb490c7a230",
+          "whole_session_errors": 0,
+          "after_quit_errors": 0
+        }
+      ],
+      "logged_out_restart_equality": {
+        "sections": 13,
+        "ignored_fields": [],
+        "passed": true
+      },
+      "creation_managed_sha256": "d8d5b58e20f1c24b2368f52e3d71204aa5217476ff26aff410c4d95f012a74f7",
+      "final_release_replay": {
+        "managed_sha256": "99a1e08cc5bb5dd1176db0be830d3b43417b1b431b4e6675a4f556c25b398d92",
+        "observations": {
+          "normal_local_gui_login": true,
+          "same_existing_F_role_restored": true,
+          "gold": 50070,
+          "wood": 50000,
+          "rock": 50000,
+          "crystal": 50000,
+          "map_id": 181001,
+          "exploration_completed": 1,
+          "exploration_required": 5,
+          "help_dismissed_back_to_controllable_map": true,
+          "new_creation_or_progress_mutation_actions": 0,
+          "all_explicit_captures_inspected_before_subsequent_input": true
+        },
+        "persistence": {
+          "report": "F-v3-strict-quit-persistence.json",
+          "sha256": "d1e58bb3c8061c2bcda0cc2785efa741dfc8e9a5595b9d4d6fe342b7df6db1fd",
+          "all_thirteen_sections_exact": true,
+          "login_status_after_quit": 0,
+          "ignored_fields": []
+        },
+        "shutdown": {
+          "method": "WM_DELETE_WINDOW",
+          "player_exit_code": 0,
+          "on_application_quit_markers": 1,
+          "stop_signal": null,
+          "elapsed_seconds": 685,
+          "normal_exit_verified": true
+        },
+        "runtime_errors": {
+          "report": "final-release-runtime-errors.json",
+          "sha256": "39a320de3222d3880f259bb682eecaf97f1a1297398fad94d82f2d75556ee91a",
+          "scope": "whole startup through application quit",
+          "severity_capture_enabled": true,
+          "runtime": 0,
+          "post_quit": 0
+        }
+      },
+      "version_scope": "The unchanged generated-name source was exercised at creation; final Release re-login and IL checks bind that role/helper to the later battle-only repair."
+    }
+  },
+  "server": {
+    "new_source_or_config_change_in_this_task": false,
+    "live_overlay_sha256": "6496303042d2e4490a455cf5c8ec5171c9be3f04a9bf72dcd6985a0a671f8bb1",
+    "profile": "herocity.compatibility.incompleteConfig=true",
+    "profile_is_declared_compatibility_not_authentic_restored_balance": true,
+    "operation_errors_observed": 0,
+    "diagnostic_limit": "Retained monitor connection, gate re-registration ERROR and old shutdown diagnostics remain documented separately; no zero-server-error claim."
+  },
+  "discipline": {
+    "normal_GUI_gameplay_only": true,
+    "private_displays_and_silent_audio": true,
+    "gameplay_screenshots_inspected_between_inputs": true,
+    "direct_DB_resource_progress_config_edits": false,
+    "synthetic_packets_or_direct_game_method_calls": false,
+    "external_registration_SMS_payments_or_social_share": false,
+    "raw_account_names_logs_profiles_and_screenshots_committed": false
+  },
+  "limits": [
+    "Fresh E/F creation covers the opening1/5 resource step, while existing C proves the complete tutorial and Prologue.",
+    "Counter-caster mismatch/lifetime edges have controlled production-body coverage, not a separate live counter-caster case.",
+    "Whole integer-star advancement, exhaustive late-game/multiplayer and native Windows GPU performance are not claimed. Android/Linux retain earlier checkpoints."
+  ],
+  "private_sanitized_evidence_sha256": {
+    "fresh-E/fresh-creation-live-observations.json": "7059820c243276536c7dc2f07ee8280dfcfd8d46c8e8db74dc63c80710b2f7a3",
+    "fresh-F/default-name-live-observations.json": "79e413d1e1cb101eb0e45faf7bde3e58eaae4fd9761034bbe866b444827d3f87",
+    "fresh-F/final-release-live-observations.json": "852da006fbc396301bbf41bfaeeffe957b7aeb54116fcf117e0bcdc172ffc695",
+    "fresh-C/C-v10-gameplay-backend-proof.json": "1384a8a525e3d2a110df9187e77aed052262ab0e15ddbda94f9c71c08a4d839e",
+    "fresh-C/C-v10-normal-quit-persistence.json": "3d939f40b6e98e500d56d2595304c66e6e3701fa0562ca12acebfd7b21c455bd",
+    "C10-frost-breath-procs-final.json": "d63687d121f70241177f47ef2d0f7fd39452b996eb07480b52d42c90d384eb99",
+    "combat-fix-provenance.json": "a989237e5d0b4696c8f82f276cd9ba7e4d154f6d0edf197e4e7be4f934e4783c",
+    "C10-independent-visual-review.json": "72351d989430db5775508ca7fcba44991675cec373d7d0538c3ae1c4d8e3645a",
+    "C-v11-runtime-errors.json": "74359ee394f72d602b42dc73db9490eb71e2738f7455271345a5b50603b9cd44",
+    "fresh-C/C-v11-strict-after-quits-persistence.json": "5983688f9dbc76b34f87a49c262b3725418c9c42396dd90212d34a0e269dd8e1",
+    "observer-C-v11-final-normal-quit.json": "ab6012e13b0ad33b3e45d29d71b7cf679b14aac29e06ba8e80e8816bee41099f"
+  },
+  "completed_utc": "2026-11-16T08:27:02.815078+00:00"
+}

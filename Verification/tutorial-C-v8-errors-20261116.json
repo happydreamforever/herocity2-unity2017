@@ -1,0 +1,37 @@
+{
+  "log": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-C-v8/player.log",
+  "exception_count": 1,
+  "exception_types": [
+    "NullReferenceException"
+  ],
+  "exceptions": [
+    {
+      "type": "NullReferenceException",
+      "line": 23960,
+      "stack": [
+        "at AttackToFight+<CreateAttackEffects>c__Iterator0+<CreateAttackEffects>c__AnonStorey7.<>m__0 () [0x001ed] in /home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Assets/Scripts/Battle/AttackToFight.cs:602",
+        "at UnityTimer+<Delay>c__Iterator0.MoveNext () [0x0004d] in /home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Assets/Scripts/Tools/UnityTimer.cs:14",
+        "at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00027] in <f1f04000b5024d6aa4b9870c3122a23f>:0"
+      ],
+      "after_application_quit": false
+    }
+  ],
+  "logged_error_count": 0,
+  "logged_errors": [],
+  "native_error_count": 0,
+  "native_errors": [],
+  "severity_error_count": 1,
+  "severity_errors": [
+    {
+      "type": "Exception",
+      "sequence": 1,
+      "fingerprint": "c9dd3fe403c01fe5",
+      "line": 23950,
+      "after_application_quit": false
+    }
+  ],
+  "severity_capture_enabled": true,
+  "runtime_error_count": 1,
+  "after_application_quit_error_count": 0,
+  "gameplay_verified": false
+}

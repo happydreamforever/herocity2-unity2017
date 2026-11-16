@@ -1,6 +1,53 @@
 Hero City 2 — Unity 2017.4.40f1 migration
 ======================================
 
+Tutorial/maps and fresh character creation (2026-11-16)
+------------------------------------------------------
+Generated default names now fit the retained server's limit of seven UTF16 units,
+select actual dictionary entries including the last, and handle missing name
+configuration. Manual name input and normal server validation are retained.
+Delayed battle effects capture each skill's actual caster, guard missing caption
+or particle attachments, and ignore stale actors/battles. Damage helpers and
+base action timing are unchanged. The two focused production-code suites pass
+603,488 name assertions across 149,040 shipped combinations and 42 battle cases.
+
+Normal GUI continuation finished the guide (GuideFlag 1), completed the remaining
+Map 2/Map 3 objectives and left all Prologue maps at 5/5, 6/6 and 9/9 with rewards
+claimed. The legitimately earned novice stone added 800 Archer EXP for 800 Gold/
+3,200 Crystal; reopening the panel displayed 4%. The corrected Development player won
+the final siege, with two logged Frost Breath procs, visible particles, collapsed
+walls and the normal capture/chest reward. Chapter 1 opened at 0/20 and returned
+normally. Casualties, owned reserves and 76 Gold/Wood/Rock auto-replenishment costs
+were recorded. Integer-star advancement was not exercised.
+
+Fresh manual-name creation tested an empty private profile/cache. A separate new
+account accepted its untouched generated seven-character default, earned its
+first map reward and retained the same character across normal restarts. The
+final corrected Release restored that state and exited 0 with zero client runtime
+or shutdown errors; all 13 logged-out state sections matched exactly. The final
+Development combat session also exited 0 with zero runtime/shutdown errors.
+Its final cached re-login restored all 13 state sections exactly, including
+Action 29 and Chapter 1 availability, then also quit normally with zero errors.
+
+Verification/tutorial-creation-acceptance-20261116.json records the live scope,
+version bindings, restart checks and preserved C-v8 exception/bounded shutdown.
+Verification/tutorial-creation-automated-20261116.json binds 43 frozen source files
+to both rebuilt Windows players, each with 493 bundles/434 catalog entries, and checks
+actual compiled caster/name code. The 54 native UI/Guide checks were reused from the
+preceding guarded build; the later change only touches battle caster capture.
+The unchanged local compatibility server profile is documented below and in the
+sibling server repository. Raw identities, profiles, screenshots and logs remain
+outside Git. Counter-caster/lifetime edge cases have controlled coverage; the
+specific actor mismatch in the earlier C-v8 exception remains unproven.
+
+Run the new focused tests with fresh output directories:
+  python3 Tools/test_create_role_generated_names.py \
+    --editor /home/dev/tools/unity/2017.4.40f1/Editor \
+    --output-dir Builds/Tests/generated-role-names
+  python3 Tools/test_battle_attack_effect_lifecycle.py \
+    --output-dir Builds/Tests/battle-attack-effects
+Neither suite starts a game, server or database connection.
+
 Client/server unblock acceptance (2026-11-16)
 -----------------------------------------------
 Windows x64 Development and Release include the English UI/tutorial fixes,

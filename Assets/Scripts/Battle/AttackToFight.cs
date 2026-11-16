@@ -563,59 +563,66 @@ public class AttackToFight : MonoBehaviour
             {
                 float animationEnd = 0;
                 string[] attackedInfos = skillId.Split(',');
-                int index = 0;
                 for (int i = 0; i < attackedInfos.Length; i++)
                 {
-                    GameObject attack = InitToFight.Instance.GetArmyByGroupId(attackGroupId);
-                    animationEnd = attack.GetComponent<Animation>()["attack"].length * 0.8f;
+                    InitToFight fight = InitToFight.Instance;
+                    GameObject attack = fight != null ? fight.GetArmyByGroupId(attackGroupId) : null;
+                    Animation animation = attack != null ? attack.GetComponent<Animation>() : null;
+                    AnimationState attackState = animation != null ? animation["attack"] : null;
+                    if (attackState == null) continue;
+                    float attackLength = attackState.length;
+                    animationEnd = attackLength * 0.8f;
+                    string[] skillinfo = attackedInfos[i].Split(':');
+                    int skillGroupId = skillinfo[0] != "" ? int.Parse(skillinfo[0]) : 0;
+                    GameObject skillAttack = fight.GetArmyByGroupId(skillGroupId);
                     UnityTimer.Start(this, i * animationEnd, delegate()
                     {
-                        string[] skillinfo = attackedInfos[index].Split(':');
+                        // Timers can outlive an actor or the battle they were scheduled for.
+                        if (this == null || !isActiveAndEnabled || attack == null || fight == null ||
+                            InitToFight.Instance != fight || fight.GetArmyByGroupId(attackGroupId) != attack) return;
                         if (skillinfo[0] != "" && skillinfo[1] != "")
                         {
-                            GameObject skillAttack = InitToFight.Instance.GetArmyByGroupId(int.Parse(skillinfo[0]));
+                            // A reaction skill can belong to a different unit from the base action.
+                            if (skillAttack == null || fight.GetArmyByGroupId(skillGroupId) != skillAttack) return;
                             ArmySkillInfo armySkillInfo = XMLManager.ArmySkillInfo.GetArmySkillByNo(int.Parse(skillinfo[1]));
-                            mDelayTime = attack.GetComponent<Animation>()["attack"].length * 0.5f;
+                            mDelayTime = attackLength * 0.5f;
                             if (armySkillInfo != null)
                             {
                                 //技能声音的播放
                                 if (armySkillInfo.SkillMusic != "")
                                 {
-                                    UnityTimer.Start(this, attack.GetComponent<Animation>()["attack"].length * 0.2f, delegate()
+                                    UnityTimer.Start(this, attackLength * 0.2f, delegate()
                                     {
-                                        AudioManagerControl.Instance.PlayAudio(armySkillInfo.SkillMusic, 0);
-                                    });        
+                                        if (this != null && isActiveAndEnabled && attack != null && fight != null &&
+                                            InitToFight.Instance == fight && fight.GetArmyByGroupId(attackGroupId) == attack &&
+                                            skillAttack != null && fight.GetArmyByGroupId(skillGroupId) == skillAttack &&
+                                            AudioManagerControl.Instance != null)
+                                            AudioManagerControl.Instance.PlayAudio(armySkillInfo.SkillMusic, 0);
+                                    });
                                 }
 
-                                if (GUIManager.Instance.GetUIView(UIConfig.ShowSkillName).GetComponent<ShowSkillName>())
-                                {
-                                    GUIManager.Instance.GetUIView(UIConfig.ShowSkillName).GetComponent<ShowSkillName>().SetSkillName(skillAttack, armySkillInfo.Name);
-                                }
+                                GameObject skillNameView = GUIManager.Instance != null
+                                    ? GUIManager.Instance.GetUIView(UIConfig.ShowSkillName) : null;
+                                ShowSkillName skillName = skillNameView != null ? skillNameView.GetComponent<ShowSkillName>() : null;
+                                if (skillName != null)
+                                    skillName.SetSkillName(skillAttack, armySkillInfo.Name);
 
                                 if (armySkillInfo.Effect == "effect_gulong" || armySkillInfo.Effect=="effect_lvlong")
                                 {
                                     if (armySkillInfo.Effect != "")
                                     {
-                                        GameObject effect = null;
-                                        if (armySkillInfo.Effect == "effect_gulong")
+                                        Transform effectTransform = skillAttack.transform.Find(armySkillInfo.Effect == "effect_gulong"
+                                            ? "Bip01/Bip01 Pelvis/Bip01 Spine/Bip01 Spine1/Bip01 Neck/Bip01 Neck1/Bip01 Head/Bone10/huoyan"
+                                            : "Bip01/Bip01 Pelvis/Bip01 Spine/Bip01 Spine1/Bip01 Neck/Bip01 Neck1/Bip01 Head/effect_LvLong");
+                                        // Optional particles are attached to the skill owner, not the base action owner.
+                                        if (effectTransform != null)
                                         {
-                                            effect = attack.transform.Find("Bip01/Bip01 Pelvis/Bip01 Spine/Bip01 Spine1/Bip01 Neck/Bip01 Neck1/Bip01 Head/Bone10/huoyan").gameObject;
-                                        }
-                                        else
-                                        {
-                                            effect = attack.transform.Find("Bip01/Bip01 Pelvis/Bip01 Spine/Bip01 Spine1/Bip01 Neck/Bip01 Neck1/Bip01 Head/effect_LvLong").gameObject;
-                                        }
-                                        if (effect != null)
-                                        {
+                                            GameObject effect = effectTransform.gameObject;
                                             effect.SetActive(true);
-                                            if (armySkillInfo.PullCamera == 1)
+                                            if (armySkillInfo.PullCamera == 1 && skillAttack != null)
                                             {
                                                 CameraMove(skillAttack, effect);
                                             }
-                                        }
-                                        else
-                                        {
-                                            Debug.Log("Fuck!!!!");
                                         }
                                     }
                                 }
@@ -666,7 +673,6 @@ public class AttackToFight : MonoBehaviour
                                 }
                             }
                         }
-                        ++index;
                     });
                 }
             }

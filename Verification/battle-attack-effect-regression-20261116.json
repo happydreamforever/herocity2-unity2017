@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "case_count": 42,
+  "passed_cases": [
+    "valid_bone_caption_audio_attachment_camera_shake_and_damage",
+    "valid_green_dragon_retains_attached_effect",
+    "absent_optional_caption_preserves_effects_and_damage",
+    "absent_gui_manager_preserves_effects_and_damage",
+    "caption_view_without_component_preserves_effects",
+    "destroyed_caption_view_is_unity_null",
+    "destroyed_caption_component_is_unity_null",
+    "missing_effect_gulong_attachment_skips_only_particle_and_camera",
+    "missing_effect_lvlong_attachment_skips_only_particle_and_camera",
+    "distinct_effect_gulong_caster_owns_particle_camera_caption_preserves_base_timing",
+    "distinct_effect_gulong_caster_preserves_base_audio_timing",
+    "distinct_effect_lvlong_caster_owns_particle_camera_caption_preserves_base_timing",
+    "distinct_effect_lvlong_caster_preserves_base_audio_timing",
+    "distinct_caster_only_attachment_renders_without_base_actor_attachment",
+    "stale_distinct_caster-missing_never_activates_base_actor_particle",
+    "stale_distinct_caster-destroyed_never_activates_base_actor_particle",
+    "stale_distinct_caster-removed_never_activates_base_actor_particle",
+    "stale_distinct_caster-replaced_never_activates_base_actor_particle",
+    "stale_distinct_nested_audio_caster-destroyed",
+    "stale_distinct_nested_audio_caster-removed",
+    "stale_distinct_nested_audio_caster-replaced",
+    "stale_outer_callback_owner-disabled",
+    "stale_outer_callback_owner-inactive",
+    "stale_outer_callback_owner-destroyed",
+    "stale_outer_callback_actor-destroyed",
+    "stale_outer_callback_actor-removed",
+    "stale_outer_callback_actor-replaced",
+    "stale_outer_callback_fight-destroyed",
+    "stale_outer_callback_fight-replaced",
+    "stale_nested_audio_owner-disabled",
+    "stale_nested_audio_owner-destroyed",
+    "stale_nested_audio_actor-destroyed",
+    "stale_nested_audio_actor-replaced",
+    "stale_nested_audio_fight-replaced",
+    "stale_nested_audio_audio-manager-absent",
+    "missing_first_prefab_does_not_shift_second_skill_index",
+    "each_callback_owns_skill_index_even_when_delivered_out_of_order",
+    "valid_non_dragon_skill_effect_retains_spawn_and_damage",
+    "normal_attack_projectile_audio_and_damage_unchanged",
+    "effect_only_missing_initial_actor_no_delayed_work",
+    "effect_only_missing_initial_attack_clip_no_delayed_work",
+    "effect_only_destroyed_initial_animation_no_delayed_work"
+  ],
+  "scope": "Exact production attack-effect iterator and attack/damage orchestration bodies plus complete UnityTimer. Controlled scheduler deliberately delivers stale callbacks instead of relying on engine cancellation.",
+  "methods": [
+    "public IEnumerator CreateAttackEffects(int attackGroupId, string attackedInfo, string skillId)",
+    "public void AttackAndAttackedManage(int attackGroupId, string destAttackedInfo, string skillId)"
+  ],
+  "source_sha256": {
+    "Assets/Scripts/Battle/AttackToFight.cs": "b950dbee3c767a10ea782080ed94c6467a49921e111aa47d69d86d1967d23f3e",
+    "Assets/Scripts/Tools/UnityTimer.cs": "9a636f290da9bcccc6f3cf987d682b5ba72a4645461ccf74c60b41a1491fc57b"
+  },
+  "test_tool_sha256": "9236a1ad77a6abd0816629c765a743fceef9d9b3a6fb531bd1829a096ae13d17",
+  "limitations": [
+    "Damage helper calls, audio, particles, camera effects and UI are observed through doubles; real native rendering/server damage and battle outcomes require live verification.",
+    "Does not change or validate malformed protocol records or unrelated existing battle callbacks."
+  ]
+}
