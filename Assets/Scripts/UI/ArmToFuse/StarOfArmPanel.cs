@@ -63,13 +63,43 @@ public class StarOfArmPanel : MonoBehaviour
     int mCrystal = 0;
     int mCanStarUpExp = 0;
     bool bEnterPress = false;
+    // Retain an unresolved mutation across view close/reopen, scoped to its player/server.
+    private sealed class StarRequestSnapshot
+    {
+        public int version, roleId, armyId, star, exp;
+        public string server, key;
+        public readonly Dictionary<int, int> owned = new Dictionary<int, int>();
+        public readonly Dictionary<int, int> selected = new Dictionary<int, int>();
+    }
+    private static readonly Dictionary<string, StarRequestSnapshot> unresolvedStarRequests = new Dictionary<string, StarRequestSnapshot>();
+    private static readonly Dictionary<string, StarRequestSnapshot> confirmedStarGuideRequests = new Dictionary<string, StarRequestSnapshot>();
+    private StarRequestSnapshot starRequestSnapshot;
+    private const int MaxStarRecoveryQueries = 3;
+    private const float StarRecoveryTimeout = 10f;
+    private int starRecoveryAttempts;
+    private int starRecoveryGeneration;
+    private bool starRecoveryStarted;
+    private bool starRequestOutcomeUncertain;
+    private bool starPanelDestroyed;
+    private static int nextStarRequestVersion;
+    private int starRequestVersion;
+    private bool starRequestPending;
+    private bool starRecoveryQueryPending;
+    public int NextStarRequestVersion { get { return nextStarRequestVersion + 1; } }
+    public bool HasPendingStarRequest { get { return starRequestPending; } }
+    public bool IsRecoveringStarRequest { get { return starRecoveryStarted; } }
+    public bool IsStarRequestOutcomeUncertain { get { return starRequestOutcomeUncertain; } }
+    public event System.Action<StarOfArmPanel, int> StarUpgradeSucceeded;
+    public event System.Action<StarOfArmPanel, int> StarUpgradeRecovered;
 
     // Use this for initialization
     void Awake()
     {
         GUIManager.Instance.AddUIView(UIConfig.CurosrIconPanel);
         Initialization();
-        SendMessageOfArmyFuse.Instance.SendArmyStarUpInfo();
+        RestorePendingStarRequest();
+        if (starRequestPending) RequestStarStateRecovery();
+        else SendMessageOfArmyFuse.Instance.SendArmyStarUpInfo();
         AudioManagerControl.Instance.PlayAudio(AudioType.OpenUI);
     }
 
@@ -114,6 +144,15 @@ public class StarOfArmPanel : MonoBehaviour
         mStarUpExp1Label = mStarUp.Find("StarUpExp1Label").GetComponent<UILabel>();
 
         mSoulStoneNum = mStarUp.Find("SoulStoneNum").GetComponent<UILabel>();
+        mSoulStoneNum.pivot = UIWidget.Pivot.Left;
+        EnglishUILayout.SetX(mSoulStoneNum, -430f);
+        mArmChooseTipLabel.pivot = UIWidget.Pivot.Left;
+        EnglishUILayout.SetX(mArmChooseTipLabel, 90f);
+        EnglishUILayout.FitSingleLine(mArmChooseTipLabel, 330f, 14f);
+        // Fit the displayed copy, not the prefab lookup ID that Start resolves later.
+        UILabel starUpCaption = mStarUpButton.Find("StarUpLabel").GetComponent<UILabel>();
+        starUpCaption.text = UITextConfig.Instance.GetUIText("IsStar");
+        EnglishUILayout.FitSingleLine(starUpCaption, 128f, 18f);
 
         ShowEquipSoulCount();
         ShowStarUpConsume();
@@ -146,24 +185,42 @@ public class StarOfArmPanel : MonoBehaviour
     /// </summary>
     /// <param name="go"></param>
     /// <param name="to"></param>
+    private bool TryGetArmyCard(GameObject card, out ArmyStarUpInfo info)
+    {
+        info = null;
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        if (card == null || owner == null || string.IsNullOrEmpty(card.name) ||
+            card.GetComponent<ArmChooseItem>() == null ||
+            !card.name.StartsWith("ArmInfo", System.StringComparison.Ordinal))
+            return false;
+        int index;
+        if (!int.TryParse(card.name.Substring(7), out index) || index < 0)
+            return false;
+        info = owner.GetArmIdByArmDic(index);
+        return info != null && info.getArmyId() > 0 && info.getStar() >= 0;
+    }
+
     void OnDropYetChooseArm(GameObject go, GameObject to)
     {
-        if (mStarUpInfoOfArmy.getStar() >= 7)
+        ArmyStarUpInfo info;
+        if (go == null || !TryGetArmyCard(to, out info) || info.getStar() >= 7)
             return;
-        if (go != null && to != null && to.name.StartsWith("ArmInfo"))
-        {
-            mCanStarUpExp = 0;
-            GameObject yetDropArm = NGUITools.AddChild(go, to);
-            yetDropArm.transform.name = "yetDropArm";
-            yetDropArm.transform.localPosition = new Vector3(0, 0, -0.09f);
-            BoolShowArmChooseTip(go, false);
-            ClearArmList();
-            CreateSoulList(InItToCallAndStarUpOfArm.Instance.mSoulList);
-            ShowCurExpInfo(mStarUpInfoOfArmy);
-            mBefore = mStarUpInfoOfArmy.getStar();
-            mArmyLimit = mStarUpInfoOfArmy.getArmyLimit();
-            AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_zhuangbeibudui);
-        }
+        // A normal drop can arrive without a completed long-press callback.
+        // Resolve the actual dropped card rather than a stale previous selection.
+        mStarUpInfoOfArmy = info;
+        mNeedStarUpArmId = info.getArmyId();
+        mCurStar = info.getStar();
+        mCanStarUpExp = 0;
+        GameObject yetDropArm = NGUITools.AddChild(go, to);
+        yetDropArm.transform.name = "yetDropArm";
+        yetDropArm.transform.localPosition = new Vector3(0, 0, -0.09f);
+        BoolShowArmChooseTip(go, false);
+        ClearArmList();
+        CreateSoulList(InItToCallAndStarUpOfArm.Instance.mSoulList);
+        ShowCurExpInfo(info);
+        mBefore = info.getStar();
+        mArmyLimit = info.getArmyLimit();
+        AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_zhuangbeibudui);
     }
 
     /// <summary>
@@ -171,21 +228,272 @@ public class StarOfArmPanel : MonoBehaviour
     /// </summary>
     void OnClickOfStarUpButton()
     {
-        if (!InItToCallAndStarUpOfArm.Instance.isStarUpReq)
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        if (owner == null || owner.isStarUpReq || starRequestPending ||
+            mStarUpInfoOfArmy == null || mNeedStarUpArmId != mStarUpInfoOfArmy.getArmyId() ||
+            mStarUpInfoOfArmy.getStar() >= 7 || mYetEquipSoulNum.Count == 0)
+            return;
+        StarRequestSnapshot snapshot = new StarRequestSnapshot();
+        snapshot.version = ++nextStarRequestVersion;
+        snapshot.roleId = RoleInfo.roleId;
+        snapshot.server = ServiceInfo.ip;
+        snapshot.key = CurrentStarRequestKey();
+        snapshot.armyId = mNeedStarUpArmId;
+        snapshot.star = mStarUpInfoOfArmy.getStar();
+        snapshot.exp = mStarUpInfoOfArmy.getExp();
+        foreach (SoulRockInfo soul in owner.mSoulList)
         {
-            InItToCallAndStarUpOfArm.Instance.isStarUpReq = true;
-            string soulNumber = "";
-            if (mYetEquipSoulNum.Count > 0)
-            {
-                int index = mYetEquipSoulNum.Count;
-                for (int i = 0; i < index; i++)
-                {
-                    soulNumber = soulNumber + mYetEquipSoulNum[i].ToString() + ";";
-                }
-            }
-            SendMessageOfArmyFuse.Instance.SendArmyStarUpReq(mNeedStarUpArmId, soulNumber);
-            AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_tongyong);
+            int count;
+            snapshot.owned.TryGetValue(soul.getNo(), out count);
+            snapshot.owned[soul.getNo()] = count + soul.getNum();
         }
+        string soulNumber = "";
+        foreach (int soul in mYetEquipSoulNum)
+        {
+            int count;
+            snapshot.selected.TryGetValue(soul, out count);
+            snapshot.selected[soul] = count + 1;
+            soulNumber += soul.ToString() + ";";
+        }
+        foreach (KeyValuePair<int, int> selection in snapshot.selected)
+        {
+            int owned;
+            if (!snapshot.owned.TryGetValue(selection.Key, out owned) || owned < selection.Value)
+                return;
+        }
+        confirmedStarGuideRequests.Remove(snapshot.key);
+        unresolvedStarRequests[snapshot.key] = starRequestSnapshot = snapshot;
+        starRequestVersion = snapshot.version;
+        starRequestPending = true;
+        starRecoveryQueryPending = starRecoveryStarted = starRequestOutcomeUncertain = false;
+        starRecoveryAttempts = 0;
+        ++starRecoveryGeneration;
+        owner.isStarUpReq = true;
+        int version = starRequestVersion;
+        // Install recovery before sending: a throwing transport may already have queued data.
+        UnityTimer.Start(this, StarRecoveryTimeout, delegate()
+        {
+            if (IsCurrentStarRequest(version)) RequestStarStateRecovery();
+        });
+        try
+        {
+            SendMessageOfArmyFuse.Instance.SendArmyStarUpReq(mNeedStarUpArmId, soulNumber);
+        }
+        catch
+        {
+            RequestStarStateRecovery();
+            throw;
+        }
+        AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_tongyong);
+    }
+
+    public void RequestStarStateRecovery()
+    {
+        if (!IsCurrentStarRequest(starRequestVersion) || starRecoveryQueryPending ||
+            starRecoveryAttempts >= MaxStarRecoveryQueries) return;
+        starRecoveryStarted = starRecoveryQueryPending = true;
+        ++starRecoveryAttempts;
+        int version = starRequestVersion;
+        int generation = ++starRecoveryGeneration;
+        // Every attempt has a deadline even if send throws or no reply is delivered.
+        UnityTimer.Start(this, StarRecoveryTimeout, delegate()
+        {
+            if (!IsCurrentStarRequest(version) || generation != starRecoveryGeneration) return;
+            starRecoveryQueryPending = false;
+            starRequestOutcomeUncertain = true;
+            RequestStarStateRecovery();
+        });
+        SendMessageOfArmyFuse.Instance.SendArmyStarUpInfo();
+    }
+
+    public void ReceiveRecoveredStarState()
+    {
+        if (!IsCurrentStarRequest(starRequestVersion) || !starRecoveryStarted) return;
+        starRecoveryQueryPending = false;
+        ++starRecoveryGeneration;
+        StarRequestSnapshot snapshot = starRequestSnapshot;
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        bool sameArmy = owner != null && mStarUpInfoOfArmy != null &&
+            mStarUpInfoOfArmy.getArmyId() == snapshot.armyId;
+        bool sameProgress = sameArmy && mStarUpInfoOfArmy.getStar() == snapshot.star &&
+            mStarUpInfoOfArmy.getExp() == snapshot.exp;
+        bool advanced = sameArmy && (mStarUpInfoOfArmy.getStar() > snapshot.star ||
+            (mStarUpInfoOfArmy.getStar() == snapshot.star && mStarUpInfoOfArmy.getExp() > snapshot.exp));
+        Dictionary<int, int> current = new Dictionary<int, int>();
+        if (owner != null)
+            foreach (SoulRockInfo soul in owner.mSoulList)
+            {
+                int count;
+                current.TryGetValue(soul.getNo(), out count);
+                current[soul.getNo()] = count + soul.getNum();
+            }
+        bool unchangedSouls = owner != null;
+        bool consumedSouls = owner != null;
+        foreach (KeyValuePair<int, int> selection in snapshot.selected)
+        {
+            int before, now;
+            snapshot.owned.TryGetValue(selection.Key, out before);
+            current.TryGetValue(selection.Key, out now);
+            unchangedSouls &= now == before;
+            consumedSouls &= now == before - selection.Value;
+        }
+        if (advanced && consumedSouls)
+        {
+            // A lost result must not invite a second spend after confirmed completion.
+            ReceiveStarUpAfter();
+            CompleteStarRequest(true);
+            return;
+        }
+        if (sameProgress && unchangedSouls)
+        {
+            // Only this exact unchanged result permits a new user-initiated attempt.
+            ShowCurExpInfo(mStarUpInfoOfArmy);
+            CompleteStarRequest(false);
+            return;
+        }
+        // Partial/missing state cannot safely establish completion or permit a retry.
+        // Retry reads a bounded number of times; closing/reopening can query again.
+        starRequestOutcomeUncertain = true;
+        if (!SelectedSoulsStillOwned())
+        {
+            ClearYetSoul();
+            mYetEquipSoulNum.Clear();
+            mYetSoulCount = 0;
+            mCanStarUpExp = mGold = mWood = mOre = mCrystal = 0;
+            ShowEquipSoulCount();
+            ShowStarUpConsume();
+        }
+        ShowCurExpInfo(mStarUpInfoOfArmy);
+        int version = starRequestVersion;
+        int generation = starRecoveryGeneration;
+        UnityTimer.Start(this, StarRecoveryTimeout, delegate()
+        {
+            if (IsCurrentStarRequest(version) && generation == starRecoveryGeneration)
+                RequestStarStateRecovery();
+        });
+    }
+
+    private bool IsCurrentStarRequest(int version)
+    {
+        return this != null && !starPanelDestroyed && mInstance == this && starRequestPending &&
+            starRequestVersion == version && starRequestSnapshot != null &&
+            starRequestSnapshot.key == CurrentStarRequestKey();
+    }
+
+    private static string CurrentStarRequestKey()
+    {
+        return ServiceInfo.ip + "\n" + ServiceInfo.port.ToString() + "\n" +
+            ServiceInfo.serverId.ToString() + "\n" + RoleInfo.roleId.ToString();
+    }
+
+    private void CompleteStarRequest(bool succeeded)
+    {
+        int version = starRequestVersion;
+        if (succeeded) confirmedStarGuideRequests[starRequestSnapshot.key] = starRequestSnapshot;
+        starRequestPending = starRecoveryQueryPending = starRecoveryStarted = starRequestOutcomeUncertain = false;
+        ++starRecoveryGeneration;
+        StarRequestSnapshot stored;
+        if (unresolvedStarRequests.TryGetValue(starRequestSnapshot.key, out stored) &&
+            object.ReferenceEquals(stored, starRequestSnapshot))
+            unresolvedStarRequests.Remove(starRequestSnapshot.key);
+        starRequestSnapshot = null;
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        if (owner != null) owner.isStarUpReq = false;
+        RebuildUnselectedStarPresentation();
+        if (succeeded)
+        {
+            if (StarUpgradeSucceeded != null) StarUpgradeSucceeded(this, version);
+        }
+        else if (StarUpgradeRecovered != null) StarUpgradeRecovered(this, version);
+    }
+
+    public bool ConsumeConfirmedStarGuideCompletion()
+    {
+        StarRequestSnapshot snapshot;
+        string key = CurrentStarRequestKey();
+        if (!confirmedStarGuideRequests.TryGetValue(key, out snapshot))
+            return false;
+        confirmedStarGuideRequests.Remove(key);
+        return true;
+    }
+
+    private void RebuildUnselectedStarPresentation()
+    {
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        if (owner == null || mArmAlreadyChoose.Find("yetDropArm") != null) return;
+        // Reopened views have request metadata but no selected card or soul clones.
+        // Restore the same selectable presentation as an ordinary initial query.
+        mStarUpInfoOfArmy = null;
+        mNeedStarUpArmId = mCurStar = mYetSoulCount = 0;
+        mCanStarUpExp = mGold = mWood = mOre = mCrystal = 0;
+        mYetEquipSoulNum.Clear();
+        ClearYetSoul();
+        ClearSoulList();
+        BoolShowArmChooseTip(mArmAlreadyChoose.gameObject, true);
+        ShowEquipSoulCount();
+        ShowStarUpConsume();
+        ShowCurExpInfo(null);
+        owner.CreateStarUpArmList();
+        ShowSoulStoneNum(owner.mSoulList);
+    }
+
+    private void RestorePendingStarRequest()
+    {
+        StarRequestSnapshot snapshot;
+        if (!unresolvedStarRequests.TryGetValue(CurrentStarRequestKey(), out snapshot)) return;
+        starRequestSnapshot = snapshot;
+        starRequestVersion = snapshot.version;
+        starRequestPending = starRecoveryStarted = true;
+        starRecoveryQueryPending = false;
+        starRecoveryAttempts = 0;
+        ++starRecoveryGeneration;
+        mNeedStarUpArmId = snapshot.armyId;
+        mBefore = snapshot.star;
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        if (owner != null) owner.isStarUpReq = true;
+    }
+
+    private bool SelectedSoulsStillOwned()
+    {
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        if (owner == null) return false;
+        Dictionary<int, int> available = new Dictionary<int, int>();
+        foreach (SoulRockInfo soul in owner.mSoulList)
+        {
+            int count;
+            available.TryGetValue(soul.getNo(), out count);
+            available[soul.getNo()] = count + soul.getNum();
+        }
+        foreach (int soul in mYetEquipSoulNum)
+        {
+            int count;
+            if (!available.TryGetValue(soul, out count) || count <= 0) return false;
+            available[soul] = count - 1;
+        }
+        return true;
+    }
+
+    public bool ReceiveStarUpgradeResult(int result)
+    {
+        if (!IsCurrentStarRequest(starRequestVersion)) return false;
+        if (result != 1)
+        {
+            RequestStarStateRecovery();
+            return false;
+        }
+        CompleteStarRequest(true);
+        return true;
+    }
+
+    void OnDestroy()
+    {
+        starPanelDestroyed = true;
+        starRequestPending = starRecoveryQueryPending = false;
+        ++starRecoveryGeneration;
+        StarUpgradeSucceeded = null;
+        StarUpgradeRecovered = null;
+        if (mInstance == this) mInstance = null;
+        // Keep unresolvedStarRequests until an authoritative query or result resolves it.
     }
 
     /// <summary>
@@ -216,9 +524,12 @@ public class StarOfArmPanel : MonoBehaviour
             mArmAlreadyChoose.Find("yetDropArm").GetComponent<ArmChooseItem>().SetStarLevel(mCurStar);
 
         }
+        int version = starRequestVersion;
         UnityTimer.Start(this, 1f, delegate()
         {
-            InItToCallAndStarUpOfArm.Instance.isStarUpReq = false;
+            if (this != null && !starPanelDestroyed && mInstance == this && !starRequestPending &&
+                starRequestVersion == version && InItToCallAndStarUpOfArm.Instance != null)
+                InItToCallAndStarUpOfArm.Instance.isStarUpReq = false;
         });
     }
 
@@ -326,63 +637,55 @@ public class StarOfArmPanel : MonoBehaviour
 
     void OnShowArmyInfo(GameObject go)
     {
-        if (!bEnterPress)
-        {
-            GUIManager.Instance.AddUIView(UIConfig.ArmInfoPanel);
-            ArmyStarUpInfo info = InItToCallAndStarUpOfArm.Instance.GetArmIdByArmDic(int.Parse(go.name.Substring(7)));
-            ArmyInfo armyInfo = XMLManager.ArmyInfo.GetArmyById(info.getArmyId());
-            ArmInfoPanel.Instance.SetArmyInfo(armyInfo, info.getStar(), info.getArmyLimit());
-            AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_tongyong);
-        }
+        ArmyStarUpInfo info;
+        if (bEnterPress || !TryGetArmyCard(go, out info))
+            return;
+        ArmyInfo armyInfo = XMLManager.ArmyInfo.GetArmyById(info.getArmyId());
+        if (armyInfo == null)
+            return;
+        GUIManager.Instance.AddUIView(UIConfig.ArmInfoPanel);
+        ArmInfoPanel.Instance.SetArmyInfo(armyInfo, info.getStar(), info.getArmyLimit());
+        AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_tongyong);
     }
 
     void OnPress(GameObject go, bool isPress)
     {
         if (isPress)
         {
-            bEnterPress = true;
-            if (go != null)
+            ArmyStarUpInfo info;
+            if (!TryGetArmyCard(go, out info) || info.getStar() >= 7)
             {
-                mStarUpInfoOfArmy = InItToCallAndStarUpOfArm.Instance.GetArmIdByArmDic(int.Parse(go.name.Substring(7)));
-                mNeedStarUpArmId = mStarUpInfoOfArmy.getArmyId();
-            }
-            if (mStarUpInfoOfArmy.getStar() >= 7)
+                bEnterPress = false;
                 return;
+            }
+            bEnterPress = true;
+            mStarUpInfoOfArmy = info;
+            mNeedStarUpArmId = info.getArmyId();
             UnityTimer.Start(this, 0.1f, delegate()
             {
-                if (go != null && bEnterPress)
-                {
-                    if (GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel) == null)
-                    {
-                        GUIManager.Instance.AddUIView(UIConfig.CurosrIconPanel);
-                        GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel).SetActive(true);
-                    }
-                    else
-                    {
-                        GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel).SetActive(true);
-                    }
-                    if (go != null)
-                    {
-                        CurosrIconControl icon = GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel).GetComponent<CurosrIconControl>();
-                        icon.SetGameObject(go);
-                        bEnterPress = false;
-                    }
-                    mCurStar = mStarUpInfoOfArmy.getStar();
-                    if (mCurStar >= 7)
-                    {
-                        mStarUpButton.GetComponent<UIImageButton>().isEnabled = false;
-                    }
-                    AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_xuanzebudui);
-                }
+                ArmyStarUpInfo currentInfo;
+                // The server list or the dragged object may change during the delay.
+                if (!bEnterPress || !TryGetArmyCard(go, out currentInfo) || currentInfo.getStar() >= 7)
+                    return;
+                mStarUpInfoOfArmy = currentInfo;
+                mNeedStarUpArmId = currentInfo.getArmyId();
+                if (GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel) == null)
+                    GUIManager.Instance.AddUIView(UIConfig.CurosrIconPanel);
+                GameObject cursor = GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel);
+                cursor.SetActive(true);
+                CurosrIconControl icon = cursor.GetComponent<CurosrIconControl>();
+                icon.SetGameObject(go);
+                bEnterPress = false;
+                mCurStar = currentInfo.getStar();
+                AudioManagerControl.Instance.PlayAudio(AudioType.Yinyue_xuanzebudui);
             });
         }
         else
         {
-            if (GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel) != null)
-            {
-                GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel).SetActive(false);
-                bEnterPress = false;
-            }
+            bEnterPress = false;
+            GameObject cursor = GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel);
+            if (cursor != null)
+                cursor.SetActive(false);
         }
     }
 
@@ -433,10 +736,11 @@ public class StarOfArmPanel : MonoBehaviour
             GameObject go = NGUITools.AddChild(mItemList.gameObject, mSoulStoneItem);
             go.AddComponent<UIDragPanelContents>();
             go.transform.name = "SoulInfo" + incex;
-            go.transform.localPosition = new Vector3(-220 + 86 * (int)(incex % mMaxRowOfSoul), 183 - 90 * (int)(incex / mMaxRowOfSoul), -0.3f);
+            go.transform.localPosition = new Vector3(-220 + 86 * (int)(incex % mMaxRowOfSoul), 183 - 108 * (int)(incex / mMaxRowOfSoul), -0.3f);
             ArmyComposeInfo info = XMLManager.armyCompose.GetArmyComposeById(soulId);
             go.transform.GetComponent<SoulStoneItem>().SetIcon(info.Icon);
             go.transform.GetComponent<SoulStoneItem>().SetSoulName(info.Name);
+            LayoutSoulCaption(go);
             go.transform.GetComponent<SoulStoneItem>().IsShowUseBack(true);
             go.transform.GetComponent<SoulStoneItem>().IsShowUse(false);
             UIEventListener.Get(go).onClick += OnClickOfSoul;
@@ -543,6 +847,7 @@ public class StarOfArmPanel : MonoBehaviour
         {
             mSoulStoneNum.text = Global.Text.GetText("SoulStoneNum") + "[00ff00]" + soulNum.ToString() + "/200" + "[-]";
         }
+        EnglishUILayout.FitSingleLine(mSoulStoneNum, 300f, 16f);
     }
 
     /// <summary>
@@ -650,6 +955,7 @@ public class StarOfArmPanel : MonoBehaviour
                 mItemListYet.GetChild(i).name = "YetSoul" + soulNumber;
                 mItemListYet.GetChild(i).GetComponent<SoulStoneItem>().SetIcon(info.Icon);
                 mItemListYet.GetChild(i).GetComponent<SoulStoneItem>().SetSoulName(info.Name);
+                LayoutSoulCaption(mItemListYet.GetChild(i).gameObject);
                 return;
             }
         }
@@ -673,36 +979,61 @@ public class StarOfArmPanel : MonoBehaviour
     /// <param name="armyStarUpInfo"></param>
     private void ShowCurExpInfo(ArmyStarUpInfo armyStarUpInfo)
     {
-        float curExp = 0;
-        float canGetExp = 0;
-        if (armyStarUpInfo != null && armyStarUpInfo.getStar() != 7)
+        UISlider current = mStarUpExp1.GetComponent<UISlider>();
+        UISlider preview = mStarUpExp.GetComponent<UISlider>();
+        if (armyStarUpInfo == null || armyStarUpInfo.getStar() >= 7 || armyStarUpInfo.getNextExp() <= 0)
         {
-            curExp = (float)armyStarUpInfo.getExp() / armyStarUpInfo.getNextExp();
-            if (mStarUpExp.GetComponent<UISlider>().sliderValue <= curExp)
-                TweenSlider.Begin(mStarUpExp1.gameObject, 1f, curExp);
-            else if (mBefore < armyStarUpInfo.getStar())
+            // Uninitialized server records have no next-star threshold yet.
+            // Do not divide by zero or feed NaN/Infinity into text and tweens.
+            mStarUpExp1Label.text = "0%";
+            current.sliderValue = 0f;
+            preview.sliderValue = 0f;
+            return;
+        }
+        double exp = System.Math.Max(0, armyStarUpInfo.getExp());
+        double nextExp = armyStarUpInfo.getNextExp();
+        float curExp = Mathf.Clamp01((float)(exp / nextExp));
+        float canGetExp = Mathf.Clamp01((float)((exp + System.Math.Max(0, mCanStarUpExp)) / nextExp));
+        if (preview.sliderValue <= curExp)
+            TweenSlider.Begin(mStarUpExp1.gameObject, 1f, curExp);
+        else if (mBefore < armyStarUpInfo.getStar())
+        {
+            float previous = current.sliderValue;
+            if (float.IsNaN(previous) || float.IsInfinity(previous))
+                previous = 0f;
+            float remaining = 1f - Mathf.Clamp01(previous);
+            float total = remaining + curExp;
+            if (remaining > 0f && total > 0f)
             {
-                float total = 1 - mStarUpExp1.GetComponent<UISlider>().sliderValue + curExp;
-                TweenSlider ts = TweenSlider.Begin(mStarUpExp1.gameObject, (1 - mStarUpExp1.GetComponent<UISlider>().sliderValue) / total, 1);
+                TweenSlider ts = TweenSlider.Begin(mStarUpExp1.gameObject, remaining / total, 1f);
                 ts.onFinished = (UITweener tween) =>
                 {
-                    mStarUpExp1.GetComponent<UISlider>().sliderValue = 0;
+                    current.sliderValue = 0f;
                     TweenSlider.Begin(mStarUpExp1.gameObject, curExp / total, curExp);
                 };
             }
             else
             {
+                current.sliderValue = 0f;
                 TweenSlider.Begin(mStarUpExp1.gameObject, 1f, curExp);
             }
-            mStarUpExp1Label.text = (int)(curExp * 100) + "%";
-            canGetExp = (float)(mCanStarUpExp + armyStarUpInfo.getExp()) / armyStarUpInfo.getNextExp();
-            mStarUpExp.GetComponent<UISlider>().sliderValue = canGetExp;
         }
         else
-        {
-            mStarUpExp1Label.text = 0 + "%";
-            mStarUpExp1.GetComponent<UISlider>().sliderValue = 0;
-            mStarUpExp.GetComponent<UISlider>().sliderValue = 0;
-        }
+            TweenSlider.Begin(mStarUpExp1.gameObject, 1f, curExp);
+        // Use integer server progress at exact boundaries instead of rounded floats.
+        long labelExp = System.Math.Max(0L, (long)armyStarUpInfo.getExp());
+        long percentage = System.Math.Min(100L, labelExp * 100L / armyStarUpInfo.getNextExp());
+        mStarUpExp1Label.text = percentage + "%";
+        preview.sliderValue = canGetExp;
+    }
+
+    private void LayoutSoulCaption(GameObject item)
+    {
+        UILabel caption = item.GetComponent<SoulStoneItem>().mSoulName;
+        caption.pivot = UIWidget.Pivot.Top;
+        Vector3 position = caption.transform.localPosition;
+        position.y = -38f;
+        caption.transform.localPosition = position;
+        EnglishUILayout.FitBox(caption, 76f, 22f, 11f);
     }
 }

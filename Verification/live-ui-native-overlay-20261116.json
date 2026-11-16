@@ -1,0 +1,115 @@
+{
+    "scope": "Actual Unity play-mode clone/lifecycle, material queue and retained UV geometry checks; pixel rendering and real game screens are separate acceptance.",
+    "passed": true,
+    "checks": [
+        {
+            "name": "live template initially owns one caption",
+            "passed": true
+        },
+        {
+            "name": "clone adopts a single copied helper",
+            "passed": true
+        },
+        {
+            "name": "disabled cloned source has no orphan Max Stars caption",
+            "passed": true
+        },
+        {
+            "name": "clone cleanup leaves live template untouched",
+            "passed": true
+        },
+        {
+            "name": "reenabled clone owns exactly one rebound caption",
+            "passed": true
+        },
+        {
+            "name": "disabled helper hides children and restores source rendering",
+            "passed": true
+        },
+        {
+            "name": "sprite switch retires previous caption without duplicates",
+            "passed": true
+        },
+        {
+            "name": "disabled source also hides Summoned caption",
+            "passed": true
+        },
+        {
+            "name": "compound caption and backdrop exist",
+            "passed": true
+        },
+        {
+            "name": "backdrop queue follows font material",
+            "passed": true
+        },
+        {
+            "name": "actual font clipping material preserves current source queue",
+            "passed": true
+        },
+        {
+            "name": "compound caption has an actual font draw call",
+            "passed": true
+        },
+        {
+            "name": "actual mask clipping material preserves current source queue",
+            "passed": true
+        },
+        {
+            "name": "actual mask draw-call material precedes actual font material",
+            "passed": true
+        },
+        {
+            "name": "compound backdrop has an actual draw call",
+            "passed": true
+        },
+        {
+            "name": "compound original border retains complete geometry",
+            "passed": true
+        },
+        {
+            "name": "retained quad UVs remain affine in original sprite without diagonal atlas sampling",
+            "passed": true
+        },
+        {
+            "name": "missing translation row removes generated children",
+            "passed": true
+        },
+        {
+            "name": "compound caption and backdrop exist",
+            "passed": true
+        },
+        {
+            "name": "backdrop queue follows font material",
+            "passed": true
+        },
+        {
+            "name": "actual font clipping material preserves current source queue",
+            "passed": true
+        },
+        {
+            "name": "compound caption has an actual font draw call",
+            "passed": true
+        },
+        {
+            "name": "actual mask clipping material preserves current source queue",
+            "passed": true
+        },
+        {
+            "name": "actual mask draw-call material precedes actual font material",
+            "passed": true
+        },
+        {
+            "name": "compound backdrop has an actual draw call",
+            "passed": true
+        },
+        {
+            "name": "inactive source hierarchy has no visible overlays",
+            "passed": true
+        },
+        {
+            "name": "no Unity runtime errors during clone and caption lifecycle",
+            "passed": true
+        }
+    ],
+    "errors": []
+}

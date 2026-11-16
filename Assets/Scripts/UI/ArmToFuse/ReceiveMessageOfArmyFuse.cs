@@ -97,31 +97,34 @@ public class ReceiveMessageOfArmyFuse : ControlBase, EventManager.EventProcessIn
     /// <param name="messageBody"></param>
     public void OnGetArmyStarUpInfo(MessageBody messageBody)
     {
-        QueryArmyResp resp = (QueryArmyResp)messageBody;
-        if (resp.getResult() == 1)
+        QueryArmyResp resp = messageBody as QueryArmyResp;
+        InItToCallAndStarUpOfArm owner = InItToCallAndStarUpOfArm.Instance;
+        if (resp == null || owner == null || resp.getResult() != 1) return;
+        StarOfArmPanel panel = StarOfArmPanel.Instance;
+        owner.mArmList.Clear();
+        owner.mSoulList.Clear();
+        if (panel != null) panel.mStarUpInfoOfArmy = null;
+        foreach (ArmyStarUpInfo info in resp.getList())
         {
-            InItToCallAndStarUpOfArm.Instance.mArmList.Clear();
-            InItToCallAndStarUpOfArm.Instance.mSoulList.Clear();
-            foreach (ArmyStarUpInfo starUpInfo in resp.getList())
-            {
-                InItToCallAndStarUpOfArm.Instance.mArmList.Add(starUpInfo);
-                if (StarOfArmPanel.Instance.mNeedStarUpArmId == starUpInfo.getArmyId())
-                {
-                    StarOfArmPanel.Instance.mStarUpInfoOfArmy = starUpInfo;
-                }
-            }
-            foreach (SoulRockInfo soulRockInfo in resp.getSoulList())
-            {
-                InItToCallAndStarUpOfArm.Instance.mSoulList.Add(soulRockInfo);
-            }
-            if (!InItToCallAndStarUpOfArm.Instance.isStarUpReq)
-            {
-                InItToCallAndStarUpOfArm.Instance.CreateStarUpArmList();
-            }
-            else
-            {
-                StarOfArmPanel.Instance.ReceiveStarUpAfter();
-            }
+            owner.mArmList.Add(info);
+            if (panel != null && panel.mNeedStarUpArmId == info.getArmyId())
+                panel.mStarUpInfoOfArmy = info;
+        }
+        foreach (SoulRockInfo soul in resp.getSoulList()) owner.mSoulList.Add(soul);
+        if (panel == null)
+        {
+            owner.isStarUpReq = false;
+            return;
+        }
+        if (panel.IsRecoveringStarRequest)
+            panel.ReceiveRecoveredStarState();
+        else if (owner.isStarUpReq && panel.mStarUpInfoOfArmy != null)
+            panel.ReceiveStarUpAfter();
+        else
+        {
+            // A closed/reopened view starts from this authoritative query.
+            owner.isStarUpReq = false;
+            owner.CreateStarUpArmList();
         }
     }
 
@@ -131,17 +134,15 @@ public class ReceiveMessageOfArmyFuse : ControlBase, EventManager.EventProcessIn
     /// <param name="messageBody"></param>
     public void OnGetArmyStarUpResult(MessageBody messageBody)
     {
-        StrengthenResp resp = (StrengthenResp)messageBody;
-        if (resp.getResult() == 1)
+        StrengthenResp resp = messageBody as StrengthenResp;
+        StarOfArmPanel panel = StarOfArmPanel.Instance;
+        if (resp == null || panel == null || !panel.ReceiveStarUpgradeResult(resp.getResult())) return;
+        UnityTimer.Start(panel, 1f, delegate()
         {
-            //ArmToFusePanelControl.Instance.AfterStarUp();
-            UnityTimer.Start(StarOfArmPanel.Instance,1f,delegate()
-            {
-                if (StarOfArmPanel.Instance.mBefore < StarOfArmPanel.Instance.mStarUpInfoOfArmy.getStar())
+            if (panel != null && panel.mStarUpInfoOfArmy != null &&
+                panel.mBefore < panel.mStarUpInfoOfArmy.getStar())
                 GUIManager.Instance.AddUIView(UIConfig.StarOfArmAfter);
-            });
-            
-        }
+        });
     }
 
     /// <summary>

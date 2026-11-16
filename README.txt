@@ -1,6 +1,49 @@
 Hero City 2 — Unity 2017.4.40f1 migration
 ======================================
 
+Client/server unblock acceptance (2026-11-16)
+-----------------------------------------------
+Windows x64 Development and Release include the English UI/tutorial fixes,
+bounded Star request recovery, hidden Research-tab effect cleanup and exact
+integer progress percentages. Final validation passes 184 distinct controlled
+client cases, four NGUI registration variants and 54 native UI/Guide checks.
+Both players verify all 493 bundles and 434 catalog entries, embedded English
+text tables and the compiled percentage calculation.
+
+Normal private GUI play now succeeds against the explicit compatibility server:
+one Archer strengthening consumes an owned Novice stone, spends 800 Gold and
+3,200 Crystal and persists 800 EXP. Three research actions acquire Meteor Rain
+and Slow, then convert a duplicate to 5 upgrade tokens, retaining the ordinary
+cost of 10,000 of each resource and five research tokens per action. A reply held until
+Equip was visible updates duplicate counters without a hidden research effect
+blocking the other tab. Final Release and Development relogins restore all
+state, display 4% for 800/20,000 EXP, and quit normally with zero client runtime or
+shutdown errors. Sixteen persisted-state section comparisons pass.
+
+Verification/server-unblock-acceptance-20261116.json records current focused
+acceptance; server-unblock-automated-20261116.json records source/build checks.
+Verification/live-ui-continuation-20261116.json remains the historical tutorial,
+battle, equipment and UI checkpoint, including its original failed server actions.
+The sibling ../herocity2-server README documents the reviewed-source overlay and
+-Dherocity.compatibility.incompleteConfig=true. Compatibility is default-off,
+uses a declared missing-STAR policy and preserved earlier SKILL research rules,
+and does not recover the complete authentic balance tables. No direct player,
+resource or progress SQL edits were used to obtain these results.
+
+This is focused acceptance. A whole star level was not earned live: the starting
+stones supplied 1,100 EXP against Archer's first 20,000-EXP threshold. Full-rank,
+carry and cap behavior has separate source tests. Equip retains an existing
+cosmetic defect: its five spell-filter captions are blank; Research/Upgrade
+captions render. Legacy server monitor/gate-registration diagnostics remain
+separately documented. Exhaustive late-game/multiplayer and native Windows GPU
+performance are outside this run; Android/Linux retain their earlier checkpoints.
+
+Current private Windows players are under:
+  /home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110/Builds/StandaloneWindows64
+They were built in the dedicated hero2-continue-workspace-20261116 copy. Earlier
+players, raw authentication-bearing logs, screenshots and profiles stay outside
+Git. Testing uses private Wine/Xvfb displays 90/91 and isolated silent audio.
+
 English localization update (2026-11-14)
 ----------------------------------------
 The shared client now includes English configuration tables, runtime text
@@ -8,9 +51,9 @@ fallback and English overlays for reviewed Chinese image captions. IDs, asset
 references, numeric gameplay data and the original source images are retained.
 Player input/passwords/chat and persisted player/guild names are preserved. See Localization/ENGLISH.txt and the
 english-* reports in Verification for the update's exact scope and checks.
-English build validation targets Linux x64 Development. Existing Windows and
-Release outputs belong to the older desktop baseline and need rebuilding to
-include this update. Verification/english-release-acceptance-20261114.json records
+English build validation targets Linux x64 Development. At that checkpoint, Windows and
+Release outputs still belonged to the older desktop baseline; the current
+Windows rebuilds and acceptance are described above. Verification/english-release-acceptance-20261114.json records
 the final English-specific checks and remaining coverage limits.
 At this English checkpoint, Android conversion had not started; see the separate
 Android update below for current work.

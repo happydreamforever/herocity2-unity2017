@@ -1,0 +1,87 @@
+{
+  "observed_utc": "2026-11-16T00:49:27.383933+00:00",
+  "alias": "A",
+  "outcome": "STAR_ACTION_CAPTION_RENDER_PASS_DISABLED_AND_ENABLED",
+  "scope": "Narrow final caption verification using normal GUI only. No source/SQL/auth changes, upgrade/research requests, gameplay bypasses, social sends or payments.",
+  "session": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-A-v8",
+  "display": ":91",
+  "seed_profile": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-A-v7",
+  "immutable_player_snapshot": true,
+  "release_managed_sha256": "6951f823cb0cacd36c463e7ca4e1d311d69d0be9ed1a32365f2f9b99a7fbe89e",
+  "matches_published_caption_release": true,
+  "normal_login": true,
+  "star_panel_opened": true,
+  "archer_selected_by_normal_drag": true,
+  "one_novice_star_stone_selected": true,
+  "upgrade_clicked": false,
+  "stone_deselected": true,
+  "normal_panel_close": true,
+  "normal_owned_window_quit": true,
+  "player_exit_code": 0,
+  "elapsed_seconds": 306,
+  "runtime_error_count": 0,
+  "shutdown_error_count": 0,
+  "render_checks": [
+    {
+      "state": "disabled_before_selection",
+      "screenshot": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-A-v8/A-v8-010-star-disabled-caption.png",
+      "full_text": "Increase Star Level",
+      "result": "PASS_FULL_STRING_VISIBLE_BETWEEN_ARROW_ORNAMENTS"
+    },
+    {
+      "state": "enabled_one_stone_selected",
+      "screenshot": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-A-v8/A-v8-012-star-enabled-caption.png",
+      "full_text": "Increase Star Level",
+      "result": "PASS_FULL_STRING_VISIBLE_BETWEEN_ARROW_ORNAMENTS"
+    },
+    {
+      "state": "disabled_after_deselection",
+      "screenshot": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-A-v8/A-v8-013-stone-deselected.png",
+      "full_text": "Increase Star Level",
+      "result": "PASS_FULL_STRING_VISIBLE_BETWEEN_ARROW_ORNAMENTS"
+    }
+  ],
+  "persistence_checks": [
+    {
+      "field": "roles",
+      "equal": true
+    },
+    {
+      "field": "chapters",
+      "equal": true
+    },
+    {
+      "field": "events",
+      "equal": true
+    },
+    {
+      "field": "rewards",
+      "equal": true
+    },
+    {
+      "field": "army",
+      "equal": true
+    },
+    {
+      "field": "hero",
+      "equal": true
+    },
+    {
+      "field": "souls",
+      "equal": true
+    }
+  ],
+  "persistence_passed": true,
+  "last_strengthen_log_record": {
+    "server_local_timestamp": "2026-11-16 01:29:50",
+    "result": 70031
+  },
+  "last_strengthen_record_matches_prior_A_v7_request": true,
+  "baseline_report": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/A-v8-before.json",
+  "final_state_report": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/A-v8-after.json",
+  "whole_log_audit": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/A-v8-final-audit.json",
+  "acceptance_limits": [
+    "This session validates the final caption correction only; broader failure-recovery evidence remains in A-v7-observations.json.",
+    "No successful Star upgrade or research is claimed; authentic balancing tables remain incomplete."
+  ]
+}

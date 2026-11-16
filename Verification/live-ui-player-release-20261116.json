@@ -1,0 +1,36 @@
+{
+  "scope": "Built binary markers, embedded English tables and artifact SHA-256. Does not establish gameplay.",
+  "flavor": "Release",
+  "artifacts": {
+    "managed": {
+      "path": "/home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Builds/StandaloneWindows64/Release/HeroCity2_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "6951f823cb0cacd36c463e7ca4e1d311d69d0be9ed1a32365f2f9b99a7fbe89e"
+    },
+    "resources": {
+      "path": "/home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Builds/StandaloneWindows64/Release/HeroCity2_Data/resources.assets",
+      "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+    },
+    "exe": {
+      "path": "/home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116/Builds/StandaloneWindows64/Release/HeroCity2.exe",
+      "sha256": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+    }
+  },
+  "tables": {
+    "EnglishSpriteLabels": {
+      "sha256": "ac6c969f4373715293a2b22535672fe89186e0d73805f8917bc5d212a14dfb78",
+      "matches_source": true,
+      "rows": 553
+    },
+    "EnglishGameText": {
+      "sha256": "216c8c2f94d4cec5f03f81bfef073625624c2b4bf294f34aafe78e63e8fae1af",
+      "matches_source": true,
+      "rows": 7600
+    }
+  },
+  "new_code_markers": {
+    "ConsumeConfirmedStarGuideCompletion": true,
+    "RestoreResearchEffect": true,
+    "FitEnglishCaption": true
+  },
+  "passed": true
+}

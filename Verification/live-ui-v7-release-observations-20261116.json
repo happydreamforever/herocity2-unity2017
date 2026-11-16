@@ -1,0 +1,116 @@
+{
+  "observed_utc": "2026-11-16T00:33:41.190973+00:00",
+  "alias": "A",
+  "overall": "CHECKED_FEATURE_RECOVERY_PASSES_WITH_REMAINING_STAR_BUTTON_TEXT_CLIPPING",
+  "scope": "Normal GUI only in private immutable final Release snapshot. No source edits, SQL writes, auth changes, social sends, payments, progression bypasses or game-method invocations.",
+  "session": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/session-A-v7",
+  "display": ":91",
+  "release_managed_sha256": "7acc06d8bf4b770a19534b3b2ca10bfa14e3acaf9a12905437ef9646a0b13dc2",
+  "matches_published_release": true,
+  "normal_owned_window_close": true,
+  "player_exit_code": 0,
+  "elapsed_seconds": 827,
+  "runtime_error_count": 0,
+  "shutdown_error_count": 0,
+  "persistence_checks": [
+    {
+      "field": "roles",
+      "equal": true
+    },
+    {
+      "field": "chapters",
+      "equal": true
+    },
+    {
+      "field": "events",
+      "equal": true
+    },
+    {
+      "field": "rewards",
+      "equal": true
+    },
+    {
+      "field": "army",
+      "equal": true
+    },
+    {
+      "field": "hero",
+      "equal": true
+    },
+    {
+      "field": "souls",
+      "equal": true
+    }
+  ],
+  "persistence_passed": true,
+  "checks": [
+    {
+      "feature": "hero_stat_layout",
+      "result": "PASS",
+      "evidence": "A-v7-012-heroes.png",
+      "observation": "Strength69, Constitution16, Leadership1096 clearly separated in active hero stats panel."
+    },
+    {
+      "feature": "equipment_tooltip_copy",
+      "result": "PASS",
+      "evidence": "A-v7-013-sword-tooltip.png",
+      "observation": "Strength +21; Sale price: 100 Gold; Required level: 1; Unequip. No equipment mutation performed."
+    },
+    {
+      "feature": "summon_empty_state",
+      "result": "PASS",
+      "evidence": "A-v7-017-summoning-empty.png",
+      "observation": "Soul Stones count0/200 visible; empty eligible list and disabled Summon. Normal successful server query; no summon attempted."
+    },
+    {
+      "feature": "troop_type_caption_layout",
+      "result": "PASS",
+      "evidence": [
+        "A-v7-021-troop-type.png",
+        "A-v7-023-cancel-settled.png"
+      ],
+      "observation": "Five captions separated from original numeric boxes. Values438/1096,128/208,6,18/40,0 clear. Normal Cancel returned unchanged displayed assignments18/54/56, totals438/1096 and128/208."
+    },
+    {
+      "feature": "magic_rejection_recovery",
+      "result": "PASS_FOR_FAILURE_RECOVERY_ONLY",
+      "evidence": [
+        "A-v7-027-magic-opened.png",
+        "A-v7-028-magic-rejected.png",
+        "A-v7-029-magic-upgrade-responsive.png",
+        "A-v7-030-magic-light-filter.png",
+        "A-v7-031-magic-all-filter.png",
+        "A-v7-032-magic-equip-responsive.png",
+        "A-v7-033-magic-closed.png"
+      ],
+      "observation": "Exactly one normal book click, server StudySkillProcessor70056. Upgrade/Equip tabs, Light/All filters and Close remained responsive. All/Mana Pool captions visible; tokens remained20 visually; numeric resources unchanged. No successful research claim."
+    },
+    {
+      "feature": "star_rejection_recovery",
+      "result": "PASS_FOR_FINITE_PROGRESS_AND_POST_ERROR_UI_RESPONSE",
+      "evidence": [
+        "A-v7-035-star-opened.png",
+        "A-v7-036-archer-selected.png",
+        "A-v7-037-stone-selected.png",
+        "A-v7-038-star-rejected.png",
+        "A-v7-039-star-selection-responsive.png",
+        "A-v7-040-star-closed.png"
+      ],
+      "observation": "Exactly one normal Archer+Novice Star Stone request, server StrengthenProcessor70031 followed by automatic QueryArmyProcessor1. Progress remained0%; four stones remained; post-error deselection disabled button and normal Close returned city. No repeat request, successful upgrade or tutorial-completion claim. Internal request latch not directly probed."
+    }
+  ],
+  "remaining_visual_issue": {
+    "feature": "star_action_button_caption",
+    "result": "FAIL_CLIPPED",
+    "evidence": "A-v7-037-stone-selected.png",
+    "observation": "Enabled orange action button displays Increase Star Le with remaining caption covered/clipped near right arrow. Same issue on disabled state035/036 and post-rejection038. Root notified to inspect/fix separately."
+  },
+  "server_results_report": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/A-v7-server-results.json",
+  "baseline_report": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/A-v7-before.json",
+  "final_state_report": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/A-v7-after.json",
+  "whole_log_audit": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/A-v7-final-audit.json",
+  "complete_migration_claim": false,
+  "successful_research_claim": false,
+  "successful_star_upgrade_claim": false,
+  "original_balancing_restored": false
+}

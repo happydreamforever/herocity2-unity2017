@@ -71,6 +71,11 @@ public class GameSettingControl : MonoBehaviour
         mVersionLog = myTransform.Find("VersionLog");
         mVersionLog.Find("Label").GetComponent<UILabel>().text = Global.Text.GetText("VersionLog");
         UIEventListener.Get(mVersionLog.gameObject).onClick += OnClick;
+
+        // Leave the button's arrow ornaments clear while retaining each full caption.
+        Transform[] buttons = { mChangeUser, mFlexibleNotice, mGameHelp, mVersionLog };
+        foreach (Transform button in buttons)
+            EnglishUILayout.FitSingleLine(button.Find("Label").GetComponent<UILabel>(), 128f, 18f);
     }
 
     void OnClick(GameObject go)

@@ -56,6 +56,7 @@ public class MissionFacade : MonoBehaviour {
         tmpMission.Sort(Mission.FacadeSort);
         index = MissionListManager.FindMissionIndex(tmpMission[0].BaseInfo.Id);
         label.text = tmpMission[0].TitleColorStr() + tmpMission[0].BaseInfo.Name + "[-]";
+        EnglishUILayout.FitSingleLine(label, 185f, 16f);
         finding.enabled = false;
         //先屏蔽掉，如上
         //BoxCollider collider = finding as BoxCollider;

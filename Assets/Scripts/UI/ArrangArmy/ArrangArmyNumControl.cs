@@ -36,6 +36,13 @@ public class ArrangArmyNumControl : MonoBehaviour, EventManager.EventProcessInte
         lostArmyNum = transform.Find("labels/lostArmyNum/lostArmyContent").GetComponent<UILabel>();
         slider = transform.Find("Slider").GetComponent<UISlider>();
 
+        // Keep translated captions in the gaps before the existing numeric boxes.
+        FitEnglishCaption("labels/heroCommand/commandLabel", 92f);
+        FitEnglishCaption("labels/heroArmyNum/armyNumLabel", 92f);
+        FitEnglishCaption("labels/armyLeadNum/leadLabel", 140f);
+        FitEnglishCaption("labels/armyLimit/limitLabel", 118f);
+        FitEnglishCaption("labels/lostArmyNum/lostArmyLabel", 106f);
+
         //UIEventListener.Get(transform.FindChild("labels/maxLabel").gameObject).onClick += OnButtonClick;
         //UIEventListener.Get(transform.FindChild("labels/minLabel").gameObject).onClick += OnButtonClick;
         EventManager.RegisterEvent(ObjectEvent.BUG_ARMY_COMPLETE, this);
@@ -44,6 +51,12 @@ public class ArrangArmyNumControl : MonoBehaviour, EventManager.EventProcessInte
         slider.onValueChange += OnSliderValueChange;
         AudioManagerControl.Instance.PlayAudio(AudioType.OpenUI);
 	}
+    private void FitEnglishCaption(string path, float width)
+    {
+        UILabel caption = transform.Find(path).GetComponent<UILabel>();
+        EnglishUILayout.FitBox(caption, width, 36f, 16f);
+    }
+
     void OnDestroy()
     {
         EventManager.UnRegisterEvent(ObjectEvent.BUG_ARMY_COMPLETE, this);
@@ -151,6 +164,11 @@ public class ArrangArmyNumControl : MonoBehaviour, EventManager.EventProcessInte
             lostArmyNum.color = redColor;
         else
             lostArmyNum.color = color;
+
+        EnglishUILayout.FitSingleLine(heroCommand, 117f, 16f);
+        EnglishUILayout.FitSingleLine(heroArmyNum, 117f, 16f);
+        EnglishUILayout.FitSingleLine(armyLimit, 92f, 16f);
+        EnglishUILayout.FitSingleLine(lostArmyNum, 46f, 16f);
     }
     private ArrangArmyInfo MyArmyInfo;
     /// <summary>
@@ -190,6 +208,7 @@ public class ArrangArmyNumControl : MonoBehaviour, EventManager.EventProcessInte
                 slider.sliderValue = (float)mCurrentArmyNum / (float)armyInfo.FirstArmyLimit;//计算出当前滑动条的值
         }
         armyLead.text = armyInfo.LeaderNum.ToString();
+        EnglishUILayout.FitSingleLine(armyLead, 46f, 16f);
     }
 
     private void OnButtonClick(GameObject go)

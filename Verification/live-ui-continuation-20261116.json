@@ -1,0 +1,173 @@
+{
+  "generated_utc": "2026-11-16T00:51:29.319112+00:00",
+  "status": "FOCUSED_CLIENT_FIXES_VALIDATED_WITH_ORIGINAL_SERVER_DATA_BLOCKERS",
+  "complete_migration_or_all_features_claim": false,
+  "source_repository": "/home/dev/codes/coh/coh2/herocity2-unity2017",
+  "base_commit": "864e4dc56710f9e9910e811cb470c705ac9ead1a",
+  "changes_uncommitted": true,
+  "commits_or_pushes_performed": false,
+  "scope": "Continue prior private English UI/tutorial live QA, preserve pending edits/evidence, repair concrete client defects and validate isolated Windows x64 players under Wine/software rendering.",
+  "additional_client_repairs": [
+    {
+      "file": "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs",
+      "behavior": "Bounded read-only recovery; unchanged/confirmed/uncertain outcome handling; no automatic mutation replay; per-role/server retained evidence and normal reopened presentation."
+    },
+    {
+      "file": "Assets/Scripts/UI/Guide/GuideControl.cs",
+      "behavior": "Consume confirmed completion once after view recreation instead of inviting a duplicate paid action."
+    },
+    {
+      "file": "Assets/Scripts/UI/MagicTower/NewMagicTower/NewMagicTowerPoolControl.cs",
+      "behavior": "Cancel research visual work on refresh/disable/destroy and restore owned effects, exact collider/movement state and research gate, including hidden/empty results."
+    },
+    {
+      "file": "Assets/Scripts/UI/ArrangArmy/ArrangArmyNumControl.cs",
+      "behavior": "Fit five Troop Type captions and values within original spaces; sliders, limits, gameplay and colliders preserved."
+    },
+    {
+      "file": "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs",
+      "behavior": "Resolve existing IsStar UI text before fitting, preventing the later UILabel.OnStart text hydration from clipping the action caption."
+    }
+  ],
+  "validation": {
+    "managed": {
+      "client_request_cases_including_star": 75,
+      "star_cases_included_in_client": 51,
+      "card_progress_cases": 39,
+      "research_effect_cases": 27,
+      "context_copy_tooltip_cases": 12,
+      "distinct_case_total": 153,
+      "ngui_registration_variants": 4
+    },
+    "managed_checks_passed": true,
+    "native_checks_passed": 54,
+    "native_overlay_checks": 27,
+    "native_guide_checks": 27,
+    "native_changing_animation_frames_with_geometry": "12/12",
+    "native_reported_errors": 0,
+    "final_native_and_build_process": "live-ui-build-process-20261116.json",
+    "all_five_native_audit_build_steps_exit_zero": true,
+    "windows_development": {
+      "bundles_checked": 493,
+      "catalog_entries_checked": 434,
+      "content_passed": true,
+      "embedded_english_tables_match_source": true,
+      "new_code_markers_present": true,
+      "identity_report": "live-ui-player-development-20261116.json",
+      "content_report": "live-ui-content-development-20261116.json"
+    },
+    "windows_release": {
+      "bundles_checked": 493,
+      "catalog_entries_checked": 434,
+      "content_passed": true,
+      "embedded_english_tables_match_source": true,
+      "new_code_markers_present": true,
+      "identity_report": "live-ui-player-release-20261116.json",
+      "content_report": "live-ui-content-release-20261116.json"
+    },
+    "changed_runtime_editor_assets_hashes_match_final_source": 42,
+    "source_snapshot": "live-ui-source-snapshot-20261116.json",
+    "diff_whitespace_check_passed": true
+  },
+  "live_evidence": {
+    "lineage": "v6 exercised the inherited tutorial/English fixes; v7 exercised merged recovery/effect/Troop Type fixes; v8 is the final caption-only correction. Earlier failures remain explicitly retained.",
+    "v6_development": "live-ui-v6-observations-20261116.json",
+    "v7_development": "live-ui-v7-development-observations-20261116.json",
+    "v7_release": "live-ui-v7-release-observations-20261116.json",
+    "v8_final_caption_release": "live-ui-v8-caption-observations-20261116.json",
+    "normal_gui_progress": {
+      "tutorial_exploration": "0/6 to 4/6",
+      "gold_collected": 70,
+      "lit_battle_victory": true,
+      "reputation_earned": 110,
+      "hero_experience_earned": 250,
+      "normal_recruit_assign_and_equipment_actions": true,
+      "sword_strength_change": [
+        36,
+        57
+      ],
+      "tutorial_flag_change": [
+        100002,
+        100007
+      ]
+    },
+    "post_relogin_persistence_comparisons_passed": 14,
+    "equipped_sword_and_132_troop_formation_restored": true,
+    "troop_dialog_rendered_in_both_flavors": true,
+    "release_expected_rejections": {
+      "magic": 70056,
+      "star": 70031,
+      "automatic_star_query_result": 1,
+      "resources_and_stones_unchanged": true,
+      "post_error_controls_responsive": true,
+      "internal_latch_not_directly_probed": true
+    },
+    "final_caption": "Increase Star Level visible in disabled, enabled and deselected states; no additional Upgrade click.",
+    "all_four_sessions_runtime_and_shutdown_errors": 0,
+    "sessions": {
+      "session-C-v6": {
+        "status": "player_exited",
+        "exit_code": 0,
+        "elapsed_seconds": 1844,
+        "owned_player_still_running": false
+      },
+      "session-C-v7": {
+        "status": "player_exited",
+        "exit_code": 0,
+        "elapsed_seconds": 700,
+        "owned_player_still_running": false
+      },
+      "session-A-v7": {
+        "status": "player_exited",
+        "exit_code": 0,
+        "elapsed_seconds": 827,
+        "owned_player_still_running": false
+      },
+      "session-A-v8": {
+        "status": "player_exited",
+        "exit_code": 0,
+        "elapsed_seconds": 306,
+        "owned_player_still_running": false
+      }
+    },
+    "private_displays_only": [
+      ":90",
+      ":91"
+    ],
+    "audio_isolated": true,
+    "raw_screenshots_and_authentication_bearing_logs_private": true
+  },
+  "published_players": {
+    "Development": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110/Builds/StandaloneWindows64/Development/HeroCity2.exe",
+    "Release": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110/Builds/StandaloneWindows64/Release/HeroCity2.exe"
+  },
+  "server_data_blockers": [
+    {
+      "feature": "Successful star strengthening",
+      "missing": "Authentic STAR rows beyond Class1/Star1, including Archer Class2/Star1 key2-1",
+      "observed_result": 70031
+    },
+    {
+      "feature": "Successful new-path magic research",
+      "missing": "Authentic MAGICRESEARCH per-title odds; only an all-zero No1 row is preserved",
+      "observed_result": 70056
+    }
+  ],
+  "acceptance_limits": [
+    "Successful strengthening, successful research and its real success-effect interruption are not established; controlled research-effect lifecycle cases are distinct from live success.",
+    "Fresh-role creation, a new manual/auto-toggle acceptance run, full map-2 completion and exhaustive late-game/multiplayer QA were not completed in this focused continuation.",
+    "Native Windows GPU/performance and updated Android/Linux builds are not covered by these Wine Windows tests.",
+    "Retained mutation evidence is process-local. The legacy result packet has no originating request ID; ambiguous outcomes remain conservatively blocked after bounded reads until authoritative resolution/reopen."
+  ],
+  "integrity": {
+    "preexisting_uncommitted_edits_preserved": true,
+    "prior_failed_interrupted_runs_and_player_backups_retained": true,
+    "direct_sql_progress_or_resource_writes": false,
+    "fabricated_balancing_or_success": false,
+    "backend_services_restarted": false,
+    "authentication_changes": false,
+    "real_payments_or_social_sends": false,
+    "user_desktop_input": false
+  },
+  "private_evidence_directory": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116"
+}

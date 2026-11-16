@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "scope": "Exact source-extracted tooltip methods with value stubs; UI ID catalog checked against authoritative resource XML. Native and rendered checks are separate.",
+  "checks": 12,
+  "context_ids_checked": {
+    "TheResourceYield": "Required resources:",
+    "ItemInfoButtonEquip": "Equip",
+    "ItemInfoPrice": "Sale price: ",
+    "ItemInfoUseLevel": "Required level: "
+  },
+  "source_sha256": {
+    "Assets/Scripts/Configure/XML/Entity/Equipment.cs": "77e48383ab706e7ec88c8a45c490d2cfc01a861bb33dbe6717535e25a83f311e",
+    "Assets/Scripts/Configure/XML/Entity/BaseItem.cs": "606fbcac9ea539af6f0936018a7c1141f95d9ecd95eaebdf0cde7f4fadaaec34",
+    "Assets/Resources/Config/UI/UILabelText.xml": "9aeca06c6ad056d47c2e797cc0803e1d75cf6fb06bcc0bbde2c833f31b6bdd51"
+  },
+  "evidence_origin": {
+    "runtime_report": "client-tooltip.json",
+    "runtime_report_sha256": "56cf4bc1b8f4690f5892c89e2e098b0c46ba3ef7acef95ae2ed595702d633290"
+  }
+}

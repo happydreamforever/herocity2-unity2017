@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "phase": "firstpass",
+      "sources": 5,
+      "exit_code": 0
+    },
+    {
+      "phase": "runtime",
+      "sources": 1025,
+      "exit_code": 0
+    },
+    {
+      "phase": "editor",
+      "sources": 74,
+      "exit_code": 0
+    }
+  ],
+  "source_sha256": "45f96890a593587d6986c6348302f2e229e5d5f253539564e78be73a7fb6f168",
+  "scope": "Actual full WindowsPlayer source assemblies with pinned Unity references; no native asset import, build or live/render acceptance.",
+  "elapsed_seconds": 8.9,
+  "evidence_origin": {
+    "runtime_report": "client-star-percent-full-compile/report.json",
+    "runtime_report_sha256": "d16050beb310a931bd6f12e875506c59c3e7e86d91a9548ab35d74321ba16b96"
+  }
+}

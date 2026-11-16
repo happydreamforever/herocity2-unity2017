@@ -1,106 +1,107 @@
 {
   "scope": "Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. Original raster files are unchanged.",
-  "sprite_rows": 288,
+  "sprite_rows": 289,
   "texture_rows": 17,
-  "translated_regions": 364,
-  "fallback_sprite_rows": 246,
+  "translated_regions": 361,
+  "fallback_sprite_rows": 247,
   "additional_animation_frames": 19,
+  "manual_reviewed_sprites": 30,
   "ocr_corrections": [
     {
       "atlas": "zhangjiekaiqiAtlas",
       "sprite": "0_00007",
-      "ocr": "新章节开后",
-      "reviewed": "新章节开启！"
+      "ocr": "\u65b0\u7ae0\u8282\u5f00\u540e",
+      "reviewed": "\u65b0\u7ae0\u8282\u5f00\u542f\uff01"
     },
     {
       "atlas": "ArmToFuseAtlas",
       "sprite": "hero_bingzhongzhaomu_yizhaohuan_08",
-      "ocr": "已召膜",
-      "reviewed": "已召唤"
+      "ocr": "\u5df2\u53ec\u819c",
+      "reviewed": "\u5df2\u53ec\u5524"
     },
     {
       "atlas": "HeroLevelUpEffect",
       "sprite": "0_00004",
-      "ocr": "英雄升级",
-      "reviewed": "英雄升级！"
+      "ocr": "\u82f1\u96c4\u5347\u7ea7",
+      "reviewed": "\u82f1\u96c4\u5347\u7ea7\uff01"
     },
     {
       "atlas": "KnightUpEffect",
       "sprite": "0_00006",
-      "ocr": "主城工级！",
-      "reviewed": "主城升级！"
+      "ocr": "\u4e3b\u57ce\u5de5\u7ea7\uff01",
+      "reviewed": "\u4e3b\u57ce\u5347\u7ea7\uff01"
     },
     {
       "atlas": "KnightUpEffect",
       "sprite": "0_00007",
-      "ocr": "主城升级",
-      "reviewed": "主城升级！"
+      "ocr": "\u4e3b\u57ce\u5347\u7ea7",
+      "reviewed": "\u4e3b\u57ce\u5347\u7ea7\uff01"
     },
     {
       "atlas": "MissionCompleteEffect",
       "sprite": "0_00006",
-      "ocr": "任务定藏！",
-      "reviewed": "任务完成！"
+      "ocr": "\u4efb\u52a1\u5b9a\u85cf\uff01",
+      "reviewed": "\u4efb\u52a1\u5b8c\u6210\uff01"
     },
     {
       "atlas": "MissionCompleteEffect",
       "sprite": "0_00007",
-      "ocr": "任务完威！",
-      "reviewed": "任务完成！"
+      "ocr": "\u4efb\u52a1\u5b8c\u5a01\uff01",
+      "reviewed": "\u4efb\u52a1\u5b8c\u6210\uff01"
     },
     {
       "atlas": "MissionCompleteEffect",
       "sprite": "0_00005",
-      "ocr": "任物完！",
-      "reviewed": "任务完成！"
+      "ocr": "\u4efb\u7269\u5b8c\uff01",
+      "reviewed": "\u4efb\u52a1\u5b8c\u6210\uff01"
     },
     {
       "atlas": "PublicAtlas",
       "sprite": "hero_fanhui_up_11",
-      "ocr": "返",
-      "reviewed": "返回"
+      "ocr": "\u8fd4",
+      "reviewed": "\u8fd4\u56de"
     },
     {
       "atlas": "PVEWord",
       "sprite": "hero_name_02",
-      "ocr": "丽腰",
-      "reviewed": "骷髅"
+      "ocr": "\u4e3d\u8170",
+      "reviewed": "\u9ab7\u9ac5"
     },
     {
       "atlas": "PVEWord",
       "sprite": "hero_name_13",
-      "ocr": "精灵厅候",
-      "reviewed": "精灵斥候"
+      "ocr": "\u7cbe\u7075\u5385\u5019",
+      "reviewed": "\u7cbe\u7075\u65a5\u5019"
     },
     {
       "atlas": "PVEWord",
       "sprite": "hero_name_15",
-      "ocr": "告",
-      "reviewed": "苦工"
+      "ocr": "\u544a",
+      "reviewed": "\u82e6\u5de5"
     },
     {
       "atlas": "PVEWord",
       "sprite": "hero_name_22",
-      "ocr": "户巫",
-      "reviewed": "尸巫"
+      "ocr": "\u6237\u5deb",
+      "reviewed": "\u5c38\u5deb"
     },
     {
       "atlas": "PVEWord",
       "sprite": "hero_name_07",
-      "ocr": "户巫王",
-      "reviewed": "尸巫王"
+      "ocr": "\u6237\u5deb\u738b",
+      "reviewed": "\u5c38\u5deb\u738b"
     },
     {
       "atlas": "PVEWord",
       "sprite": "hero_name_31",
-      "ocr": "狮鸢",
-      "reviewed": "狮鹫"
+      "ocr": "\u72ee\u9e22",
+      "reviewed": "\u72ee\u9e6b"
     },
     {
       "atlas": "PVEWord",
       "sprite": "hero_name_20",
-      "ocr": "务",
-      "reviewed": "祭司"
+      "ocr": "\u52a1",
+      "reviewed": "\u796d\u53f8"
     }
   ],
   "excluded_nontext": [

@@ -80,7 +80,36 @@ public class ServerOption : MonoBehaviour
         UIEventListener.Get(mSure.gameObject).onClick += OnClick;
 
         mServerType = mServerTwo.Find("OptionChild");
+        LayoutServerLegend();
         mServerTwo.gameObject.SetActive(false);
+    }
+
+    private void LayoutServerLegend()
+    {
+        UILabel[] captions = { mWell, mCrowd, mFull, mMaintain };
+        for (int i = 0; i < captions.Length; ++i)
+        {
+            float markerX = -273f + i * 135f;
+            Transform marker = mServerTwo.Find("Back/BackGround" + (i + 2));
+            Vector3 position = marker.localPosition;
+            position.x = markerX;
+            marker.localPosition = position;
+            captions[i].pivot = UIWidget.Pivot.Left;
+            EnglishUILayout.SetX(captions[i], markerX + 14f);
+            EnglishUILayout.FitSingleLine(captions[i], 112f, 16f);
+        }
+    }
+
+    private void LayoutServerRow(Transform row)
+    {
+        UILabel name = row.Find("ServerName").GetComponent<UILabel>();
+        name.pivot = UIWidget.Pivot.Left;
+        EnglishUILayout.SetX(name, -59f);
+        EnglishUILayout.FitSingleLine(name, 104f, 17f);
+        Transform marker = row.Find("ServerState");
+        Vector3 position = marker.localPosition;
+        position.x = -75f;
+        marker.localPosition = position;
     }
 
     //void OnApplicationPause()
@@ -197,6 +226,7 @@ public class ServerOption : MonoBehaviour
             UIEventListener.Get(go).onClick += OnChooseServer;
             go.transform.localPosition = new Vector3(-188 + (i - 1) * 200, 115, -0.05f);
             go.transform.Find("ServerName").GetComponent<UILabel>().text = serverInfo.Name;
+            LayoutServerRow(go.transform);
             string serverState = "";
             bool isRecommend = false;
             if (serverInfo.Condition == 1)
@@ -238,6 +268,7 @@ public class ServerOption : MonoBehaviour
             UIEventListener.Get(go).onClick += OnChooseServer;
             go.transform.localPosition = new Vector3(-188 + ((i - 1) % 3) * 200, -10 + (i / 4) * (-70), -0.05f);
             go.transform.Find("ServerName").GetComponent<UILabel>().text = serverInfo.Name;
+            LayoutServerRow(go.transform);
             string serverState = "";
             bool isRecommend = false;
             if (serverInfo.Condition == 1)

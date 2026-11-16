@@ -110,7 +110,14 @@ public class PVEAnimationController : MonoBehaviour, EventManager.EventProcessIn
 
     public void Move(MapPathController mapPathControl, List<Vector3> movePaths)
     {
-        if (movePaths.Count < 2) return;
+        if (movePaths == null || movePaths.Count == 0) return;
+        if (movePaths.Count == 1)
+        {
+            // A click on the event occupied by the current grid cell still
+            // needs the normal contact handler, even without a walking path.
+            if (!IsHasObstruct(movePaths[0])) StopAnimPlay();
+            return;
+        }
         
         if (PVEAnimationController.GetInstance().IsHasObstruct(movePaths[1]))
         {
@@ -124,6 +131,11 @@ public class PVEAnimationController : MonoBehaviour, EventManager.EventProcessIn
         {
             Vector3 vector = this.movePaths[i + 1] - this.movePaths[i];
             this._pathLength += vector.magnitude;
+        }
+        if (this._pathLength < 0.0001f)
+        {
+            StopAnimPlay();
+            return;
         }
         this._pathVelocity = (speed / this._pathLength) * 100f;
         this._pathPosition = 0f;
@@ -361,7 +373,8 @@ public class PVEAnimationController : MonoBehaviour, EventManager.EventProcessIn
             // Occupied buildings keep their colliders. Let a hero already
             // inside one walk away instead of reopening that same event.
             if (overlap.bounds.Contains(transform.position) && model.IsMapEventCollider(overlap) &&
-                Vector2.Dot((Vector2)direction, (Vector2)(overlap.bounds.center - transform.position)) > 0f)
+                (new Vector2(direction.x, direction.y).sqrMagnitude < 0.0001f ||
+                 Vector2.Dot((Vector2)direction, (Vector2)(overlap.bounds.center - transform.position)) > 0f))
             {
                 HandleObstruction(overlap);
                 return true;

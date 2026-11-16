@@ -60,7 +60,8 @@ public class MissionItem : MonoBehaviour {
     {
         if (mission == null)
             return;
-        this.title.text = UITextConfig.Instance.GetUIText("TaskLineTag" + mission.BaseInfo.Line) + mission.BaseInfo.Name;
+        this.title.text = UITextConfig.Instance.GetUIText("TaskLineTag" + mission.BaseInfo.Line) + " " + mission.BaseInfo.Name;
+        EnglishUILayout.FitBox(this.title, 195f, 38f, 16f);
         SetStateIcon(mission);
         //this.stateIcon.spriteName = "State" + mission.NowState.ToString();
         this.canGiveup = mission.BaseInfo.CanGiveUp;

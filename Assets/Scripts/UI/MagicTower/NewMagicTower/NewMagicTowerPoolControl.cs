@@ -26,6 +26,12 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
     private Transform UpSkillProp = null;
 
     private Vector3 currentBoxCollider = Vector3.zero;
+    private BoxCollider modalCollider;
+    private NewMagicTowerStudyMagicControl studyMagicControl;
+    private Vector3 researchMovePosition;
+    private bool researchEffectActive;
+    private bool researchAnimationStarted;
+    private bool researchColliderMoved;
     //处理魔法图标拖拽事件
     private bool onIsPress = false;
     private bool isDragMove = false;
@@ -67,7 +73,94 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
         GuangMingIconLabel = transform.Find("Pos/CheckBoxs/GuangMingMagic/icon").gameObject.GetComponent<UISprite>();
         PoHuaiIconLabel = transform.Find("Pos/CheckBoxs/PoHuaiMagic/icon").gameObject.GetComponent<UISprite>();
 
-        currentBoxCollider = transform.parent.GetComponent<BoxCollider>().center;
+        modalCollider = transform.parent.GetComponent<BoxCollider>();
+        studyMagicControl = transform.parent.Find("StudyMagic").GetComponent<NewMagicTowerStudyMagicControl>();
+    }
+
+    void OnDisable()
+    {
+        CancelPoolWork();
+    }
+
+    void OnDestroy()
+    {
+        CancelPoolWork();
+    }
+
+    private void CancelPoolWork()
+    {
+        StopAllCoroutines();
+        RestoreResearchEffect();
+    }
+
+    private void PrepareResearchEffect()
+    {
+        researchEffectActive = true;
+        researchAnimationStarted = false;
+        researchColliderMoved = false;
+        if (modalCollider != null) currentBoxCollider = modalCollider.center;
+        if (studyEffect != null)
+        {
+            Transform move = studyEffect.transform.Find("effect_yanjiumofa_move/move");
+            if (move != null) researchMovePosition = move.localPosition;
+        }
+        // The success response already closed this gate; this owner releases it.
+        if (studyMagicControl != null) studyMagicControl.isEnoughStudyMagic = false;
+    }
+
+    private bool CanShowResearchEffect()
+    {
+        return researchEffectActive && isActiveAndEnabled && studyEffect != null &&
+            studyMagicControl != null && studyMagicControl.isActiveAndEnabled;
+    }
+
+    void Update()
+    {
+        CancelHiddenResearchEffect();
+    }
+
+    private void CancelHiddenResearchEffect()
+    {
+        // The shared pool remains active when the Research tab is hidden.
+        // Release only owned visuals/gates; list construction and dragging continue.
+        if (researchEffectActive && !CanShowResearchEffect()) RestoreResearchEffect();
+    }
+
+    private void RefreshResearchCounts()
+    {
+        NewMagicTowerControl control = transform.parent.GetComponent<NewMagicTowerControl>();
+        if (control != null) control.RefushProts();
+    }
+
+    private void RestoreResearchEffect()
+    {
+        if (!researchEffectActive) return;
+        researchEffectActive = false;
+        researchAnimationStarted = false;
+        if (researchColliderMoved && modalCollider != null) modalCollider.center = currentBoxCollider;
+        researchColliderMoved = false;
+        if (studyEffect != null)
+        {
+            foreach (string name in new[] { "effect_yanjiumofa", "effect_yanjiumofa_02", "effect_yanjiumofa_move" })
+            {
+                Transform effect = studyEffect.transform.Find(name);
+                if (effect != null) effect.gameObject.SetActive(false);
+            }
+            Transform move = studyEffect.transform.Find("effect_yanjiumofa_move/move");
+            if (move != null)
+            {
+                TweenPosition tween = move.GetComponent<TweenPosition>();
+                if (tween != null) tween.enabled = false;
+                move.localPosition = researchMovePosition;
+            }
+        }
+        if (studyMagicControl != null) studyMagicControl.isEnoughStudyMagic = true;
+    }
+
+    private void FinishPoolRefresh(SkillInfo info)
+    {
+        // A selected filter may hide the new spell, so there is no visual to wait for.
+        if (info != null && !researchAnimationStarted) RestoreResearchEffect();
     }
 
     void Start()
@@ -139,9 +232,12 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
     /// 刷新魔法池
     /// </summary>
     public void RefreshMagicPool(SkillInfo info)
-    {   
-        if (MagicItem == null || MagicPoolParent == null)
+    {
+        CancelPoolWork();
+        if (info != null) PrepareResearchEffect();
+        if (!isActiveAndEnabled || MagicItem == null || MagicPoolParent == null)
         {
+            RestoreResearchEffect();
             return;
         }
         //Debug.Log("2222222222222222");
@@ -152,11 +248,11 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
         //Debug.Log("33333333######" + NewMagicTowerModel.Instance.MagicPool.Count);
         if (NewMagicTowerModel.Instance.MagicPool != null && NewMagicTowerModel.Instance.MagicPool.Count > 0)
         {
-            StopAllCoroutines();
             SpringMagicPoolPanel(true, new Vector3(0f, 0f, -0.5f));  //设置缓动。
             //刷新魔法池
             StartCoroutine(InitMagicPool(info));
         }
+        else RestoreResearchEffect();
     }
 
     private Vector3 GetPositionByName(GameObject go) 
@@ -263,12 +359,12 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
                             GameObject temp = MagicPoolParent.transform.Find(info.No + "").gameObject;
                             temp.transform.Find("new").gameObject.SetActive(true);
 
-                            if (!studyEffect.transform.Find("effect_yanjiumofa").gameObject.activeSelf)
+                            if (CanShowResearchEffect())
                             {
+                                researchAnimationStarted = true;
                                 studyEffect.transform.Find("effect_yanjiumofa").gameObject.SetActive(true);
+                                StartCoroutine(DelayEffect(temp));
                             }
-
-                            StartCoroutine(DelayEffect(temp));
                         }
                     }
                 }
@@ -284,6 +380,7 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
             }
             yield return new WaitForSeconds(Global.AsyncLoadDelayTime);
         }
+        FinishPoolRefresh(info);
         //foreach (SkillInfo si in NewMagicTowerModel.Instance.CollocateSkill.Values)
         //{
         //    if (si != null)
@@ -292,9 +389,14 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
         yield return null;
     }
 
-    private IEnumerator DelayEffect(GameObject temp) 
+    private IEnumerator DelayEffect(GameObject temp)
     {
         yield return new WaitForSeconds(2.0F);
+        if (!CanShowResearchEffect() || temp == null)
+        {
+            RestoreResearchEffect();
+            yield break;
+        }
 
         if (!studyEffect.transform.Find("effect_yanjiumofa_move").gameObject.activeSelf)
         {
@@ -333,6 +435,16 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
 
     public void ShowEffect()
     {
+        CancelPoolWork();
+        PrepareResearchEffect();
+        // Duplicate research returns authoritative token counts even without a visual.
+        RefreshResearchCounts();
+        if (!CanShowResearchEffect() || UpSkillProp == null)
+        {
+            RestoreResearchEffect();
+            return;
+        }
+        researchAnimationStarted = true;
         if (!studyEffect.transform.Find("effect_yanjiumofa").gameObject.activeSelf)
         {
             studyEffect.transform.Find("effect_yanjiumofa").gameObject.SetActive(true);
@@ -340,9 +452,14 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
         StartCoroutine(DelayShowEffect());
     }
 
-    private IEnumerator DelayShowEffect() 
+    private IEnumerator DelayShowEffect()
     {
         yield return new WaitForSeconds(2.0F);
+        if (!CanShowResearchEffect() || UpSkillProp == null)
+        {
+            RestoreResearchEffect();
+            yield break;
+        }
 
         if (!studyEffect.transform.Find("effect_yanjiumofa_move").gameObject.activeSelf)
         {
@@ -354,44 +471,37 @@ public class NewMagicTowerPoolControl : MonoBehaviour {
         StartCoroutine(InitEffect(true));
     }
 
-    private IEnumerator InitEffect(bool flag) 
+    private IEnumerator InitEffect(bool flag)
     {
-        GameObject studyMagicBtn = transform.parent.Find("StudyMagic").gameObject;
-
-        transform.parent.GetComponent<BoxCollider>().center = new Vector3(507,-88,-6.8F);
+        if (!CanShowResearchEffect())
+        {
+            RestoreResearchEffect();
+            yield break;
+        }
+        if (modalCollider != null)
+        {
+            Vector3 center = currentBoxCollider;
+            center.z = -6.8f;
+            modalCollider.center = center;
+            researchColliderMoved = true;
+        }
 
         yield return new WaitForSeconds(1.5F);
-        
-        if (!studyEffect.transform.Find("effect_yanjiumofa_02").gameObject.activeSelf && !flag)
+        if (!CanShowResearchEffect())
         {
-            studyEffect.transform.Find("effect_yanjiumofa_02").gameObject.SetActive(true);
+            RestoreResearchEffect();
+            yield break;
         }
+        if (!flag) studyEffect.transform.Find("effect_yanjiumofa_02").gameObject.SetActive(true);
         yield return new WaitForSeconds(2.0F);
+        if (!CanShowResearchEffect())
+        {
+            RestoreResearchEffect();
+            yield break;
+        }
 
-        if (studyEffect.transform.Find("effect_yanjiumofa").gameObject.activeSelf)
-        {
-            studyEffect.transform.Find("effect_yanjiumofa").gameObject.SetActive(false);
-        }
-        if (studyEffect.transform.Find("effect_yanjiumofa_02").gameObject.activeSelf)
-        {
-            studyEffect.transform.Find("effect_yanjiumofa_02").gameObject.SetActive(false);
-        }
-        if (studyEffect.transform.Find("effect_yanjiumofa_move").gameObject.activeSelf)
-        {
-            studyEffect.transform.Find("effect_yanjiumofa_move").gameObject.SetActive(false);
-        }
-        studyEffect.transform.Find("effect_yanjiumofa_move/move").localPosition = Vector3.zero;
-        studyMagicBtn.GetComponent<NewMagicTowerStudyMagicControl>().isEnoughStudyMagic = true;
-        GUIManager.Instance.GetUIView(UIConfig.NewMagicTower).transform.Find("StudyMagic").GetComponent<NewMagicTowerStudyMagicControl>().RefreshControl();
-
-        transform.parent.GetComponent<BoxCollider>().center = new Vector3(currentBoxCollider.x, currentBoxCollider.y, 0);
-
-        if(flag)
-        {
-            NewMagicTowerControl control = GUIManager.Instance.GetUIView(UIConfig.NewMagicTower).GetComponent<NewMagicTowerControl>();
-            control.RefushProts();//刷新道具数量
-        }
-        transform.parent.GetComponent<BoxCollider>().center = new Vector3(507, -88, 0F);
+        RestoreResearchEffect();
+        if (studyMagicControl != null) studyMagicControl.RefreshControl();
     }
 
     private void ArmyDropEvent(GameObject go, GameObject n_DropItem)

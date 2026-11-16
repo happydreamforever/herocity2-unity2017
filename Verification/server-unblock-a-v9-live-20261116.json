@@ -1,0 +1,72 @@
+{
+  "utc": "2026-11-16T05:22:10.956496+00:00",
+  "alias": "A",
+  "scope": "Normal GUI against local opt-in compatibility server. Private Release immutable snapshot, no SQL writes or synthetic game packets.",
+  "status": "FEATURES_PASS_WITH_HISTORICAL_PERCENTAGE_DISPLAY_DEFECT",
+  "player_managed_sha256": "da57b83022f9ef3cdfaa56125880472e5a2efecbc1bb7e7725abbcaacf78926b",
+  "strengthening": {
+    "result": 1,
+    "requests": 1,
+    "army_id": 220006,
+    "exp_before": 0,
+    "exp_after": 800,
+    "next_exp": 20000,
+    "star_before": 0,
+    "star_after": 0,
+    "stone_id": 320007,
+    "stones_consumed": 1,
+    "costs": {
+      "gold": 800,
+      "wood": 0,
+      "rock": 0,
+      "crystal": 3200
+    },
+    "persisted": true,
+    "live_full_star_gain_claim": false
+  },
+  "research": {
+    "requests": 3,
+    "results": [
+      1,
+      1,
+      1
+    ],
+    "tokens_before": 20,
+    "tokens_after": 5,
+    "per_request_cost_each_resource": 10000,
+    "per_request_tokens": 5,
+    "new_spell_ids": [
+      410033,
+      410009
+    ],
+    "new_spell_names": [
+      "Meteor Rain",
+      "Slow"
+    ],
+    "duplicate_upgrade_tokens": 5,
+    "new_spells_and_duplicate_counters_persisted": true
+  },
+  "hidden_response": {
+    "first_delay_seconds": 11.34,
+    "confirmed_delay_seconds": 20.046,
+    "equip_visibly_active_while_server_still_paused": true,
+    "screenshot_before_reply": "A-v9-032-equip-confirmed-before-reply.png",
+    "screenshot_after_reply": "A-v9-033-hidden-success.png",
+    "accepted_duplicate_counters_updated_on_hidden_research_tab": true,
+    "upgrade_tab_and_close_responsive_after_success": true,
+    "real_server_request_only": true,
+    "watchdog_resumed_server": true
+  },
+  "normal_quit": {
+    "exit_code": 0,
+    "runtime_errors": 0,
+    "shutdown_errors": 0,
+    "elapsed_seconds": 740,
+    "server_login_status_after_quit": 0
+  },
+  "observed_defects": {
+    "star_percentage": "This snapshot displayed3% for800/20000. The final exact-integer source is rendered as4% in A-v10 and A-v11.",
+    "equip_filter_captions": "Existing missing captions on Equip were also present in v7. Research/Upgrade captions render; precise rendering cause remains unproven."
+  },
+  "automated_or_fake_progress": false
+}

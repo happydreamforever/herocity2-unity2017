@@ -137,6 +137,7 @@ public class NewWorldMapControl : MonoBehaviour {
         //currentMinMapContentLabel.text = XMLManager.Mission.GetMapContentById(mapId);
         currentMinMapContentLabel.text = info.MapText;
         currentMinMapNameLabel.text = info.Name;
+        EnglishUILayout.FitSingleLine(currentMinMapNameLabel, 270f, 18f);
         SetEnableWipeButton(false);
         SetEnableEnterButton(true);
         lockGameObject.SetActive(false);
@@ -346,6 +347,7 @@ public class NewWorldMapControl : MonoBehaviour {
                 reightBtn.SetActive(false);
 
             currentMapLabel.text = currentMaxInfo.Name;
+            EnglishUILayout.FitSingleLine(currentMapLabel, 620f, 32f);
 
 
             List<MissionMapXMLInfo> minInfo;
@@ -451,7 +453,15 @@ public class NewWorldMapControl : MonoBehaviour {
             else
             {
                 child.name = info[idx].No.ToString();
-                child.transform.Find("name").GetComponent<UILabel>().text = info[idx].Name;
+                UILabel stageName = child.transform.Find("name").GetComponent<UILabel>();
+                stageName.text = info[idx].Name;
+                stageName.pivot = UIWidget.Pivot.Left;
+                Vector3 titlePosition = stageName.transform.localPosition;
+                titlePosition.x = -145f;
+                titlePosition.y = 0f;
+                stageName.transform.localPosition = titlePosition;
+                // Reserve the right side for the existing completion stamp.
+                EnglishUILayout.FitBox(stageName, 200f, 50f, 18f);
                 currentMinDic.Add(info[idx].No, child);
                 //if (info[idx].No < RoleInfo.currentMinMap)
                 //    child.transform.Find("finnish").gameObject.SetActive(true);
@@ -557,7 +567,9 @@ public class NewWorldMapControl : MonoBehaviour {
 
         lockGameObject = transform.Find("right/enable").gameObject;
 
-        currentMapLabel.font = (Resources.Load("UI/Font/areamapfont/AreaMapMiniFont") as GameObject).GetComponent<UIFont>();
+        // The old area-title bitmap font has no English glyphs. Reuse the
+        // embedded text font already assigned to the stage rows.
+        currentMapLabel.font = mapPrefab.transform.Find("name").GetComponent<UILabel>().font;
 
         UIEventListener.Get(enterMapBtn).onClick += OnButtonClick;
         UIEventListener.Get(wipeMapBtn).onClick += OnButtonClick;

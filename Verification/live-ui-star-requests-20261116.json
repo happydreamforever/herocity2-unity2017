@@ -1,0 +1,250 @@
+{
+  "scope": "Exact production request, result, authoritative refresh, recovery and guide event methods with production protocol entities. Controlled timer, GUI, audio and network doubles; no Unity process, network, database or gameplay operations.",
+  "source_root": "/home/dev/codes/coh/coh2/herocity2-unity2017",
+  "source_sha256": {
+    "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs": "072f06f12c574a3757e33e39b65c7922091504b6ed743df45ea805102aa32337",
+    "Assets/Scripts/UI/Guide/GuideControl.cs": "7da11b4e1d1044582f963a359c7dbfaae24e9b0e6657f6adc1b885addb0ccc63",
+    "Assets/Scripts/UI/ArmToFuse/ReceiveMessageOfArmyFuse.cs": "c29f8525c30f6539ebff3e113da5cc48ece40468d0f5b9eb1f4eee253f2f6dd9",
+    "Assets/Scripts/UI/ArmToFuse/InItToCallAndStarUpOfArm.cs": "d9a0a04223816b54d22c750389dc1d3838bd04ecb37728062935032c6a88f3ba",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/ArmyStarUpInfo.cs": "311362ce624cc509c75167973588ff3761621a966f432817d504c62c26ed5c1e",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/SoulRockInfo.cs": "a073617f0f2ec4a630b66ce68473828da2163f7534e9f10129659f88411d6cf8",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/QueryArmyResp.cs": "636483d395fe353ae34aeae5844e7c32fdd8659135b17a8059410cd6e5ed796c",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/StrengthenResp.cs": "3da03bf76e7879a87e76e76d911ddf9140449f07ddcd05242ad6547c9a876c94"
+  },
+  "methods": [
+    "void OnClickOfStarUpButton()",
+    "public void RequestStarStateRecovery()",
+    "public void ReceiveRecoveredStarState()",
+    "private bool SelectedSoulsStillOwned()",
+    "public bool ReceiveStarUpgradeResult(int result)",
+    "void OnDestroy()",
+    "public void ReceiveStarUpAfter()",
+    "private bool IsCurrentStarRequest(int version)",
+    "private void CompleteStarRequest(bool succeeded)",
+    "private void RestorePendingStarRequest()",
+    "public bool ConsumeConfirmedStarGuideCompletion()",
+    "private static string CurrentStarRequestKey()",
+    "private void RebuildUnselectedStarPresentation()",
+    "private void BeginStarGuideRequest(GuideInfo info, GameObject target, GameObject clone)",
+    "private bool IsCurrentStarGuideResponse(StarOfArmPanel panel, int version)",
+    "private void OnStarGuideSucceeded(StarOfArmPanel panel, int version)",
+    "private void OnStarGuideRecovered(StarOfArmPanel panel, int version)",
+    "private void ClearStarGuideWait()",
+    "void OnDisable()",
+    "public void OnGetArmyStarUpInfo(MessageBody messageBody)",
+    "public void OnGetArmyStarUpResult(MessageBody messageBody)",
+    "public void CreateStarUpArmList()"
+  ],
+  "passed": true,
+  "case_count": 51,
+  "cases": [
+    {
+      "name": "valid_guide_click_sends_one_mutation",
+      "passed": true
+    },
+    {
+      "name": "guide_waits_for_result_with_clone_disabled",
+      "passed": true
+    },
+    {
+      "name": "pending_request_blocks_duplicate_guide_and_button_clicks",
+      "passed": true
+    },
+    {
+      "name": "request_contains_selected_owned_army_and_souls",
+      "passed": true
+    },
+    {
+      "name": "empty_stones_rejects_and_restores_guide_click",
+      "passed": true
+    },
+    {
+      "name": "missing_owner_rejects_without_spend",
+      "passed": true
+    },
+    {
+      "name": "mismatched_selection_rejects_without_spend",
+      "passed": true
+    },
+    {
+      "name": "error_requests_authoritative_query_without_advancing_guide",
+      "passed": true
+    },
+    {
+      "name": "inflight_recovery_query_not_duplicated",
+      "passed": true
+    },
+    {
+      "name": "unchanged_recovery_unlocks_retry_without_guide_completion",
+      "passed": true
+    },
+    {
+      "name": "recovery_retires_old_guide_and_retains_still_owned_souls",
+      "passed": true
+    },
+    {
+      "name": "generic_error_or_lost_result_timeout_only_queries_state",
+      "passed": true
+    },
+    {
+      "name": "recovery_discards_no_longer_owned_soul_selection",
+      "passed": true
+    },
+    {
+      "name": "normal_server_refresh_updates_army_before_success",
+      "passed": true
+    },
+    {
+      "name": "normal_success_advances_matching_guide_once",
+      "passed": true
+    },
+    {
+      "name": "duplicate_success_does_not_advance_twice",
+      "passed": true
+    },
+    {
+      "name": "completed_request_timer_does_not_query_or_latch",
+      "passed": true
+    },
+    {
+      "name": "disabled_guide_ignores_late_success",
+      "passed": true
+    },
+    {
+      "name": "destroyed_panel_request_timer_does_not_query",
+      "passed": true
+    },
+    {
+      "name": "query_without_open_panel_releases_shared_latch",
+      "passed": true
+    },
+    {
+      "name": "failed_or_lost_recovery_read_can_be_retried_without_another_mutation",
+      "passed": true
+    },
+    {
+      "name": "recovered_completed_upgrade_does_not_offer_second_guided_spend",
+      "passed": true
+    },
+    {
+      "name": "missing_queries_stop_after_three_reads_with_mutation_locked",
+      "passed": true
+    },
+    {
+      "name": "late_success_resolves_exhausted_recovery",
+      "passed": true
+    },
+    {
+      "name": "late_result_after_confirmed_unchanged_recovery_does_not_advance",
+      "passed": true
+    },
+    {
+      "name": "genuinely_unchanged_state_allows_new_user_attempt",
+      "passed": true
+    },
+    {
+      "name": "consumed_stone_and_exp_increase_confirm_completed_attempt",
+      "passed": true
+    },
+    {
+      "name": "late_success_after_completed_recovery_does_not_advance_twice",
+      "passed": true
+    },
+    {
+      "name": "changed_progress_without_consumption_is_uncertain_and_cannot_retry",
+      "passed": true
+    },
+    {
+      "name": "uncertain_outcome_blocks_another_mutation",
+      "passed": true
+    },
+    {
+      "name": "later_consistent_query_resolves_partial_state",
+      "passed": true
+    },
+    {
+      "name": "consumed_stone_without_progress_is_uncertain",
+      "passed": true
+    },
+    {
+      "name": "close_reopen_restores_unresolved_metadata_without_synthesizing_selection",
+      "passed": true
+    },
+    {
+      "name": "close_reopen_authoritative_completion_releases_latch",
+      "passed": true
+    },
+    {
+      "name": "completed_recovery_without_clone_rebuilds_selectable_army_presentation",
+      "passed": true
+    },
+    {
+      "name": "recreated_guide_consumes_confirmed_completion_without_second_spend",
+      "passed": true
+    },
+    {
+      "name": "old_panel_timer_cannot_query_for_reopened_view",
+      "passed": true
+    },
+    {
+      "name": "other_role_does_not_adopt_unresolved_request",
+      "passed": true
+    },
+    {
+      "name": "unchanged_recovery_without_clone_rebuilds_normal_initial_presentation",
+      "passed": true
+    },
+    {
+      "name": "same_role_and_ip_different_realm_cannot_adopt_pending_evidence",
+      "passed": true
+    },
+    {
+      "name": "same_role_and_ip_different_port_cannot_adopt_pending_evidence",
+      "passed": true
+    },
+    {
+      "name": "returning_to_original_endpoint_restores_pending_evidence",
+      "passed": true
+    },
+    {
+      "name": "other_realm_cannot_consume_confirmed_guide_evidence",
+      "passed": true
+    },
+    {
+      "name": "other_port_cannot_consume_confirmed_guide_evidence",
+      "passed": true
+    },
+    {
+      "name": "original_endpoint_can_consume_its_confirmed_evidence",
+      "passed": true
+    },
+    {
+      "name": "another_role_request_does_not_overwrite_original_unresolved_snapshot",
+      "passed": true
+    },
+    {
+      "name": "throwing_mutation_transport_keeps_outcome_pending_and_queries_only",
+      "passed": true
+    },
+    {
+      "name": "authoritative_completion_after_throw_does_not_resend_mutation",
+      "passed": true
+    },
+    {
+      "name": "throwing_read_transport_still_has_bounded_retry_timer",
+      "passed": true
+    },
+    {
+      "name": "old_completion_timer_cannot_release_new_request_latch",
+      "passed": true
+    },
+    {
+      "name": "stale_selection_exceeding_owned_count_cannot_send_mutation",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "GUI, timer delivery, Unity object lifetime and network ordering are doubles. Native and live acceptance remain necessary.",
+    "Safety assertions deliberately fail if recovery offers another mutation after authoritative evidence of a completed upgrade, or cannot retry a failed/lost read query."
+  ]
+}

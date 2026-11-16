@@ -1,0 +1,43 @@
+{
+  "scope": "Built binary markers, embedded English tables and artifact SHA-256. Does not establish gameplay.",
+  "flavor": "Development",
+  "artifacts": {
+    "managed": {
+      "path": "Builds/StandaloneWindows64/Development/HeroCity2_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "27aa7135effe3e106a27cec56d4104b43a4b46361850b36ad5106d8170fcb277"
+    },
+    "resources": {
+      "path": "Builds/StandaloneWindows64/Development/HeroCity2_Data/resources.assets",
+      "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+    },
+    "exe": {
+      "path": "Builds/StandaloneWindows64/Development/HeroCity2.exe",
+      "sha256": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe"
+    }
+  },
+  "tables": {
+    "EnglishSpriteLabels": {
+      "sha256": "ac6c969f4373715293a2b22535672fe89186e0d73805f8917bc5d212a14dfb78",
+      "matches_source": true,
+      "rows": 553
+    },
+    "EnglishGameText": {
+      "sha256": "216c8c2f94d4cec5f03f81bfef073625624c2b4bf294f34aafe78e63e8fae1af",
+      "matches_source": true,
+      "rows": 7600
+    }
+  },
+  "new_code_markers": {
+    "ConsumeConfirmedStarGuideCompletion": true,
+    "RestoreResearchEffect": true,
+    "FitEnglishCaption": true,
+    "CanShowResearchEffect": true,
+    "CancelHiddenResearchEffect": true,
+    "RefreshResearchCounts": true
+  },
+  "passed": true,
+  "evidence_origin": {
+    "runtime_report": "client-final-player-development.json",
+    "runtime_report_sha256": "e7df2c572c5036ef05c17eeac69c54ce6ff022b40b03ee24512488e0bb26cd70"
+  }
+}

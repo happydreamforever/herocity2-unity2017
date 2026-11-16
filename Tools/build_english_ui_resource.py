@@ -4,6 +4,7 @@ This never edits source atlas pixels or renames sprites. Exact game identifiers
 remain unchanged. Compound artwork is retained outside reviewed text rectangles.
 """
 import collections
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -94,6 +95,21 @@ def main():
    if key in known:continue
    region=dict(seed);region.update(source=animations[atlas['atlas']],target=translations[animations[atlas['atlas']]],mask=False)
    rows.append({'atlas':atlas['atlas'],'sprite':str(sprite['name']),'hideOriginal':True,'regions':[region]});known.add(key);animation_rows+=1
+ # Manual visual review overrides OCR classification/region fragments, and
+ # supplies small lettering missed by OCR. Provenance hashes detect stale art.
+ reviewed=read('ui-sprites-reviewed.json').get('sprites',[])
+ for entry in reviewed:
+  image=ROOT/entry['image']
+  if hashlib.sha256(image.read_bytes()).hexdigest()!=entry['image_sha256']:
+   raise ValueError('Reviewed source artwork changed: '+entry['image'])
+  row={key:entry[key] for key in ('atlas','sprite','hideOriginal','regions')}
+  for region in row['regions']:
+   if not region.get('target') or CJK.search(region['target']):raise ValueError('Reviewed target is missing or untranslated: '+row['sprite'])
+   if not (0<=region['x']<1 and 0<=region['y']<1 and 0<region['width']<=1-region['x']+0.000001 and 0<region['height']<=1-region['y']+0.000001):raise ValueError('Reviewed region exceeds source bounds: '+row['sprite'])
+  for index,value in enumerate(rows):
+   if (value.get('atlas'),value.get('sprite'))==(row['atlas'],row['sprite']):
+    rows[index]=row;break
+  else:rows.append(row)
  # Some original bundle variants use another atlas object name for the same
  # unique sprite. Use a fallback only when every reviewed caption agrees.
  groups=collections.defaultdict(list)
@@ -104,11 +120,11 @@ def main():
   targets={tuple(r['target'] for r in v['regions']) for v in values}
   if len(targets)==1:
    v=dict(values[0]);v['atlas']='*';wildcard.append(v)
- report={'scope':'Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. Original raster files are unchanged.','sprite_rows':sum('sprite'in x for x in rows),'texture_rows':sum('texture'in x for x in rows),'translated_regions':sum(len(x['regions']) for x in rows),'fallback_sprite_rows':len(wildcard),'additional_animation_frames':animation_rows,'ocr_corrections':corrected,'excluded_nontext':excluded,'missing_translations':missing,'passed':not missing}
- (ROOT/'Localization/en/ui-assets-review.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+ report={'scope':'Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. Original raster files are unchanged.','sprite_rows':sum('sprite'in x for x in rows),'texture_rows':sum('texture'in x for x in rows),'translated_regions':sum(len(x['regions']) for x in rows),'fallback_sprite_rows':len(wildcard),'additional_animation_frames':animation_rows,'manual_reviewed_sprites':len(reviewed),'ocr_corrections':corrected,'excluded_nontext':excluded,'missing_translations':missing,'passed':not missing}
+ (ROOT/'Localization/en/ui-assets-review.json').write_text(json.dumps(report,ensure_ascii=True,indent=2)+'\n')
  if missing:
-  print(json.dumps({'missing':missing},ensure_ascii=False,indent=2));raise SystemExit(1)
- dest=ROOT/'Assets/Resources/Localization/EnglishSpriteLabels.json';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(json.dumps({'rows':rows+wildcard},ensure_ascii=False,indent=2)+'\n')
+  print(json.dumps({'missing':missing},ensure_ascii=True,indent=2));raise SystemExit(1)
+ dest=ROOT/'Assets/Resources/Localization/EnglishSpriteLabels.json';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(json.dumps({'rows':rows+wildcard},ensure_ascii=True,indent=2)+'\n')
  meta=dest.with_suffix('.json.meta')
  if not meta.exists():meta.write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nTextScriptImporter:\n  userData: \n  assetBundleName: \n  assetBundleVariant: \n')
  print(json.dumps({k:report[k] for k in ['sprite_rows','texture_rows','translated_regions','fallback_sprite_rows','passed']}))

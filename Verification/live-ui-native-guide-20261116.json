@@ -1,0 +1,120 @@
+{
+    "passed": true,
+    "scope": "Isolated actual Guide prefab and Switch iterator; synthetic cameras/target, no input, account, network, DB or game progression. Animation geometry sampled on normal engine frames.",
+    "checks": [
+        {
+            "name": "actual Guide prefab available",
+            "passed": true
+        },
+        {
+            "name": "actual animation frame mapping exists: hero_xinshouyindao_34",
+            "passed": true
+        },
+        {
+            "name": "actual animation frame mapping exists: hero_xinshouyindao_35",
+            "passed": true
+        },
+        {
+            "name": "prefab marker graphic enabled with full alpha",
+            "passed": true
+        },
+        {
+            "name": "actual Switch yields its initial delay",
+            "passed": true
+        },
+        {
+            "name": "actual Switch completes after resumed delay",
+            "passed": true
+        },
+        {
+            "name": "Switch preserves world-to-UI viewport XY",
+            "passed": true
+        },
+        {
+            "name": "Switch activates visible marker source without disabling it",
+            "passed": true
+        },
+        {
+            "name": "Switch disables only the copied target sprite",
+            "passed": true
+        },
+        {
+            "name": "actual marker has two animation frames",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "sampled geometry belongs to current marker caption",
+            "passed": true
+        },
+        {
+            "name": "animation really alternated both source frame identifiers",
+            "passed": true
+        },
+        {
+            "name": "animated English marker retains filled label geometry on every sampled changing frame",
+            "passed": true
+        },
+        {
+            "name": "compound Guide marker retains directional arrow artwork",
+            "passed": true
+        },
+        {
+            "name": "retained Guide arrow has actual source geometry",
+            "passed": true
+        },
+        {
+            "name": "no Unity errors during actual marker projection and animation",
+            "passed": true
+        }
+    ],
+    "facts": [
+        "worldViewport=(0.56629, 0.48698, 85.00000);uiViewport=(0.56628, 0.48698, -0.00029)",
+        "Per-frame row switching models a 3fps animation running on a player at3fps or slower.",
+        "animationFrames=12;geometryFrames=12;distinctSourceFrames=2"
+    ],
+    "errors": []
+}

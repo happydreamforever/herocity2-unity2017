@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "scope": "Normal Release and Development relogin/quit; no additional paid mutations. Numeric reads only, no SQL writes.",
+  "sections": [
+    "roles",
+    "army",
+    "souls",
+    "skills",
+    "chapters",
+    "events",
+    "rewards",
+    "hero"
+  ],
+  "comparisons": 16,
+  "all_sections_match": true,
+  "source_state": "After A-v9 normal GUI strengthening and three research actions",
+  "rendered": {
+    "star_percent": 4,
+    "star_exp": 800,
+    "star_next_exp": 20000,
+    "remaining_stones": 3,
+    "spell_ids": [
+      410009,
+      410033
+    ],
+    "research_tokens": 5,
+    "upgrade_tokens": 5
+  },
+  "evidence": {
+    "Release": [
+      "A-v10-011-star-four-percent.png",
+      "A-v10-014-magic-persisted.png"
+    ],
+    "Development": "A-v11-live-observations.json (private screenshots retained outside Git)"
+  },
+  "sessions": {
+    "A-v9": {
+      "flavor": "Release",
+      "normal_quit": true,
+      "exit_code": 0,
+      "elapsed_seconds": 740,
+      "managed_sha256": "da57b83022f9ef3cdfaa56125880472e5a2efecbc1bb7e7725abbcaacf78926b",
+      "runtime_errors": 0,
+      "shutdown_errors": 0
+    },
+    "A-v10": {
+      "flavor": "Release",
+      "normal_quit": true,
+      "exit_code": 0,
+      "elapsed_seconds": 297,
+      "managed_sha256": "fbed6085281e37e9024ad54216c45b1c6f8640bda2d89a3c9c4213a60e4de1d4",
+      "runtime_errors": 0,
+      "shutdown_errors": 0
+    },
+    "A-v11": {
+      "flavor": "Development",
+      "normal_quit": true,
+      "exit_code": 0,
+      "elapsed_seconds": 430,
+      "managed_sha256": "27aa7135effe3e106a27cec56d4104b43a4b46361850b36ad5106d8170fcb277",
+      "runtime_errors": 0,
+      "shutdown_errors": 0
+    }
+  }
+}

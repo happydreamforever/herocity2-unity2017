@@ -26,7 +26,12 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
         get { return guideIndex; }
         set { guideIndex = value; }
     }
-    private string mGuideNo;//当前引导的ID 
+    private string mGuideNo;//当前引导的ID
+    private StarOfArmPanel waitingStarPanel;
+    private int waitingStarVersion;
+    private int waitingStarGuideIndex;
+    private GuideInfo waitingStarInfo;
+    private GameObject waitingStarClone;
 	// Use this for initialization
 	void Awake () {
         type1 = transform.Find("type1").gameObject;
@@ -91,6 +96,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
 
     void OnDestroy()
     {
+        ClearStarGuideWait();
         EventManager.UnRegisterEvent(ObjectEvent.GAME_CONTENT_ERROR, this);
         EventManager.UnRegisterEvent(ObjectEvent.GAME_NETWORD_CONNECT_ERROR, this);
     }
@@ -139,6 +145,10 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
     /// </summary>
     private void HideGuide()
     {
+        ClearStarGuideWait();
+        StopAllCoroutines();
+        isNext = false;
+        UIEventListener.Get(bg).onClick = null;
         ClearGameObject();
         type1.SetActive(false);
         type2.SetActive(false);
@@ -243,7 +253,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
         if (child.GetComponentsInChildren<UILabel>().Length > 0)
         {
             for (int idx = 0; idx < child.GetComponentsInChildren<UILabel>().Length; idx++)
-            { 
+            {
                 Transform t = child.GetComponentsInChildren<UILabel>()[idx].transform;
                 t.localPosition = new Vector3(t.localPosition.x, t.localPosition.y, -.1f);
             }
@@ -354,7 +364,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
             bgT.gameObject.SetActive(false);
             if(child != null)
             {
-                StartCoroutine(Switch(child,child,fingure));
+                StartCoroutine(Switch(type2Target, child, fingure, info));
             }
 
             //type2.transform.FindChild("mFingure").localScale = child.transform.lossyScale;
@@ -383,6 +393,11 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
             case "click":
                 UIEventListener.Get(child).onClick += delegate
                 {
+                    if (mGuideNo == "100010" && info.ObjectUrl == "UI/UICamera/StarOfArm/StarUp/StarUpButton")
+                    {
+                        BeginStarGuideRequest(info, type2Target, child);
+                        return;
+                    }
                     UIEventListener.Get(child).onClick = null;
                     NGUITools.Destroy(child);
                     CheckAddUIView(info);
@@ -398,9 +413,12 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
                        // if(info.IsRequire == "1")
                        // GameObject.Find("OccupyGoldBuildingPanel").SendMessage("OnClosePanel", SendMessageOptions.DontRequireReceiver);
                         
-                        Vector3 pos = Vector3.zero;
-                        pos.x = Convert.ToSingle(info.Position.Split(',')[0]);
-                        pos.y = Convert.ToSingle(info.Position.Split(',')[1]);
+                        // Atlas sizes and collider bounds changed during migration.
+                        // Walk to the actual highlighted event, using the normal
+                        // path/collision/server response instead of stale guide coordinates.
+                        if (type2Target == null) return;
+                        Collider eventCollider = type2Target.GetComponent<Collider>();
+                        Vector3 pos = eventCollider != null ? eventCollider.bounds.center : type2Target.transform.position;
 
                         GameObject terrainObj = GameObject.Find("Terrain");
                         TerrainManager terrainManager = terrainObj.GetComponent<TerrainManager>();
@@ -434,6 +452,86 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
         return true;
     }
 
+    private void BeginStarGuideRequest(GuideInfo info, GameObject target, GameObject clone)
+    {
+        if (!isActiveAndEnabled || mGuideNo != "100010" || mInfoList == null ||
+            guideIndex < 0 || guideIndex >= mInfoList.Count || !object.ReferenceEquals(mInfoList[guideIndex], info) ||
+            target == null || clone == null || !clone.activeInHierarchy) return;
+        StarOfArmPanel panel = StarOfArmPanel.Instance;
+        if (waitingStarPanel != null || panel == null) return;
+        // A confirmed upgrade can arrive while this view/guide is closed.
+        // Consume its evidence instead of asking for another paid mutation.
+        if (panel.ConsumeConfirmedStarGuideCompletion())
+        {
+            NextGuide();
+            return;
+        }
+        if (panel.HasPendingStarRequest) return;
+        waitingStarPanel = panel;
+        waitingStarVersion = panel.NextStarRequestVersion;
+        waitingStarGuideIndex = guideIndex;
+        waitingStarInfo = info;
+        waitingStarClone = clone;
+        panel.StarUpgradeSucceeded += OnStarGuideSucceeded;
+        panel.StarUpgradeRecovered += OnStarGuideRecovered;
+        Collider collider = clone.GetComponent<Collider>();
+        if (collider != null) collider.enabled = false;
+        target.SendMessage("OnClick", SendMessageOptions.DontRequireReceiver);
+        // Invalid/disabled attempts stay on this step and can be corrected normally.
+        if (waitingStarPanel != null && !panel.HasPendingStarRequest)
+        {
+            ClearStarGuideWait();
+            if (collider != null) collider.enabled = true;
+        }
+    }
+
+    private bool IsCurrentStarGuideResponse(StarOfArmPanel panel, int version)
+    {
+        return isActiveAndEnabled && waitingStarPanel == panel && waitingStarVersion == version &&
+            mGuideNo == "100010" && guideIndex == waitingStarGuideIndex;
+    }
+
+    private void OnStarGuideSucceeded(StarOfArmPanel panel, int version)
+    {
+        if (!IsCurrentStarGuideResponse(panel, version)) return;
+        panel.ConsumeConfirmedStarGuideCompletion();
+        ClearStarGuideWait();
+        NextGuide();
+    }
+
+    private void OnStarGuideRecovered(StarOfArmPanel panel, int version)
+    {
+        if (!IsCurrentStarGuideResponse(panel, version)) return;
+        GuideInfo info = waitingStarInfo;
+        GameObject clone = waitingStarClone;
+        ClearStarGuideWait();
+        if (clone != null)
+        {
+            // Disable before deferred destruction so old callbacks cannot send again.
+            clone.SetActive(false);
+            NGUITools.Destroy(clone);
+        }
+        SetType2Data(info);
+    }
+
+    private void ClearStarGuideWait()
+    {
+        if (waitingStarPanel != null)
+        {
+            waitingStarPanel.StarUpgradeSucceeded -= OnStarGuideSucceeded;
+            waitingStarPanel.StarUpgradeRecovered -= OnStarGuideRecovered;
+        }
+        waitingStarPanel = null;
+        waitingStarInfo = null;
+        waitingStarClone = null;
+        waitingStarVersion = 0;
+    }
+
+    void OnDisable()
+    {
+        ClearStarGuideWait();
+    }
+
     private IEnumerator IsNextGuide() 
     {
         //if (!transform.FindChild("bg").gameObject.activeSelf)
@@ -455,58 +553,25 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
     //    Debug.Log(GuideStatic.GuideNo);
     //}
 
-    private IEnumerator Switch(GameObject go,GameObject child, Transform fingure) 
+    private IEnumerator Switch(GameObject target, GameObject child, Transform fingure, GuideInfo info)
     {
-        //Vector3 pos = mWorldCamera.WorldToViewportPoint(new Vector3(ad.Target.transform.position.x, ad.Target.transform.position.y + ad.ArmyHeight, ad.Target.transform.position.z));
-        ////Vector3 pos = mWorldCamera.WorldToViewportPoint(new Vector3(ad.Target.transform.position.x + 10, ad.Target.transform.position.y - 10, ad.Target.transform.position.z));
-        //pos = mGUICamera.ViewportToWorldPoint(pos);
         yield return new WaitForSeconds(0.5F);
-
-        //fingure.gameObject.SetActive(true);
-        //fingure.position = new Vector3(go.transform.position.x, go.transform.position.y + 100, -1);
-        //fingure.localScale = new Vector3(400, 400, 1);
-        if (go == null) yield return null;
-        if (go != null)
-        {
-            Vector3 pos = Camera.main.GetComponent<Camera>().WorldToViewportPoint(go.transform.position);
-            pos = transform.parent.GetComponent<Camera>().ViewportToWorldPoint(pos);
-
-            child.transform.localPosition = new Vector3(pos.x, pos.y, 0);
-            child.transform.position = pos;
-            pos = go.transform.localPosition;
-            pos.z = 0;
-            child.transform.localPosition = pos;
-
-            if (child.name != "410001")
-            {
-                if (child.GetComponent<UISprite>().enabled)
-                {
-                    child.GetComponent<UISprite>().enabled = false;
-                }
-            }
-
-            //Debug.Log("go.transform.position = " + transform.parent);
-
-            fingure.transform.localPosition = new Vector3(pos.x, pos.y, 0);
-            fingure.transform.position = pos;
-            pos = go.transform.localPosition;
-            pos.z = 0;
-            fingure.transform.localPosition = pos;
-
-            //yield return new WaitForSeconds(0.5F);
-
-            if (!fingure.gameObject.activeSelf)
-            {
-                Debug.Log("^^^^^^^^^^^^^^^^^^^^^^^^^^^^");
-                fingure.gameObject.SetActive(true);
-            }
-        }
-        ////Debug.Log(go.transform.position);
-        //Debug.Log(pos);
-        ////go.transform.localPosition = transform.parent.GetComponent<Camera>().ViewportToWorldPoint(pos);
-        //go.transform.localPosition = new Vector3(-413,14.6F,0); //transform.parent.GetComponent<Camera>().ViewportToWorldPoint(pos);
-        //Debug.Log(go.transform.position);
-        //Debug.Log(transform.parent.GetComponent<Camera>().WorldToViewportPoint(new Vector3(-413, 14.6F, 0)));
+        if (target == null || child == null || Camera.main == null) yield break;
+        Camera uiCamera = transform.parent.GetComponent<Camera>();
+        if (uiCamera == null) yield break;
+        Vector3 viewport = Camera.main.WorldToViewportPoint(target.transform.position);
+        child.transform.position = uiCamera.ViewportToWorldPoint(viewport);
+        Vector3 local = child.transform.localPosition;
+        local.z = 0f;
+        child.transform.localPosition = local;
+        UISprite sprite = child.GetComponent<UISprite>();
+        if (child.name != "410001" && sprite != null) sprite.enabled = false;
+        fingure.position = child.transform.position;
+        local = fingure.localPosition;
+        local.z = -1f;
+        fingure.localPosition = local;
+        fingure.gameObject.SetActive(true);
+        SetMouseTypeData(info, child);
     }
 
     private void OnclickChild(GameObject go) 
@@ -716,18 +781,20 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
         };
         UIEventListener.Get(drop).onDrop = (GameObject go, GameObject draggedObject) =>
         {
-            if (dropTarget == null)
+            if (dropTarget == null || dragTarget == null || draggedObject != drag)
             {
                 return;
             }
             GameObject curosr = GUIManager.Instance.GetUIView(UIConfig.CurosrIconPanel);
-            Debug.Log("dragEvent" + curosr.GetComponent<CurosrIconControl>().CurosrIconType);
-            if (curosr != null && (curosr.GetComponent<CurosrIconControl>().CurosrIconType == info.DragEvent || info.DragEvent.Equals("")))//如果拖拽type等于配置的拖拽type或者拖拽type等于空，结束引导
+            CurosrIconControl cursorControl = curosr != null ? curosr.GetComponent<CurosrIconControl>() : null;
+            if (cursorControl != null && (cursorControl.CurosrIconType == info.DragEvent || info.DragEvent.Equals("")))//如果拖拽type等于配置的拖拽type或者拖拽type等于空，结束引导
             {
                 //结束引导
                 UIEventListener.Get(drag).onPress = null;
                 UIEventListener.Get(drag).onDrag = null;
                 UIEventListener.Get(drop).onDrop = null;
+                drag.SetActive(false);
+                drop.SetActive(false);
                 NGUITools.Destroy(drag);
                 NGUITools.Destroy(drop);
                 //dragTarget.SetActive(true);
@@ -790,7 +857,12 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
     /// </summary>
     private void NextGuide()
     {
+        ClearStarGuideWait();
+        StopAllCoroutines();
+        isNext = false;
+        UIEventListener.Get(bg).onClick = null;
         HideOther();
+        ClearGameObject();
         guideIndex++;
         //Debug.Log("踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩" +  guideIndex);
         if (guideIndex >= mInfoList.Count)
@@ -827,6 +899,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
     {
         ClearTypeGameObject(type2.transform.Find("content").gameObject);
         ClearTypeGameObject(type3.transform.Find("grid").gameObject);
+        ClearTypeGameObject(type4.transform.Find("content").gameObject);
         ClearTypeGameObject(type4.transform.Find("dragbg").gameObject);
         ClearTypeGameObject(type4.transform.Find("dropbg").gameObject);
     }
@@ -837,6 +910,11 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
     /// <param name="GuideNo">引导的ID</param>
     public void SetGuideData(List<GuideInfo> infoList, string GuideNo)
     {
+        ClearStarGuideWait();
+        StopAllCoroutines();
+        isNext = false;
+        HideOther();
+        ClearGameObject();
         mInfoList = infoList;
         mGuideNo = GuideNo;
         if (mInfoList == null || mInfoList.Count <= 0)
@@ -848,6 +926,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
         //Debug.Log("mmmmmmmmmmmmmmmmmmmmmmmmmm");
         //guideIndex = 0;
         Debug.Log("guideIndex=========" + guideIndex);
+        if (guideIndex < 0 || guideIndex >= mInfoList.Count) guideIndex = 0;
         GuideInfo info = mInfoList[guideIndex];
         Debug.Log("guideIndex=========" + guideIndex);
         UIEventListener.Get(bg).onClick = null;
@@ -877,7 +956,11 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
     private void ClearTypeGameObject(GameObject child)
     {
         while (child.transform.childCount > 0)
-            NGUITools.Destroy(child.transform.GetChild(0).gameObject);
+        {
+            GameObject clone = child.transform.GetChild(0).gameObject;
+            clone.SetActive(false);
+            NGUITools.Destroy(clone);
+        }
     }
     private const float time = 0.2f;
     /// <summary>
@@ -899,7 +982,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
             string[] str = info.ObjectUrl.Split('/');
             string tempStr = "";
             for (int idx = 0; idx < str.Length; idx++)      //遍历所有该路径下的游戏对象，若游戏对象未被激活，则程序一直等待。
-            { 
+            {
                 if(tempStr.Equals(""))
                     tempStr = str[idx];
                 else
@@ -961,7 +1044,7 @@ public class GuideControl : MonoBehaviour, EventManager.EventProcessInterface
             }
 
             switch (info.Type)
-            { 
+            {
                 case "1"://出现新手引导（美女哦亲）
                     type1.SetActive(true);
                     if (!SetType1Data(info))//引导失败，注销界面

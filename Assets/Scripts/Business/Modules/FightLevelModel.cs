@@ -458,6 +458,13 @@ public class FightLevelModel : ModelBase
 
     private void AddCollideBox(GameObject gameObj, bool isTrigger)
     {
+        // Flat sprite geometry still needs nonzero depth for PhysX event contact.
+        Vector3 scale = gameObj.transform.localScale;
+        if (Mathf.Abs(scale.z) < 0.0001f)
+        {
+            scale.z = 1f;
+            gameObj.transform.localScale = scale;
+        }
         gameObj.AddComponent<BoxCollider>();
         gameObj.GetComponent<BoxCollider>().isTrigger = isTrigger;
         gameObj.GetComponent<BoxCollider>().size = new Vector3(this._landMapData.CollideRate, this._landMapData.CollideRate, 50f);

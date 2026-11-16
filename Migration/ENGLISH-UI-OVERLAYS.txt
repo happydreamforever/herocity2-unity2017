@@ -1,0 +1,225 @@
+English UI overlay lifecycle fixes (2026-11-15)
+
+EnglishSpriteLabelView is an owner of runtime-generated text/artwork children.
+Live card templates may already have these children when Instantiate clones
+an entry. Awake immediately deactivates inherited generated children, binds to
+the clone's own UIWidget, and the normal sync path adopts that copied helper.
+Start/LateUpdate also synchronize disabled source widgets, whose OnUpdate does
+not run. Disabled sources/helpers hide captions and retained artwork. Compatible row shapes update their existing labels, masks and retained artwork
+in place. Structural row changes and helper destruction deactivate old children
+before deferred Destroy;
+registry removal checks the owner so one view cannot unregister another.
+
+Opaque backdrop masks now render at the shared font queue minus one. Their
+source glyph areas are already removed by EnglishMaskedArtwork, so those quads
+are backdrops rather than foreground coverage. Apply tracks the font material
+queue after atlas/material updates. Reviewed text-only Magic Tower captions and
+creation titles/stats/talent descriptions need no backdrop at all. Compound
+sex/race button artwork and the recommendation ribbon remain intact outside
+reviewed text rectangles. No source raster images or identifiers are changed.
+
+Localization/en/ui-sprites-reviewed.json is the explicit visual-review input.
+It records source image hashes and sprite rectangles. Regenerate with:
+  python Tools/build_english_ui_resource.py
+using an environment with Pillow and NumPy. The generator validates reviewed
+hashes/regions and rebuilds exact and safe wildcard resource rows together.
+The review contains30sprites; generated resource has553rows/608regions.
+The small40px Chinese recommendation ribbon uses compact English 'Pick'.
+The separate serialized label resource-cost correction is 'Required resources:'.
+
+Focused actual-engine check (run only in an isolated project, editor closed):
+  HeroCity2017EnglishUiRegression.Run
+Use the existing Tools/run_native_steps.py method runner, without -quit. The
+method enters an empty-scene Play session, performs a finite sequence of normal
+engine frames, writes Verification/english-ui-runtime-regression.json, stops
+Play Mode and exits the editor0/1. Optional output override:
+  HEROCITY_ENGLISH_UI_TEST_REPORT=/absolute/private/report.json
+No account, server, game progression or DB operations are performed.
+
+Checks include actual live-template Instantiate; disabled/re-enabled clones;
+single-helper ownership; Max Stars-to-Summoned row changes; source/helper/
+hierarchy visibility; unmapped-row cleanup; real retained-art UV coordinates;
+actual clipped mask draw-call queues; and a font atlas update.
+Source compilation is required separately. These checks do not replace rendered
+acceptance: inspect real server recommendation badges, all Magic Tower filters/
+header, creation Male/Female/stat/talent captions, and actual summon/star lists.
+Prior failed evidence must be retained. No rendered pass is claimed by this note.
+
+Guide animation regression (2026-11-16)
+
+The two Tap Here atlas frames include a downward pointer below their Chinese
+caption. Reviewed Guide rows retain that arrow and remove only top lettering.
+Each frame previously replaced its UILabel nodes; stable panel iteration deferred
+those new nodes. At one source-frame change per engine frame, no label geometry
+was filled. Reusing compatible generated nodes fixes this without changing guide
+logic, input dispatch or game state.
+
+HeroCity2017GuideProjectionProbe.Run loads the actual Guide prefab and invokes
+only its Switch iterator with synthetic cameras/target in an empty isolated Play
+scene. It checks projection/source state, both real frame IDs,12successive
+changing frames of owned label geometry after warm-up, and retained arrow
+geometry. Run it alongside HeroCity2017EnglishUiRegression.Run before native
+builds. Prior controlled comparison measured0/12filled frames before and12/12
+after. The final merged snapshot also passes this native gate; see the
+completed checkpoint below for live coverage.
+
+The optional MigrationGuideReadOnlyProbe installs once automatically only for
+Debug.isDebugBuild plus explicit -coh-migration-probe CLI. It captures two timed
+samples per semantic guide step, max8samples total, without F8. It reads only
+camera/marker/collider geometry and independently raycasts; it never dispatches
+input, changes UICamera state, accesses widget text, or sends network/DB actions.
+
+Context copy and tooltip checks
+
+Localization/en/ui-text-id-overrides.json records ID-specific English labels:
+TheResourceYield=Required resources:, ItemInfoButtonEquip=Equip, and colon/space
+prefixes for price and required level. The authoritative resource UILabelText.xml
+contains these values. Global Equipment noun and Level token remain intact.
+Equipment.DescThird and BaseItem.GetFullDesc separate amount/currency explicitly;
+Equipment no longer appends a redundant Level suffix after Required level.
+Run Tools/test_english_tooltip_copy.py to validate those IDs and execute exact
+production tooltip methods with value stubs. Native/rendered acceptance remains
+separate from these source-level formatting checks.
+
+Research effects and troop-count layout (2026-11-16)
+
+NewMagicTowerPoolControl cancels its pending list/effect coroutines on refresh,
+disable and destruction, then hides the owned research effects and stops their
+movement tween. Cleanup restores the exact effect-start collider center and
+moving-effect position. A result hidden by the selected filter, an empty pool,
+a disabled view or a missing delayed target also releases the response-owned
+research gate. Ordinary refresh does not reset an unrelated gate. The successful
+research animation keeps its original temporary foreground collider depth; that
+state is now restored on cancellation as well as normal completion.
+Tools/test_magic_research_effect_lifecycle.py executes the actual affected
+method bodies with a controlled scheduler that does not dispose stopped
+iterators. Its 27 checks and full managed runtime source compilation pass;
+this is separate from native timing, rendered effects and real research success.
+
+ArrangArmyNumControl now fits the five English captions in the Troop Type
+quantity dialog to the gaps before the existing numeric boxes. Counts and
+ratios are fitted separately. The patch changes label presentation, preserving
+the original sliders, limits, prices, recruitment and formation requests.
+The v6 live run exposed this crowded dialog. Both rebuilt Windows players now
+pass focused rendered checks, and normal Cancel preserves formation.
+
+The Star action label carries the lookup ID IsStar until UILabel.OnStart loads
+its longer English value. The panel now resolves that existing UI ID before
+fitting, so measurement uses the actual displayed caption. The final Release
+replay shows the full Increase Star Level caption between the arrow ornaments
+in both disabled and enabled states. IDs, global copy and gameplay are unchanged.
+
+Star request and guide recovery (2026-11-16)
+
+StarOfArmPanel snapshots the requested army's star/experience, owned soul counts
+and selected per-ID consumption before sending one strengthening request.
+A missing/error response triggers up to three timed authoritative read queries;
+recovery never resends the mutation. Exact unchanged progress and selected-type
+counts release the attempt for a new user action. Increased star or experience
+plus exact selected-stone consumption confirms completion. Partial or missing
+evidence remains locked; a late normal success or a close/reopen recovery query
+can resolve it. Timers are guarded by panel, request version and generation.
+
+Pending requests and confirmed guide completions are retained in this process
+per role, IP, port and server ID. Reopening a resolved request without a selected
+clone rebuilds the normal selectable army presentation. A recreated matching
+guide consumes confirmed completion once instead of requesting another paid
+action. Evidence is not persisted across application restarts, and the legacy
+response has no wire request ID. After three ambiguous reads the user must
+close/reopen the panel for more queries; no new recovery-status UI is included.
+Tools/test_star_request_lifecycle.py passes 51 controlled production-body checks
+on the merged sources; Tools/test_star_card_callbacks.py passes 39. Private full
+player/editor source compilation also passes. These checks do not establish a
+successful server-authoritative upgrade or native/live acceptance.
+
+Completed focused Windows checkpoint (2026-11-16)
+
+The final caption-fixed source snapshot passed 27 native overlay/lifecycle checks
+and 27 actual Guide checks, including all 12 changing marker frames with filled
+geometry. Both Windows x64 Development and Release builds exited zero, passed
+independent checks of all 493 bundles and 434 catalog entries, and embedded the
+current English tables and new runtime code. The final build used the dedicated
+hero2-continue-workspace-20261116 copy; published private players remain in the
+established unity2017-clean-win64-20261110/Builds/StandaloneWindows64 paths.
+
+Managed coverage totals 153 distinct production-body cases: 75 client requests
+(including 51 Star cases), 39 card/progress callbacks, 27 research-effect lifecycle
+cases and 12 contextual-copy/tooltip cases. Four NGUI registration variants also
+pass. Tools/test_client_ui_request_lifecycle.py delegates to the maintained Star
+fixture and retains generic-error routing, Magic and Summon coverage. These are
+controlled checks, separate from engine frames and normal game input.
+
+The private v6 Development replay resumed the blocked map-2 Gold guide through
+normal input: exploration advanced from 0/6 to 1/6 with 70 Gold earned, then to
+4/6 through normal interaction, troop assignment/recruitment, a lit battle victory
+and loot. Normal sword equip raised Strength from 36 to 57. The final merged v7
+Development replay restored that equipped sword and formation; 14 numeric
+persistence comparisons passed. Its five Troop Type captions rendered clearly.
+
+The v7 Release replay checked hero stats, contextual tooltips, summon count0/200,
+troop captions and Cancel. One legitimate research request returned70056; tabs,
+filters and Close remained responsive. One Archer request returned70031 followed
+by an automatic authoritative query result1; progress stayed finite0%, stones and
+resources were unchanged, deselection and Close worked. No failed action was
+retried. The replay exposed the Star caption fitting-order issue, corrected and
+rendered in the subsequent caption-only v8 replay without another paid request.
+Earlier observations retain the visual failure rather than relabeling it as a pass.
+
+See Verification/live-ui-continuation-20261116.json and its referenced structured
+reports for exact source/artifact identities, error/shutdown results and evidence.
+Screenshots, authentication-bearing logs, prior failed/interrupted runs and player
+backups stay private under migration-runtime/hero2-live-fixes-20261115-002421.
+
+At that earlier checkpoint, successful star upgrades and research were blocked
+by missing authentic server tables: only the Class1/Star1 STAR row and the all-zero No1 MAGICRESEARCH
+row are preserved. No complete authentic tables were recovered; no balancing
+values or player progress were invented. At that checkpoint, successful research
+animation cancellation and strengthening were unestablished. Fresh-role
+creation, a new manual/auto-toggle acceptance run, exhaustive late-game or
+multiplayer QA, native Windows GPU/performance and updated Android/Linux builds
+are outside this focused checkpoint. Retained pending request evidence is process
+local, and the legacy result packet still has no originating request ID.
+
+Server/client unblock follow-up (2026-11-16)
+
+The historical checkpoint above is preserved. Current focused acceptance is
+Verification/server-unblock-acceptance-20261116.json, with source/build evidence
+in Verification/server-unblock-automated-20261116.json. The sibling server now
+provides an explicit, default-off incomplete-configuration compatibility mode;
+its README and docs/STAR-COMPATIBILITY.txt declare the policy. Missing original
+STAR/MAGICRESEARCH tables were not recovered or inserted. Exact supplied rows,
+ordinary resource costs and ownership requirements remain authoritative.
+
+The client suppresses Research effects when its owner tab is hidden while the
+shared spell pool remains active. Owned effects/collider/gates restore on hide,
+refresh or destruction; accepted spell data survives, and duplicate-result
+counters refresh immediately even when no visual can run. Progress captions now
+use clamped Int64 arithmetic, correcting the observed 800/20000=3% floating-point
+truncation to 4%. Slider/tween behavior and finite guards remain unchanged.
+
+Coverage is now 184 distinct controlled cases: 75 client requests (51 Star cases
+included), 53 card/progress callbacks, 44 research-effect cases and 12 tooltip/copy
+cases, plus four separate NGUI variants. Native UI/Guide checks remain 54. Both
+final Windows players passed five native/audit/build steps, 493 bundles and 434
+catalog entries per player, exact English table/source matching and inspection
+of the actual compiled Int64 percentage calculation. Forty-two runtime/editor
+Asset hashes bind the final source to these builds.
+
+Private normal GUI play produced one successful 800-EXP Archer strengthen with
+one owned stone and exact 800 Gold/3200 Crystal costs. Three successful research
+actions acquired Meteor Rain and Slow, then awarded 5 duplicate-resolution
+upgrade tokens. A held real server reply arrived after Equip was visibly open;
+its authoritative token counts appeared without hidden effects blocking tabs.
+Upgrade/Close worked. Final Release and Development relogins restored the two
+spells, research/upgrade counters 5/5, three remaining stones and 4% progression.
+All 16 persisted-state section comparisons and all three normal-quit client
+runtime/shutdown audits pass with zero errors. No paid action was replayed on
+relogin and no player/resource SQL edits or synthetic success packets were used.
+
+The 800 EXP is below Archer's 20,000 threshold; no live whole-star gain is claimed.
+Full-rank, carry, capacity and cap cases are separate production-source tests.
+Equip's five filter captions remain blank, as in the earlier v7 replay; Research
+and Upgrade captions render. The precise Equip rendering cause is unproven.
+Server monitor/startup diagnostics remain separately documented, and no complete
+migration, all-features, multiplayer, native Windows performance or new Android/
+Linux gameplay acceptance follows from this focused run.

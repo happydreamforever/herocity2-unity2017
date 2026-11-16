@@ -1,0 +1,57 @@
+{
+  "scope": "Sanitized final publication identity; live acceptance is recorded separately.",
+  "status": "published",
+  "passed": true,
+  "created_utc": "2026-11-16T05:26:34.493831+00:00",
+  "both_players_green_before_any_publication": true,
+  "main_and_stage_match_all_42_frozen_sources_after_publish": true,
+  "previous_players_preserved_in_distinct_final_backups": true,
+  "source_snapshot": "server-unblock-source-snapshot-20261116.json",
+  "compiled_percentage_proof": "server-unblock-star-percentage-il-20261116.json",
+  "players": {
+    "Development": {
+      "artifacts": {
+        "managed": {
+          "path": "Builds/StandaloneWindows64/Development/HeroCity2_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "27aa7135effe3e106a27cec56d4104b43a4b46361850b36ad5106d8170fcb277"
+        },
+        "resources": {
+          "path": "Builds/StandaloneWindows64/Development/HeroCity2_Data/resources.assets",
+          "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+        },
+        "exe": {
+          "path": "Builds/StandaloneWindows64/Development/HeroCity2.exe",
+          "sha256": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe"
+        }
+      },
+      "file_count": 615,
+      "tree_sha256": "a3fa63d03e19c0a1bcccbef0a564cdd2c71a8b29e911fc2e05837d50c30bf649",
+      "content_report": "server-unblock-content-development-20261116.json",
+      "player_report": "server-unblock-player-development-20261116.json"
+    },
+    "Release": {
+      "artifacts": {
+        "managed": {
+          "path": "Builds/StandaloneWindows64/Release/HeroCity2_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "fbed6085281e37e9024ad54216c45b1c6f8640bda2d89a3c9c4213a60e4de1d4"
+        },
+        "resources": {
+          "path": "Builds/StandaloneWindows64/Release/HeroCity2_Data/resources.assets",
+          "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+        },
+        "exe": {
+          "path": "Builds/StandaloneWindows64/Release/HeroCity2.exe",
+          "sha256": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+        }
+      },
+      "file_count": 607,
+      "tree_sha256": "a08137fdc6f187db362a51ca449094ed5cf2efe988dc2235aee7e41ada781e6f",
+      "content_report": "server-unblock-content-release-20261116.json",
+      "player_report": "server-unblock-player-release-20261116.json"
+    }
+  },
+  "evidence_origin": {
+    "runtime_report": "client-final-published.json",
+    "runtime_report_sha256": "2353d69df4c562874bf0cead2d392e89859f189b6ae9d6292dd1a1f977684571"
+  }
+}

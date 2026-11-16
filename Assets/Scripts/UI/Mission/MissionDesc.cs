@@ -36,6 +36,14 @@ public class MissionDesc : MonoBehaviour {
             buttonName = transform.Find("Button/Label").GetComponent<UILabel>();
         if (button != null)
             eventListener = UIEventListener.Get(button);
+        string[] headers = { "DescTitle", "ReqTitle", "RewardTitle" };
+        foreach (string header in headers)
+        {
+            UILabel caption = transform.Find(header + "/Label").GetComponent<UILabel>();
+            caption.pivot = UIWidget.Pivot.Left;
+            EnglishUILayout.SetX(caption, -146f);
+            EnglishUILayout.FitSingleLine(caption, 290f, 16f);
+        }
 	}
     
     public void SetDesc(Mission mission)
@@ -53,6 +61,13 @@ public class MissionDesc : MonoBehaviour {
         if (mission.NowState == Mission.State.Substandard)
             requestStr = requestStr + " [FF0000](" + UITextConfig.Instance.GetUIText("TaskLevelRequest") + XMLManager.Titles.GetTitleInfo(mission.BaseInfo.MinDegree).Name + ")[-]";
         taskRequest.text = requestStr;
+        EnglishUILayout.FitBox(taskRequest, 290f, 42f, 16f);
+        taskProgress.pivot = UIWidget.Pivot.TopLeft;
+        EnglishUILayout.FitBox(taskProgress, 290f, 28f, 16f);
+        Vector3 progressPosition = taskProgress.transform.localPosition;
+        progressPosition.y = taskRequest.transform.localPosition.y -
+            taskRequest.relativeSize.y * taskRequest.transform.localScale.y - 6f;
+        taskProgress.transform.localPosition = progressPosition;
         //tmpV3.y -= taskProgress.relativeSize.y * taskProgress.transform.localScale.y * 0.5f;
         //tmpV3.x = taskRequest.transform.localPosition.x;
         //tmpV3.z = taskRequest.transform.localPosition.z;

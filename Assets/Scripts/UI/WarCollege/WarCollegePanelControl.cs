@@ -129,9 +129,15 @@ public class TechBuildingCell
         else if (infoData.TechnologyType == 3)
             image.spriteName = "hero_toushi_02";
 
-        levelLabel.text = UITextConfig.Instance.GetUIText("HeroLevel2") + " " + infoData.Level + UITextConfig.Instance.GetUIText("ItemInfoLevel");
+        levelLabel.text = UITextConfig.Instance.GetUIText("HeroLevel2") + " " + infoData.Level;
         attributeLabel.text = UITextConfig.Instance.GetUIText("Atrribute")  + " " + infoData.Desc;
         needHonorLabel.text = UITextConfig.Instance.GetUIText("NeedHonor") + " " + (RoleInfo.honour >= infoData.NeedHonor ?"[00FF00]" : "[FF0000]") + infoData.NeedHonor;
+        EnglishUILayout.FitSingleLine(titleLabel, 204f, 18f);
+        EnglishUILayout.FitSingleLine(levelLabel, 188f, 16f);
+        EnglishUILayout.FitBox(attributeLabel, 188f, 38f, 16f);
+        EnglishUILayout.FitSingleLine(needHonorLabel, 188f, 16f);
+        EnglishUILayout.FitSingleLine(tip.GetComponent<UILabel>(), 204f, 14f);
+        EnglishUILayout.FitSingleLine(button.transform.Find("Label").GetComponent<UILabel>(), 128f, 18f);
         for (int i = needSourceParent.transform.childCount - 1; i >= 0; i--)
         {
             UnityEngine.Object.Destroy(needSourceParent.transform.GetChild(i).gameObject);

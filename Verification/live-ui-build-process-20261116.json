@@ -1,0 +1,40 @@
+{
+  "status": "finished",
+  "project": "/home/dev/codes/coh/migration-runtime/hero2-continue-workspace-20261116",
+  "target": "StandaloneWindows64",
+  "launcher_pid": 1125417,
+  "steps": [
+    {
+      "method": "HeroCity2017EnglishUiRegression.Run",
+      "pid": 1125418,
+      "log": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/caption-final-process-0.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017GuideProjectionProbe.Run",
+      "pid": 1125915,
+      "log": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/caption-final-process-1.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017EnglishAudit.Run",
+      "pid": 1126190,
+      "log": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/caption-final-process-2.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentPlayerOnly",
+      "pid": 1126309,
+      "log": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/caption-final-process-3.log",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchReleasePlayerOnly",
+      "pid": 1126965,
+      "log": "/home/dev/codes/coh/migration-runtime/hero2-live-fixes-20261115-002421/continue-v6-20261116/caption-final-process-4.log",
+      "exit_code": 0
+    }
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 356.9
+}

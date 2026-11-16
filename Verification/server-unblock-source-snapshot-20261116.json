@@ -1,0 +1,188 @@
+{
+  "scope": "Final42 changed Assets exactly staged; only Star percentage source differs from prior server-unblock snapshot.",
+  "created_utc": "2026-11-16T05:18:34.786961+00:00",
+  "files": [
+    {
+      "file": "Assets/Editor/HeroCity2017EnglishUiRegression.cs",
+      "sha256": "57c4d49bd3283098e5d911f91666e543b26a53974fa4f3ff84dc8e4dfcf7f42c"
+    },
+    {
+      "file": "Assets/Editor/HeroCity2017EnglishUiRegression.cs.meta",
+      "sha256": "d2225c696ca62d8e12b58ce5085369addbef7fdb791f12d72974a5fe282d1f9d"
+    },
+    {
+      "file": "Assets/Editor/HeroCity2017GuideProjectionProbe.cs",
+      "sha256": "f1a534c372c87dc868fcaf262f4696efd493260b27aac9b18e0e568f4c062630"
+    },
+    {
+      "file": "Assets/Editor/HeroCity2017GuideProjectionProbe.cs.meta",
+      "sha256": "9d6dd8bdf083d9aaddba37ca4084fcb0525c5a0ebbe2714720e88e51094b216a"
+    },
+    {
+      "file": "Assets/Extends/NGUI/Scripts/UI/UIFont.cs",
+      "sha256": "d575866da175a129fa3802eeb02183f3643ce7232da2e06b2eacfc6935db59b1"
+    },
+    {
+      "file": "Assets/Extends/NGUI/Scripts/UI/UIPanel.cs",
+      "sha256": "3bbd88e157c365d3ecff63dda7cf0392019128f6ef0caac233e8712c4012363f"
+    },
+    {
+      "file": "Assets/Resources/Config/UI/UILabelText.xml",
+      "sha256": "9aeca06c6ad056d47c2e797cc0803e1d75cf6fb06bcc0bbde2c833f31b6bdd51"
+    },
+    {
+      "file": "Assets/Resources/Localization/EnglishGameText.json",
+      "sha256": "216c8c2f94d4cec5f03f81bfef073625624c2b4bf294f34aafe78e63e8fae1af"
+    },
+    {
+      "file": "Assets/Resources/Localization/EnglishSpriteLabels.json",
+      "sha256": "ac6c969f4373715293a2b22535672fe89186e0d73805f8917bc5d212a14dfb78"
+    },
+    {
+      "file": "Assets/Scripts/Business/Modules/FightLevelModel.cs",
+      "sha256": "9097f59651e3763eef20fb8196e87f8f44dd08b73cde617cc0caa093ba35e551"
+    },
+    {
+      "file": "Assets/Scripts/Business/Modules/SceneControl.cs",
+      "sha256": "1e955284b67501f83aa4353011f4d5a12bba68e05a4be480ba679bb27d8db51f"
+    },
+    {
+      "file": "Assets/Scripts/Business/PVE/PVEAnimationController.cs",
+      "sha256": "ea014aa93de579b5244369f570f74bb6df52f7d1cc690e2a18a6fa532cf12bf6"
+    },
+    {
+      "file": "Assets/Scripts/Configure/XML/Entity/BaseItem.cs",
+      "sha256": "606fbcac9ea539af6f0936018a7c1141f95d9ecd95eaebdf0cde7f4fadaaec34"
+    },
+    {
+      "file": "Assets/Scripts/Configure/XML/Entity/Equipment.cs",
+      "sha256": "77e48383ab706e7ec88c8a45c490d2cfc01a861bb33dbe6717535e25a83f311e"
+    },
+    {
+      "file": "Assets/Scripts/Localization/EnglishSpriteLabelView.cs",
+      "sha256": "fb4f85f55964bc84d9d80523bed0bec99549cc0b23e5b363464753daef15d688"
+    },
+    {
+      "file": "Assets/Scripts/Localization/EnglishSpriteLabels.cs",
+      "sha256": "3442824ba6db6708d2872d5630207ff5d784399ca493bb5282bb4b8702f09851"
+    },
+    {
+      "file": "Assets/Scripts/Localization/EnglishUILayout.cs",
+      "sha256": "4dbb4cedefb4c172b80942e63527efdbfc4cf6d6a658209b842602547a6c96ba"
+    },
+    {
+      "file": "Assets/Scripts/Localization/EnglishUILayout.cs.meta",
+      "sha256": "7c8fe4232a32cdc3e8696298c8c75eb7584795009e0f910e34b706f04e5d61f7"
+    },
+    {
+      "file": "Assets/Scripts/Main/MigrationGuideReadOnlyProbe.cs",
+      "sha256": "adf5ac950bf3a43d6bebc5a88df912f480f902d94566e516f1c0b16c7c618f37"
+    },
+    {
+      "file": "Assets/Scripts/Main/MigrationGuideReadOnlyProbe.cs.meta",
+      "sha256": "bdc96f46f09dd56a8e5767db24d4d3741e61ed8d8f99023d59059472073f4aae"
+    },
+    {
+      "file": "Assets/Scripts/UI/ArmToFuse/CallOfArmPanel.cs",
+      "sha256": "80acc15568ba41aabfc7464d15f563055b810e7b666e16a2dbcdfe81477aedfb"
+    },
+    {
+      "file": "Assets/Scripts/UI/ArmToFuse/InItToCallAndStarUpOfArm.cs",
+      "sha256": "d9a0a04223816b54d22c750389dc1d3838bd04ecb37728062935032c6a88f3ba"
+    },
+    {
+      "file": "Assets/Scripts/UI/ArmToFuse/ReceiveMessageOfArmyFuse.cs",
+      "sha256": "c29f8525c30f6539ebff3e113da5cc48ece40468d0f5b9eb1f4eee253f2f6dd9"
+    },
+    {
+      "file": "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs",
+      "sha256": "45f96890a593587d6986c6348302f2e229e5d5f253539564e78be73a7fb6f168"
+    },
+    {
+      "file": "Assets/Scripts/UI/ArrangArmy/ArrangArmyControl.cs",
+      "sha256": "4cfe45283f53ac601dd850a30dbf1c7a82d635ab47230a8f68e9d17084091e15"
+    },
+    {
+      "file": "Assets/Scripts/UI/ArrangArmy/ArrangArmyNumControl.cs",
+      "sha256": "a341aa07860789cf613a77926ccc097a0ed2b5e892ffa18cdd9315652d63f362"
+    },
+    {
+      "file": "Assets/Scripts/UI/CityPanel/GameSettingControl.cs",
+      "sha256": "929279aa62fe4ba6a771a4d289d3676ad936d6ca6cb6811a4bd0cd185a84485b"
+    },
+    {
+      "file": "Assets/Scripts/UI/CityPanel/MissionFacade.cs",
+      "sha256": "d5eda0416cdd6c5444a96054ef2b94badb2ce1063f0efb124df8af1dd4de827e"
+    },
+    {
+      "file": "Assets/Scripts/UI/CreactRole/CreactRoleControl.cs",
+      "sha256": "e524c6eb574275791dbdf37d3e596d16ff492137b7881c171b3efa3befef20e6"
+    },
+    {
+      "file": "Assets/Scripts/UI/Guide/GuideControl.cs",
+      "sha256": "7da11b4e1d1044582f963a359c7dbfaae24e9b0e6657f6adc1b885addb0ccc63"
+    },
+    {
+      "file": "Assets/Scripts/UI/Guide/GuideStatic.cs",
+      "sha256": "269b7c737daff132945fdc04f9c6229555a688c3c2f3dea8566b0fa975a4bf77"
+    },
+    {
+      "file": "Assets/Scripts/UI/HeroPanel/HeroBackpackPanelControl.cs",
+      "sha256": "8d2b187d85c4dc33fde5032f384d5a275ad156b8ea65c04389704fcdd6bf300a"
+    },
+    {
+      "file": "Assets/Scripts/UI/HeroPanel/HeroPanelControl.cs",
+      "sha256": "70b1fd1946dfddc40c1b6d6c0d772fea4bdc7811957c19513dc73313310820a4"
+    },
+    {
+      "file": "Assets/Scripts/UI/Login/ServerOption.cs",
+      "sha256": "1d9b17a4d703335434e61099d4f7df34e9ac2ef7777e3738ec59590c327336ae"
+    },
+    {
+      "file": "Assets/Scripts/UI/MagicTower/NewMagicTower/NewMagicTowerControl.cs",
+      "sha256": "1a340455b13b08055e4aca673e0e286e37cf79016454336e482f7b560e12c5ed"
+    },
+    {
+      "file": "Assets/Scripts/UI/MagicTower/NewMagicTower/NewMagicTowerPoolControl.cs",
+      "sha256": "65bbb30ab8415c2540409fb6764f5cdfa7623115dc28eb7cb274854efb4201a6"
+    },
+    {
+      "file": "Assets/Scripts/UI/MagicTower/NewMagicTower/NewMagicTowerStudyMagicControl.cs",
+      "sha256": "eb6fca86a86f3fa9f1f0a5f756b918cae055e44a7783a617f4f2c197e854514a"
+    },
+    {
+      "file": "Assets/Scripts/UI/Mission/MissionDesc.cs",
+      "sha256": "096ae6ba9f91c3fb791071bd91b239a5473d3cc39fae7862f760a8eeaaa9be37"
+    },
+    {
+      "file": "Assets/Scripts/UI/Mission/MissionItem.cs",
+      "sha256": "c41fadfcea36dff825fc32078f7d9c37ff94c850c68005896840f38f185b966b"
+    },
+    {
+      "file": "Assets/Scripts/UI/NewWorldMap/NewWorldMapControl.cs",
+      "sha256": "fccc568edf92ebf469b528b916b8ad9a527cc368d3b3ddf7e4fdc40ec7786380"
+    },
+    {
+      "file": "Assets/Scripts/UI/ScientifiCenter/ScientifiCenterControl.cs",
+      "sha256": "5ffca37ae5638aa1c0cedb4326f2eb8ad65ebee94660ce9ce06db5c6a9802e58"
+    },
+    {
+      "file": "Assets/Scripts/UI/WarCollege/WarCollegePanelControl.cs",
+      "sha256": "9806b19db36a9f5b274bee3dcddc622cad5d104645b17e46925ee3d4b9387a9c"
+    }
+  ],
+  "changed_since_previous_stage": [
+    {
+      "file": "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs",
+      "before_sha256": "072f06f12c574a3757e33e39b65c7922091504b6ed743df45ea805102aa32337",
+      "sha256": "45f96890a593587d6986c6348302f2e229e5d5f253539564e78be73a7fb6f168"
+    }
+  ],
+  "source_unchanged_during_stage": true,
+  "main_and_staged_source_hashes_rechecked": true,
+  "changed_assets_set_matches_all_42_entries": true,
+  "evidence_origin": {
+    "runtime_report": "client-final-source-stage.json",
+    "runtime_report_sha256": "9b7c86ed0d4f9ad2c417ccc785e0ea5f8aac2fa99a01a20a7589e95ad8d0938b"
+  }
+}

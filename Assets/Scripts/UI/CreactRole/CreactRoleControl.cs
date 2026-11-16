@@ -59,6 +59,7 @@ public class CreactRoleControl : MonoBehaviour , EventManager.EventProcessInterf
         commandParent = transform.Find("attackNum/commandNum/num").gameObject;
         armyLimitParent = transform.Find("attackNum/armyNum/num").gameObject;
         taletParent = transform.Find("attackNum/taletNum/num").gameObject;
+        LayoutAttributeColumns();
 
         //WWW加载资源并显示
         bodyImage = new Dictionary<string, Texture>();
@@ -74,6 +75,26 @@ public class CreactRoleControl : MonoBehaviour , EventManager.EventProcessInterf
         AudioManagerControl.Instance.PlayAudio(AudioType.Login);
         AudioManagerControl.Instance.PlayAudio(AudioType.Peiyin_humannan);
 	}
+    private void LayoutAttributeColumns()
+    {
+        string[] rows = { "attackNum", "defenseNum", "commandNum", "armyNum" };
+        foreach (string rowName in rows)
+        {
+            Transform row = transform.Find("attackNum/" + rowName);
+            Transform caption = row.Find("bg");
+            Vector3 position = caption.localPosition;
+            position.x = 58f - row.localPosition.x;
+            caption.localPosition = position;
+            Vector3 scale = caption.localScale;
+            scale.x = 112f;
+            caption.localScale = scale;
+            Transform number = row.Find("num");
+            position = number.localPosition;
+            position.x = 140f - row.localPosition.x;
+            number.localPosition = position;
+        }
+    }
+
     private void ShowStyleBG(UITexture ui, Texture texture)
     {
         if (ui == null || texture == null)

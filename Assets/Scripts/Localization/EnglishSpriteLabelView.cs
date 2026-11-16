@@ -14,17 +14,97 @@ public sealed class EnglishSpriteLabelView : MonoBehaviour
     EnglishMaskedArtwork artwork;
     readonly List<UILabel> labels = new List<UILabel>();
     readonly List<UITexture> masks = new List<UITexture>();
-    public bool HidesOriginal { get { return row != null && labels.Count > 0 && !capturingOriginal; } }
+    public bool HidesOriginal { get { return enabled && gameObject.activeInHierarchy && source != null && source.enabled && row != null && labels.Count > 0 && !capturingOriginal; } }
 
+    static void Retire(GameObject child)
+    {
+        if (child == null) return;
+        // Destroy is deferred; hide old widgets immediately so this frame cannot
+        // render copied captions with no owner or captions for a previous row.
+        child.SetActive(false);
+        Destroy(child);
+    }
+    void Awake()
+    {
+        // Live templates can already contain generated widgets when cloned.
+        // Private runtime ownership fields are not serialized by Instantiate.
+        for (int i = transform.childCount - 1; i >= 0; --i)
+        {
+            var child = transform.GetChild(i);
+            if (child.name == "__EnglishTextRegions" || child.name == "__EnglishRetainedArtwork") Retire(child.gameObject);
+        }
+        container = null; artwork = null; row = null;
+        labels.Clear(); masks.Clear();
+        layoutDirty = true; capturingOriginal = false;
+        source = GetComponent<UIWidget>();
+    }
+    void ClearGenerated()
+    {
+        if (container != null) Retire(container.gameObject);
+        if (artwork != null) Retire(artwork.gameObject);
+        container = null; artwork = null;
+        labels.Clear(); masks.Clear(); row = null;
+        layoutDirty = true;
+    }
+    void Synchronize()
+    {
+        if (source == null) source = GetComponent<UIWidget>();
+        var sprite = source as UISprite;
+        if (sprite != null) EnglishSpriteLabels.Sync(sprite);
+        else
+        {
+            var texture = source as UITexture;
+            if (texture != null) EnglishSpriteLabels.Sync(texture);
+        }
+    }
+    void Start() { Synchronize(); }
+    void OnEnable()
+    {
+        if (container != null) container.gameObject.SetActive(true);
+        if (artwork != null) artwork.gameObject.SetActive(true);
+        if (source != null) source.MarkAsChanged();
+        Apply();
+    }
+    void OnDisable()
+    {
+        if (container != null) container.gameObject.SetActive(false);
+        if (artwork != null) artwork.gameObject.SetActive(false);
+        if (source != null) source.MarkAsChanged();
+    }
+    bool CanReuse(EnglishSpriteLabels.Row next)
+    {
+        if (row == null || next == null || container == null || row.hideOriginal != next.hideOriginal) return false;
+        int index = 0;
+        foreach (var region in next.regions)
+        {
+            if (string.IsNullOrEmpty(region.target)) continue;
+            if (index >= labels.Count || labels[index] == null) return false;
+            bool needsMask = region.mask && !next.hideOriginal;
+            if (needsMask != (masks[index] != null)) return false;
+            ++index;
+        }
+        return index == labels.Count && (next.hideOriginal || artwork != null);
+    }
     public void Configure(UIWidget widget, EnglishSpriteLabels.Row next)
     {
         source = widget;
         if (object.ReferenceEquals(row, next)) return;
-        foreach (var label in labels) if (label != null) Destroy(label.gameObject);
-        foreach (var mask in masks) if (mask != null) Destroy(mask.gameObject);
-        labels.Clear(); masks.Clear();
-        if (artwork != null) Destroy(artwork.gameObject);
-        artwork = null; row = next;
+        // Animated atlas frames often share the same caption. Keep their nodes
+        // registered so a low frame rate cannot replace them before they fill.
+        if (CanReuse(next))
+        {
+            row = next;
+            int index = 0;
+            foreach (var region in row.regions)
+                if (!string.IsNullOrEmpty(region.target)) labels[index++].text = region.target;
+            if (artwork != null) artwork.Configure(source, this, row);
+            layoutDirty = true;
+            source.MarkAsChanged();
+            Apply();
+            return;
+        }
+        ClearGenerated();
+        row = next;
         source.MarkAsChanged();
         if (row == null) return;
         if (container == null)
@@ -61,6 +141,10 @@ public sealed class EnglishSpriteLabelView : MonoBehaviour
                 mask.pivot = UIWidget.Pivot.Center;
                 mask.shader = Shader.Find("Unlit/Transparent Colored");
                 mask.mainTexture = Texture2D.whiteTexture;
+                // These are backdrops for already-clipped text holes. Legacy
+                // NGUI batches by material, so widget depth alone cannot keep
+                // an opaque mask behind a caption in a shared font draw call.
+                mask.material.renderQueue = Mathf.Max(0, label.font.material.renderQueue - 1);
             }
             masks.Add(mask);
         }
@@ -74,7 +158,13 @@ public sealed class EnglishSpriteLabelView : MonoBehaviour
         child.transform.SetParent(container, false);
         return child.AddComponent<T>();
     }
-    void LateUpdate() { Apply(); }
+    void LateUpdate()
+    {
+        // A disabled source widget does not run OnUpdate. Its helper still has
+        // to bind cloned views, track sprite changes, and hide generated text.
+        Synchronize();
+        Apply();
+    }
     public Rect RegionBounds(EnglishSpriteLabels.Region region)
     {
         float x = region.x, y = region.y, width = region.width, height = region.height;
@@ -129,7 +219,7 @@ public sealed class EnglishSpriteLabelView : MonoBehaviour
         {
             if (string.IsNullOrEmpty(region.target)) continue;
             var label = labels[index]; var mask = masks[index]; index++;
-            bool visible = source.enabled && source.gameObject.activeInHierarchy;
+            bool visible = enabled && source.enabled && source.gameObject.activeInHierarchy;
             label.enabled = visible;
             label.depth = source.depth + 2;
             label.color = new Color(source.color.r, source.color.g * 0.87f, source.color.b * 0.61f, source.alpha);
@@ -149,6 +239,9 @@ public sealed class EnglishSpriteLabelView : MonoBehaviour
             if (mask != null)
             {
                 mask.enabled = visible;
+                var background = mask.material;
+                if (background != null)
+                    background.renderQueue = Mathf.Max(0, label.font.material.renderQueue - 1);
                 mask.depth = source.depth + 1;
                 mask.color = new Color(region.red, region.green, region.blue, source.alpha);
                 mask.transform.localPosition = new Vector3(center.x, center.y, 0f);
@@ -157,12 +250,16 @@ public sealed class EnglishSpriteLabelView : MonoBehaviour
         }
         if (artwork != null)
         {
-            artwork.enabled = source.enabled && source.gameObject.activeInHierarchy;
+            artwork.enabled = enabled && source.enabled && source.gameObject.activeInHierarchy;
             artwork.depth = source.depth;
             artwork.RefreshSource();
         }
         lastScale = scale;
         layoutDirty = false;
     }
-    void OnDestroy() { EnglishSpriteLabels.Forget(source); }
+    void OnDestroy()
+    {
+        ClearGenerated();
+        EnglishSpriteLabels.Forget(source, this);
+    }
 }

@@ -20,6 +20,8 @@ public class NewMagicTowerStudyMagicControl : MonoBehaviour, EventManager.EventP
     private GameObject StudyMagicBackage = null;
 
     private Vector3 currentBoxCollider = Vector3.zero;
+    private BoxCollider modalCollider;
+    private float nextStudyAllowedTime;
 	// Use this for initialization
 
     void Awake()
@@ -43,14 +45,28 @@ public class NewMagicTowerStudyMagicControl : MonoBehaviour, EventManager.EventP
         fourLabel.text = baseInfo.StudyMagicCrystalNum.ToString();
         fiveLabel.text = baseInfo.StudyMagicPropNum.ToString() ;
 
-        currentBoxCollider = transform.parent.GetComponent<BoxCollider>().center;
+        modalCollider = transform.parent.GetComponent<BoxCollider>();
+        if (modalCollider != null) currentBoxCollider = modalCollider.center;
         
         RefreshControl();
         EventManager.RegisterEvent(ObjectEvent.ROLE_RES_CHANGE, this);
     }
+    void OnDisable()
+    {
+        StopAllCoroutines();
+        RestoreStudyInteraction();
+    }
+
     void OnDestroy()
     {
+        RestoreStudyInteraction();
         EventManager.UnRegisterEvent(ObjectEvent.ROLE_RES_CHANGE, this);
+    }
+
+    private void RestoreStudyInteraction()
+    {
+        if (modalCollider != null) modalCollider.center = currentBoxCollider;
+        isEnoughStudyMagic2 = true;
     }
     public void ProcessEvent(string evt, EventManager.EventParamInterface param)
     {
@@ -160,7 +176,7 @@ public class NewMagicTowerStudyMagicControl : MonoBehaviour, EventManager.EventP
         switch (go.name)
         { 
             case "study":
-                if (!isEnoughStudyMagic2) return;
+                if (!isEnoughStudyMagic2 || Time.realtimeSinceStartup < nextStudyAllowedTime) return;
                 if (!isEnoughStudyMagic) return;
                 if (NewMagicTowerModel.Instance.MagicPool.Count == MaxNum)
                 {
@@ -168,35 +184,24 @@ public class NewMagicTowerStudyMagicControl : MonoBehaviour, EventManager.EventP
                     GUIManager.Instance.GetUIView(UIConfig.RegisterPanel).GetComponent<RegisterControl>().SetRegisterDate(str);
                     return;
                 }
-                ReceiveMessageOfMagicTower.SendStudySkill();
-                //RefreshControl();
+                nextStudyAllowedTime = Time.realtimeSinceStartup + 1.5f;
                 StartCoroutine(ChangBool());
                 break;
         }
     }
 
-    IEnumerator ChangBool() 
+    IEnumerator ChangBool()
     {
-        transform.parent.GetComponent<BoxCollider>().center = new Vector3(currentBoxCollider.x, currentBoxCollider.y, -1);
         isEnoughStudyMagic2 = false;
-
-        yield return new WaitForSeconds(1.5F);
-
-        if(!isEnoughStudyMagic2)
+        try
         {
-            isEnoughStudyMagic2 = true;
+            // Throttle this action without putting the root modal ahead of tabs.
+            ReceiveMessageOfMagicTower.SendStudySkill();
+            yield return new WaitForSeconds(1.5f);
         }
-
-        BaseInfo baseInfo = XMLManager.baseInfo.GetBaseInfo();
-        
-        if (RoleInfo.goldCost >= baseInfo.StudyMagicGoldNum && RoleInfo.woodCost >= baseInfo.StudyMagicWoodNum && RoleInfo.rockCost >= baseInfo.StudyMagicRockNum
-          && RoleInfo.crystalCost >= baseInfo.StudyMagicCrystalNum && NewMagicTowerModel.Instance.skillStudyPatchNum >= baseInfo.StudyMagicPropNum)
+        finally
         {
-            
-        }
-        else 
-        {   
-            transform.parent.GetComponent<BoxCollider>().center = new Vector3(currentBoxCollider.x, currentBoxCollider.y, 0);
+            RestoreStudyInteraction();
         }
     }
 }

@@ -1,0 +1,875 @@
+{
+  "scope": "Reviewed sprite artwork classification and missing caption fixes from live Windows evidence20261114. Source raster pixels unchanged.",
+  "sprites": [
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "mingzi",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u540d\u5b57\uff1a",
+          "target": "Name:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.6118,
+          "green": 0.6039,
+          "blue": 0.4118
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 0,
+        "y": 5,
+        "width": 67,
+        "height": 30
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_chuangjianrenwu_01",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u521b\u5efa\u4eba\u7269",
+          "target": "Create Character",
+          "x": 0.03125,
+          "y": 0.090909,
+          "width": 0.9375,
+          "height": 0.836364,
+          "mask": false,
+          "red": 0.5725,
+          "green": 0.4353,
+          "blue": 0.0824
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 860,
+        "y": 366,
+        "width": 160,
+        "height": 55
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_mingzi_04",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u540d\u5b57\uff1a",
+          "target": "Name:",
+          "x": 0.03,
+          "y": 0.08,
+          "width": 0.91,
+          "height": 0.82,
+          "mask": false,
+          "red": 0.0,
+          "green": 0.0,
+          "blue": 0.0
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 923,
+        "y": 462,
+        "width": 100,
+        "height": 50
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_chengbaofengge_00",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u57ce\u5821\u98ce\u683c",
+          "target": "Castle Style",
+          "x": 0.0125,
+          "y": 0.090909,
+          "width": 0.95625,
+          "height": 0.836364,
+          "mask": false,
+          "red": 0.6471,
+          "green": 0.4706,
+          "blue": 0.102
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 860,
+        "y": 309,
+        "width": 160,
+        "height": 55
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_fangyu_24",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u9632\u5fa1\uff1a",
+          "target": "Defense:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.5922,
+          "green": 0.5216,
+          "blue": 0.2824
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 402,
+        "y": 290,
+        "width": 47,
+        "height": 20
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_gongji_26",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u653b\u51fb\uff1a",
+          "target": "Attack:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.5804,
+          "green": 0.5137,
+          "blue": 0.2745
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 68,
+        "y": 14,
+        "width": 46,
+        "height": 21
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_daibingshu_22",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u5e26\u5175\u6570\uff1a",
+          "target": "Troops:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.5216,
+          "green": 0.4667,
+          "blue": 0.2627
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 923,
+        "y": 440,
+        "width": 65,
+        "height": 21
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_chuangjianyingxiong_28",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u521b\u5efa\u82f1\u96c4",
+          "target": "Create Hero",
+          "x": 0.013158,
+          "y": 0,
+          "width": 0.986842,
+          "height": 1,
+          "mask": false,
+          "red": 0.3647,
+          "green": 0.2588,
+          "blue": 0.0471
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 868,
+        "y": 265,
+        "width": 152,
+        "height": 42
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_tongyuzhi_27",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u7edf\u5fa1\u503c\uff1a",
+          "target": "Leadership:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.4784,
+          "green": 0.451,
+          "blue": 0.2471
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 576,
+        "y": 103,
+        "width": 65,
+        "height": 21
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_liliang_34",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u529b\u91cf\uff1a",
+          "target": "Strength:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.349,
+          "green": 0.3118,
+          "blue": 0.2039
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 115,
+        "y": 16,
+        "width": 52,
+        "height": 28
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_tizhi_35",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u4f53\u8d28\uff1a",
+          "target": "Constitution:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.749,
+          "green": 0.651,
+          "blue": 0.3608
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 402,
+        "y": 311,
+        "width": 52,
+        "height": 28
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_tianfu_36",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u5929\u8d4b\uff1a",
+          "target": "Talent:",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.2667,
+          "green": 0.2549,
+          "blue": 0.1333
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 402,
+        "y": 269,
+        "width": 47,
+        "height": 20
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_jineng_37",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u5175\u79cd\u6280\u80fd\u89e6\u53d1\n\u51e0\u7387\u589e\u52a02%",
+          "target": "Unit skill trigger\nchance +2%",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.302,
+          "green": 0.302,
+          "blue": 0.298
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 692,
+        "y": 216,
+        "width": 175,
+        "height": 45
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_jineng40",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u8fd1\u6218\u5175\u79cd\u653b\u51fb\n\u4f24\u5bb3\u589e\u52a03%",
+          "target": "Melee troop\ndamage +3%",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.298,
+          "green": 0.298,
+          "blue": 0.2941
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 692,
+        "y": 124,
+        "width": 174,
+        "height": 45
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_jineng_38",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u8fdc\u7a0b\u5175\u79cd\u653b\u51fb\n\u4f24\u5bb3\u589e\u52a03%",
+          "target": "Ranged troop\ndamage +3%",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.2961,
+          "green": 0.2961,
+          "blue": 0.2941
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 692,
+        "y": 170,
+        "width": 174,
+        "height": 45
+      }
+    },
+    {
+      "atlas": "CreactRoleAtlas",
+      "sprite": "hero_jineng39",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u82f1\u96c4\u7834\u574f\u7cfb\u9b54\n\u6cd5\u4f24\u5bb3\u589e\u52a03%",
+          "target": "Hero Destruction magic\ndamage +3%",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.3647,
+          "green": 0.3647,
+          "blue": 0.3627
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/creactRolePanel/CreactRoleAtlas.png",
+      "image_sha256": "c4682074d1908dac111e1bf6f2b321c76b81a79d33fa4c35112b8bfd5901155e",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 692,
+        "y": 262,
+        "width": 175,
+        "height": 45
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_mofachi_04",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u9b54\u6cd5\u6c60",
+          "target": "Mana Pool",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.2196,
+          "green": 0.1922,
+          "blue": 0.1059
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 550,
+        "y": 896,
+        "width": 76,
+        "height": 27
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_quanbu_over_13",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u5168\u90e8",
+          "target": "All",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.1451,
+          "green": 0.2667,
+          "blue": 0.0235
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 954,
+        "y": 979,
+        "width": 46,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_zhaohuan_up_12",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u53ec\u5524\u9b54\u6cd5",
+          "target": "Summoning Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.2275,
+          "green": 0.3373,
+          "blue": 0.1098
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 591,
+        "y": 834,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_zhaohuan_over_11",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u53ec\u5524\u9b54\u6cd5",
+          "target": "Summoning Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.4,
+          "green": 0.4784,
+          "blue": 0.2941
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 591,
+        "y": 857,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_guangming_up_06",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u5149\u660e\u9b54\u6cd5",
+          "target": "Light Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.2667,
+          "green": 0.3725,
+          "blue": 0.1569
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 853,
+        "y": 901,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_heian_over_07",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u9ed1\u6697\u9b54\u6cd5",
+          "target": "Dark Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.5725,
+          "green": 0.6196,
+          "blue": 0.4745
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 752,
+        "y": 901,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_pohuai_over_09",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u7834\u574f\u9b54\u6cd5",
+          "target": "Destruction Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.5137,
+          "green": 0.5725,
+          "blue": 0.4118
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 651,
+        "y": 901,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_pohuai_up_10",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u7834\u574f\u9b54\u6cd5",
+          "target": "Destruction Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.2627,
+          "green": 0.3647,
+          "blue": 0.149
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 743,
+        "y": 857,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_quanbu_up_14",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u5168\u90e8",
+          "target": "All",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.1451,
+          "green": 0.2667,
+          "blue": 0.0235
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 954,
+        "y": 956,
+        "width": 46,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_guangming_over_05",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u5149\u660e\u9b54\u6cd5",
+          "target": "Light Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.5333,
+          "green": 0.5882,
+          "blue": 0.4353
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 667,
+        "y": 834,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "MogicTowerAtlas",
+      "sprite": "hero_heian_up_08",
+      "hideOriginal": true,
+      "regions": [
+        {
+          "source": "\u9ed1\u6697\u9b54\u6cd5",
+          "target": "Dark Magic",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "mask": false,
+          "red": 0.2824,
+          "green": 0.3843,
+          "blue": 0.1725
+        }
+      ],
+      "review_reason": "Source atlas contains typography only; independent UI widgets supply panel/button artwork. Remove glyph geometry without an opaque mask over the shared-font batch.",
+      "image": "Assets/Resources/UI/Atlas/MogicTower/MogicTowerAtlas.png",
+      "image_sha256": "5ae0e298ef886f48fa757cdae4c7c6abe49a80f1e67b3daa3c1567af07b4fb80",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 667,
+        "y": 857,
+        "width": 75,
+        "height": 22
+      }
+    },
+    {
+      "atlas": "LoginScreenAtlas",
+      "sprite": "hero_tuijian_04",
+      "hideOriginal": false,
+      "regions": [
+        {
+          "source": "\u63a8\u8350",
+          "target": "Pick",
+          "x": 0.15,
+          "y": 0.075,
+          "width": 0.75,
+          "height": 0.75,
+          "mask": true,
+          "red": 0.5,
+          "green": 0.025,
+          "blue": 0.015
+        }
+      ],
+      "review_reason": "40px diagonal recommendation ribbon. Pick is a compact recommendation caption, distinct from server status. Preserve ribbon tips/border around the reviewed central Chinese lettering.",
+      "image": "Assets/Resources/UI/Atlas/login/LoginScreenAtlas.png",
+      "image_sha256": "6e5b485b9f6704b388b405cfc9f72e6b822000e8258528472685a045f381f589",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 0,
+        "y": 95,
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "atlas": "GuideAtlas",
+      "sprite": "hero_xinshouyindao_34",
+      "hideOriginal": false,
+      "regions": [
+        {
+          "source": "\u70b9\u51fb\u6b64\u5904",
+          "target": "Tap Here",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 0.55,
+          "mask": false,
+          "red": 0.8745,
+          "green": 0.6627,
+          "blue": 0.2745
+        }
+      ],
+      "review_reason": "Compound caption and down arrow. Pixel review finds Chinese gold lettering x4..170,y4..49; arrows begin y69/71. Remove the full-width upper55percent, retaining the separated lower arrow.",
+      "image": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.png",
+      "image_sha256": "b5418e979f5cf1a60dbf9abb47b49753bada471566947be7ff87cad31f645595",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 0,
+        "y": 2,
+        "width": 174,
+        "height": 104
+      }
+    },
+    {
+      "atlas": "GuideAtlas",
+      "sprite": "hero_xinshouyindao_35",
+      "hideOriginal": false,
+      "regions": [
+        {
+          "source": "\u70b9\u51fb\u6b64\u5904",
+          "target": "Tap Here",
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 0.55,
+          "mask": false,
+          "red": 0.8706,
+          "green": 0.6627,
+          "blue": 0.2745
+        }
+      ],
+      "review_reason": "Compound caption and down arrow. Pixel review finds Chinese gold lettering x4..170,y4..49; arrows begin y69/71. Remove the full-width upper55percent, retaining the separated lower arrow.",
+      "image": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.png",
+      "image_sha256": "b5418e979f5cf1a60dbf9abb47b49753bada471566947be7ff87cad31f645595",
+      "outer": {
+        "serializedVersion": 2,
+        "x": 175,
+        "y": 10,
+        "width": 174,
+        "height": 96
+      }
+    }
+  ]
+}

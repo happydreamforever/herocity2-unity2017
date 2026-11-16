@@ -1,0 +1,33 @@
+{
+  "status": "finished",
+  "target": "StandaloneWindows64",
+  "steps": [
+    {
+      "method": "HeroCity2017EnglishUiRegression.Run",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017GuideProjectionProbe.Run",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017EnglishAudit.Run",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchDevelopmentPlayerOnly",
+      "exit_code": 0
+    },
+    {
+      "method": "HeroCity2017Build.BatchReleasePlayerOnly",
+      "exit_code": 0
+    }
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 392.7,
+  "source_snapshot": "server-unblock-source-snapshot-20261116.json",
+  "evidence_origin": {
+    "runtime_report": "client-final-build-process.json",
+    "runtime_report_sha256": "5fb84082412610b959c6ecfba7c356c9b3aa71f010910fe1ef12fded71edcd52"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "scope": "Production callback/coroutine and protocol bodies with controlled GUI/transport/timer doubles. Star lifecycle delegates to its maintained harness; generic SceneControl errors exercise that same production Star fixture. No Unity process, network or database calls.",
+  "passed": true,
+  "case_count": 75,
+  "star_case_count": 51,
+  "complement_case_count": 24,
+  "star_report": "server-unblock-star-requests-20261116.json",
+  "complement_cases": [
+    {
+      "name": "generic_error_preserves_message_and_only_queries_pending_state",
+      "passed": true
+    },
+    {
+      "name": "repeated_uncorrelated_errors_do_not_resend_or_repeat_inflight_query",
+      "passed": true
+    },
+    {
+      "name": "generic_error_then_unchanged_query_restores_same_guide_and_selection",
+      "passed": true
+    },
+    {
+      "name": "unrelated_error_without_pending_mutation_only_broadcasts",
+      "passed": true
+    },
+    {
+      "name": "generic_success_does_not_trigger_recovery_or_complete_mutation",
+      "passed": true
+    },
+    {
+      "name": "null_or_wrong_error_body_has_no_effect",
+      "passed": true
+    },
+    {
+      "name": "generic_error_without_open_star_panel_preserves_broadcast",
+      "passed": true
+    },
+    {
+      "name": "missing_chat_model_does_not_prevent_readonly_recovery",
+      "passed": true
+    },
+    {
+      "name": "generic_combat_error_retains_existing_skill_resume_behavior",
+      "passed": true
+    },
+    {
+      "name": "possibly_queued_send_exception_preserves_uncertainty_and_queries_without_retry",
+      "passed": true
+    },
+    {
+      "name": "generic_error_after_throw_does_not_repeat_mutation_or_inflight_query",
+      "passed": true
+    },
+    {
+      "name": "stale_clone_cannot_submit_after_guide_step_advanced",
+      "passed": true
+    },
+    {
+      "name": "star_gate_does_not_claim_other_guide_actions",
+      "passed": true
+    },
+    {
+      "name": "inactive_old_guide_clone_cannot_submit_mutation",
+      "passed": true
+    },
+    {
+      "name": "magic_pending_throttle_keeps_modal_behind_controls",
+      "passed": true
+    },
+    {
+      "name": "magic_completion_restores_exact_collider_and_click_state",
+      "passed": true
+    },
+    {
+      "name": "magic_disable_disposes_coroutine_and_restores_modal",
+      "passed": true
+    },
+    {
+      "name": "magic_tab_toggle_cannot_bypass_time_throttle",
+      "passed": true
+    },
+    {
+      "name": "magic_send_failure_finally_restores_ui_without_resend",
+      "passed": true
+    },
+    {
+      "name": "insufficient_magic_requirements_do_not_send_study_request",
+      "passed": true
+    },
+    {
+      "name": "full_magic_pool_keeps_existing_capacity_prompt_without_spend",
+      "passed": true
+    },
+    {
+      "name": "empty_summon_response_shows_zero_and_clears_stale_selection",
+      "passed": true
+    },
+    {
+      "name": "null_empty_summon_list_safe",
+      "passed": true
+    },
+    {
+      "name": "nonempty_summon_list_retains_normal_population",
+      "passed": true
+    }
+  ],
+  "passed_cases": [
+    "valid_guide_click_sends_one_mutation",
+    "guide_waits_for_result_with_clone_disabled",
+    "pending_request_blocks_duplicate_guide_and_button_clicks",
+    "request_contains_selected_owned_army_and_souls",
+    "empty_stones_rejects_and_restores_guide_click",
+    "missing_owner_rejects_without_spend",
+    "mismatched_selection_rejects_without_spend",
+    "error_requests_authoritative_query_without_advancing_guide",
+    "inflight_recovery_query_not_duplicated",
+    "unchanged_recovery_unlocks_retry_without_guide_completion",
+    "recovery_retires_old_guide_and_retains_still_owned_souls",
+    "generic_error_or_lost_result_timeout_only_queries_state",
+    "recovery_discards_no_longer_owned_soul_selection",
+    "normal_server_refresh_updates_army_before_success",
+    "normal_success_advances_matching_guide_once",
+    "duplicate_success_does_not_advance_twice",
+    "completed_request_timer_does_not_query_or_latch",
+    "disabled_guide_ignores_late_success",
+    "destroyed_panel_request_timer_does_not_query",
+    "query_without_open_panel_releases_shared_latch",
+    "failed_or_lost_recovery_read_can_be_retried_without_another_mutation",
+    "recovered_completed_upgrade_does_not_offer_second_guided_spend",
+    "missing_queries_stop_after_three_reads_with_mutation_locked",
+    "late_success_resolves_exhausted_recovery",
+    "late_result_after_confirmed_unchanged_recovery_does_not_advance",
+    "genuinely_unchanged_state_allows_new_user_attempt",
+    "consumed_stone_and_exp_increase_confirm_completed_attempt",
+    "late_success_after_completed_recovery_does_not_advance_twice",
+    "changed_progress_without_consumption_is_uncertain_and_cannot_retry",
+    "uncertain_outcome_blocks_another_mutation",
+    "later_consistent_query_resolves_partial_state",
+    "consumed_stone_without_progress_is_uncertain",
+    "close_reopen_restores_unresolved_metadata_without_synthesizing_selection",
+    "close_reopen_authoritative_completion_releases_latch",
+    "completed_recovery_without_clone_rebuilds_selectable_army_presentation",
+    "recreated_guide_consumes_confirmed_completion_without_second_spend",
+    "old_panel_timer_cannot_query_for_reopened_view",
+    "other_role_does_not_adopt_unresolved_request",
+    "unchanged_recovery_without_clone_rebuilds_normal_initial_presentation",
+    "same_role_and_ip_different_realm_cannot_adopt_pending_evidence",
+    "same_role_and_ip_different_port_cannot_adopt_pending_evidence",
+    "returning_to_original_endpoint_restores_pending_evidence",
+    "other_realm_cannot_consume_confirmed_guide_evidence",
+    "other_port_cannot_consume_confirmed_guide_evidence",
+    "original_endpoint_can_consume_its_confirmed_evidence",
+    "another_role_request_does_not_overwrite_original_unresolved_snapshot",
+    "throwing_mutation_transport_keeps_outcome_pending_and_queries_only",
+    "authoritative_completion_after_throw_does_not_resend_mutation",
+    "throwing_read_transport_still_has_bounded_retry_timer",
+    "old_completion_timer_cannot_release_new_request_latch",
+    "stale_selection_exceeding_owned_count_cannot_send_mutation",
+    "generic_error_preserves_message_and_only_queries_pending_state",
+    "repeated_uncorrelated_errors_do_not_resend_or_repeat_inflight_query",
+    "generic_error_then_unchanged_query_restores_same_guide_and_selection",
+    "unrelated_error_without_pending_mutation_only_broadcasts",
+    "generic_success_does_not_trigger_recovery_or_complete_mutation",
+    "null_or_wrong_error_body_has_no_effect",
+    "generic_error_without_open_star_panel_preserves_broadcast",
+    "missing_chat_model_does_not_prevent_readonly_recovery",
+    "generic_combat_error_retains_existing_skill_resume_behavior",
+    "possibly_queued_send_exception_preserves_uncertainty_and_queries_without_retry",
+    "generic_error_after_throw_does_not_repeat_mutation_or_inflight_query",
+    "stale_clone_cannot_submit_after_guide_step_advanced",
+    "star_gate_does_not_claim_other_guide_actions",
+    "inactive_old_guide_clone_cannot_submit_mutation",
+    "magic_pending_throttle_keeps_modal_behind_controls",
+    "magic_completion_restores_exact_collider_and_click_state",
+    "magic_disable_disposes_coroutine_and_restores_modal",
+    "magic_tab_toggle_cannot_bypass_time_throttle",
+    "magic_send_failure_finally_restores_ui_without_resend",
+    "insufficient_magic_requirements_do_not_send_study_request",
+    "full_magic_pool_keeps_existing_capacity_prompt_without_spend",
+    "empty_summon_response_shows_zero_and_clears_stale_selection",
+    "null_empty_summon_list_safe",
+    "nonempty_summon_list_retains_normal_population"
+  ],
+  "source_sha256": {
+    "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs": "45f96890a593587d6986c6348302f2e229e5d5f253539564e78be73a7fb6f168",
+    "Assets/Scripts/UI/Guide/GuideControl.cs": "7da11b4e1d1044582f963a359c7dbfaae24e9b0e6657f6adc1b885addb0ccc63",
+    "Assets/Scripts/UI/ArmToFuse/ReceiveMessageOfArmyFuse.cs": "c29f8525c30f6539ebff3e113da5cc48ece40468d0f5b9eb1f4eee253f2f6dd9",
+    "Assets/Scripts/UI/ArmToFuse/InItToCallAndStarUpOfArm.cs": "d9a0a04223816b54d22c750389dc1d3838bd04ecb37728062935032c6a88f3ba",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/ArmyStarUpInfo.cs": "311362ce624cc509c75167973588ff3761621a966f432817d504c62c26ed5c1e",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/SoulRockInfo.cs": "a073617f0f2ec4a630b66ce68473828da2163f7534e9f10129659f88411d6cf8",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/QueryArmyResp.cs": "636483d395fe353ae34aeae5844e7c32fdd8659135b17a8059410cd6e5ed796c",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/StrengthenResp.cs": "3da03bf76e7879a87e76e76d911ddf9140449f07ddcd05242ad6547c9a876c94",
+    "Assets/Scripts/Business/Modules/SceneControl.cs": "1e955284b67501f83aa4353011f4d5a12bba68e05a4be480ba679bb27d8db51f",
+    "Assets/Scripts/UI/MagicTower/NewMagicTower/NewMagicTowerStudyMagicControl.cs": "eb6fca86a86f3fa9f1f0a5f756b918cae055e44a7783a617f4f2c197e854514a",
+    "Assets/Scripts/UI/ArmToFuse/CallOfArmPanel.cs": "80acc15568ba41aabfc7464d15f563055b810e7b666e16a2dbcdfe81477aedfb",
+    "Assets/Scripts/Entity/PackBean/commonmgt/ResultResp.cs": "8c7c739d0c516a139e469c24292103643d1b7a756d8400d2ade8aa0072bdcdcb"
+  },
+  "tool_sha256": {
+    "Tools/test_client_ui_request_lifecycle.py": "86ec5caa3dd9a1f392efd8043c9543d9b2089f4d65f25132425c808a5874eff6",
+    "Tools/test_star_request_lifecycle.py": "0aa3c89dcc873a1eb1830a746be186257e741b7d703df8fea3ca857ecd3b56c9",
+    "Tools/test_star_card_callbacks.py": "73f623aef7f2d0e75f625f859e0f10bf5b375b65b7c83efa183e1f2607aaa7e5"
+  },
+  "methods": {
+    "SCENE": [
+      "public void OnGlobalErrResp(MessageBody mesageBody)"
+    ],
+    "MAGIC": [
+      "private void OnButtonClick(GameObject go)",
+      "IEnumerator ChangBool()",
+      "private void RestoreStudyInteraction()",
+      "void OnDisable()"
+    ],
+    "OWNER": [
+      "public void CreateSoulList(string soulNum)"
+    ],
+    "SUMMON": [
+      "public void ShowEmptySoulList()",
+      "public void ShowSoulStoneNum(int soulRockNum)"
+    ]
+  },
+  "source_contract_checks": [
+    "Star guide entry gate matches the exact guide and Upgrade target.",
+    "The gated click returns immediately after starting the asynchronous Star flow."
+  ],
+  "limits": [
+    "Does not establish native rendering/hit-testing, Unity coroutine/object lifetime, live server outcomes, device behavior or wire timing.",
+    "Generic error packets have no originating request ID. Tests require read-only recovery and preserve uncertainty after potentially queued mutation sends.",
+    "The companion Star source fixture is reused; its GameObject/owner doubles are extended for UI integration, and shape assertions fail if that fixture changes."
+  ],
+  "evidence_origin": {
+    "runtime_report": "client-final-requests/ui-request-lifecycle-regression.json",
+    "runtime_report_sha256": "3c193d8237d58af244644a2c49cde40e60dd6cfd45afd3122c3354a87949e93c"
+  }
+}

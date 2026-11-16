@@ -364,7 +364,8 @@ public class BaseItem {
         if (canSell)
         {
             sb.Append(this.sellMoney);
-            sb.Append(this.SellMoneyDesc);
+            string currency = this.SellMoneyDesc;
+            if (!string.IsNullOrEmpty(currency)) sb.Append(" ").Append(currency);
         }
         else
             sb.Append(UITextConfig.Instance.GetUIText("ItemInfoCanntSell"));

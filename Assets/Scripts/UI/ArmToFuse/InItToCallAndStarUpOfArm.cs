@@ -57,7 +57,7 @@ public class InItToCallAndStarUpOfArm : MonoBehaviour
         mSoulCount.Clear();
         int curSoulCount = 0;
         int soulRockNum = 0;
-        if (soulNum != "")
+        if (!string.IsNullOrEmpty(soulNum))
         {
             string[] soulList = soulNum.Split(';');
             int index = soulList.Length;
@@ -72,7 +72,11 @@ public class InItToCallAndStarUpOfArm : MonoBehaviour
                 }
                 curSoulCount = curSoulCount + int.Parse(soulList[i].Split(':')[1]);
             }
+        }
+        if (CallOfArmPanel.Instance != null)
+        {
             CallOfArmPanel.Instance.ShowSoulStoneNum(soulRockNum);
+            if (soulRockNum == 0) CallOfArmPanel.Instance.ShowEmptySoulList();
         }
     }
 

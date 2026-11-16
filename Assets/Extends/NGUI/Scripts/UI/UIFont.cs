@@ -48,6 +48,86 @@ public class UIFont : MonoBehaviour
     }
 
 
+#if UNITY_5_3_OR_NEWER
+    // Unity 2017 may repack one Font atlas for several UIFont wrappers/styles.
+    // The old per-request callback below is overwritten and cleared by each
+    // requester, so it cannot keep other labels' cached UVs or materials valid.
+    static readonly HashSet<UIPanel> mAtlasChangedPanels = new HashSet<UIPanel>();
+    static bool mInvalidatingAtlas;
+    static bool mFlushingAtlas;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    static void InitializeAtlasRebuilds()
+    {
+        Font.textureRebuilt -= OnSharedFontAtlasRebuilt;
+        Font.textureRebuilt += OnSharedFontAtlasRebuilt;
+        Camera.onPreCull -= RefreshAtlasPanelsBeforeRender;
+        Camera.onPreCull += RefreshAtlasPanelsBeforeRender;
+        mAtlasChangedPanels.Clear();
+        mInvalidatingAtlas = mFlushingAtlas = false;
+    }
+
+    static UIFont ResolveDynamicFont(UIFont wrapper, Font changedFont)
+    {
+        // A direct material font or a replacement glyph font can affect the
+        // label. Bound traversal also protects malformed replacement cycles.
+        for (int depth = 0; wrapper != null && depth < 32; ++depth)
+        {
+            if (wrapper.dynamicFont == changedFont) return wrapper;
+            wrapper = wrapper.mReplacement;
+        }
+        return null;
+    }
+
+    static void OnSharedFontAtlasRebuilt(Font changedFont)
+    {
+        if (!Application.isPlaying || changedFont == null || mInvalidatingAtlas) return;
+        mInvalidatingAtlas = true;
+        try
+        {
+            var refreshed = new HashSet<UIFont>();
+            foreach (var label in UnityEngine.Object.FindObjectsOfType<UILabel>())
+            {
+                if (!label.enabled || !label.gameObject.activeInHierarchy) continue;
+                var wrapper = ResolveDynamicFont(label.font, changedFont);
+                if (wrapper == null) continue;
+                // UILabel caches its material; synchronize custom materials even
+                // when no later call to UIFont.material would update the atlas.
+                if (refreshed.Add(wrapper) && wrapper.dynamicFontMaterial != null)
+                    wrapper.dynamicFontMaterial.mainTexture = changedFont.material.mainTexture;
+                // Do not call MarkAsDirty here: it requests 'j' and can recurse
+                // into Font callbacks. MarkAsChanged only invalidates geometry.
+                label.MarkAsChanged();
+                var panel = NGUITools.FindInParents<UIPanel>(label.gameObject);
+                if (panel != null) mAtlasChangedPanels.Add(panel);
+            }
+        }
+        finally { mInvalidatingAtlas = false; }
+    }
+
+    static void RefreshAtlasPanelsBeforeRender(Camera camera)
+    {
+        if (!Application.isPlaying || mFlushingAtlas || mAtlasChangedPanels.Count == 0) return;
+        mFlushingAtlas = true;
+        try
+        {
+            // A rebuild can occur midway through another panel's LateUpdate.
+            // Refresh already-filled panels after LateUpdate and before their
+            // UI draw, outside the Font callback to avoid recursive filling.
+            // Requests during Refresh may queue other panels; converge boundedly.
+            for (int pass = 0; pass < 8 && mAtlasChangedPanels.Count != 0; ++pass)
+            {
+                var pending = new List<UIPanel>(mAtlasChangedPanels);
+                mAtlasChangedPanels.Clear();
+                foreach (var panel in pending)
+                    if (panel != null && panel.enabled && panel.gameObject.activeInHierarchy)
+                        panel.Refresh();
+            }
+        }
+        finally { mFlushingAtlas = false; }
+    }
+#endif
+
     //UNISIP - ADDITIONAL FIELDS FOR DYNAMIC FONTS
     public Font dynamicFont;
     public Material dynamicFontMaterial;
@@ -1053,7 +1133,17 @@ public class UIFont : MonoBehaviour
         }
     }
 
-	void OnFontChanged () { MarkAsDirty(); }
+	void OnFontChanged ()
+    {
+#if UNITY_5_3_OR_NEWER
+        // The legacy callback runs after the static event in Unity 2017.
+        // Keep edit-mode font previews; play-mode callbacks never request glyphs.
+        if (Application.isPlaying) OnSharedFontAtlasRebuilt(dynamicFont);
+        else MarkAsDirty();
+#else
+        MarkAsDirty();
+#endif
+    }
 
 	/// <summary>
 	/// Print the specified text into the buffers.

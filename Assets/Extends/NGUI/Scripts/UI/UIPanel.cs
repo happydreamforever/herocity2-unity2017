@@ -453,21 +453,28 @@ public class UIPanel : MonoBehaviour
 	/// Remove the specified transform from the managed list.
 	/// </summary>
 
+	bool IsTransformRequired (Transform t)
+	{
+		// A registered widget needs its own node and every ancestor up to this
+		// panel. Transform.childCount cannot describe those dependencies: a
+		// single child may be an overlay below another registered widget.
+		for (int i = 0, imax = mWidgets.size; i < imax; ++i)
+		{
+			UIWidget widget = mWidgets.buffer[i];
+			if (widget != null && (widget.cachedTransform == t || widget.cachedTransform.IsChildOf(t))) return true;
+		}
+		return false;
+	}
+
 	void RemoveTransform (Transform t)
 	{
-		if (t != null)
+		while (t != null && t != cachedTransform)
 		{
-#if USE_SIMPLE_DICTIONARY
-			while (mChildren.Remove(t))
-			{
-#else
-			while (mChildren.Contains(t))
-			{
-				mChildren.Remove(t);
-#endif
-				t = t.parent;
-				if (t == null || t == mTrans || t.childCount > 1) break;
-			}
+			// Preserve nodes owned by remaining widgets, including ancestors
+			// used by nested labels/masks. Prune only unused registration paths.
+			if (IsTransformRequired(t) || GetNode(t) == null) break;
+			mChildren.Remove(t);
+			t = t.parent;
 		}
 	}
 
@@ -484,7 +491,7 @@ public class UIPanel : MonoBehaviour
 			{
 				UIWidget parentWidget = NGUITools.FindInParents<UIWidget>(w.cachedTransform.parent.gameObject);
 
-				if (parentWidget != null)
+				if (parentWidget != null && !Application.isPlaying)
 				{
 					w.cachedTransform.parent = parentWidget.cachedTransform.parent;
 					Debug.LogError("You should never nest widgets! Parent them to a common game object instead. Forcefully changing the parent.", w);
@@ -556,10 +563,12 @@ public class UIPanel : MonoBehaviour
 					mChangedLastFrame = true;
 				}
 
-				// Remove this transform
-				RemoveTransform(w.cachedTransform);
+				// A removed widget may still be an ancestor of another widget.
+				// Keep that transform node as a dependency, without its old owner.
+				if (object.ReferenceEquals(pc.widget, w)) pc.widget = null;
 			}
 			mWidgets.Remove(w);
+			RemoveTransform(w.cachedTransform);
 		}
 	}
 
@@ -833,19 +842,22 @@ public class UIPanel : MonoBehaviour
 
 	void UpdateWidgets ()
 	{
-#if USE_SIMPLE_DICTIONARY
-		foreach (KeyValuePair<Transform, UINode> c in mChildren)
+		// Updating geometry can add or remove widgets (including this node).
+		// Snapshot nodes rather than indexing or enumerating the live dictionary.
+		// New nodes are processed next pass; removed/replaced nodes are skipped.
+		if (mChildren.Count == 0) return;
+		UINode[] nodes = new UINode[mChildren.Count];
+		mChildren.Values.CopyTo(nodes, 0);
+		foreach (UINode pc in nodes)
 		{
-			UINode pc = c.Value;
-#else
-		for (int i = 0, imax = mChildren.Count; i < imax; ++i)
-		{
-			UINode pc = (UINode)mChildren[i];
-#endif
+			if (pc == null || pc.trans == null || !object.ReferenceEquals(GetNode(pc.trans), pc)) continue;
 			UIWidget w = pc.widget;
 
 			// If the widget is visible, update it
-			if (pc.visibleFlag == 1 && w != null && w.UpdateGeometry(ref mWorldToLocal, (pc.changeFlag == 1), generateNormals))
+			bool changed = pc.visibleFlag == 1 && w != null && w.UpdateGeometry(ref mWorldToLocal, (pc.changeFlag == 1), generateNormals);
+			// The callback may have removed the widget or replaced its node/widget.
+			if (pc.trans == null || !object.ReferenceEquals(GetNode(pc.trans), pc) || !object.ReferenceEquals(pc.widget, w)) continue;
+			if (changed && w != null)
 			{
 				// We will need to refill this buffer
 				if (!mChanged.Contains(w.material))

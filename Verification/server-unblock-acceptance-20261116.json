@@ -1,0 +1,132 @@
+{
+  "generated_utc": "2026-11-16T05:42:37.411570+00:00",
+  "status": "FOCUSED_CLIENT_AND_SERVER_UNBLOCK_ACCEPTED_WITH_DOCUMENTED_LIMITS",
+  "passed": true,
+  "complete_migration_or_all_features_claim": false,
+  "scope": "Local opt-in missing-configuration compatibility, successful server-authoritative strengthening EXP and research, hidden research response recovery, final percentage display and normal cross-flavor persistence.",
+  "automated_evidence": "server-unblock-automated-20261116.json",
+  "server_evidence": {
+    "repository": "happydreamforever/herocity2-server",
+    "path": "Verification/server-compatibility-acceptance-20261116.json"
+  },
+  "historical_checkpoint_preserved": "live-ui-continuation-20261116.json",
+  "lineage": "A-v9 used the final hidden-owner research repair and performed the paid actions. It exposed the3%-versus4% float-label defect; one display-only correction was rebuilt and checked in final A-v10 Release/A-v11 Development snapshots.",
+  "changes": [
+    "Bounded client Star recovery and confirmed guide completion without automatic paid retries.",
+    "Research visual/gate cleanup includes shared-pool tab switches; authoritative duplicate counts refresh even when visuals are suppressed.",
+    "Exact integer Star percentage avoids floating-point undercount.",
+    "Prior English UI, NGUI, guide/collider, Troop Type and contextual-copy fixes retained and revalidated."
+  ],
+  "server": {
+    "overlay_sha256": "6496303042d2e4490a455cf5c8ec5171c9be3f04a9bf72dcd6985a0a671f8bb1",
+    "compatibility_property": "herocity.compatibility.incompleteConfig=true",
+    "default_off": true,
+    "authentic_missing_tables_recovered": false,
+    "database_config_rows_changed": false,
+    "star_policy": "Declared missing-row thresholds/capacities derived from original1-1 anchor and class baselines; exact supplied rows win.",
+    "research_policy": "Preserved earlier SKILL eligibility/odds used when missing/unusable newer table and compatibility enabled.",
+    "strengthen_atomic_transaction": true,
+    "successful_strengthen_requests": 1,
+    "successful_research_requests": 3,
+    "operation_specific_errors": 0,
+    "legacy_monitor_and_gate_registration_diagnostics_remain": true
+  },
+  "live": {
+    "strengthen_exp": {
+      "before": 0,
+      "after": 800,
+      "next_exp": 20000,
+      "cost_gold": 800,
+      "cost_crystal": 3200,
+      "novice_stones_consumed": 1,
+      "full_star_increase_observed": false
+    },
+    "research": {
+      "new_spells": [
+        "Meteor Rain",
+        "Slow"
+      ],
+      "new_skill_ids": [
+        410033,
+        410009
+      ],
+      "duplicate_reward_upgrade_tokens": 5,
+      "per_request_cost_each_resource": 10000,
+      "per_request_research_tokens": 5,
+      "three_success_results": true
+    },
+    "hidden_response": {
+      "equip_visible_before_held_response": true,
+      "real_duplicate_reply_preserved_state_and_updated_counts": true,
+      "watchdog_resumed_local_server": true,
+      "normal_upgrade_tab_and_close_remain_responsive": true
+    },
+    "final_percent_rendered": 4,
+    "persistence_report": "server-unblock-persistence-20261116.json",
+    "normal_sessions": {
+      "A-v9": {
+        "flavor": "Release",
+        "normal_quit": true,
+        "exit_code": 0,
+        "elapsed_seconds": 740,
+        "managed_sha256": "da57b83022f9ef3cdfaa56125880472e5a2efecbc1bb7e7725abbcaacf78926b",
+        "runtime_errors": 0,
+        "shutdown_errors": 0
+      },
+      "A-v10": {
+        "flavor": "Release",
+        "normal_quit": true,
+        "exit_code": 0,
+        "elapsed_seconds": 297,
+        "managed_sha256": "fbed6085281e37e9024ad54216c45b1c6f8640bda2d89a3c9c4213a60e4de1d4",
+        "runtime_errors": 0,
+        "shutdown_errors": 0
+      },
+      "A-v11": {
+        "flavor": "Development",
+        "normal_quit": true,
+        "exit_code": 0,
+        "elapsed_seconds": 430,
+        "managed_sha256": "27aa7135effe3e106a27cec56d4104b43a4b46361850b36ad5106d8170fcb277",
+        "runtime_errors": 0,
+        "shutdown_errors": 0
+      }
+    },
+    "runtime_and_shutdown_errors": 0
+  },
+  "verification": {
+    "client_distinct_managed_cases": 184,
+    "ngui_variants": 4,
+    "native_checks": 54,
+    "both_final_builds_exit_zero": true,
+    "each_player_bundles": 493,
+    "each_player_catalog_entries": 434,
+    "embedded_english_tables_match_source": true,
+    "source_assets_frozen": 42,
+    "compiled_percentage_method_verified": true
+  },
+  "limits": [
+    "Full integer-star progression was not earned in live play: starting stones supplied1100EXP against Archer first threshold20000. Full-rank/carry/cap behavior has separate production-source tests; EXP-only live success is not a full-star claim.",
+    "The original complete STAR/MAGICRESEARCH balance tables remain unavailable. Enabled compatibility is a declared policy, not restored authentic balancing.",
+    "Equip retains an existing visual defect: its five spell-filter captions are blank. Research/Upgrade captions and the exercised tab/close interactions work; the rendering cause is unproven.",
+    "Retained server monitor connection/shutdown diagnostics and the misleading gate re-registration ERROR are documented separately; this is not a zero-server-log-errors claim.",
+    "Exhaustive late-game/multiplayer, fresh-role creation, native Windows GPU/performance and rebuilt Android/Linux gameplay are outside this focused acceptance.",
+    "Legacy result packets lack request IDs. Ambiguous commit outcomes require authoritative reload/reconciliation; no automatic paid replay."
+  ],
+  "integrity": {
+    "normal_gui_progress_only": true,
+    "direct_sql_player_or_resource_edits": false,
+    "synthetic_success_packets": false,
+    "authentication_changes": false,
+    "real_payment_or_social_actions": false,
+    "user_desktop_input": false,
+    "private_displays": [
+      90,
+      91
+    ],
+    "silent_audio": true,
+    "database_backup_restore_validated": true,
+    "preexisting_edits_and_historical_reports_preserved": true,
+    "raw_credentials_logs_and_player_profiles_outside_git": true
+  }
+}

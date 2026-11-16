@@ -118,7 +118,7 @@ public class CallOfArmPanel : MonoBehaviour
         mOreLabel = mConsume.Find("OreLabel").GetComponent<UILabel>();
         mCrystalLabel = mConsume.Find("CrystalLabel").GetComponent<UILabel>();
         mSoulStoneNum = mCall.Find("SoulStoneNum").GetComponent<UILabel>();
-        mSoulStoneNum.text = Global.Text.GetText("SoulStoneNum") + "[00ff00]" + "0/200" + "[-]";
+        ShowSoulStoneNum(0);
         BoolIsShowAltar(true);
     }
 
@@ -215,6 +215,17 @@ public class CallOfArmPanel : MonoBehaviour
     /// 显示魂石数量
     /// </summary>
     /// <param name="soulRockNum"></param>
+    public void ShowEmptySoulList()
+    {
+        ClearSoulList();
+        ClearArmList();
+        mCurSoulId = 0;
+        mCallButton.GetComponent<UIImageButton>().isEnabled = false;
+        mSoulStoneItem.GetComponent<SoulStoneItem>().SetIcon("");
+        mSoulStoneItem.GetComponent<SoulStoneItem>().SetSoulName("");
+        BoolIsShowAltar(true);
+    }
+
     public void ShowSoulStoneNum(int soulRockNum)
     {
         if (soulRockNum >= 190)
@@ -225,6 +236,7 @@ public class CallOfArmPanel : MonoBehaviour
         {
             mSoulStoneNum.text = Global.Text.GetText("SoulStoneNum") + "[00ff00]" + soulRockNum.ToString() + "/200" + "[-]";
         }
+        EnglishUILayout.FitSingleLine(mSoulStoneNum, 300f, 16f);
     }
 
     /// <summary>

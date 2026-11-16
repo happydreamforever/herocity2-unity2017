@@ -21,7 +21,7 @@ public class GuideStatic{
     /// <returns></returns>
     public static bool IsGuide()
     {
-        if (RoleInfo.title >= maxGuide) 
+        if (RoleInfo.title > maxGuide)
         {
             return false;   
         }
@@ -29,12 +29,19 @@ public class GuideStatic{
         {
             string sceneName;
             List<GuideInfo> list = XMLManager.Guide.GetGuideInfo(GuideNo, out sceneName);
-            if (list == null || sceneName.Equals("") || !sceneName.Equals(Application.loadedLevelName))
+            if (list == null || sceneName.Equals("") || !MatchesScene(sceneName))
             {
                 return false;
             }
             return true;
         }
+        return false;
+    }
+    private static bool MatchesScene(string scenes)
+    {
+        if (string.IsNullOrEmpty(scenes)) return false;
+        foreach (string scene in scenes.Split(':'))
+            if (scene == Application.loadedLevelName) return true;
         return false;
     }
     /// <summary>
@@ -73,11 +80,13 @@ public class GuideStatic{
                 GuideNo = GUIDE_COMPLETE;
                 return;
             }
+            // A new guide must not inherit another guide's in-memory substep.
+            GUIManager.Instance.GetUIView(UIConfig.GuidePanel).GetComponent<GuideControl>().GuideIndex = 0;
             //读取本地保存的引导小进度
             if (PlayerPrefs.GetString("GuideNo" + RoleInfo.roleId).Equals(GuideNo) && PlayerPrefs.GetString("ServiceInfoip").Equals(ServiceInfo.ip))
             {
                 int minStep = PlayerPrefs.GetInt("GuideMinStep" + RoleInfo.roleId);
-                if (minStep != -1)
+                if (minStep >= 0 && minStep < list.Count)
                     //Debug.Log(minStep + "wowowowowo");
                     GUIManager.Instance.GetUIView(UIConfig.GuidePanel).GetComponent<GuideControl>().GuideIndex = minStep;
 
@@ -85,19 +94,8 @@ public class GuideStatic{
             }
             //end
             //if (sceneName == GUISceneConfig.CURRENT_SCENE)
-            string[] str = sceneName.Split(':');       //获取引导号中的所有场景
-           // Debug.Log(sceneName);
-            if (str != null && str.Length > 0)
-            {
-                for (int idx = 0; idx < str.Length; idx++)
-                {
-                    if (str[idx] == Application.loadedLevelName)
-                    {
-                        GUIManager.Instance.GetUIView(UIConfig.GuidePanel).GetComponent<GuideControl>().SetGuideData(list, GuideNo);
-                        break;
-                    }
-                }
-            }
+            if (MatchesScene(sceneName))
+                GUIManager.Instance.GetUIView(UIConfig.GuidePanel).GetComponent<GuideControl>().SetGuideData(list, GuideNo);
         }
     }
 }

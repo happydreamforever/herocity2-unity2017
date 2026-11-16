@@ -46,6 +46,19 @@ public class HeroPanelControl : MonoBehaviour
         attributesLabel[0] = transform.Find("AttributePart/BattleAttribute/AttackLabel").GetComponent<UILabel>();
         attributesLabel[1] = transform.Find("AttributePart/BattleAttribute/DefenseLabel").GetComponent<UILabel>();
         attributesLabel[2] = transform.Find("AttributePart/BattleAttribute/CommandLabel").GetComponent<UILabel>();
+        string[] captionNames = { "StrAttack", "StrDefense", "StrCommand" };
+        for (int i = 0; i < captionNames.Length; ++i)
+        {
+            UILabel caption = transform.Find("AttributePart/BattleAttribute/" + captionNames[i]).GetComponent<UILabel>();
+            caption.pivot = UIWidget.Pivot.Left;
+            EnglishUILayout.SetX(caption, -62f);
+            EnglishUILayout.FitSingleLine(caption, 86f, 13f);
+            attributesLabel[i].pivot = UIWidget.Pivot.Right;
+            EnglishUILayout.SetX(attributesLabel[i], 62f);
+        }
+        UILabel attributeTitle = transform.Find("AttributePart/BattleAttribute/Title").GetComponent<UILabel>();
+        EnglishUILayout.SetX(attributeTitle, 0f);
+        EnglishUILayout.FitSingleLine(attributeTitle, 128f, 15f);
         specialtiesItem = new GameObject[3];
         specialtiesLabel = new UILabel[3];
         specialtiesStr = new UILabel[3];
@@ -54,6 +67,10 @@ public class HeroPanelControl : MonoBehaviour
             specialtiesItem[i] = transform.Find("AttributePart/Specialty/Item" + i).gameObject;
             specialtiesLabel[i] = transform.Find("AttributePart/Specialty/Item" + i + "/Label").GetComponent<UILabel>();
             specialtiesStr[i] = transform.Find("AttributePart/Specialty/Item" + i + "/Str").GetComponent<UILabel>();
+            specialtiesStr[i].pivot = UIWidget.Pivot.Left;
+            EnglishUILayout.SetX(specialtiesStr[i], -88f);
+            specialtiesLabel[i].pivot = UIWidget.Pivot.Right;
+            EnglishUILayout.SetX(specialtiesLabel[i], 88f);
         }
         expProgress = transform.Find("ExpProgress").GetComponent<UISlider>();
         expLabel = transform.Find("ExpProgress/Label").GetComponent<UILabel>();
@@ -91,6 +108,7 @@ public class HeroPanelControl : MonoBehaviour
         for (int i = 0; i < attributesLabel.Length; i++)
         {
             attributesLabel[i].text = hero.Attributes[i];
+            EnglishUILayout.FitSingleLine(attributesLabel[i], 32f, 14f);
         }
         if (hero.Specialities == null || hero.Specialities.Count == 0)
         {
@@ -108,6 +126,8 @@ public class HeroPanelControl : MonoBehaviour
                 specialtiesItem[count].SetActive(true);
                 specialtiesStr[count].text = pair.Key;
                 specialtiesLabel[count].text = pair.Value;
+                EnglishUILayout.FitSingleLine(specialtiesStr[count], 144f, 13f);
+                EnglishUILayout.FitSingleLine(specialtiesLabel[count], 28f, 13f);
                 count++;
             }
             for (int i = hero.Specialities.Count; i < specialtiesItem.Length; i++)

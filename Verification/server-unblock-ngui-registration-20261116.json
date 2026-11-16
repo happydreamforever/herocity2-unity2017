@@ -1,0 +1,296 @@
+{
+  "scope": "Exact production UIPanel add/remove/lookup/snapshot/fill/panel-enable methods; actual UIWidget material/CreatePanel/UpdateGeometry/WriteToBuffers/OnDisable methods; actual UINode and BetterList classes. Only Unity/native geometry boundaries are managed stubs. This is registration regression evidence, not native rendering or gameplay acceptance.",
+  "source_sha256": {
+    "Assets/Extends/NGUI/Scripts/UI/UIPanel.cs": "3bbd88e157c365d3ecff63dda7cf0392019128f6ef0caac233e8712c4012363f",
+    "Assets/Extends/NGUI/Scripts/Internal/UIWidget.cs": "56a0bc8b882c4dbcd666ee0a3ac02696693d5f1f52ad99bb8dd6997144101afe",
+    "Assets/Extends/NGUI/Scripts/Internal/UINode.cs": "49b26c02132ac2c7454459d3983eba44ccbc65022e61da7b40f48edb0abf1f1d",
+    "Assets/Extends/NGUI/Scripts/Internal/BetterList.cs": "4ed3b3dfe9ddb62c93ac6f5d5c2b33628347c6490d96796d062cfe1b3be738e5"
+  },
+  "runs": [
+    {
+      "source": "current",
+      "collection": "OrderedDictionary",
+      "editor_play": false,
+      "expected_pass": true,
+      "exit_code": 0,
+      "expectation_met": true,
+      "cases": [
+        {
+          "case": "nested child removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "nested parent removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "shared ancestor",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "material callback during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "child removal during owner geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "self removal during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "panel disable/reenable",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "reparent/material update",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "callback reentry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "invalid root diagnostic",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        }
+      ]
+    },
+    {
+      "source": "current",
+      "collection": "Dictionary",
+      "editor_play": false,
+      "expected_pass": true,
+      "exit_code": 0,
+      "expectation_met": true,
+      "cases": [
+        {
+          "case": "nested child removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "nested parent removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "shared ancestor",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "material callback during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "child removal during owner geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "self removal during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "panel disable/reenable",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "reparent/material update",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "callback reentry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "invalid root diagnostic",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        }
+      ]
+    },
+    {
+      "source": "current",
+      "collection": "OrderedDictionary",
+      "editor_play": true,
+      "expected_pass": true,
+      "exit_code": 0,
+      "expectation_met": true,
+      "cases": [
+        {
+          "case": "nested child removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "nested parent removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "shared ancestor",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "material callback during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "child removal during owner geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "self removal during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "panel disable/reenable",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "reparent/material update",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "callback reentry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "invalid root diagnostic",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        }
+      ]
+    },
+    {
+      "source": "current",
+      "collection": "Dictionary",
+      "editor_play": true,
+      "expected_pass": true,
+      "exit_code": 0,
+      "expectation_met": true,
+      "cases": [
+        {
+          "case": "nested child removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "nested parent removal",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "shared ancestor",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "material callback during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "child removal during owner geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "self removal during geometry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "panel disable/reenable",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "reparent/material update",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "callback reentry",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        },
+        {
+          "case": "invalid root diagnostic",
+          "passed": true,
+          "failure_type": null,
+          "invariant": null
+        }
+      ]
+    }
+  ],
+  "passed": true,
+  "evidence_origin": {
+    "runtime_report": "client-ngui.json",
+    "runtime_report_sha256": "1e0c7c71a15790e3e22d159462aa0bf2335f1079782a5b096e3f674634523157"
+  }
+}

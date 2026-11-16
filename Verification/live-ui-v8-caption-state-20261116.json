@@ -1,0 +1,34 @@
+{
+  "alias": "A",
+  "checks": [
+    {
+      "field": "roles",
+      "equal": true
+    },
+    {
+      "field": "chapters",
+      "equal": true
+    },
+    {
+      "field": "events",
+      "equal": true
+    },
+    {
+      "field": "rewards",
+      "equal": true
+    },
+    {
+      "field": "army",
+      "equal": true
+    },
+    {
+      "field": "hero",
+      "equal": true
+    },
+    {
+      "field": "souls",
+      "equal": true
+    }
+  ],
+  "all_equal": true
+}

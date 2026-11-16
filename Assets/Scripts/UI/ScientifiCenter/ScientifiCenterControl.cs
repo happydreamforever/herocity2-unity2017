@@ -79,7 +79,29 @@ public class ScientifiCenterControl : MonoBehaviour
         //chipList.GetComponent<BoxCollider>().center = new Vector3(130,-60,-0.8F);
 
         InitChipList();
+        LayoutFragmentLabels();
     }
+    private void LayoutFragmentLabels()
+    {
+        for (int i = 0; i < chipList.childCount; ++i)
+            EnglishUILayout.FitBox(chipList.GetChild(i).Find("UILabel").GetComponent<UILabel>(), 112f, 42f, 14f);
+        LayoutRecipeLabel(chip);
+        LayoutRecipeLabel(stone);
+    }
+
+    private void LayoutRecipeLabel(Transform item)
+    {
+        UILabel caption = item.Find("UILabel").GetComponent<UILabel>();
+        Vector3 position = caption.transform.localPosition;
+        position.y = -54f;
+        caption.transform.localPosition = position;
+        EnglishUILayout.FitBox(caption, 142f, 38f, 14f);
+        Transform count = item.Find("ChipCount");
+        position = count.localPosition;
+        position.y = -92f;
+        count.localPosition = position;
+    }
+
     /// <summary>
     /// 计算当前能够合成碎片的数量最大值。
     /// </summary>
@@ -329,6 +351,7 @@ public class ScientifiCenterControl : MonoBehaviour
 
         currentGameobject = null;
         InitChipList();
+        LayoutFragmentLabels();
 
         if (NGUITools.GetActive(chip.Find("Chip").gameObject))
         {
@@ -440,11 +463,14 @@ public class ScientifiCenterControl : MonoBehaviour
         ChangeActiveSelf(go, chip, stone, true);
 
         string iconID = "";
+        string stoneName = "";
         try
         {
             ChipInfo mInfo = XMLManager.Chip.GetChiplnfoById(go.transform.Find("Count").GetComponent<UILabel>().text);
             string currentRockld = mInfo.RockID;
-            iconID = XMLManager.Item.GetItemById(int.Parse(currentRockld)).IconID;
+            BaseItem outputItem = XMLManager.Item.GetItemById(int.Parse(currentRockld));
+            iconID = outputItem.IconID;
+            stoneName = outputItem.Name;
         }
         catch 
         {
@@ -464,7 +490,9 @@ public class ScientifiCenterControl : MonoBehaviour
         chip.Find("Chip").GetComponent<UISprite>().spriteName = go.transform.Find("Chip").GetComponent<UISprite>().spriteName;
 
         stone.Find("ChipCount").GetComponent<UILabel>().text = chipNum + "";
-        stone.Find("UILabel").GetComponent<UILabel>().text = go.transform.Find("UILabel").GetComponent<UILabel>().text.Substring(0, 4);
+        stone.Find("UILabel").GetComponent<UILabel>().text = stoneName;
+        LayoutRecipeLabel(chip);
+        LayoutRecipeLabel(stone);
         stone.Find("Chip").GetComponent<UISprite>().spriteName = iconID;
 
         goldCostLabel.text = currentInfo.GoldCost * chipNum + "";

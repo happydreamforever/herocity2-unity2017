@@ -553,6 +553,10 @@ public class SceneControl : ControlBase, EventManager.EventProcessInterface, ISc
         ResultResp resp = (mesageBody != null) ? mesageBody as ResultResp : null;
         if (resp != null)
         {
+            // The generic packet has no request ID. Do not call it a Star failure
+            // or infer success; only ask for authoritative state if that action waits.
+            if (resp.getResult() != 1 && StarOfArmPanel.Instance != null)
+                StarOfArmPanel.Instance.RequestStarStateRecovery();
             if(this._chatModel != null)
             {
                 this._chatModel.BroadcastSystemInfo(Global.Result.getErrorInfo(resp.getResult()));

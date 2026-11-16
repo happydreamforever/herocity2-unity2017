@@ -79,7 +79,7 @@
   <String Name="ItemCategoryEquip" Text="Equipment"/>
   <String Name="ItemCategoryItem" Text="Items"/>
   <String Name="ItemInfoClear" Text="Sort"/>
-  <String Name="ItemInfoPrice" Text="Sale price "/>
+  <String Name="ItemInfoPrice" Text="Sale price: "/>
   <String Name="ItemInfoCanntSell" Text="[FF0000]Cannot be sold[-]"/>
   <String Name="ItemInfoCoin" Text="Gold"/>
   <String Name="ItemInfoExp" Text="Reputation"/>
@@ -115,12 +115,12 @@
   <String Name="EquipInfoCommand" Text="Leadership"/>
   <String Name="EquipInfoDamage" Text="Strength"/>
   <String Name="EquipInfoArmor" Text="Constitution"/>
-  <String Name="ItemInfoUseLevel" Text="Required level "/>
+  <String Name="ItemInfoUseLevel" Text="Required level: "/>
   <String Name="ItemInfoLevel" Text="Level"/>
   <String Name="ItemInfoRankLevel" Text="Required title "/>
   <String Name="ItemInfoButtonUse" Text="Use"/>
   <String Name="ItemInfoButtonSell" Text="Sell"/>
-  <String Name="ItemInfoButtonEquip" Text="Equipment"/>
+  <String Name="ItemInfoButtonEquip" Text="Equip"/>
   <String Name="ItemInfoButtonEnhance" Text="Enhance"/>
   <String Name="ItemInfoButtonUnequip" Text="Unequip"/>
   <String Name="ItemInfoButtonOpen" Text="Open"/>
@@ -551,7 +551,7 @@
   <String Name="FiveOrderShard" Text ="Tier 5 Soul Stone Fragment"/>
   <String Name="SixOrderShard" Text ="Tier 6 Soul Stone Fragment"/>
   <String Name="SyntheticNum" Text ="Combine quantity:"/>
-  <String Name="TheResourceYield" Text ="Required resource production:"/>
+  <String Name="TheResourceYield" Text ="Required resources:"/>
   <String Name="EnterGame" Text ="Enter Game"/>
   <String Name="ChooseServer" Text ="Select Server"/>
   <String Name="Crowd" Text ="Crowded"/>

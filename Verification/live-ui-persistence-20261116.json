@@ -1,0 +1,20 @@
+{
+  "scope": "Numeric read-only persistence across normal quit and final merged v7 GUI login. Login status and naturally regenerating action are not compared.",
+  "checks": {
+    "city_level": true,
+    "gold": true,
+    "wood": true,
+    "rock": true,
+    "crystal": true,
+    "diamonds": true,
+    "reputation": true,
+    "guide_flag": true,
+    "chapters": true,
+    "events": true,
+    "rewards": true,
+    "army": true,
+    "hero": true,
+    "souls": true
+  },
+  "passed": true
+}

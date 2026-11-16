@@ -1,0 +1,87 @@
+{
+  "scope": "Observed normal GUI gameplay in immutable v6 Windows Development player under private Wine/Xvfb; does not include later star/magic/Troop Type source fixes.",
+  "checkpoints": [
+    {
+      "name": "Saved tutorial resume",
+      "exploration_before": "0/6",
+      "guide_flag_before": 100002
+    },
+    {
+      "name": "Visible animated Tap Here caption and retained downward arrow",
+      "screenshot": "C-v6-010-map2-guide.png",
+      "live_probe_has_label_geometry_both_frames": true
+    },
+    {
+      "name": "Normal Gold target click",
+      "gold_before": 60060,
+      "gold_after": 60130,
+      "exploration_after": "1/6",
+      "screenshot": "C-v6-011-gold-click.png"
+    },
+    {
+      "name": "Normal castle/event interaction and enemy battle preview",
+      "exploration_after": "2/6"
+    },
+    {
+      "name": "Normal troop drag, recruit and assignments",
+      "recruited": {
+        "centaur": 100,
+        "pikeman": 100
+      },
+      "assigned": [
+        20,
+        56,
+        56
+      ],
+      "game_currency_spent": {
+        "gold": 400,
+        "wood": 400,
+        "rock": 400
+      },
+      "no_premium_currency_spent": true
+    },
+    {
+      "name": "Lit battle, victory and normal return",
+      "enemy_units_defeated": [
+        20,
+        20
+      ],
+      "unit_loss": 2,
+      "reputation_reward": 110,
+      "hero_exp_reward": 250,
+      "exploration_after": "3/6",
+      "screenshot": "C-v6-034-guide-advance.png",
+      "manual_auto_toggle_not_established": true
+    },
+    {
+      "name": "Normal chest interaction",
+      "exploration_after": "4/6"
+    },
+    {
+      "name": "Hero stats and contextual tooltip copy",
+      "screenshot": "C-v6-042-sword-tooltip.png",
+      "sale_price": "100 Gold",
+      "required_level": "1",
+      "action": "Equip"
+    },
+    {
+      "name": "Normal sword equip",
+      "strength_before": 36,
+      "strength_after": 57,
+      "screenshot": "C-v6-043-sword-equipped.png"
+    },
+    {
+      "name": "Normal owned window close",
+      "player_exit_code": 0,
+      "application_quit_marker": true,
+      "whole_log_runtime_errors": 0,
+      "shutdown_errors": 0
+    }
+  ],
+  "backend_before": "fresh-C-before.json",
+  "backend_after": "fresh-C-after-quit.json",
+  "error_audit": "C-v6-final-errors.json",
+  "direct_database_progress_resource_edits": false,
+  "payments_or_social_sends": false,
+  "screenshots_private": true
+}

@@ -1,0 +1,28 @@
+{
+  "scope": "Final merged v7 Development GUI replay after v6 earned progress; precedes later caption-only fitting-order correction.",
+  "session": "session-C-v7",
+  "relogin_city_resources_match": true,
+  "numeric_persistence_checks_passed": 14,
+  "hero_strength_restored": 57,
+  "equipped_sword_restored": true,
+  "formation_restored": [
+    20,
+    56,
+    56
+  ],
+  "formation_total": 132,
+  "five_troop_dialog_captions_rendered_separately": true,
+  "troop_dialog_cancel_preserved_formation": true,
+  "screenshots": [
+    "C-v7-008-restored-map.png",
+    "C-v7-009-hero-persisted.png",
+    "C-v7-010-formation-persisted.png",
+    "C-v7-011-troop-dialog-fixed.png",
+    "C-v7-012-dialog-cancelled.png"
+  ],
+  "normal_window_close": true,
+  "player_exit_code": 0,
+  "runtime_errors": 0,
+  "shutdown_errors": 0,
+  "direct_database_edits": false
+}

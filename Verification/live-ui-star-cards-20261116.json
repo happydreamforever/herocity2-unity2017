@@ -1,0 +1,61 @@
+{
+  "scope": "Actual production callback/lookup bodies and protocol entity, compiled with controlled GUI/model doubles. No Unity/native rendering, network or database calls.",
+  "source_sha256": {
+    "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs": "072f06f12c574a3757e33e39b65c7922091504b6ed743df45ea805102aa32337",
+    "Assets/Scripts/UI/ArmToFuse/InItToCallAndStarUpOfArm.cs": "d9a0a04223816b54d22c750389dc1d3838bd04ecb37728062935032c6a88f3ba",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/ArmyStarUpInfo.cs": "311362ce624cc509c75167973588ff3761621a966f432817d504c62c26ed5c1e"
+  },
+  "methods": [
+    "private bool TryGetArmyCard(GameObject card, out ArmyStarUpInfo info)",
+    "void OnDropYetChooseArm(GameObject go, GameObject to)",
+    "void OnPress(GameObject go, bool isPress)",
+    "void OnShowArmyInfo(GameObject go)",
+    "private void ShowCurExpInfo(ArmyStarUpInfo armyStarUpInfo)"
+  ],
+  "passed": true,
+  "case_count": 39,
+  "passed_cases": [
+    "drop_without_model_owner",
+    "drop_null_card",
+    "drop_bad_name_null",
+    "drop_bad_name_",
+    "drop_bad_name_ArmInfo",
+    "drop_bad_name_ArmInfox",
+    "drop_bad_name_ArmInfo-1",
+    "drop_bad_name_ArmInfo2147483648",
+    "drop_bad_name_Other0",
+    "drop_non_card_component",
+    "drop_missing_owned_index",
+    "drop_null_owned_model",
+    "drop_invalid_army_id",
+    "drop_invalid_negative_star",
+    "drop_reject_max_star_7",
+    "drop_reject_max_star_8",
+    "drop_without_prior_press_resolves_actual_card",
+    "drop_replaces_stale_maxstar_selection",
+    "drop_null_destination",
+    "press_invalid_card_no_timer",
+    "press_maxstar_no_drag",
+    "release_cancels_delayed_drag",
+    "valid_press_keeps_normal_cursor_flow",
+    "delayed_press_rechecks_removed_model",
+    "delayed_press_rechecks_maxstars",
+    "details_invalid_card_no_panel",
+    "details_valid_maxstar_remains_viewable",
+    "details_missing_metadata_no_panel",
+    "release_clears_flag_without_cursor",
+    "progress_null_record_resets",
+    "progress_unknown_threshold_0",
+    "progress_unknown_threshold_-1",
+    "progress_valid_current_and_preview",
+    "progress_negative_exp_clamped",
+    "progress_overflow_safe_add_and_clamp",
+    "progress_zero_wrap_duration_guard",
+    "progress_nonfinite_previous_tween_sanitized",
+    "progress_wrapped_animation_finishes_at_current",
+    "progress_maxstar_preserves_reset_behavior"
+  ],
+  "limitations": [
+    "This verifies callback validation/selection transitions; real drag hit-testing, guide routing, render state and server-authoritative star upgrades still require private live testing."
+  ]
+}

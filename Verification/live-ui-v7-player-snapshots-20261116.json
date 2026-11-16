@@ -1,0 +1,16 @@
+{
+  "scope": "Actual immutable player snapshots used in final live sessions",
+  "players": {
+    "C": {
+      "flavor": "Development",
+      "matches_final_build": true,
+      "managed_sha256": "f930f42d51420a305ed9986d297347f7738afd247e6efe012675a0681d914310"
+    },
+    "A": {
+      "flavor": "Release",
+      "matches_final_build": true,
+      "managed_sha256": "7acc06d8bf4b770a19534b3b2ca10bfa14e3acaf9a12905437ef9646a0b13dc2"
+    }
+  },
+  "passed": true
+}

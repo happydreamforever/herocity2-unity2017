@@ -48,6 +48,9 @@ public class NewMagicTowerControl : MonoBehaviour {
         CollocateMagicCheckBox = transform.Find("Public/CheckBoxs/CollocateMagic").gameObject.GetComponent<UICheckbox>();
         StudyMagicCheckBox = transform.Find("Public/CheckBoxs/StudyMagic").gameObject.GetComponent<UICheckbox>();
         UpgradeMagicCheckBox = transform.Find("Public/CheckBoxs/UpgradeMagic").gameObject.GetComponent<UICheckbox>();
+        UICheckbox[] tabs = { CollocateMagicCheckBox, StudyMagicCheckBox, UpgradeMagicCheckBox };
+        foreach (UICheckbox tab in tabs)
+            EnglishUILayout.FitSingleLine(tab.GetComponentInChildren<UILabel>(), 92f, 18f);
         //ResolveMagicCheckBox = transform.Find("Public/CheckBoxs/ResolveMagic").gameObject.GetComponent<UICheckbox>();
         CollocateMagic = transform.Find("CollocateMagic").gameObject;
         CollocateControl = CollocateMagic.AddComponent<NewMagicTowerCollocateControl>();

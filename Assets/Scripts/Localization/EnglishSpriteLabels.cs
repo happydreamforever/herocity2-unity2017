@@ -76,10 +76,16 @@ public static class EnglishSpriteLabels
     static void SyncWidget(UIWidget widget, Row row)
     {
         EnglishSpriteLabelView view;
-        if (!views.TryGetValue(widget, out view))
+        if (!views.TryGetValue(widget, out view) || view == null)
         {
-            if (row == null) return;
-            view = widget.gameObject.AddComponent<EnglishSpriteLabelView>();
+            // Instantiate copies helper components from live UI templates. Adopt
+            // that component instead of creating a second, untracked owner.
+            view = widget.GetComponent<EnglishSpriteLabelView>();
+            if (view == null)
+            {
+                if (row == null) return;
+                view = widget.gameObject.AddComponent<EnglishSpriteLabelView>();
+            }
             views[widget] = view;
         }
         if (view != null) view.Configure(widget, row);
@@ -92,9 +98,11 @@ public static class EnglishSpriteLabels
         EnglishSpriteLabelView view;
         return Application.isPlaying && widget != null && views.TryGetValue(widget, out view) && view != null && view.HidesOriginal;
     }
-    public static void Forget(UIWidget widget)
+    public static void Forget(UIWidget widget, EnglishSpriteLabelView owner)
     {
-        if (!object.ReferenceEquals(widget, null)) views.Remove(widget);
+        EnglishSpriteLabelView registered;
+        if (!object.ReferenceEquals(widget, null) && views.TryGetValue(widget, out registered) && object.ReferenceEquals(registered, owner))
+            views.Remove(widget);
     }
     public static UIFont Font
     {
@@ -102,11 +110,18 @@ public static class EnglishSpriteLabels
         {
             if (font == null)
             {
+                // Builtin Arial has no embedded font bytes in Unity 2017
+                // Windows players and depends on an OS-installed font. Reuse
+                // the game's embedded font so fresh Windows/Wine installs draw
+                // the same captions as the existing serialized UI labels.
+                var embeddedFont = Resources.Load<Font>("UI/Font/ywmh");
+                if (embeddedFont == null)
+                    throw new InvalidOperationException("Missing embedded English UI font: Resources/UI/Font/ywmh.ttf");
                 var root = new GameObject("English UI Font");
                 root.hideFlags = HideFlags.HideInHierarchy;
                 UnityEngine.Object.DontDestroyOnLoad(root);
                 font = root.AddComponent<UIFont>();
-                font.dynamicFont = Resources.GetBuiltinResource<Font>("Arial.ttf");
+                font.dynamicFont = embeddedFont;
                 // Match NGUI dynamic-font clipping variants used by existing panels.
                 var shader = Shader.Find("Unlit/Transparent Colored (DynamicFont)");
                 if (shader != null) font.dynamicFontMaterial = new Material(shader);

@@ -52,6 +52,12 @@ public class ArrangArmyControl : MonoBehaviour, EventManager.EventProcessInterfa
 
         heroDefense = transform.Find("TopAnthor/labels/Defense/heroDefenseNum").GetComponent<UILabel>();
         heroLeadArmy = transform.Find("TopAnthor/labels/LeadArmy/HeroLeadNum").GetComponent<UILabel>();
+        LayoutHeader(transform.Find("TopAnthor/labels/Defense/heroDefenseLabel").GetComponent<UILabel>(), heroDefense);
+        LayoutHeader(transform.Find("TopAnthor/labels/LeadArmy/HeroLeadLabel").GetComponent<UILabel>(), heroLeadArmy);
+        UILabel replenishCaption = transform.Find("btns/Bottom/Checkbox/Label").GetComponent<UILabel>();
+        replenishCaption.pivot = UIWidget.Pivot.Left;
+        EnglishUILayout.SetX(replenishCaption, 20f);
+        EnglishUILayout.FitSingleLine(replenishCaption, 340f, 14f);
 
         checkBox = transform.Find("btns/Bottom/Checkbox").GetComponent<UICheckbox>();
 
@@ -71,6 +77,15 @@ public class ArrangArmyControl : MonoBehaviour, EventManager.EventProcessInterfa
         EventManager.RegisterEvent(ObjectEvent.BUG_ARMY_COMPLETE, this);
         AudioManagerControl.Instance.PlayAudio(AudioType.OpenUI);
     }
+    private void LayoutHeader(UILabel caption, UILabel value)
+    {
+        caption.pivot = UIWidget.Pivot.Right;
+        EnglishUILayout.SetX(caption, 0f);
+        EnglishUILayout.FitSingleLine(caption, 220f, 18f);
+        value.pivot = UIWidget.Pivot.Left;
+        EnglishUILayout.SetX(value, 12f);
+    }
+
     void Start()
     {
         GUIManager.Instance.SwapView(UIConfig.CurosrIconPanel);
@@ -162,6 +177,8 @@ public class ArrangArmyControl : MonoBehaviour, EventManager.EventProcessInterfa
         }
         heroDefense.text = currentHeroCommandNum.ToString() + "/" + MyArmyInfo.HeroInfo.HeroArmyCommander.ToString();
         heroLeadArmy.text = currentHeroArmyNum.ToString() + "/" + MyArmyInfo.HeroInfo.HeroArmyLimit.ToString();
+        EnglishUILayout.FitSingleLine(heroDefense, 145f, 18f);
+        EnglishUILayout.FitSingleLine(heroLeadArmy, 145f, 18f);
     }
     /// <summary>
     /// 玩家自己配兵完成时

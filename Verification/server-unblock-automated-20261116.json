@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-16T05:30:03.206611+00:00",
+  "scope": "Final Windows client automated source, native probe, build, content and compiled-method verification. Live gameplay acceptance is separate.",
+  "status": "automated_checks_passed",
+  "passed": true,
+  "establishes_live_pass": false,
+  "source_snapshot": "server-unblock-source-snapshot-20261116.json",
+  "frozen_changed_assets": 42,
+  "source_snapshot_sha256": "4f26c4bc999f56a1a9e548fc006461a0c7874361d44059aad5e0497f39794828",
+  "current_source_and_tool_hashes_verified": true,
+  "additional_tested_source_sha256": {
+    "Assets/Extends/NGUI/Scripts/Internal/BetterList.cs": "4ed3b3dfe9ddb62c93ac6f5d5c2b33628347c6490d96796d062cfe1b3be738e5",
+    "Assets/Extends/NGUI/Scripts/Internal/UINode.cs": "49b26c02132ac2c7454459d3983eba44ccbc65022e61da7b40f48edb0abf1f1d",
+    "Assets/Extends/NGUI/Scripts/Internal/UIWidget.cs": "56a0bc8b882c4dbcd666ee0a3ac02696693d5f1f52ad99bb8dd6997144101afe",
+    "Assets/Extends/NGUI/Scripts/UI/UIPanel.cs": "3bbd88e157c365d3ecff63dda7cf0392019128f6ef0caac233e8712c4012363f",
+    "Assets/Resources/Config/UI/UILabelText.xml": "9aeca06c6ad056d47c2e797cc0803e1d75cf6fb06bcc0bbde2c833f31b6bdd51",
+    "Assets/Scripts/Business/Modules/SceneControl.cs": "1e955284b67501f83aa4353011f4d5a12bba68e05a4be480ba679bb27d8db51f",
+    "Assets/Scripts/Configure/XML/Entity/BaseItem.cs": "606fbcac9ea539af6f0936018a7c1141f95d9ecd95eaebdf0cde7f4fadaaec34",
+    "Assets/Scripts/Configure/XML/Entity/Equipment.cs": "77e48383ab706e7ec88c8a45c490d2cfc01a861bb33dbe6717535e25a83f311e",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/ArmyStarUpInfo.cs": "311362ce624cc509c75167973588ff3761621a966f432817d504c62c26ed5c1e",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/QueryArmyResp.cs": "636483d395fe353ae34aeae5844e7c32fdd8659135b17a8059410cd6e5ed796c",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/SoulRockInfo.cs": "a073617f0f2ec4a630b66ce68473828da2163f7534e9f10129659f88411d6cf8",
+    "Assets/Scripts/Entity/PackBean/armyfusemgt/StrengthenResp.cs": "3da03bf76e7879a87e76e76d911ddf9140449f07ddcd05242ad6547c9a876c94",
+    "Assets/Scripts/Entity/PackBean/commonmgt/ResultResp.cs": "8c7c739d0c516a139e469c24292103643d1b7a756d8400d2ade8aa0072bdcdcb",
+    "Assets/Scripts/UI/ArmToFuse/CallOfArmPanel.cs": "80acc15568ba41aabfc7464d15f563055b810e7b666e16a2dbcdfe81477aedfb",
+    "Assets/Scripts/UI/ArmToFuse/InItToCallAndStarUpOfArm.cs": "d9a0a04223816b54d22c750389dc1d3838bd04ecb37728062935032c6a88f3ba",
+    "Assets/Scripts/UI/ArmToFuse/ReceiveMessageOfArmyFuse.cs": "c29f8525c30f6539ebff3e113da5cc48ece40468d0f5b9eb1f4eee253f2f6dd9",
+    "Assets/Scripts/UI/ArmToFuse/StarOfArmPanel.cs": "45f96890a593587d6986c6348302f2e229e5d5f253539564e78be73a7fb6f168",
+    "Assets/Scripts/UI/Guide/GuideControl.cs": "7da11b4e1d1044582f963a359c7dbfaae24e9b0e6657f6adc1b885addb0ccc63",
+    "Assets/Scripts/UI/MagicTower/NewMagicTower/NewMagicTowerPoolControl.cs": "65bbb30ab8415c2540409fb6764f5cdfa7623115dc28eb7cb274854efb4201a6",
+    "Assets/Scripts/UI/MagicTower/NewMagicTower/NewMagicTowerStudyMagicControl.cs": "eb6fca86a86f3fa9f1f0a5f756b918cae055e44a7783a617f4f2c197e854514a"
+  },
+  "tool_sha256": {
+    "Tools/test_client_ui_request_lifecycle.py": "86ec5caa3dd9a1f392efd8043c9543d9b2089f4d65f25132425c808a5874eff6",
+    "Tools/test_star_request_lifecycle.py": "0aa3c89dcc873a1eb1830a746be186257e741b7d703df8fea3ca857ecd3b56c9",
+    "Tools/test_star_card_callbacks.py": "73f623aef7f2d0e75f625f859e0f10bf5b375b65b7c83efa183e1f2607aaa7e5",
+    "Tools/test_magic_research_effect_lifecycle.py": "c5e25f732a05d1f29c933bde380d5a57338b92aa92c7ad56d68ca5b58c51c21c",
+    "Tools/test_english_tooltip_copy.py": "927b2b0bdb51d35d4a48e9bb394a25c1ba71dc5e6557b30a6fb63bde9f658fb3",
+    "Tools/test_ngui_panel_registration.py": "ff330683aa5cbd72d2260998b06ac4e69ca4d38f00157f82437b4389f9599d4f",
+    "Tools/run_native_steps.py": "27895c2320d7583cceb0c50b30f7786394af03f6ce93bb7ec6ac3f0b143ec900",
+    "Tools/compile_sources.py": "9698a5f5f09c254ac9addbd6eb282d9478c87e46673f25c4f769344f1081f337",
+    "Tools/verify_built_content.py": "6f7d02828d24d127f750ec107acaeb3efb1997da5101aff8d36ed7edadf17d1c"
+  },
+  "counts": {
+    "managed_distinct_checks": 184,
+    "client_requests": {
+      "total": 75,
+      "included_star_requests": 51,
+      "additional_complement_cases": 24
+    },
+    "star_cards": 53,
+    "magic_effects": 44,
+    "tooltip_copy": 12,
+    "counting_rule": "75 + 53 + 44 + 12 = 184; the 51 Star request cases are included in 75 and are not added again.",
+    "ngui_variants_separate": 4,
+    "native_checks": 54,
+    "native_overlay": 27,
+    "native_guide": 27,
+    "native_build_steps_exit_zero": 5,
+    "full_source_compile": {
+      "firstpass": 5,
+      "runtime": 1025,
+      "editor": 74
+    }
+  },
+  "players": {
+    "Development": {
+      "artifacts": {
+        "managed": {
+          "path": "Builds/StandaloneWindows64/Development/HeroCity2_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "27aa7135effe3e106a27cec56d4104b43a4b46361850b36ad5106d8170fcb277"
+        },
+        "resources": {
+          "path": "Builds/StandaloneWindows64/Development/HeroCity2_Data/resources.assets",
+          "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+        },
+        "exe": {
+          "path": "Builds/StandaloneWindows64/Development/HeroCity2.exe",
+          "sha256": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe"
+        }
+      },
+      "file_count": 615,
+      "tree_sha256": "a3fa63d03e19c0a1bcccbef0a564cdd2c71a8b29e911fc2e05837d50c30bf649",
+      "content_report": "server-unblock-content-development-20261116.json",
+      "player_report": "server-unblock-player-development-20261116.json"
+    },
+    "Release": {
+      "artifacts": {
+        "managed": {
+          "path": "Builds/StandaloneWindows64/Release/HeroCity2_Data/Managed/Assembly-CSharp.dll",
+          "sha256": "fbed6085281e37e9024ad54216c45b1c6f8640bda2d89a3c9c4213a60e4de1d4"
+        },
+        "resources": {
+          "path": "Builds/StandaloneWindows64/Release/HeroCity2_Data/resources.assets",
+          "sha256": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae"
+        },
+        "exe": {
+          "path": "Builds/StandaloneWindows64/Release/HeroCity2.exe",
+          "sha256": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037"
+        }
+      },
+      "file_count": 607,
+      "tree_sha256": "a08137fdc6f187db362a51ca449094ed5cf2efe988dc2235aee7e41ada781e6f",
+      "content_report": "server-unblock-content-release-20261116.json",
+      "player_report": "server-unblock-player-release-20261116.json"
+    }
+  },
+  "evidence": {
+    "source-snapshot": {
+      "file": "server-unblock-source-snapshot-20261116.json",
+      "sha256": "4f26c4bc999f56a1a9e548fc006461a0c7874361d44059aad5e0497f39794828"
+    },
+    "build-process": {
+      "file": "server-unblock-build-process-20261116.json",
+      "sha256": "52dbab5f98dfd17b12e555645d7f077db876dc0beff98063a0a06e75e453a8c8"
+    },
+    "native-overlay": {
+      "file": "server-unblock-native-overlay-20261116.json",
+      "sha256": "df55ec5f293d91c1fa13d55fa3604b2991170afac34a4ad25ac32995e26c431f"
+    },
+    "native-guide": {
+      "file": "server-unblock-native-guide-20261116.json",
+      "sha256": "278db7c11a47d0a689ef0a44364a9d84ff99deb745335db4a7ee002fba721c97"
+    },
+    "content-development": {
+      "file": "server-unblock-content-development-20261116.json",
+      "sha256": "33ae4f9f5e2dbffaad1f259cf733935f1d01b2d61583247e35f9253a2f499fec"
+    },
+    "content-release": {
+      "file": "server-unblock-content-release-20261116.json",
+      "sha256": "82a76f63692c82dba973931d2fe11d81989a75c2da2a2972e0fb7d4bee7456b4"
+    },
+    "player-development": {
+      "file": "server-unblock-player-development-20261116.json",
+      "sha256": "a67e7fbbafbb114a2d896a1837cb451e17cdbcb796b2185d85b82ae25e565f17"
+    },
+    "player-release": {
+      "file": "server-unblock-player-release-20261116.json",
+      "sha256": "9cf41d859f9d9f7ae4404578832091baf5edc89f12dc082c993914de15e3886e"
+    },
+    "star-percentage-il": {
+      "file": "server-unblock-star-percentage-il-20261116.json",
+      "sha256": "a3b91a238ddc0a8b5d9bed504d68059492a677ecbd8da65b5a1e16d456cb3ac7"
+    },
+    "client-requests": {
+      "file": "server-unblock-client-requests-20261116.json",
+      "sha256": "7b453fd69cc6fc07e0062eba7887c3b0356638c8ea4292d19fefd7cc28fbf97e"
+    },
+    "star-requests": {
+      "file": "server-unblock-star-requests-20261116.json",
+      "sha256": "73e72260d4d602efda2d34779f4ddcc83bcaee3e3f33ae9d872a8e526003b169"
+    },
+    "star-cards": {
+      "file": "server-unblock-star-cards-20261116.json",
+      "sha256": "87100e16d359d8c7b9a90e2c83343f2557511c784a35160da39d11cbf6133dd0"
+    },
+    "magic-effects": {
+      "file": "server-unblock-magic-effects-20261116.json",
+      "sha256": "903ca1a0ca474321faed366622ffa969d8c102a38f6465d2a0c3729e2f45ff4a"
+    },
+    "tooltip-copy": {
+      "file": "server-unblock-tooltip-copy-20261116.json",
+      "sha256": "976c3476c2ddcd4336783dbb28fcc23dec09f09beca87e9a8ffe79d1b1280d5c"
+    },
+    "ngui-registration": {
+      "file": "server-unblock-ngui-registration-20261116.json",
+      "sha256": "272a58575e06d890ac511b4988277baa78970438500ee1d4dfdb309ff32dd518"
+    },
+    "full-source-compile": {
+      "file": "server-unblock-full-source-compile-20261116.json",
+      "sha256": "7c2c2f96cfbcbbd771fad14dea840d6e4f8336bd7cf72244af1f64dbe72b1d8c"
+    },
+    "publication": {
+      "file": "server-unblock-publication-20261116.json",
+      "sha256": "2a944a7bb64cc4ff8812a4af65eefa89e81462d5eb0f1ba37f0ae8614103b02d"
+    }
+  },
+  "historical_live_ui_preservation": {
+    "files_checked": 27,
+    "unchanged": true,
+    "before_manifest_sha256": "4f8b2f4ebf67410e8243c4c596b3bc5731c843fa373d0222b99be29417c12d31",
+    "after_manifest_sha256": "4f8b2f4ebf67410e8243c4c596b3bc5731c843fa373d0222b99be29417c12d31"
+  },
+  "sanitization": "JSON only. No raw logs, screenshots, live account state, credentials, local process identities or absolute workspace paths.",
+  "limits": [
+    "Controlled GUI/transport/scheduler doubles do not establish native Unity callback, input, particle or wire timing.",
+    "Native probes use isolated prefabs/fixtures without gameplay, account, network or database operations.",
+    "Compiled Int64 percentage IL and embedded tables establish built code identity, not live rendered behavior.",
+    "Content identity covers 493 bundles and 434 catalog entries in each Windows player; other platforms need separate final builds and acceptance.",
+    "Server-authoritative strengthening, integer star gain, research outcomes, persistence and whole-session runtime diagnostics require separate live evidence.",
+    "This automated index makes no standalone live-pass or recovered-authentic-server-balancing claim."
+  ]
+}

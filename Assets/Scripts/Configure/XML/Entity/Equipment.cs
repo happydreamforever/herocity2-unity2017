@@ -239,12 +239,13 @@ public class Equipment : BaseItem {
         sb.Append(UITextConfig.Instance.GetUIText("ItemInfoPrice"));
         sb.Append(this.SellMoney);
 
-        sb.Append(this.SellMoneyDesc);
+        string currency = this.SellMoneyDesc;
+        if (!string.IsNullOrEmpty(currency)) sb.Append(" ").Append(currency);
         
         if (this.UseLevel != 0)
         {
             sb.Append("\n");
-            string useLevel = this.UseLevel + UITextConfig.Instance.GetUIText("ItemInfoLevel");
+            string useLevel = this.UseLevel.ToString();
             int heroIndex = HeroBackpackPanelControl.GetCurrentHeroIndex();
             if (HeroListManager.mHeroList.Count > heroIndex)
             {

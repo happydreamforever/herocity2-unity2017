@@ -54,6 +54,19 @@ public class HeroBackpackPanelControl : MonoBehaviour {
         attributesLabel[0] = transform.Find("Hero/AttributePart/BattleAttribute/AttackLabel").GetComponent<UILabel>();
         attributesLabel[1] = transform.Find("Hero/AttributePart/BattleAttribute/DefenseLabel").GetComponent<UILabel>();
         attributesLabel[2] = transform.Find("Hero/AttributePart/BattleAttribute/CommandLabel").GetComponent<UILabel>();
+        string[] captionNames = { "StrAttack", "StrDefense", "StrCommand" };
+        for (int i = 0; i < captionNames.Length; ++i)
+        {
+            UILabel caption = transform.Find("Hero/AttributePart/BattleAttribute/" + captionNames[i]).GetComponent<UILabel>();
+            caption.pivot = UIWidget.Pivot.Left;
+            EnglishUILayout.SetX(caption, -62f);
+            EnglishUILayout.FitSingleLine(caption, 86f, 13f);
+            attributesLabel[i].pivot = UIWidget.Pivot.Right;
+            EnglishUILayout.SetX(attributesLabel[i], 62f);
+        }
+        UILabel attributeTitle = transform.Find("Hero/AttributePart/BattleAttribute/Title").GetComponent<UILabel>();
+        EnglishUILayout.SetX(attributeTitle, 0f);
+        EnglishUILayout.FitSingleLine(attributeTitle, 128f, 15f);
         specialtiesItem = new GameObject[3];
         specialtiesLabel = new UILabel[3];
         specialtiesStr = new UILabel[3];
@@ -125,8 +138,10 @@ public class HeroBackpackPanelControl : MonoBehaviour {
         for (int i = 0; i < attributesLabel.Length; i++)
         {
             attributesLabel[i].text = hero.Attributes[i];
+            EnglishUILayout.FitSingleLine(attributesLabel[i], 32f, 14f);
         }
         taletLabel.text = XMLManager.TaletInfo.GetInfoByRace(RoleInfo.castleStyle).Desc;
+        EnglishUILayout.FitBox(taletLabel, 176f, 72f, 14f);
         ///暂不开放专长
         //if (hero.Specialities == null || hero.Specialities.Count == 0)
         //{
