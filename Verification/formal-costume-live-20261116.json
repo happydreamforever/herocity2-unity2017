@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "status": "HISTORICAL_FIRST_SESSIONS_D_PASS_E_FAIL",
+  "passed": false,
+  "recorded_utc": "2026-11-16T15:42:37.853455+00:00",
+  "scope": "First normal Windows64 Development and Release wardrobe GUI sessions only. Preserve E initial-loading native failure; any fix and replay are recorded separately. This is not final task acceptance.",
+  "source_scope_records": [
+    "Migration/formal-costume-art-20261116.json",
+    "Verification/formal-costume-source-audit-20261116.json",
+    "Verification/formal-costume-native-models-20261116.json"
+  ],
+  "sessions": [
+    {
+      "alias": "D",
+      "flavor": "Development",
+      "first_session_result": "PASS",
+      "player_identity_sha256": {
+        "HeroCity2.exe": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe",
+        "HeroCity2_Data/Managed/Assembly-CSharp.dll": "6d46016cabaf4d41e6584a74ab004764932e730a26d33e564568e344b617cbae",
+        "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+        "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+      },
+      "catalog_version": "2017.4.2511.53612",
+      "fresh_creation": {
+        "normal_gui_only": true,
+        "create_submitted_once": true,
+        "matching_roles_before": 0,
+        "matching_roles_after": 1,
+        "all_four_female_race_images_inspected": [
+          "Human",
+          "Elf",
+          "Undead",
+          "Barbarian"
+        ],
+        "selected_female_race": "Elf",
+        "hero_no": 210094,
+        "model": 210012,
+        "walk": 210012
+      },
+      "visual_observations": {
+        "formal_creation_costumes_and_purple_gold_guide_visible": true,
+        "selected_live_map_directions": [
+          "south",
+          "north",
+          "northeast"
+        ],
+        "covered_upper_body_visible": true,
+        "head_hair_horse_and_directional_motion_retained": true,
+        "reported_by_inspecting_GUI_owner": true
+      },
+      "normal_opening_progress": {
+        "mission_id": 181001,
+        "exploration_completed": 1,
+        "exploration_required": 5,
+        "event_id": 410002,
+        "event_flag": 2,
+        "guide_flag": 0,
+        "earned_gold": 60,
+        "other_currency_Action_and_Move_delta": {
+          "wood": 0,
+          "rock": 0,
+          "crystal": 0,
+          "diamonds": 0,
+          "action": 0,
+          "move_action": 0
+        },
+        "final_resources": {
+          "gold": 50060,
+          "wood": 50000,
+          "rock": 50000,
+          "crystal": 50000
+        },
+        "saved_coordinates": [
+          12,
+          38
+        ]
+      },
+      "normal_quit": {
+        "method": "WM_DELETE_WINDOW on inspected owned player window",
+        "exit_code": 0,
+        "elapsed_seconds": 1752,
+        "exact_OnApplicationQuit_count": 1,
+        "forced_stop": false,
+        "owned_launcher_player_display_window_manager_cleanup": true,
+        "private_display_socket_absent": true
+      },
+      "whole_session_audit": {
+        "exception_count": 0,
+        "logged_error_count": 0,
+        "native_error_count": 0,
+        "severity_error_count": 0,
+        "runtime_error_count": 0,
+        "after_application_quit_error_count": 0,
+        "severity_capture_enabled": true
+      },
+      "quit_persistence": {
+        "passed": true,
+        "numeric_sections": 14,
+        "all_gameplay_and_clock_values_equal_nearest_prequit": true,
+        "explicit_login_status_transition": [
+          1,
+          0
+        ],
+        "only_excluded_comparison_field": "login_status",
+        "Action_or_clock_exceptions": []
+      },
+      "live_scope_limit": "Opening map only. City/recruitment/tavern/half-portrait/battle live coverage was not exercised; Title1 and incomplete map retain the normal ReturnCity gate. Native model/source checks are separate."
+    },
+    {
+      "alias": "E",
+      "flavor": "Release",
+      "first_session_result": "FAIL_NATIVE_RUNTIME_ERROR",
+      "player_identity_sha256": {
+        "HeroCity2.exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037",
+        "HeroCity2_Data/Managed/Assembly-CSharp.dll": "a762db55262258b15207bcaeec1e8fa8504799be0a6c191b0e2221ae3458a1be",
+        "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+        "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+      },
+      "catalog_version": "2017.4.2511.53612",
+      "fresh_creation": {
+        "normal_gui_only": true,
+        "create_submitted_once": true,
+        "matching_roles_before": 0,
+        "matching_roles_after": 1,
+        "all_four_female_race_images_inspected": [
+          "Human",
+          "Elf",
+          "Undead",
+          "Barbarian"
+        ],
+        "selected_female_race": "Barbarian",
+        "hero_no": 210096,
+        "model": 210016,
+        "walk": 210016
+      },
+      "visual_observations": {
+        "formal_creation_costumes_and_purple_gold_guide_visible": true,
+        "selected_live_map_directions": [
+          "south",
+          "north"
+        ],
+        "covered_upper_body_visible": true,
+        "head_hair_horse_and_directional_motion_retained": true,
+        "reported_by_inspecting_GUI_owner": true,
+        "east_target_limit": "Attempted east target did not move; no east movement pass is claimed."
+      },
+      "normal_opening_progress": {
+        "mission_id": 181001,
+        "exploration_completed": 1,
+        "exploration_required": 5,
+        "event_id": 410002,
+        "event_flag": 2,
+        "guide_flag": 0,
+        "earned_gold": 65,
+        "other_currency_Action_and_Move_delta": {
+          "wood": 0,
+          "rock": 0,
+          "crystal": 0,
+          "diamonds": 0,
+          "action": 0,
+          "move_action": 0
+        },
+        "final_resources": {
+          "gold": 50065,
+          "wood": 50000,
+          "rock": 50000,
+          "crystal": 50000
+        },
+        "saved_coordinates": [
+          9,
+          40
+        ]
+      },
+      "normal_quit": {
+        "method": "WM_DELETE_WINDOW on inspected owned player window",
+        "exit_code": 0,
+        "elapsed_seconds": 1731,
+        "exact_OnApplicationQuit_count": 1,
+        "forced_stop": false,
+        "owned_launcher_player_display_window_manager_cleanup": true,
+        "private_display_socket_absent": true,
+        "private_audio_sink_absent": true
+      },
+      "whole_session_audit": {
+        "exception_count": 0,
+        "logged_error_count": 0,
+        "native_error_count": 1,
+        "severity_error_count": 1,
+        "runtime_error_count": 1,
+        "after_application_quit_error_count": 0,
+        "severity_capture_enabled": true
+      },
+      "quit_persistence": {
+        "passed": true,
+        "numeric_sections": 14,
+        "all_gameplay_and_clock_values_equal_nearest_prequit": true,
+        "explicit_login_status_transition": [
+          1,
+          0
+        ],
+        "only_excluded_comparison_field": "login_status",
+        "Action_or_clock_exceptions": []
+      },
+      "live_scope_limit": "Opening map only. City/recruitment/tavern/half-portrait/battle live coverage was not exercised; Title1 and incomplete map retain the normal ReturnCity gate. Native model/source checks are separate.",
+      "retained_runtime_failure": {
+        "native_type": "AsyncUploadManager",
+        "native_file": "CAB-fce8f54a92e6267c6b0fbd37e59e515f.resS",
+        "operation": "Failed to close file",
+        "phase": "Initial scene/resource loading before character creation",
+        "native_error_line": 1708,
+        "correlated_severity_marker_line": 1704,
+        "quit_line": 2873,
+        "after_application_quit": false,
+        "distinct_runtime_error_count": 1,
+        "severity_marker_is_correlated_with_same_error": true,
+        "first_session_overall_pass": false
+      }
+    }
+  ],
+  "aggregate_backend_operation_audit": {
+    "successful_CreateRole": 2,
+    "successful_Event": 2,
+    "successful_CoordinateRecord": 7,
+    "operation_errors_absent": true,
+    "non_success_result_codes": {},
+    "limit": "Both private GUI accounts overlap in the log boundary. Numeric account-filtered zero-to-one creation and per-role snapshots establish attribution; aggregate counts are not assigned independently to each session. Retained unrelated server diagnostics are outside this operation audit."
+  },
+  "constraints": {
+    "ordinary_GUI_earned_progress_only": true,
+    "observer_database_transactions_read_only": true,
+    "direct_DB_resource_progress_or_config_edits": false,
+    "synthetic_packets_or_game_method_dispatch": false,
+    "backend_server_JAR_PID_and_compatibility_profile_unchanged": true,
+    "source_art_and_gameplay_code_changed_during_GUI": false
+  },
+  "evidence": {
+    "private_root": "migration-runtime/formal-costumes-20261116 (outside Git)",
+    "reports": [
+      {
+        "file": "dev-live/live-observations.json",
+        "sha256": "72865eab5cac954021ed2d6b21d6bc688de0b2a336b539641754084f1bb1dfc0"
+      },
+      {
+        "file": "release-live/live-observations-first.json",
+        "sha256": "07be2dad176e14b33b521f01b86def433cd3055f69714d4bae36a9f49e175f59"
+      },
+      {
+        "file": "backend-numeric-qa-first-sessions.json",
+        "sha256": "10e4cdfced783df75c85adb3f4415de7f45b270ba7e09d92a650ad30b7b78d59"
+      },
+      {
+        "file": "dev-live/errors-after-normal-quit.json",
+        "sha256": "28465d8bb15d2227a2828f6e4268e4caf2547820061a1dafd7f20a12f596216b"
+      },
+      {
+        "file": "release-live/full-session-error-audit.json",
+        "sha256": "bb48309e045267ab56e31df15941f7cd8ca35378213fe7907c1a6e757acac711"
+      },
+      {
+        "file": "dev-live/persistence-normal-quit.json",
+        "sha256": "debc58621283099347db8aa96259374f86f01becdc5786326519f7ff8af934c1"
+      },
+      {
+        "file": "release-live/persistence-normal-quit.json",
+        "sha256": "f92aeb76106002edf10227c900962cbf9051fa63033242ce948c3257171e9013"
+      },
+      {
+        "file": "build-art-check/final-both-flavors.json",
+        "sha256": "4d8935516380a1458f760691b5f41d8b9dbded70177378c34309b50bd4075937"
+      },
+      {
+        "file": "backend-runtime-identity-final.json",
+        "sha256": "bc7b7db3fdfb63e9053b7382d96fe5d473f9902a6e8137094a49be6fa8e9964e"
+      },
+      {
+        "file": "handoff-development.json",
+        "sha256": "2ca1dcf4f84fab4b518d7aac69fc9c78eef8e2c4c037b0ff9c600c91b90464b3"
+      },
+      {
+        "file": "handoff-release.json",
+        "sha256": "4edab4a7deb1ddaffd41fa269ab09c8cfd09bc75d2d59e07ce1bb306286f7688"
+      }
+    ],
+    "selected_private_captures": [
+      {
+        "alias": "D",
+        "capture": "D-dev-009-female-human.png",
+        "private_original_sha256": "09b5f19c948d6cb745c1917d91dda10228892d2764c428c83054a633731e2f49",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-010-female-elf.png",
+        "private_original_sha256": "325d9dd419d730f385e553ef32b48e87126537e689b35a063d570437c0c2ec6b",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-011-female-undead.png",
+        "private_original_sha256": "77e6282662960d6b00fcbce3bd9651a5049f301793f47a27fd93683abeba6d2e",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-012-female-barbarian.png",
+        "private_original_sha256": "a1f2cb1fdce47bfbbfdce41118c879909a49419a3979bade1d940f3a1ccc9b5f",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-016-fresh-guide.png",
+        "private_original_sha256": "6aebae5351586905ac98780c2f18a530562ebdad15d1e61e14b18c40423ac494",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-017-guide-next.png",
+        "private_original_sha256": "1d65e9aca05eff1ddd8a90d7cb027a59c866245ed313b12a38a1be040c1dd716",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-021-gold-resolved.png",
+        "private_original_sha256": "d835128e3b4c487dc72852e682a2368790318f524835570257f7afc15cea59aa",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-024-elf-south-arrived.png",
+        "private_original_sha256": "2b7ed20e0ee82f3146769294b2a59d777388f85de201e62c20427e22b4537b0c",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-028-elf-walk-north.png",
+        "private_original_sha256": "5fd5e35095c64d2181e944bf45d352ccb488825ef4e0cef512a28cc54e9b2888",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-029-elf-walk-northeast.png",
+        "private_original_sha256": "d3a30e6711361cfcf05dcb2f7e9045a1985342f6fc78a96394750b0b34e305dc",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "E",
+        "capture": "009-female-human.png",
+        "private_original_sha256": "01086ed4ee56616cb2a0af66d569b32a7aabded275612ed5655693594f553191",
+        "redacted_review_sha256": "ba737a616b7397df810ba8e6e7fde3f9a78a2f53dbf322608e9cf61d828dc609"
+      },
+      {
+        "alias": "E",
+        "capture": "010-female-elf.png",
+        "private_original_sha256": "e0aaad025be1dae468b0f050eb8e7864c32b27721fe3259535adb0ba3d911fe0",
+        "redacted_review_sha256": "c65e2b2c1172c7d6e24d6ae43d095d377688d5c9e9237eaeaacc226d905761d0"
+      },
+      {
+        "alias": "E",
+        "capture": "011-female-undead.png",
+        "private_original_sha256": "8dc85c04a8796db9584217140dcd94928b1fe92065a572a0988b5bcfe63336b5",
+        "redacted_review_sha256": "545f758811af41802165a96b883a16b3e3f782ca843cca0f5ad29787a527605d"
+      },
+      {
+        "alias": "E",
+        "capture": "012-female-barbarian.png",
+        "private_original_sha256": "3e128451f614a25bf775dde7a5b47fd492fff966d560a57885cc0849ce794f38",
+        "redacted_review_sha256": "e7925f87ea8baab7f2ec8698c875f8c61f8deac95f5020f040a5b7908c0fa4a0"
+      },
+      {
+        "alias": "E",
+        "capture": "015-opening-guide.png",
+        "private_original_sha256": "bfa5812caea2e1799c36ae33d88ee1fc5fd4fd8ccce53919e42ce7ec7644acbe",
+        "redacted_review_sha256": "ea3030eb384dc593811afeb91dbfa28a638c9a01b428d638ea2513f3aa99676f"
+      },
+      {
+        "alias": "E",
+        "capture": "016-guide-next.png",
+        "private_original_sha256": "1b87e5a334194bf4bb37bbddccdc276d8b51745bf102c0daf03b8d20003f9336",
+        "redacted_review_sha256": "1ba75822c45e2e5048f31923ff3e6ec160876052cdd219a9fe1bd9f68dc77e5c"
+      },
+      {
+        "alias": "E",
+        "capture": "019-gold-action.png",
+        "private_original_sha256": "7be3fb2cd9aa270fd328bd13c015d5533db5dfe480ff06ccca6da6d536194445",
+        "redacted_review_sha256": "d056d7d002bb27393ba1ae896507da079c71a2989886ad9976e90fbec78ab6a7"
+      },
+      {
+        "alias": "E",
+        "capture": "022-orc-south-settled.png",
+        "private_original_sha256": "6c43354cd7fd6a6fbbf2ffd1de1aa1cc07fe983d69078652abe93f08379e22f2",
+        "redacted_review_sha256": "7e6ca461ab986bb3c0a537e9cb469bfd6e04e34fe2147b0b9d964c8b0c0d0acc"
+      },
+      {
+        "alias": "E",
+        "capture": "023-orc-north-motion.png",
+        "private_original_sha256": "014f93a25c7c76546b93f6b47d8f624ae4c4a78cc018f125805becf2b6ae323c",
+        "redacted_review_sha256": "a62c0a9b1071277baebae98d9816c2aa9a925545438e215d5e80cffd67ca8a5f"
+      }
+    ]
+  },
+  "limits": [
+    "D passes its whole-session runtime audit; E fails its first whole-session runtime audit despite successful visuals, normal exit and persistence.",
+    "E native error occurred before quit; post-quit error count0 does not make the first E session clean.",
+    "Development and Release ran under isolated Wine/software rendering; native Windows GPU/performance was not measured.",
+    "All40-frame source guards and the11-model44-view native probe are separate evidence; selected live movement views do not establish every frame or battle model.",
+    "Existing dark or partly clipped creation labels remain; no typography improvement is claimed.",
+    "No account, role-name, password, raw player log, raw screenshot or profile values are included in this public JSON."
+  ]
+}

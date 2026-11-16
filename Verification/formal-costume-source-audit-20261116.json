@@ -1,0 +1,1204 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "status": "PASS_SOURCE_ONLY_31_ART_FILES",
+  "base_commit": "8a3b39822789c70ca1015b45a052490ea66aaada",
+  "private_evidence_root": "/home/dev/codes/coh/migration-runtime/formal-costumes-20261116",
+  "method": "Independent git-show baseline bytes, Pillow/NumPy RGBA comparisons, direct DXT5/RGBA32 native payload decode, exact YAML-object/field comparison. No texture synchronization tool was imported or used for these comparisons.",
+  "audit_tool": {
+    "private_evidence": "consolidate_public_provenance.py",
+    "sha256": "128457e0b9db036fc3e29655c17ffe40855f1b7ba114d69297468b449d54554a"
+  },
+  "counts": {
+    "art_files": 31,
+    "ui_sources": 13,
+    "pve_walking_atlases": 3,
+    "ordinary_tgas": 8,
+    "native_model_graphs": 7,
+    "existing_meta_files_original_exact": 31,
+    "unchanged_atlas_binding_files": 28,
+    "pve_original_frames": 120
+  },
+  "ui_sources": [
+    {
+      "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.png",
+      "before_sha256": "b5418e979f5cf1a60dbf9abb47b49753bada471566947be7ff87cad31f645595",
+      "after_sha256": "cb4bdd20c2f7a4ac2d74fd1f0b1731d3555c146446e08bf799e51151cba2043a",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "e6903e20f4e4bc81252f68daca77d0ea7eb47c7abed67111c7468c0003a93576",
+      "changed_rgba_pixels": 107720,
+      "replaced_rectangles_xywh": [
+        [
+          0,
+          107,
+          387,
+          405
+        ]
+      ],
+      "outside_rectangles_rgba_exact": true,
+      "outside_rectangles_rgba_sha256": "d6d541fb95f467710f92be482ba8d345d12d476cda46418b8cea0e5c0e195fd8",
+      "outside_rectangles_pixels": 367553,
+      "alpha_scope": "Replacement rectangles may change silhouette/alpha; every unrelated RGBA pixel is original-exact."
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+      "before_sha256": "9c103ea45f17b0652add12d66d03e0cecc0eb4d57cd3326ca459c6bb3cc8fd73",
+      "after_sha256": "71d73b48a06bc7128cde3451a403f85bc431e19f46d040823382b290b5805baa",
+      "dimensions": [
+        1024,
+        2048
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "dad616b7116197eaae50b31cba9c00f0ac36ac1261cdd27df52a9c55070e5804",
+      "changed_rgba_pixels": 66670,
+      "replaced_rectangles_xywh": [
+        [
+          0,
+          187,
+          67,
+          100
+        ],
+        [
+          944,
+          960,
+          79,
+          102
+        ],
+        [
+          578,
+          1729,
+          172,
+          126
+        ],
+        [
+          0,
+          1539,
+          156,
+          173
+        ],
+        [
+          131,
+          1232,
+          122,
+          128
+        ]
+      ],
+      "outside_rectangles_rgba_exact": true,
+      "outside_rectangles_rgba_sha256": "4f6a0e31ed45bb953fe027567be55b0e05cf007286c349f844305bf0c7c5e2d4",
+      "outside_rectangles_pixels": 2018118,
+      "alpha_scope": "Replacement rectangles may change silhouette/alpha; every unrelated RGBA pixel is original-exact."
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/hero/hero.png",
+      "before_sha256": "f0ca0b51738ecea52ff2649871139a54cc5aae332094e7275b808760e554693c",
+      "after_sha256": "07261b7294aa281433a8f4fb0b524d649ca094adc9c8c1e6c444a89052f394fe",
+      "dimensions": [
+        512,
+        512
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "797fa0a3dbd48bd29dc247e61d2171c6e431d9614facf84e3077399f19490944",
+      "changed_rgba_pixels": 65336,
+      "replaced_rectangles_xywh": [
+        [
+          0,
+          384,
+          128,
+          128
+        ],
+        [
+          258,
+          384,
+          128,
+          128
+        ],
+        [
+          0,
+          255,
+          128,
+          128
+        ],
+        [
+          258,
+          255,
+          128,
+          128
+        ]
+      ],
+      "outside_rectangles_rgba_exact": true,
+      "outside_rectangles_rgba_sha256": "d76554698c8b97cc68a817096c418bcb103d595d51044b378f0454125f3d4855",
+      "outside_rectangles_pixels": 196608,
+      "alpha_scope": "Replacement rectangles may change silhouette/alpha; every unrelated RGBA pixel is original-exact."
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+      "before_sha256": "b867efdb04df01f9a48b4503d166c69fdc69a530fd578f680a1286d1881608df",
+      "after_sha256": "5e98be7870ff0fb123af9644308f97cb37cf45e1c4efbd34311301f620126109",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "6b8f28889840728aec67453344e9ea58d05b68b36e9eb292e72261bea1c90e81",
+      "changed_rgba_pixels": 438512,
+      "replaced_rectangles_xywh": [
+        [
+          277,
+          694,
+          267,
+          330
+        ],
+        [
+          277,
+          363,
+          267,
+          330
+        ],
+        [
+          545,
+          363,
+          267,
+          330
+        ],
+        [
+          813,
+          32,
+          267,
+          330
+        ],
+        [
+          813,
+          694,
+          267,
+          330
+        ]
+      ],
+      "outside_rectangles_rgba_exact": true,
+      "outside_rectangles_rgba_sha256": "dc3fb661da286399cb39676fdbdd6d84d64534856444bb4dd34b89eb6ff36c98",
+      "outside_rectangles_pixels": 1656602,
+      "alpha_scope": "Replacement rectangles may change silhouette/alpha; every unrelated RGBA pixel is original-exact."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_humannv_00.png",
+      "before_sha256": "f3d4088c96522a7d1504d072e0e6587ef191af1d5f8cd77b9a3fb48871eb2dde",
+      "after_sha256": "803619e28336da8c9b78d94deedafb6637e0bc50e0f2aaac1fa6ed17ea53aa3c",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "f1cc1c2b100794bd6e42295bfc4c7bea79ebc40c154b05fad1c84ca37a866ef8",
+      "changed_rgba_pixels": 67212,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_numennv_00.png",
+      "before_sha256": "38ba2ddfee8d559da17b6f9548aff1b47c215413aa39a13e5528bf5dfd95ba6f",
+      "after_sha256": "caa6e1622d5a2d93980b60f870b7b5e76d8748c292f5960a7865bdd132f9f930",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "9baf2055561ea71179c445fc28db88ab0e50e868720b367ed58eeb3c4e2725c6",
+      "changed_rgba_pixels": 106861,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_numennv_01.png",
+      "before_sha256": "b1bb6d355af2b91cda744c99e7780995e3219ce6db7172e8e8b7c03778d863d4",
+      "after_sha256": "a2fdb9d3d782ffce4090fd804fb12bb558ec545b7640e8a82ea8176afc0795ce",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "53ce2566707696fa144e0fba2b53a706ff56d6653a898ac19f7f8505402c145c",
+      "changed_rgba_pixels": 102372,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_orcnv_00.png",
+      "before_sha256": "c47f5caaa9e46da13a754f9b194c8f5740461f5ab605f63c9f6f26ba13434e42",
+      "after_sha256": "35e63955168504826633d2f4bee6e17c6f883afd78d0fa22bdd2bd91ba8e3352",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "43b45c6a09603e525b59dd645c03606f93e13227bbfe2d09edf898a173157f79",
+      "changed_rgba_pixels": 99296,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_undeadnv_00.png",
+      "before_sha256": "f99f870e93ab53a7da4001a015e415c831dd1387ccb2d4f12152aedc65ada0c6",
+      "after_sha256": "ed4a3c63fcc238d70471101d426873018a066cfa8a81118cbf2dd50da59886fb",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "1be5a0592c4011d3eee87aeb10435f10b1e1edee78743754b0a58e430cc080d4",
+      "changed_rgba_pixels": 96611,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_jinglingnv_29.PNG",
+      "before_sha256": "63069dae1783daa68f1735d74b65b201c579ac520107acfd214f5879ea2e9258",
+      "after_sha256": "ef5bfe440c73005b17b067af787cd934eb858c1a77c0ca5cbc986d664462bbf0",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "1aad4f54281569e933620f49545988ffabb71babb7e30c5af26366bdb6955b0d",
+      "changed_rgba_pixels": 455456,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_renwu_nv_17.png",
+      "before_sha256": "9ce9b757f03ada58703e41c2c1f7e1ae3c3d71fe0e4f099fea0df5939e64b441",
+      "after_sha256": "cb43aae9568af13789d19d5d0849c45f100704d67ee77b90d33a5d3c16761275",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "f875b6a5b54c647831df4708150829882779bd150665c37fe98ef43c417ef9d7",
+      "changed_rgba_pixels": 450175,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_shourennv_32.PNG",
+      "before_sha256": "2128c7cd5773da710a37825a30cf1fc83d1bcc525eb045ac2d23c4426993b344",
+      "after_sha256": "fb529d753ddf3250dc56ea32e7208405b06dd8591c4acaf6c2afac045e2a8dfc",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "b974cb0ed9440b96d1f73593cd0bdf11ec3b2f7a831a3ec374f15bf5b93ada4f",
+      "changed_rgba_pixels": 446816,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_wanglingnv_34.PNG",
+      "before_sha256": "52bfaf157125c4065d0da4350389a1987f52b11217343f58def71ceebc359171",
+      "after_sha256": "68262bceeb677455d34b9c8b9a18a36f7bc8558866472aa2871833ee6de25abe",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_original_exact": true,
+      "meta_sha256": "6f839f1880041d40f6900a6b548cddba851772295786aec08df037dd930bb160",
+      "changed_rgba_pixels": 455043,
+      "alpha_scope": "Full illustration replacement; original alpha/silhouette is intentionally not asserted. Dimensions, transparent background and existing importer metadata retained."
+    }
+  ],
+  "pve_sources": [
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.png",
+      "before_sha256": "7fe2048e5174011547875d98c2ffcc376b23c26b2dd98c7e200cefa23afcc519",
+      "after_sha256": "43e36db4b4702aa6736f58091bce159178cdcf945dc5663cf7aee5d5c98e7a50",
+      "meta_sha256": "8e64e88a601de3c928a138ff9aa3684cb09c52735d03eb41fdb0997aec7ebf77",
+      "meta_original_exact": true,
+      "mask": {
+        "private_evidence": "pve-rider-masks/candidates-v5/210012/effective-mask.png",
+        "sha256": "ab06c1499c08591ed8a78cb4e2418937d7152e4bcfae0a6afc4f026c6ba229fe"
+      },
+      "sprite_names_and_rectangles_original_exact": 40,
+      "all_atlas_gap_rgba_exact": true,
+      "all_declared_head_hair_hand_weapon_guards_exact": true,
+      "dimensions": [
+        512,
+        512
+      ],
+      "selected_pixels": 1352,
+      "changed_rgba_pixels": 1352,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "a70e910a68e38171f91b0c1c1f6c6d57bdc81594e63badda2cb37b887a039b0c",
+      "outside_mask_pixels": 260792,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "c8b324258c858ace464dce5e2889f8ab32e59bef1d350848d272375ed46397a8"
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.png",
+      "before_sha256": "f183c0e747b5aac290b27c406236a83a073397552c400dc71f6cc172f11181b5",
+      "after_sha256": "c8fc413a1e1819a8a788148ba28afbc82d4dc87d1792f7cc22d14a38cd119aa7",
+      "meta_sha256": "e0cedbfb106e2e0a76bcf868999e10eea29d28cfa60611c72725330c61711bd8",
+      "meta_original_exact": true,
+      "mask": {
+        "private_evidence": "pve-rider-masks/candidates-v5/210014/effective-mask.png",
+        "sha256": "50bace6d77cd861ed02b168298e8e760a850f2ed4d9f1d96633658f22226088b"
+      },
+      "sprite_names_and_rectangles_original_exact": 40,
+      "all_atlas_gap_rgba_exact": true,
+      "all_declared_head_hair_hand_weapon_guards_exact": true,
+      "dimensions": [
+        512,
+        512
+      ],
+      "selected_pixels": 611,
+      "changed_rgba_pixels": 611,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "5b218d622dd2ce9a01cf14ff1b0b055e9c69b1a347052a1400e87b65aecd9927",
+      "outside_mask_pixels": 261533,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "8938dbff59719440e8d8a68c2dab40c7e3ea4fa970082f9b96368116f44a6781"
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.png",
+      "before_sha256": "acb669e507163ad789aaf14e2f54cdd415a65929d7cb995dd4f06887b6ddfb9e",
+      "after_sha256": "ed88232c2576fd86086651353229ac9d86d719ea2ec23dae97d56f375d20caeb",
+      "meta_sha256": "821a86c952e1eff21aa93aba01606b277708f697eeecdf099061b213b84e28e9",
+      "meta_original_exact": true,
+      "mask": {
+        "private_evidence": "pve-rider-masks/candidates-v5/210016/effective-mask.png",
+        "sha256": "f7cfb48146fe8e8249ccd3c6fc00a6962ded1df2ce2df775e5f257bafdd4302d"
+      },
+      "sprite_names_and_rectangles_original_exact": 40,
+      "all_atlas_gap_rgba_exact": true,
+      "all_declared_head_hair_hand_weapon_guards_exact": true,
+      "dimensions": [
+        512,
+        512
+      ],
+      "selected_pixels": 1967,
+      "changed_rgba_pixels": 1967,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "fd6f7480bf5f5624db737fca8e72a4785f88b751e3a59a16e850f7b6bbde4c50",
+      "outside_mask_pixels": 260177,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "cf68640f78b4bc9e4b35cde28cf3e1e0d4a9973510293fa82daed32b66c9b7dc"
+    }
+  ],
+  "ordinary_tga_sources": [
+    {
+      "asset": "Assets/Textures/Act_tex/210012.tga",
+      "before_sha256": "02bb31b96e0840b06539caf206f715152f2234d28f23a8911d630f41ee3cdba4",
+      "after_sha256": "12ade569201053de5f47d432c241a88ce608f13957022e4dc217db31dacbd1a9",
+      "meta_original_exact": true,
+      "meta_sha256": "e49356b02f5d26c0856f60327cdf9d476a9107f740224e74fb2069a9937476b9",
+      "approved_candidate": {
+        "private_evidence": "hero-body-masks-v2/210012-ordinary-body-only-candidate.png",
+        "sha256": "ae7d060340a0897e52ba5d030ff243651e02335afb5032ca93231dac08bc380b"
+      },
+      "mask": {
+        "private_evidence": "hero-body-masks-v2/210012-body-mask-union.png",
+        "sha256": "7a200db682fa0e1dad6ac0e62d82dfbcd69d35fc1345efb819aaccc1917935ad"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        512,
+        256
+      ],
+      "selected_pixels": 20975,
+      "changed_rgba_pixels": 20776,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "ee310182905f41ea3c21fcfcfe08c57faf5dcc48e2170dd91af92d20fdc64a84",
+      "outside_mask_pixels": 110097,
+      "fully_transparent_rgba_exact": false,
+      "selected_alpha0_rgb_changed_pixels": 883,
+      "original_alpha_sha256": "5d03abb906eb52958b40b3973ec498bd8e58c36173eb261b4b37f7e70b922ab2"
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/210014.tga",
+      "before_sha256": "95e34566eb48be30669a2404de8455486d85a2a4cbbe0b24e9dc3a5349b6f06e",
+      "after_sha256": "aa392acbf6e3d76d40436c551fb5a9516c6d3881eb5506995cc5bc9539ecbd79",
+      "meta_original_exact": true,
+      "meta_sha256": "1a7a5a6bf982993cbdb439cb55e46cff2ed4f009c8476cc0abeb3eb70222c36a",
+      "approved_candidate": {
+        "private_evidence": "hero-body-masks-v1/210014-ordinary-body-only-candidate.png",
+        "sha256": "371c4327b1f29ea483ead97f21e1770932584f58a4e56ac140214ade2ff36271"
+      },
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210014-body-mask.png",
+        "sha256": "3c239c4229608bbd08d6c43e68952c77d16590e13eb464406816867dc13fcc67"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        512,
+        256
+      ],
+      "selected_pixels": 21140,
+      "changed_rgba_pixels": 21045,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "0e71dcf6a713d15f43b67e849d2b28d21e00a75148ab3a9b8a8558a4d9360040",
+      "outside_mask_pixels": 109932,
+      "fully_transparent_rgba_exact": false,
+      "selected_alpha0_rgb_changed_pixels": 504,
+      "original_alpha_sha256": "90a3cf9e0d01249c4c196ddd7752dd63de220b56fdc3952d36c78ee94b1ca5e2"
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/210016.tga",
+      "before_sha256": "a1f5a95804a3cbd18123b32483b4f5d7e7fda2af1254258b53e499af49ce383b",
+      "after_sha256": "ac6f70b13c4e06fc5db50aced2b68fded4da7c0986b1bffb3637d40c71847625",
+      "meta_original_exact": true,
+      "meta_sha256": "015373c3caf947f18aca475bf03a84d857e8d4ded0f6603fb648af85db57301d",
+      "approved_candidate": {
+        "private_evidence": "hero-body-masks-v1/210016-ordinary-body-only-candidate.png",
+        "sha256": "e3c16fa4e09e4191cc1637a053b7f301e07e3fa2ee1d3e7f310a240e43489071"
+      },
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210016-body-mask.png",
+        "sha256": "7a89cd6380dd7ef88cfdd69d8434b577183c6cb2fb3b1b328ba41270ad7f9304"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        512,
+        256
+      ],
+      "selected_pixels": 21203,
+      "changed_rgba_pixels": 21197,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "08514b76c31e2a629183a0e109f136e8fe3f129a47b92e30c35de2b404e43e43",
+      "outside_mask_pixels": 109869,
+      "fully_transparent_rgba_exact": false,
+      "selected_alpha0_rgb_changed_pixels": 87,
+      "original_alpha_sha256": "f7150830343ebb52806c9075e4edb4f6c7db0270ae1d67d3a426c0a0b2b7609e"
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230013.tga",
+      "before_sha256": "a2c7fdf4908c83dd61f7d0273876c72c230b2016d0a5872d77a1b201414e4580",
+      "after_sha256": "bb851333fb0460b3021d61f992766092e05c1735a290820eac99e2c2d1a3dfcd",
+      "meta_original_exact": true,
+      "meta_sha256": "d1810ed527c947bf913703d8926bf158e622e8cd84d551b801c674cc281b9f84",
+      "approved_candidate": {
+        "private_evidence": "unit-body-masks-v3/230013-ordinary-body-only-candidate.png",
+        "sha256": "25c5058e581bdc58d1c17a6918725215660f15a8e8d15d8b963d0d4b7b72891f"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230013-ordinary-body-mask.png",
+        "sha256": "a769bbb7c8f044a901afb1655039caba7568b0af9aef24910baff6facc9f69a7"
+      },
+      "semantic_scope": "Accepted shared hand/ankle UV strip intentionally adds formal gloves and boots; no original hand-color claim. Shapes, alpha and unselected pixels preserved.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 36380,
+      "changed_rgba_pixels": 36378,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "e9d7472e43c4b5e90ddb031a5d9bd8c9c4f2788e2fd71e87f56a630a97867e73",
+      "outside_mask_pixels": 29156,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "f38ad2ee0b6c8434f8df5517a2e3e7215aa9f2205a2614cdb65b672c81327e13"
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230015.tga",
+      "before_sha256": "5a32add5ac50ca550c04ac5d9a54d830f62dc9823a5b69b9b0017da251e3ece0",
+      "after_sha256": "dffeefc70bf91b634ee1428e4673333bc0d07e5b33acd04c184fb7e333b84a7d",
+      "meta_original_exact": true,
+      "meta_sha256": "af392206e34041b3fccff09535f6cf2375fe0d083cc5b82ceaa5033c04ff5ead",
+      "approved_candidate": {
+        "private_evidence": "unit-body-masks-v1/230015-ordinary-body-only-candidate.png",
+        "sha256": "8fe4cd43e54fc6ce87e604746c22c410b765228dde00e8639eafaf0d469f2dbe"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230015-ordinary-body-mask.png",
+        "sha256": "655dcb28ed2a110be73987349dd4d511b9140c6526cdc967b66eec6eaf7527cf"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 5093,
+      "changed_rgba_pixels": 5093,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "d0945495a84bfea368ae30f61b48434310f5aa92e863fd7711a21528bb08b363",
+      "outside_mask_pixels": 60443,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "d2608792c843e400c705206efe854d9535f7eba862550cea5b2d7d9ce473c6eb"
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230016.tga",
+      "before_sha256": "07a1a600547dd227d75638cd46f419da0884ae1bd8c7a2bcf6e345df9292f55d",
+      "after_sha256": "91de8c02b73b2a5d059731c634ec9fb1f74db8bf40f9f3775b95597a2f60d051",
+      "meta_original_exact": true,
+      "meta_sha256": "b07fcf67d413da1a47d5487a1139228df5caec2b6850793fe01982825014c6a7",
+      "approved_candidate": {
+        "private_evidence": "unit-body-masks-v1/230016-ordinary-body-only-candidate.png",
+        "sha256": "81f00a394d7ad165a2f91f9485c1ddb48cf7169d3c1a01c2609ae5fad44e9649"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230016-ordinary-body-mask.png",
+        "sha256": "b6fdc8ee54b29b0380ee5d6a777a684c0e451004427188c8b5fe97194aa5bcb9"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 3085,
+      "changed_rgba_pixels": 3085,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "08f821d4334010272359999374ab0849c060b7ebef014aa40ba67b04d39f581a",
+      "outside_mask_pixels": 62451,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "017c622ae24e1ee3ef8e1477a36251972ec8ac75d8e29c2338ecbe0eeb65eb1f"
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230037.tga",
+      "before_sha256": "acff5aa2f1b8565ba6daf18c975b05b9b9e074a152a87c57f7995bd8710c9659",
+      "after_sha256": "6044392e32a80d182228670fa6aed27a5af7cf328347e1771ee719d2f01e03fc",
+      "meta_original_exact": true,
+      "meta_sha256": "6a7f443580d9e73175783b18a53d8ee8e4fee73c8a9592f0956f17540c6f40a1",
+      "approved_candidate": {
+        "private_evidence": "unit-body-masks-v3/230037-ordinary-body-only-candidate.png",
+        "sha256": "e2c41d8f6b1e13956f5f68d74c3a79d009dcc90170d21013da036518377bf2ec"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230037-ordinary-combined-mask.png",
+        "sha256": "c4320cae695f40673cc091b0abf4f9e477b9473c5386de1a33c374942d92dee2"
+      },
+      "semantic_scope": "Accepted green sleeves/torso/thigh cloth; small neck/collarbone triangles intentionally retained as a formal boatneck. Harpy arm reuses its generated cloth swatch.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 14038,
+      "changed_rgba_pixels": 14036,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "6e7127cb2d89a76124be48ea6919b50f4efa21eb3dbfd1e83a568609e936d7be",
+      "outside_mask_pixels": 51498,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "c2f33e92ee9dffdc3eb5840c749da8869f3e7c5bdbfc7ed061cdefb75344b9c4"
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230049.tga",
+      "before_sha256": "1b358c90ff3fe8453b08c4abc04b1002782ed08bca2c58d2dcd9bb950fc60af2",
+      "after_sha256": "5ceb95ca47f1e742dacac08c0e389298edd2bf0b78abcf5ad0d0b8ab5b12dd04",
+      "meta_original_exact": true,
+      "meta_sha256": "51cbc1bb151d034698989dd316ff362e1de6a448186424af84fb2cd62d586c88",
+      "approved_candidate": {
+        "private_evidence": "unit-body-masks-v7/230049-ordinary-body-only-candidate.png",
+        "sha256": "24f599e5481cc617346561511e8bd463a5f5b63a725f4494e0ebf9a41dd10600"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v7/230049-ordinary-body-mask.png",
+        "sha256": "766e5933cd41a4098cf44dd1fcd446d33a96601315a47a72fdd353eb3c3adac1"
+      },
+      "semantic_scope": "Retained ordinary TGA only. Parent approved complete modest costume; no registered canonical Role bundle route or animation acceptance claim.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 38755,
+      "changed_rgba_pixels": 36329,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "c9a441e5b11598016de766cd0b847178bdead8b49724e8415b76f328b6e20c47",
+      "outside_mask_pixels": 26781,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "889acafae0b2d28b77a3b5adbeabc2a80696d14643a5b40b87d74a72e8adb809"
+    }
+  ],
+  "native_model_graphs": [
+    {
+      "asset": "Assets/MigrationRecoveredComponents/769716428b165fe5991169fc993caa71/210012.asset",
+      "before_sha256": "416bda7d4500605dcc1d0508be705353926495e522986d63eccc487630ddffe5",
+      "after_sha256": "4be3a797ac9d50a77021f73fa3f309b516d182d446fcaf714b5f1f5c4440d082",
+      "meta_original_exact": true,
+      "meta_sha256": "28ecb0814e8d5f8e06320dc338f0ba9471d7939800e63c9c051656dfabd5bb03",
+      "texture_file_id": 4,
+      "serialized_object_count": 767,
+      "other_serialized_objects_byte_identical": 766,
+      "unchanged_object_inventory_sha256": "23609158a6c12062283ae546d8cc4b7b32dc7adca9874a7c593d208f92a15c36",
+      "all_object_identities_and_yaml_header_preserved": true,
+      "protected_texture_fields_original_exact": true,
+      "only_changed_texture_fields": [
+        "m_CompleteImageSize",
+        "m_TextureFormat",
+        "image data",
+        "_typelessdata"
+      ],
+      "original_texture": {
+        "width": 512,
+        "height": 256,
+        "format": 12,
+        "mip_count": 10,
+        "payload_bytes": 174800,
+        "payload_sha256": "aba44ad070d3515c7e2886a80c03bb5e9910fd5fa0745967ca0084cec57d1226"
+      },
+      "final_texture": {
+        "width": 512,
+        "height": 256,
+        "format": 4,
+        "mip_count": 10,
+        "payload_bytes": 699052,
+        "payload_sha256": "792307155937adc25c55b02d846a247f29d0137f818ccc556875bd2c6f6c8089"
+      },
+      "level0_approved_candidate": {
+        "private_evidence": "hero-body-masks-v2/210012-native-body-only-candidate.png",
+        "sha256": "68041b92a3392fb9ead6ec0a41462d1e4a5bc68383074885844025eb5bac0cb4"
+      },
+      "mask": {
+        "private_evidence": "hero-body-masks-v2/210012-body-mask-union.png",
+        "sha256": "7a200db682fa0e1dad6ac0e62d82dfbcd69d35fc1345efb819aaccc1917935ad"
+      },
+      "lower_mips_scope": "Complete mip chain regenerated as RGBA32; lower mips are not claimed byte-identical to old compressed texels.",
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        512,
+        256
+      ],
+      "selected_pixels": 20975,
+      "changed_rgba_pixels": 20883,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "833d874c4f78c5482e3fd5f56465b61b9f5907b57bffed991198b28177c6d1db",
+      "outside_mask_pixels": 110097,
+      "fully_transparent_rgba_exact": false,
+      "selected_alpha0_rgb_changed_pixels": 851,
+      "original_alpha_sha256": "153ae3d62cd384546e0fcda522b8184711a5de3ecab69d411df706a7222de952"
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/46ca6e5039f85fd6a741b74014932b1e/210014.asset",
+      "before_sha256": "45488798c83dc658cca8962fae1f9384ef9d3d03ea2821deb136d21a57c62f81",
+      "after_sha256": "8fe41fbc3617cb72ddaa7a3cb85629aa3cbe5df90d6e231cc4848e2caea3596a",
+      "meta_original_exact": true,
+      "meta_sha256": "9742484b4103c6757f0f87c7b74cb7d6e1da51ff8ab6ce5c18e71d59612fa20a",
+      "texture_file_id": 4,
+      "serialized_object_count": 681,
+      "other_serialized_objects_byte_identical": 680,
+      "unchanged_object_inventory_sha256": "81c815973f307c2f3872ce50e1dd27aa2409a967cb2bcfd06b403f9cc3e0da75",
+      "all_object_identities_and_yaml_header_preserved": true,
+      "protected_texture_fields_original_exact": true,
+      "only_changed_texture_fields": [
+        "m_CompleteImageSize",
+        "m_TextureFormat",
+        "image data",
+        "_typelessdata"
+      ],
+      "original_texture": {
+        "width": 512,
+        "height": 256,
+        "format": 12,
+        "mip_count": 10,
+        "payload_bytes": 174800,
+        "payload_sha256": "64d89ce9515e194acb34bbdae44ceccbf838535fd66afc3187c48e273fb681a8"
+      },
+      "final_texture": {
+        "width": 512,
+        "height": 256,
+        "format": 4,
+        "mip_count": 10,
+        "payload_bytes": 699052,
+        "payload_sha256": "e5c4a4094c6c00eaaa14a6fb96d5384d8f00dc7320a621ebe9f8591719560644"
+      },
+      "level0_approved_candidate": {
+        "private_evidence": "hero-body-masks-v1/210014-native-body-only-candidate.png",
+        "sha256": "fe9b5becc48e23f1e08bd35e8b9bb12963ff312c319e6e86ca9ac3fdfccc3265"
+      },
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210014-body-mask.png",
+        "sha256": "3c239c4229608bbd08d6c43e68952c77d16590e13eb464406816867dc13fcc67"
+      },
+      "lower_mips_scope": "Complete mip chain regenerated as RGBA32; lower mips are not claimed byte-identical to old compressed texels.",
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        512,
+        256
+      ],
+      "selected_pixels": 21140,
+      "changed_rgba_pixels": 21082,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "0d4a3b9fd1c97248b04866c17b48f4bb29f05618fe8746b0ee9ce0e17361cd78",
+      "outside_mask_pixels": 109932,
+      "fully_transparent_rgba_exact": false,
+      "selected_alpha0_rgb_changed_pixels": 442,
+      "original_alpha_sha256": "564bcca6e87f2a45542618e9872a021597106569d2670a79ed1560b79449da21"
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/7b14a4a1f488594093227693f5734ad6/210016.asset",
+      "before_sha256": "3b90e43f3df27bc2b6489834d0c41843dd3637b14dc4311d0979f8dcf57ccdd7",
+      "after_sha256": "57c7f3bd6ce05e495fbe0baeb79ea443337811d2e7b9db64670928c14669a48e",
+      "meta_original_exact": true,
+      "meta_sha256": "20c5062989e6841863dc5ac0f3c2d726d24536da0097f5f4c481dbfcbd95c8b7",
+      "texture_file_id": 4,
+      "serialized_object_count": 609,
+      "other_serialized_objects_byte_identical": 608,
+      "unchanged_object_inventory_sha256": "d409086aa6d839c4bddfa39a40e5829f27c87e65b83f8c556c9688892167e25a",
+      "all_object_identities_and_yaml_header_preserved": true,
+      "protected_texture_fields_original_exact": true,
+      "only_changed_texture_fields": [
+        "m_CompleteImageSize",
+        "m_TextureFormat",
+        "image data",
+        "_typelessdata"
+      ],
+      "original_texture": {
+        "width": 512,
+        "height": 256,
+        "format": 12,
+        "mip_count": 10,
+        "payload_bytes": 174800,
+        "payload_sha256": "aeb2ccf9fd22c0da0cb166e1611016bf7a67c051189eba8839f7279c3dab2cb9"
+      },
+      "final_texture": {
+        "width": 512,
+        "height": 256,
+        "format": 4,
+        "mip_count": 10,
+        "payload_bytes": 699052,
+        "payload_sha256": "57e1226769ebb58aa1f64b4b779e0674ad6884e4b38bff8f7b25711a2d755a60"
+      },
+      "level0_approved_candidate": {
+        "private_evidence": "hero-body-masks-v1/210016-native-body-only-candidate.png",
+        "sha256": "9634b08b8da6bd824d60b2fb6a00cc1df2124ba12aaaca887b2adc6d2c350c79"
+      },
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210016-body-mask.png",
+        "sha256": "7a89cd6380dd7ef88cfdd69d8434b577183c6cb2fb3b1b328ba41270ad7f9304"
+      },
+      "lower_mips_scope": "Complete mip chain regenerated as RGBA32; lower mips are not claimed byte-identical to old compressed texels.",
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        512,
+        256
+      ],
+      "selected_pixels": 21203,
+      "changed_rgba_pixels": 21195,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "ef114bb82bffafd387632f2615a08becaf50e05d2da2b3c2e9b868c84f942f37",
+      "outside_mask_pixels": 109869,
+      "fully_transparent_rgba_exact": false,
+      "selected_alpha0_rgb_changed_pixels": 72,
+      "original_alpha_sha256": "07a1b4540374fc4a87771fed050a3de8a86a9e287ea645cabbce342a0091d7ef"
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/9d25cd3cf4465164b786ee0a239ebfee/230013.asset",
+      "before_sha256": "9554f2eb935817c559114c50104140705f21eaeb4aa274da5acba4bac72c3436",
+      "after_sha256": "6159b2f293c25f0208b2ed0dc7df0da8429784ce906cf0d215638fcccfc9ea79",
+      "meta_original_exact": true,
+      "meta_sha256": "fd6c4e5767182a4d62c1107fbb82c7bba2c26957314bc1f3109aae42b9e650a9",
+      "texture_file_id": 4,
+      "serialized_object_count": 475,
+      "other_serialized_objects_byte_identical": 474,
+      "unchanged_object_inventory_sha256": "28e58b4db952256f9fa8b264e57dd226b1087685f838df7c173072505a4f7105",
+      "all_object_identities_and_yaml_header_preserved": true,
+      "protected_texture_fields_original_exact": true,
+      "only_changed_texture_fields": [
+        "m_CompleteImageSize",
+        "m_TextureFormat",
+        "image data",
+        "_typelessdata"
+      ],
+      "original_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 12,
+        "mip_count": 9,
+        "payload_bytes": 87408,
+        "payload_sha256": "abb50ba80b2070e43cff796a3f60d51128e991d6f6c98442b7cab20a165b120b"
+      },
+      "final_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 4,
+        "mip_count": 9,
+        "payload_bytes": 349524,
+        "payload_sha256": "ebb315bee06a014faa9eb2329530821c1babda2e16781f04ef65712b7c03e664"
+      },
+      "level0_approved_candidate": {
+        "private_evidence": "unit-body-masks-v3/230013-native-body-only-candidate.png",
+        "sha256": "f9f2f44479ca53107dc8f88fde1392daaa305c10d0d2aff1b93bfdbaa5a22bc9"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230013-native-body-mask.png",
+        "sha256": "1e5dae1898ac16b9c222c0fa8a33721cdc91b3cb3a6dbcfb9795e4f696e5731c"
+      },
+      "lower_mips_scope": "Complete mip chain regenerated as RGBA32; lower mips are not claimed byte-identical to old compressed texels.",
+      "semantic_scope": "Accepted shared hand/ankle UV strip intentionally adds formal gloves and boots; no original hand-color claim. Shapes, alpha and unselected pixels preserved.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 36517,
+      "changed_rgba_pixels": 27828,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "ee1c2f18c64f59205d2a5daef42bed48fcbd40ffcc4e8e1862b0213c0cf188a6",
+      "outside_mask_pixels": 29019,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "e58dbc5c8f49090123c7eabca434cbe486f6488a02d876272d72dbb5415ea430"
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/871c73e535e3599e9fd8e0d6a77e4707/230015.asset",
+      "before_sha256": "4cabdf2aa65bcb105f285405c1ae555a1058059509afbcbea01876151f715532",
+      "after_sha256": "6b2f0e0b21802fa92f8bd82c7e4930fd6cf5dae5687509431a62253e24cbed32",
+      "meta_original_exact": true,
+      "meta_sha256": "4d6ee1158c68d02da181dddbb8d93a90c4292467fe1824845dd7d581a06c3986",
+      "texture_file_id": 4,
+      "serialized_object_count": 487,
+      "other_serialized_objects_byte_identical": 486,
+      "unchanged_object_inventory_sha256": "98b32a3b7204dbda5ae21668dc846db7f2fc1fead8d0a0da8b1b0f040ebef4e7",
+      "all_object_identities_and_yaml_header_preserved": true,
+      "protected_texture_fields_original_exact": true,
+      "only_changed_texture_fields": [
+        "m_CompleteImageSize",
+        "m_TextureFormat",
+        "image data",
+        "_typelessdata"
+      ],
+      "original_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 12,
+        "mip_count": 9,
+        "payload_bytes": 87408,
+        "payload_sha256": "0ec33ad339429f884650cd1817d359b387cfef8032064e5ef69d40f69aa3740c"
+      },
+      "final_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 4,
+        "mip_count": 9,
+        "payload_bytes": 349524,
+        "payload_sha256": "7915773cb0ec5c13dcd7a6b3eddc9d495fc443f9701908e29bda270ff59bfeed"
+      },
+      "level0_approved_candidate": {
+        "private_evidence": "unit-body-masks-v1/230015-native-body-only-candidate.png",
+        "sha256": "be9e254fac42ae8afa2063dfaadf865bc0651872823f6b022ccdab570c436b53"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230015-native-body-mask.png",
+        "sha256": "fc38a93599afabb1c44d1e8d9e939ec708ed9cfd2b6c15c65009989dbdabeea0"
+      },
+      "lower_mips_scope": "Complete mip chain regenerated as RGBA32; lower mips are not claimed byte-identical to old compressed texels.",
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 5132,
+      "changed_rgba_pixels": 5128,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "e354c1d747ec0ceacf79d18bcc730f315f6a007661b598a19152e0c1faa287b0",
+      "outside_mask_pixels": 60404,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "e49d98f2e65c17348c2ac0c85866b35850ccdc9e6cade626b3065219a290bcef"
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/5be28f92eb4d529c8c417a65b5cf6c7c/230016.asset",
+      "before_sha256": "5216206470e4f8eae75c79ae36a7d7c1fcf2cd2b41d95c75e34b416d819463a3",
+      "after_sha256": "0a44d96a9dcc8092feced4ed700dee1673c38c013bf513453a8df92833e37cbd",
+      "meta_original_exact": true,
+      "meta_sha256": "60f35c7c90a3919b511694e73741b20b86033bc52c613f9259518e37e1f85ed3",
+      "texture_file_id": 4,
+      "serialized_object_count": 851,
+      "other_serialized_objects_byte_identical": 850,
+      "unchanged_object_inventory_sha256": "c44efbb83a5794d7a6e6c14de0ebb775ee239f1cb7ea52d0d250b39b4fa93e7a",
+      "all_object_identities_and_yaml_header_preserved": true,
+      "protected_texture_fields_original_exact": true,
+      "only_changed_texture_fields": [
+        "m_CompleteImageSize",
+        "m_TextureFormat",
+        "image data",
+        "_typelessdata"
+      ],
+      "original_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 12,
+        "mip_count": 9,
+        "payload_bytes": 87408,
+        "payload_sha256": "5659a0b184eff517e65bbe27d4ee19e43775db9dae49e9177411b9083ae5e6e5"
+      },
+      "final_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 4,
+        "mip_count": 9,
+        "payload_bytes": 349524,
+        "payload_sha256": "1bc9a65987c90889594e22e53e42ccd0a7736c64ceb849dd223ffd58923651fd"
+      },
+      "level0_approved_candidate": {
+        "private_evidence": "unit-body-masks-v1/230016-native-body-only-candidate.png",
+        "sha256": "5d0a5581793e16b611fb7e7795e9ff6a82405f92e0b63347c86966f9354aa19b"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230016-native-body-mask.png",
+        "sha256": "2cc61ed490af28fa9e1e551e8d08ef04f5776c0425c42f918432e3a2b94ec628"
+      },
+      "lower_mips_scope": "Complete mip chain regenerated as RGBA32; lower mips are not claimed byte-identical to old compressed texels.",
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 3098,
+      "changed_rgba_pixels": 3098,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "a8c4e049082411bb8fd834884f287c0db53bcbb2ac8c26f0f40337dbc399a280",
+      "outside_mask_pixels": 62438,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "9270fdfd57c68449fffdf7f28333b0acd196165932bea06bb7d4161cb79f7a35"
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/2bd05329748a53bfa998c5539d023ae6/230037.asset",
+      "before_sha256": "0e6f5a7efefa395b55071077b14f15273699740d90897aaefa91cef6ccf34d0f",
+      "after_sha256": "42989046faef63ac43fd705dd30e5be8f629b7a3dcb9788f27159f48a4953549",
+      "meta_original_exact": true,
+      "meta_sha256": "b39a15e2164c79396fdc3ed740d8de69b159f3f761936cc6d3b5d5f88e2ed137",
+      "texture_file_id": 4,
+      "serialized_object_count": 851,
+      "other_serialized_objects_byte_identical": 850,
+      "unchanged_object_inventory_sha256": "398a6e4988a03f7ed46eaa22ec94a424ba883051e1999e0b07f0cd565775cdcf",
+      "all_object_identities_and_yaml_header_preserved": true,
+      "protected_texture_fields_original_exact": true,
+      "only_changed_texture_fields": [
+        "m_CompleteImageSize",
+        "m_TextureFormat",
+        "image data",
+        "_typelessdata"
+      ],
+      "original_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 12,
+        "mip_count": 9,
+        "payload_bytes": 87408,
+        "payload_sha256": "514d392d54d33e056c61cbe4fe1b55e62c6cac9b7f872c626fcce2332e9d850e"
+      },
+      "final_texture": {
+        "width": 256,
+        "height": 256,
+        "format": 4,
+        "mip_count": 9,
+        "payload_bytes": 349524,
+        "payload_sha256": "67f2a637e0c375233545468b4722d6771807142f5209632d5c9d008c9c1656a1"
+      },
+      "level0_approved_candidate": {
+        "private_evidence": "unit-body-masks-v3/230037-native-body-only-candidate.png",
+        "sha256": "1e1a954bd838c906598cfebbead60b10f701ed308ee596c4bd4d367c74f42df8"
+      },
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230037-native-combined-mask.png",
+        "sha256": "4d0e72570268bd58776227c61c3749d6b52070371c65039e6103d6398b784ea7"
+      },
+      "lower_mips_scope": "Complete mip chain regenerated as RGBA32; lower mips are not claimed byte-identical to old compressed texels.",
+      "semantic_scope": "Accepted green sleeves/torso/thigh cloth; small neck/collarbone triangles intentionally retained as a formal boatneck. Harpy arm reuses its generated cloth swatch.",
+      "dimensions": [
+        256,
+        256
+      ],
+      "selected_pixels": 14036,
+      "changed_rgba_pixels": 14034,
+      "all_original_alpha_exact": true,
+      "outside_mask_rgba_exact": true,
+      "outside_mask_rgba_sha256": "63922d7677d7b612d5b95ca4ece384a1cb260032e35e6bb2f05c129acdff17dd",
+      "outside_mask_pixels": 51500,
+      "fully_transparent_rgba_exact": true,
+      "selected_alpha0_rgb_changed_pixels": 0,
+      "original_alpha_sha256": "302b7f26df310d0d5208614b43ec552550027e1a5a570341c46bb33ccf5e2cf0"
+    }
+  ],
+  "unchanged_atlas_bindings": [
+    {
+      "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.prefab",
+      "sha256": "3db54702a3cf76f1df2e5dbba8e78ea80800d4adbabc3a74991674cf7df4f7e0",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.prefab.meta",
+      "sha256": "53a5e59725898cb3829fd632f990e07afb64371a0908fb966ca37e4d7e2fb20c",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.mat",
+      "sha256": "5ae03742c736aa7ccef44a05aad0a6e425c2103ebe58085b254d77e7a551f54f",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.mat.meta",
+      "sha256": "e67376d95c6fdddba59d6be00137299adc25df0b288449b3ef30f9ccbd0bc817",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/army/Army.prefab",
+      "sha256": "71e1142c77dda957d60ac51f32803861ba0c387a9a529ad29b44b52265b7b683",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/army/Army.prefab.meta",
+      "sha256": "af5ec43faea8f8c3428ee08fd887e3daba45cdca40eaf1ba5d30cc359b206840",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/army/Army.mat",
+      "sha256": "4990dc8702c7ab19050568bec6a990673568b53dc469479cbe50e69670cbec7f",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/army/Army.mat.meta",
+      "sha256": "d2d9bdd15362007a15e657eafbb36deb934dfaa78830eb9a1d4caa707572903f",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/hero/hero.prefab",
+      "sha256": "159f6c748554939275ced400c14b006a2285f77d683ea7e44b6989c534c9526a",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/hero/hero.prefab.meta",
+      "sha256": "c3fd5e9a7dc3c0a1b1d3aa7095a347c94d7fbb9ac4fc3d9bc90694b9bb09edf5",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/hero/hero.mat",
+      "sha256": "4e6824da537c535264495a5f6c152720c6cec0bfd1a38b9f00ee9e435f0c9828",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/hero/hero.mat.meta",
+      "sha256": "3791520eaaaa62b36c533cdf2552cd0744c911afe362472e88c2575cf4a0d487",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/tavern/tavern.prefab",
+      "sha256": "bde7f661f87aa0d5c346762859e93611a6f86e2c9ab7da59c0dc03750ecef78e",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/tavern/tavern.prefab.meta",
+      "sha256": "5052837c7d6b623671723e1d03111ea7807e60ac00c8236ec448304420336a8b",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/tavern/tavern.mat",
+      "sha256": "a09b25bd197600df7d5253bfb7df7ccb8a5c77d8d38f24af9455e3a24f2162b0",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/tavern/tavern.mat.meta",
+      "sha256": "5228cc83fe9ae8fab9be6407414d8d7ef697d61f2b1c5343fb2c4e5e0935f841",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.prefab",
+      "sha256": "f80fd20e43dd36508fe4feca3eae596b3015554734d0e24b08f471b5d93d92d9",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.prefab.meta",
+      "sha256": "8bea86e6ceba92b69efe8b5dafdc21631bec494021ee35f7d6069e890198c720",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.mat",
+      "sha256": "fe1179fd9e5304ccf9c1da045dddc016e074be083a8bf665238a4a90a285ace2",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.mat.meta",
+      "sha256": "610ce5295910636e0677f48a3661e23751afd17bff72b1ecf49e384531d17724",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.prefab",
+      "sha256": "f2edcde643570179a4df9ada91ce1de66bcdda045a538e5fe718508cbb62251c",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.prefab.meta",
+      "sha256": "04f27841bc25c38b2654123b1bdf42bdfe6e4f25c421bf49a920cdc91fbbf5b8",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.mat",
+      "sha256": "6b6af0b90f4a62eae9792f17a222e15432f0f3babfdd7863e5cd3de690d50e9b",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.mat.meta",
+      "sha256": "53b5ae01213c112f5978669887dc38d6d9274121e46480daa24dcaf4591f1dac",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.prefab",
+      "sha256": "f86ac9748ea8bbc0e2cc4d7748ea999f0cdfec040f98342708089ac0ce0d96eb",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.prefab.meta",
+      "sha256": "335c704f8b5de676855554af08fcf222e335fb264da74c9f084069b2d72adb6b",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.mat",
+      "sha256": "6819c74e34e46c6200be455130980bdb3468d6345612d300e4c6d952e9e19b1f",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.mat.meta",
+      "sha256": "92a89e2bc1983a83f6e2f9907d1dfb23a573a34ff623a4bb5101d65fd67daf1b",
+      "original_exact": true
+    }
+  ],
+  "other_modified_existing_asset_paths": [],
+  "excluded_source_checks": [
+    {
+      "asset": "Assets/Textures/Act_tex/210010.tga",
+      "sha256": "a07d4fed517a10d1f885fdb33943f8a105eb4ee879b1c41532285256665b8f38",
+      "original_exact": true
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/2100010.tga",
+      "sha256": "ab4c20b4ceb21a44f107c9a4ab682ae2f5ebc8e3abfa8b49b9054d233eb6f87f",
+      "original_exact": true
+    }
+  ],
+  "excluded_male229008_army_region_original_exact": {
+    "rectangle_xywh": [
+      0,
+      1856,
+      165,
+      192
+    ],
+    "rgba_sha256": "1011f408f734c5f9e6e7e656a90f3a7a80d7174f45474693cd9ddd9fe43cda43",
+    "passed": true
+  },
+  "global_alpha_scope": "Original alpha identity applies to all 3 PvE, 8 TGA and 7 native level0 textures. The13generated UI illustrations may intentionally change silhouette/alpha inside their full replacement image or declared atlas rectangles.",
+  "limits": [
+    "Source-level structural/pixel audit only; no final import/render, bundle, Windows player or live gameplay acceptance claim.",
+    "Native Texture2D 4 changes DXT5 to RGBA32 and regenerates the full mip chain; lower mips and runtime texture memory are intentionally different.",
+    "Scout 230013 gloves/boots and Harpy 230037 boatneck are explicit accepted wardrobe exceptions; no blanket original-skin-hand-color or high-neck claim.",
+    "Tavern source is retained under Resources; gameplay exposure is not proven by a dedicated migration bundle.",
+    "230049 is a retained ordinary FBX/material/TGA route without a registered canonical Role/config route.",
+    "No Android or Linux target build/acceptance claim.",
+    "The 3 hero body masks also change hidden RGB in selected fully transparent texels: TGA counts 883/504/87 and native level0 counts 851/442/72 for 210012/14/16. Every alpha sample and every unselected RGBA sample remain exact; no fully-transparent-RGB identity claim is made for those selected texels."
+  ],
+  "all31_final_file_hashes_match_owner_freeze_records": true
+}

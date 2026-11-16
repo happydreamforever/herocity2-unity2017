@@ -120,7 +120,7 @@ def main():
   targets={tuple(r['target'] for r in v['regions']) for v in values}
   if len(targets)==1:
    v=dict(values[0]);v['atlas']='*';wildcard.append(v)
- report={'scope':'Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. Original raster files are unchanged.','sprite_rows':sum('sprite'in x for x in rows),'texture_rows':sum('texture'in x for x in rows),'translated_regions':sum(len(x['regions']) for x in rows),'fallback_sprite_rows':len(wildcard),'additional_animation_frames':animation_rows,'manual_reviewed_sprites':len(reviewed),'ocr_corrections':corrected,'excluded_nontext':excluded,'missing_translations':missing,'passed':not missing}
+ report={'scope':'Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. This generator does not alter source artwork. Wardrobe source changes are tracked separately with protected text-region checks.','sprite_rows':sum('sprite'in x for x in rows),'texture_rows':sum('texture'in x for x in rows),'translated_regions':sum(len(x['regions']) for x in rows),'fallback_sprite_rows':len(wildcard),'additional_animation_frames':animation_rows,'manual_reviewed_sprites':len(reviewed),'ocr_corrections':corrected,'excluded_nontext':excluded,'missing_translations':missing,'passed':not missing}
  (ROOT/'Localization/en/ui-assets-review.json').write_text(json.dumps(report,ensure_ascii=True,indent=2)+'\n')
  if missing:
   print(json.dumps({'missing':missing},ensure_ascii=True,indent=2));raise SystemExit(1)

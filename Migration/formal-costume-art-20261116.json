@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "status": "SOURCE_PROVENANCE_COMPLETE_RUNTIME_ACCEPTANCE_SEPARATE",
+  "date": "2026-11-16",
+  "base_commit": "8a3b39822789c70ca1015b45a052490ea66aaada",
+  "scope": "Formal conservative female artwork source update;31 existing art files, with stable original GUIDs/references/UVs/sprite geometry and original retained PvE gait.",
+  "generation_mode": "Built-in image_gen.imagegen; FFmpeg mechanical normalization, rectangle replacement and masked cloth compositing",
+  "prompt_record": "Migration/formal-costume-prompts-20261116.json",
+  "source_audit": "Verification/formal-costume-source-audit-20261116.json",
+  "ui_verification": "Verification/formal-costume-ui-20261116.json",
+  "private_evidence_root": "/home/dev/codes/coh/migration-runtime/formal-costumes-20261116",
+  "counts": {
+    "art_files": 31,
+    "ui_source_files": 13,
+    "pve_walking_atlases": 3,
+    "hero_tgas": 3,
+    "unit_tgas": 4,
+    "retained_unregistered_unit_tga": 1,
+    "native_model_graphs": 7,
+    "accepted_generation_prompts": 21,
+    "retained_pve_frames": 120
+  },
+  "assets": [
+    {
+      "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.png",
+      "kind": "ui_source",
+      "sha256": "cb4bdd20c2f7a4ac2d74fd1f0b1731d3555c146446e08bf799e51151cba2043a",
+      "generation_ids": [
+        "ui.guide"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        1024,
+        512
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+      "kind": "ui_source",
+      "sha256": "71d73b48a06bc7128cde3451a403f85bc431e19f46d040823382b290b5805baa",
+      "generation_ids": [
+        "ui.unit230013",
+        "ui.unit230015",
+        "ui.unit230016",
+        "ui.unit230037",
+        "ui.unit229004"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        1024,
+        2048
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/hero/hero.png",
+      "kind": "ui_source",
+      "sha256": "07261b7294aa281433a8f4fb0b524d649ca094adc9c8c1e6c444a89052f394fe",
+      "generation_ids": [
+        "ui.first",
+        "ui.elf",
+        "ui.undead",
+        "ui.orc"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+      "kind": "ui_source",
+      "sha256": "5e98be7870ff0fb123af9644308f97cb37cf45e1c4efbd34311301f620126109",
+      "generation_ids": [
+        "ui.elf",
+        "ui.undead",
+        "ui.orc",
+        "ui.extraelf",
+        "ui.tavernhuman"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_humannv_00.png",
+      "kind": "ui_source",
+      "sha256": "803619e28336da8c9b78d94deedafb6637e0bc50e0f2aaac1fa6ed17ea53aa3c",
+      "generation_ids": [
+        "ui.first"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        350,
+        320
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_numennv_00.png",
+      "kind": "ui_source",
+      "sha256": "caa6e1622d5a2d93980b60f870b7b5e76d8748c292f5960a7865bdd132f9f930",
+      "generation_ids": [
+        "ui.elf"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        350,
+        320
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_numennv_01.png",
+      "kind": "ui_source",
+      "sha256": "a2fdb9d3d782ffce4090fd804fb12bb558ec545b7640e8a82ea8176afc0795ce",
+      "generation_ids": [
+        "ui.extraelf"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        350,
+        320
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_orcnv_00.png",
+      "kind": "ui_source",
+      "sha256": "35e63955168504826633d2f4bee6e17c6f883afd78d0fa22bdd2bd91ba8e3352",
+      "generation_ids": [
+        "ui.orc"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        350,
+        320
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_undeadnv_00.png",
+      "kind": "ui_source",
+      "sha256": "ed4a3c63fcc238d70471101d426873018a066cfa8a81118cbf2dd50da59886fb",
+      "generation_ids": [
+        "ui.undead"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        350,
+        320
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_jinglingnv_29.PNG",
+      "kind": "ui_source",
+      "sha256": "ef5bfe440c73005b17b067af787cd934eb858c1a77c0ca5cbc986d664462bbf0",
+      "generation_ids": [
+        "ui.elf"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        804,
+        640
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_renwu_nv_17.png",
+      "kind": "ui_source",
+      "sha256": "cb43aae9568af13789d19d5d0849c45f100704d67ee77b90d33a5d3c16761275",
+      "generation_ids": [
+        "ui.first"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        804,
+        640
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_shourennv_32.PNG",
+      "kind": "ui_source",
+      "sha256": "fb529d753ddf3250dc56ea32e7208405b06dd8591c4acaf6c2afac045e2a8dfc",
+      "generation_ids": [
+        "ui.orc"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        804,
+        640
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_wanglingnv_34.PNG",
+      "kind": "ui_source",
+      "sha256": "68262bceeb677455d34b9c8b9a18a36f7bc8558866472aa2871833ee6de25abe",
+      "generation_ids": [
+        "ui.undead"
+      ],
+      "operation": "FFmpeg normalize/crop/scale/pad and exact rectangle replacement where atlased",
+      "dimensions": [
+        804,
+        640
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.png",
+      "kind": "pve_retained_frames",
+      "sha256": "43e36db4b4702aa6736f58091bce159178cdcf945dc5663cf7aee5d5c98e7a50",
+      "generation_ids": [
+        "hero_uv.210012"
+      ],
+      "operation": "Original 40 frames retained; FFmpeg garment palette/luminance fill under accepted rider mask; no gait resynthesis",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mask": {
+        "private_evidence": "pve-rider-masks/candidates-v5/210012/effective-mask.png",
+        "sha256": "ab06c1499c08591ed8a78cb4e2418937d7152e4bcfae0a6afc4f026c6ba229fe"
+      }
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.png",
+      "kind": "pve_retained_frames",
+      "sha256": "c8fc413a1e1819a8a788148ba28afbc82d4dc87d1792f7cc22d14a38cd119aa7",
+      "generation_ids": [
+        "hero_uv.210014"
+      ],
+      "operation": "Original 40 frames retained; FFmpeg garment palette/luminance fill under accepted rider mask; no gait resynthesis",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mask": {
+        "private_evidence": "pve-rider-masks/candidates-v5/210014/effective-mask.png",
+        "sha256": "50bace6d77cd861ed02b168298e8e760a850f2ed4d9f1d96633658f22226088b"
+      }
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.png",
+      "kind": "pve_retained_frames",
+      "sha256": "ed88232c2576fd86086651353229ac9d86d719ea2ec23dae97d56f375d20caeb",
+      "generation_ids": [
+        "hero_uv.210016"
+      ],
+      "operation": "Original 40 frames retained; FFmpeg garment palette/luminance fill under accepted rider mask; no gait resynthesis",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mask": {
+        "private_evidence": "pve-rider-masks/candidates-v5/210016/effective-mask.png",
+        "sha256": "f7cfb48146fe8e8249ccd3c6fc00a6962ded1df2ce2df775e5f257bafdd4302d"
+      }
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/210012.tga",
+      "kind": "hero_tga",
+      "sha256": "12ade569201053de5f47d432c241a88ce608f13957022e4dc217db31dacbd1a9",
+      "generation_ids": [
+        "hero_uv.210012",
+        "hero_uv.210012_arm_band"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        512,
+        256
+      ],
+      "mask": {
+        "private_evidence": "hero-body-masks-v2/210012-body-mask-union.png",
+        "sha256": "7a200db682fa0e1dad6ac0e62d82dfbcd69d35fc1345efb819aaccc1917935ad"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/769716428b165fe5991169fc993caa71/210012.asset",
+      "kind": "native_model_graph",
+      "sha256": "4be3a797ac9d50a77021f73fa3f309b516d182d446fcaf714b5f1f5c4440d082",
+      "generation_ids": [
+        "hero_uv.210012",
+        "hero_uv.210012_arm_band"
+      ],
+      "operation": "Existing Texture2D 4 payload/format/size fields only; all other serialized objects and texture fields original-exact",
+      "dimensions": [
+        512,
+        256
+      ],
+      "mask": {
+        "private_evidence": "hero-body-masks-v2/210012-body-mask-union.png",
+        "sha256": "7a200db682fa0e1dad6ac0e62d82dfbcd69d35fc1345efb819aaccc1917935ad"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/210014.tga",
+      "kind": "hero_tga",
+      "sha256": "aa392acbf6e3d76d40436c551fb5a9516c6d3881eb5506995cc5bc9539ecbd79",
+      "generation_ids": [
+        "hero_uv.210014"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        512,
+        256
+      ],
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210014-body-mask.png",
+        "sha256": "3c239c4229608bbd08d6c43e68952c77d16590e13eb464406816867dc13fcc67"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/46ca6e5039f85fd6a741b74014932b1e/210014.asset",
+      "kind": "native_model_graph",
+      "sha256": "8fe41fbc3617cb72ddaa7a3cb85629aa3cbe5df90d6e231cc4848e2caea3596a",
+      "generation_ids": [
+        "hero_uv.210014"
+      ],
+      "operation": "Existing Texture2D 4 payload/format/size fields only; all other serialized objects and texture fields original-exact",
+      "dimensions": [
+        512,
+        256
+      ],
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210014-body-mask.png",
+        "sha256": "3c239c4229608bbd08d6c43e68952c77d16590e13eb464406816867dc13fcc67"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/210016.tga",
+      "kind": "hero_tga",
+      "sha256": "ac6f70b13c4e06fc5db50aced2b68fded4da7c0986b1bffb3637d40c71847625",
+      "generation_ids": [
+        "hero_uv.210016"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        512,
+        256
+      ],
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210016-body-mask.png",
+        "sha256": "7a89cd6380dd7ef88cfdd69d8434b577183c6cb2fb3b1b328ba41270ad7f9304"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/7b14a4a1f488594093227693f5734ad6/210016.asset",
+      "kind": "native_model_graph",
+      "sha256": "57c7f3bd6ce05e495fbe0baeb79ea443337811d2e7b9db64670928c14669a48e",
+      "generation_ids": [
+        "hero_uv.210016"
+      ],
+      "operation": "Existing Texture2D 4 payload/format/size fields only; all other serialized objects and texture fields original-exact",
+      "dimensions": [
+        512,
+        256
+      ],
+      "mask": {
+        "private_evidence": "hero-body-masks-v1/210016-body-mask.png",
+        "sha256": "7a89cd6380dd7ef88cfdd69d8434b577183c6cb2fb3b1b328ba41270ad7f9304"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230013.tga",
+      "kind": "unit_tga",
+      "sha256": "bb851333fb0460b3021d61f992766092e05c1735a290820eac99e2c2d1a3dfcd",
+      "generation_ids": [
+        "unit_uv.230013"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230013-ordinary-body-mask.png",
+        "sha256": "a769bbb7c8f044a901afb1655039caba7568b0af9aef24910baff6facc9f69a7"
+      },
+      "semantic_scope": "Accepted shared hand/ankle UV strip intentionally adds formal gloves and boots; no original hand-color claim. Shapes, alpha and unselected pixels preserved."
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/9d25cd3cf4465164b786ee0a239ebfee/230013.asset",
+      "kind": "native_model_graph",
+      "sha256": "6159b2f293c25f0208b2ed0dc7df0da8429784ce906cf0d215638fcccfc9ea79",
+      "generation_ids": [
+        "unit_uv.230013"
+      ],
+      "operation": "Existing Texture2D 4 payload/format/size fields only; all other serialized objects and texture fields original-exact",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230013-native-body-mask.png",
+        "sha256": "1e5dae1898ac16b9c222c0fa8a33721cdc91b3cb3a6dbcfb9795e4f696e5731c"
+      },
+      "semantic_scope": "Accepted shared hand/ankle UV strip intentionally adds formal gloves and boots; no original hand-color claim. Shapes, alpha and unselected pixels preserved."
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230015.tga",
+      "kind": "unit_tga",
+      "sha256": "dffeefc70bf91b634ee1428e4673333bc0d07e5b33acd04c184fb7e333b84a7d",
+      "generation_ids": [
+        "unit_uv.230015"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230015-ordinary-body-mask.png",
+        "sha256": "655dcb28ed2a110be73987349dd4d511b9140c6526cdc967b66eec6eaf7527cf"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/871c73e535e3599e9fd8e0d6a77e4707/230015.asset",
+      "kind": "native_model_graph",
+      "sha256": "6b2f0e0b21802fa92f8bd82c7e4930fd6cf5dae5687509431a62253e24cbed32",
+      "generation_ids": [
+        "unit_uv.230015"
+      ],
+      "operation": "Existing Texture2D 4 payload/format/size fields only; all other serialized objects and texture fields original-exact",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230015-native-body-mask.png",
+        "sha256": "fc38a93599afabb1c44d1e8d9e939ec708ed9cfd2b6c15c65009989dbdabeea0"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230016.tga",
+      "kind": "unit_tga",
+      "sha256": "91de8c02b73b2a5d059731c634ec9fb1f74db8bf40f9f3775b95597a2f60d051",
+      "generation_ids": [
+        "unit_uv.230016"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230016-ordinary-body-mask.png",
+        "sha256": "b6fdc8ee54b29b0380ee5d6a777a684c0e451004427188c8b5fe97194aa5bcb9"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/5be28f92eb4d529c8c417a65b5cf6c7c/230016.asset",
+      "kind": "native_model_graph",
+      "sha256": "0a44d96a9dcc8092feced4ed700dee1673c38c013bf513453a8df92833e37cbd",
+      "generation_ids": [
+        "unit_uv.230016"
+      ],
+      "operation": "Existing Texture2D 4 payload/format/size fields only; all other serialized objects and texture fields original-exact",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v1/230016-native-body-mask.png",
+        "sha256": "2cc61ed490af28fa9e1e551e8d08ef04f5776c0425c42f918432e3a2b94ec628"
+      },
+      "semantic_scope": "Accepted body-only cloth RGB; face/hair/hand/weapon regions outside accepted mask remain original-exact."
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230037.tga",
+      "kind": "unit_tga",
+      "sha256": "6044392e32a80d182228670fa6aed27a5af7cf328347e1771ee719d2f01e03fc",
+      "generation_ids": [
+        "unit_uv.230037"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230037-ordinary-combined-mask.png",
+        "sha256": "c4320cae695f40673cc091b0abf4f9e477b9473c5386de1a33c374942d92dee2"
+      },
+      "semantic_scope": "Accepted green sleeves/torso/thigh cloth; small neck/collarbone triangles intentionally retained as a formal boatneck. Harpy arm reuses its generated cloth swatch."
+    },
+    {
+      "asset": "Assets/MigrationRecoveredComponents/2bd05329748a53bfa998c5539d023ae6/230037.asset",
+      "kind": "native_model_graph",
+      "sha256": "42989046faef63ac43fd705dd30e5be8f629b7a3dcb9788f27159f48a4953549",
+      "generation_ids": [
+        "unit_uv.230037"
+      ],
+      "operation": "Existing Texture2D 4 payload/format/size fields only; all other serialized objects and texture fields original-exact",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v3/230037-native-combined-mask.png",
+        "sha256": "4d0e72570268bd58776227c61c3749d6b52070371c65039e6103d6398b784ea7"
+      },
+      "semantic_scope": "Accepted green sleeves/torso/thigh cloth; small neck/collarbone triangles intentionally retained as a formal boatneck. Harpy arm reuses its generated cloth swatch."
+    },
+    {
+      "asset": "Assets/Textures/Act_tex/230049.tga",
+      "kind": "retained_unregistered_tga",
+      "sha256": "5ceb95ca47f1e742dacac08c0e389298edd2bf0b78abcf5ad0d0b8ab5b12dd04",
+      "generation_ids": [
+        "unit_uv.230049"
+      ],
+      "operation": "FFmpeg cloth composite under accepted route-specific original-alpha mask, encoded to TGA",
+      "dimensions": [
+        256,
+        256
+      ],
+      "mask": {
+        "private_evidence": "unit-body-masks-v7/230049-ordinary-body-mask.png",
+        "sha256": "766e5933cd41a4098cf44dd1fcd446d33a96601315a47a72fdd353eb3c3adac1"
+      },
+      "semantic_scope": "Retained ordinary TGA only. Parent approved complete modest costume; no registered canonical Role bundle route or animation acceptance claim."
+    }
+  ],
+  "accepted_private_evidence": [
+    {
+      "private_evidence": "ui-freeze.json",
+      "sha256": "b06dc5bc087ee5719a2fc9a86183e2b77cfe80f2cdc0a66332d63c242d40a4a0"
+    },
+    {
+      "private_evidence": "three-hero-costume-acceptance.json",
+      "sha256": "09b7b673edbae44c1461bea1b45b9934f46112fcc3d4ccfccaa821885aea0e5e"
+    },
+    {
+      "private_evidence": "unit-art-source-freeze.json",
+      "sha256": "1fac13b4be2a1c28d9bfba29b9ec38bf3228af2bb393d458bd339312885bea29"
+    },
+    {
+      "private_evidence": "unit-production-integration-v1/post-integration-proof.json",
+      "sha256": "89426c3bbea1e5d4166af77c4d1870cc0a8181e991a1fe5bb9e30358e068851e"
+    },
+    {
+      "private_evidence": "unit-production-integration-v3/post-integration-proof.json",
+      "sha256": "8d7baea2c7eb101620d43c57dc88ecde2953fe477c746361b4c49648e5ce9613"
+    },
+    {
+      "private_evidence": "unit-049-integration/integration-report-final.json",
+      "sha256": "3ddec6404baad352de3800da7cc05bf2023b98ee24e3047a0cb6e330c847563d"
+    },
+    {
+      "private_evidence": "pve-rider-masks/final-freeze.json",
+      "sha256": "5dec72dc174a3fc4d17ff2bf7a7d2f3675303b6aff9fbcc4a9af7fd0aeddfe68"
+    },
+    {
+      "private_evidence": "pve-rider-masks/candidates-v5/independent-review-final.json",
+      "sha256": "96e895855b27792e8bf48ce32e1b87e8abac15310bbdd8f4602ad117794859b7"
+    },
+    {
+      "private_evidence": "unit-body-masks-v3/mechanical-arm-patch-provenance.json",
+      "sha256": "1affbee9704667ac23ef9d1fb76789db918eaff8fb2d6b64d617394b300efdcd"
+    },
+    {
+      "private_evidence": "native-sync-tool-tests-final.json",
+      "sha256": "a4bb0e55069d61b90b92612bf4d6d9850251b69e56dd6581ce98ca731ecd0d1c"
+    }
+  ],
+  "structural_changes": "Existing native Texture2D 4 only: DXT5→RGBA32, payload/size fields, full regenerated mip chain. All mesh, rig, animation, material, shader, shadow-texture objects, file IDs and metas remain original-exact.",
+  "source_review_scope": "Accepted private four-angle canonical model previews and static all 120 PvE frame-pair review are provenance evidence. Prior 049 v6 candidate previews are superseded; no final 049 v7 native preview is claimed here. Final actual-source import/render, bundles, players and live UI checks are owned by separate acceptance records.",
+  "known_scope_limits": [
+    "Source-level structural/pixel audit only; no final import/render, bundle, Windows player or live gameplay acceptance claim.",
+    "Native Texture2D 4 changes DXT5 to RGBA32 and regenerates the full mip chain; lower mips and runtime texture memory are intentionally different.",
+    "Scout 230013 gloves/boots and Harpy 230037 boatneck are explicit accepted wardrobe exceptions; no blanket original-skin-hand-color or high-neck claim.",
+    "Tavern source is retained under Resources; gameplay exposure is not proven by a dedicated migration bundle.",
+    "230049 is a retained ordinary FBX/material/TGA route without a registered canonical Role/config route.",
+    "No Android or Linux target build/acceptance claim.",
+    "The 3 hero body masks also change hidden RGB in selected fully transparent texels: TGA counts 883/504/87 and native level0 counts 851/442/72 for 210012/14/16. Every alpha sample and every unselected RGBA sample remain exact; no fully-transparent-RGB identity claim is made for those selected texels."
+  ],
+  "runtime_acceptance": "PENDING_SEPARATE_ROOT_RECORDS",
+  "target_platform_claims": {
+    "Windows": "Pending separate final build/live records",
+    "Android": "NOT_CLAIMED",
+    "Linux_player": "NOT_CLAIMED"
+  },
+  "discarded_experiments": {
+    "whole_model_pve_rebake": "Not shipped; genuine retained walk clips absent for 210014/16, so original 2D frames are retained and edited only under rider garment masks. Experimental editor baker archived privately and removed from source.",
+    "unused_generations": [
+      "ui.unit229008",
+      "heroUV210010",
+      "rootAlternate230049"
+    ]
+  }
+}

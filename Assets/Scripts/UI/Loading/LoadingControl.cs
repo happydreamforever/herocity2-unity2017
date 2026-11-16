@@ -122,6 +122,11 @@ public class LoadingControl : MonoBehaviour {
             //System.IO.File.Open(assetPath, System.IO.FileMode.Open);
             assetLoadYet++;
             currentAssetSize += www.size;
+            // The entry references every root used below. Await Unity's asset
+            // request before reading those roots and closing their archive;
+            // one rendered frame after a synchronous LoadAsset can still race
+            // texture streaming on Unity 2017 (native issue 1181323).
+            yield return www.assetBundle.LoadAssetAsync<HeroCityBundleEntry>(BundleMainAssetShim.EntryName);
             //Debug.Log("____________________________________");
             switch (config.AssetType)//缓存各类资源包
             {

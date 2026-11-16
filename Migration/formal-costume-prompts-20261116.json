@@ -1,0 +1,715 @@
+{
+  "schema_version": 1,
+  "status": "ACCEPTED_PROMPTS_AND_FINAL_PROJECT_PATHS_RECORDED",
+  "date": "2026-11-16",
+  "generation_mode": "Built-in image_gen.imagegen; no CLI/API fallback",
+  "intent": "Conservative formal costumes for existing female game artwork",
+  "prompt_count": 21,
+  "counts": {
+    "ui_illustrations": 12,
+    "hero_uv_candidates": 3,
+    "elf_arm_band": 1,
+    "unit_uv_candidates": 5
+  },
+  "private_evidence_root": "/home/dev/codes/coh/migration-runtime/formal-costumes-20261116",
+  "prompts": [
+    {
+      "id": "ui.first",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: existing transparent fantasy game character creation illustration, edit target Image 1. Primary request: change ONLY this adult woman's clothing into a formal, conservative fantasy costume. Give her a high modest neckline, tailored long sleeves covering shoulders and arms, a continuous fitted but non-revealing purple and burgundy ceremonial tunic or coat covering the entire torso and midriff, and a full long skirt or closed trousers covering the upper legs with no slits exposing thighs. Retain ornate antique gold trim and her existing purple, burgundy and gold palette. Keep her exact face, brown hair, expression, anatomy, pose, hands, staff, accessories, composition, lighting, painterly game-art style, and position unchanged. Keep the full weapon intact. Preserve the original 804 by 640 canvas and the same crop at its lower edge; do not zoom, add borders, text, extra objects or redesign the face. Make only the clothing coverage changes. Background must be truly transparent with clean antialiased edges; no checkerboard or solid background.",
+      "generated_output": {
+        "file_name": "exec-e42910a2-3b18-4cb2-a2d8-ab5ff6934aa5.png",
+        "sha256": "80ed38a09c3be82fe0e8de6fe6bbe4048080a3f8b85183304d45673d602573a5",
+        "dimensions": [
+          1406,
+          1119
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Texture/hero_renwu_nv_17.png"
+        },
+        {
+          "asset": "Assets/Resources/UI/Texture/half_humannv_00.png"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/hero/hero.png",
+          "rectangle_xywh": [
+            258,
+            384,
+            128,
+            128
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "first"
+      }
+    },
+    {
+      "id": "ui.elf",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: transparent fantasy game character creation sprite. Edit target Image 1: the blonde adult elf archer. Change ONLY her clothing to a formal conservative elven costume: close the neckline to a modest high collar, continue the teal embroidered bodice over the entire abdomen, add fitted teal/brown closed trousers beneath a long modest split-free overskirt covering the thighs, and keep her white long-sleeved mantle and brown gloves. Retain teal, ivory, brown and gold palette with elegant ceremonial tailoring. Preserve her face, blonde hair, ears, tiara, expression, pose, hand positions, bow, arrows and book; retain the exact same composition and painterly game art. Do not recenter or zoom; retain the input canvas aspect ratio and original lower-edge crop. No exposed cleavage, belly or thighs, no extra objects, text or border. True transparent background, clean antialiased edges.",
+      "generated_output": {
+        "file_name": "exec-d52b33fe-c569-4f4c-a7da-895ba12abf8c.png",
+        "sha256": "19df447c6be03526f97a5220c758c1387358ec70039b403430c045f8ee05db2e",
+        "dimensions": [
+          1406,
+          1119
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Texture/hero_jinglingnv_29.PNG"
+        },
+        {
+          "asset": "Assets/Resources/UI/Texture/half_numennv_00.png"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/hero/hero.png",
+          "rectangle_xywh": [
+            258,
+            255,
+            128,
+            128
+          ]
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+          "rectangle_xywh": [
+            277,
+            363,
+            267,
+            330
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "elf"
+      }
+    },
+    {
+      "id": "ui.undead",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Edit target Image 1, the adult undead female warrior game illustration. Change only her clothing to formal conservative dark fantasy ceremonial armor: cover shoulders and upper arms with articulated dark steel sleeves, continue the black-blue cuirass over the whole abdomen, modest high collar with no cleavage, add an elegant closed long battle-coat over fully armored legs so neither hip nor thigh is bare. Retain skull pauldrons, blue gems, dark turquoise/steel/gold palette, tattered cape, luminous mint hair, crown, sword, skin tone, face, expression, pose, all hand and sword positions, original painterly art style. Keep original canvas aspect ratio 831:640, placement and lower crop, no recentering or zooming. Background truly transparent, no text or borders. Keep weapons and facial identity unchanged.",
+      "generated_output": {
+        "file_name": "exec-825b77b9-ec76-4f41-85c7-ea4131fecc98.png",
+        "sha256": "07e68f64411eea67da3daa0a70c3aa49669d161070bf11db80a7b4edfecbf9c2",
+        "dimensions": [
+          1429,
+          1101
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Texture/hero_wanglingnv_34.PNG"
+        },
+        {
+          "asset": "Assets/Resources/UI/Texture/half_undeadnv_00.png"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/hero/hero.png",
+          "rectangle_xywh": [
+            0,
+            255,
+            128,
+            128
+          ]
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+          "rectangle_xywh": [
+            545,
+            363,
+            267,
+            330
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "undead"
+      }
+    },
+    {
+      "id": "ui.orc",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: existing transparent fantasy game creation illustration. Edit target Image 1, the adult orc woman warrior. Change ONLY her clothes into formal conservative orc ceremonial military costume: a closed high-neck dark brown and bronze armored tunic covering the entire torso and midriff, long fitted sleeves beneath the existing pauldrons and bracers, and a long fully closed armored skirt or trousers with no bare thighs. Retain the rugged ornate bronze details and subdued brown, black and red palette. Preserve exact face, ponytail, orange war paint, expression, sword, shield, hand positions, pose, skull shoulder armor, composition, original lower-edge crop and painted game art style. No exposed cleavage or abdomen, no extra objects, text or borders. Keep original canvas aspect ratio 676:640 and do not recenter or zoom. Real transparent background with clean alpha edges.",
+      "generated_output": {
+        "file_name": "exec-cbc3f630-84c5-4ca4-b893-eeb49bd95e46.png",
+        "sha256": "72685a92b7d9ad7246b8ab7c67e1d422359576487f31640842c70852a0b45e9a",
+        "dimensions": [
+          1406,
+          1119
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Texture/hero_shourennv_32.PNG"
+        },
+        {
+          "asset": "Assets/Resources/UI/Texture/half_orcnv_00.png"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/hero/hero.png",
+          "rectangle_xywh": [
+            0,
+            384,
+            128,
+            128
+          ]
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+          "rectangle_xywh": [
+            277,
+            694,
+            267,
+            330
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "orc"
+      }
+    },
+    {
+      "id": "ui.guide",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: cropped transparent fantasy tutorial guide sprite. Edit target Image 1. Change ONLY this adult elf woman's clothing into a formal conservative ceremonial gown in the SAME purple, burgundy and antique gold palette. Her high-collared embroidered bodice must fully cover chest, shoulders and abdomen; add matching long sleeves and a closed long skirt below the belt with no exposed thighs or side openings. Keep elegant gold filigree and her necklace. Keep exactly the same face, burgundy hair, ears, expression, pose with raised palm, hands, proportions, painterly game style, light and composition. Preserve same 387:405 canvas aspect ratio and lower-edge crop, no recentering or zoom. Output true transparency outside her silhouette, no colored rectangle artifacts, background, text, borders or extra objects.",
+      "generated_output": {
+        "file_name": "exec-8934b311-5dcc-4c8f-b49e-71a4e0c83d5a.png",
+        "sha256": "83a3664eb8f6a02166ba3a6c1f21cd9b522ce360ad884fff9d3642e22dd87c0d",
+        "dimensions": [
+          1226,
+          1283
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.png",
+          "rectangle_xywh": [
+            0,
+            107,
+            387,
+            405
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "guide"
+      }
+    },
+    {
+      "id": "ui.extraelf",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: transparent half-body fantasy elf portrait for an existing game. Edit target Image 1. Change ONLY the adult woman's clothes to formal conservative purple-and-burgundy ceremonial robes with antique gold ornament. Add a closed high collar and continuous richly embroidered bodice covering chest, shoulders and entire midriff; keep the crossed-arm pose, but long sleeves must cover both arms. Add a modest continuous skirt or closed robe covering hip and thighs with no slits exposing skin. Preserve her exact face, dark purple hair, crown, pointed ears, expression, pose and hands, original painterly game style, purple/red/gold color palette, composition, 350:320 aspect ratio and original crop. True transparent background around silhouette; remove any stray colored bands in fully transparent areas. No text, border or extra objects.",
+      "generated_output": {
+        "file_name": "exec-fb50c7a2-faec-47ce-9734-fbe187e7043d.png",
+        "sha256": "032811c3dd9ea9e01d136df66e6352c9d3b68981f97aaeac9073da14358fad4e",
+        "dimensions": [
+          1312,
+          1199
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Texture/half_numennv_01.png"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+          "rectangle_xywh": [
+            813,
+            32,
+            267,
+            330
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "extraelf"
+      }
+    },
+    {
+      "id": "ui.unit230013",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: low resolution transparent isometric fantasy game unit icon, edit target Image 1. Change only this adult female pixie's clothing to a formal conservative forest-green embroidered knee-length tunic with a modest high neckline, long fitted sleeves, and matching full-length green leggings and boots covering her legs. Preserve exactly her pale pink skin on face/hands, long silver hair, translucent wings, face, side-facing walking pose, foot positions, silhouette scale and original isometric low-poly rendered game style. Preserve the original 67:100 aspect ratio, subject placement and complete full body. No exposed torso or thighs, no additional objects, text, or border. True transparent background with clean edges.",
+      "generated_output": {
+        "file_name": "exec-686aed00-ebde-496a-98e4-596bce536936.png",
+        "sha256": "b61fc4dc62e841e6f92370810784360a14f30b2296a72e9f1b6b8b16cd9e1d7b",
+        "dimensions": [
+          1027,
+          1532
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+          "rectangle_xywh": [
+            0,
+            187,
+            67,
+            100
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "unit230013"
+      }
+    },
+    {
+      "id": "ui.unit230015",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Edit target Image 1, the transparent isometric game icon of an adult purple-clad female elf archer with green hair. Change only her clothes to a formal conservative purple military uniform: closed high collar, fitted long-sleeved embroidered tunic covering entire torso and waist, closed full-length purple trousers covering thighs and legs, retain existing boots and gold trim. Preserve face, green hair and head ornament, exact side-facing archer pose, bow, arrow, arms, hands, all weapon positions, complete full-body composition and original low-poly 3D-rendered game icon style. Keep same79:102 aspect ratio and full-body placement, no zoom, padding or objects added. True transparent background, no text or borders.",
+      "generated_output": {
+        "file_name": "exec-b453d993-f800-4cac-83a0-b880a71c085b.png",
+        "sha256": "0d2dcfa459e608268327ba5d9481e612ca80bd2073c6fa247c97168d9167b9aa",
+        "dimensions": [
+          1104,
+          1425
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+          "rectangle_xywh": [
+            944,
+            960,
+            79,
+            102
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "unit230015"
+      }
+    },
+    {
+      "id": "ui.unit230016",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: transparent isometric fantasy game unit icon. Edit target Image 1, the female elf rider seated on a white winged mount. Change ONLY the adult female rider's clothes to a formal conservative red/burgundy and antique-gold riding uniform: modest closed high neckline, long sleeves, a fitted tunic covering torso and waist, full-length closed riding trousers and tall boots covering her thighs. Preserve her green hair, face, crown, exact pose, saddle and equipment. Preserve the entire white mount, mane, wings, legs, tail, all their shapes and pose unchanged. Keep the same complete composition and original low-poly 3D game render style, 172:126 canvas aspect ratio, transparent background and clean edges. No extra characters, objects, text or border; no zoom or recentering.",
+      "generated_output": {
+        "file_name": "exec-e22d9251-00ac-4616-8dc1-f45356c83672.png",
+        "sha256": "7c83c55a06fefd4f15c3bae2b3742377335647a66e84b2e858d72bb579581462",
+        "dimensions": [
+          1465,
+          1073
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+          "rectangle_xywh": [
+            578,
+            1729,
+            172,
+            126
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "unit230016"
+      }
+    },
+    {
+      "id": "ui.unit230037",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: stylized-concept. Asset type: transparent isometric fantasy strategy game unit icon. Create one fully clothed adult female harpy soldier in side profile facing right, standing upright with wings folded downward. She wears a formal, conservative bronze and russet ceremonial uniform: closed high collar, long-sleeved tunic, long dark skirt over covered legs, antique gold embroidery. She has a purple feather crest, a calm human face, large tawny-brown feathered wings folded down beside the torso, a long brown feather tail extending diagonally left, and golden taloned bird feet. Original low-poly 3D rendered early fantasy strategy-game visual style, small readable silhouette, warm brown/purple/gold palette. Entire character visible, centered, no props or other figures. Canvas portrait aspect ratio156:173. True transparent background, no text or border.",
+      "generated_output": {
+        "file_name": "exec-63311c94-fa62-474b-b591-9debfd4bddb1.png",
+        "sha256": "79556e1786233827eb07f17e66429ed4fd5ca7eb1ffdf44ed9a2a107feff0005",
+        "dimensions": [
+          1192,
+          1319
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+          "rectangle_xywh": [
+            0,
+            1539,
+            156,
+            173
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "unit230037"
+      }
+    },
+    {
+      "id": "ui.unit229004",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Edit target Image 1, an adult female spectral lich queen icon for a fantasy strategy game. Change only her clothing to formal conservative violet and black ceremonial robes: a closed high collar, long sleeves covering arms, an embroidered bodice fully covering chest and torso, and a continuous flowing long robe covering the lower body. Retain the ghostly trailing hem, ornate gold sash, her blue-gray face, spectral hair, crown of skulls, long staff, extended arms/hand positions, complete silhouette and original isometric low-poly game render style. Keep the122:128 canvas aspect ratio, original framing and placement. True transparent background, no text, border, added characters or objects.",
+      "generated_output": {
+        "file_name": "exec-353846cb-fe18-48fc-b6eb-6909f9423deb.png",
+        "sha256": "3d0053ee54aedcecaabc4faf55f2c379f76d7533cd1d1a7adafd2321807ac055",
+        "dimensions": [
+          1225,
+          1284
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+          "rectangle_xywh": [
+            131,
+            1232,
+            122,
+            128
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "unit229004"
+      }
+    },
+    {
+      "id": "ui.tavernhuman",
+      "purpose": "Illustration source or atlas region",
+      "exact_prompt": "Use case: identity-preserve. Asset type: transparent fantasy game tavern recruitment half-body portrait. Edit target Image 1, the adult female human knight. Change ONLY her costume to formal conservative ceremonial armor: a closed high collar and armored cuirass covering the whole chest and torso, long armored sleeves covering shoulders and upper arms, and a closed long dark armored skirt or trousers covering the thighs below the hip plates. Retain the black steel, bronze and gold palette, green jewel belt, silver helmet with feathers, long red-brown hair, purple scarf, sword, gauntlets, exact face, expression, hand positions and stance. Match the existing painterly fantasy game artwork and lighting. Keep267:330 canvas aspect ratio, exact lower-edge crop, original placement and framing, transparent background. No extra objects, text or border; no zoom or recenter.",
+      "generated_output": {
+        "file_name": "exec-abc2cd02-35f0-4e6a-925a-60531bdb9da8.png",
+        "sha256": "8a1fe4c4aa203a18101f7dce1fc93f747448514e2e3259e3c569c90499e94c3e",
+        "dimensions": [
+          1128,
+          1394
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+          "rectangle_xywh": [
+            813,
+            694,
+            267,
+            330
+          ]
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts.json",
+        "key": "tavernhuman"
+      }
+    },
+    {
+      "id": "hero_uv.210012",
+      "purpose": "Body cloth candidate, composited only under accepted per-route masks",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: production low-poly female elf hero 512x256 UV diffuse atlas, NOT a character illustration. Image 1 is the only edit target. Keep the UV layout absolutely fixed and change only exposed BODY skin texels to formal conservative elven cloth. The female face in the upper-left corner and the long golden hair islands must remain exactly recognizable and untouched; preserve every eye, mouth, hand/finger, weapon, boot, armor and ornament patch. Cover bare cleavage/chest, abdomen, shoulders, upper arms and thighs with a closed high-collar teal/green and ivory under-tunic, long sleeves and closed trousers with restrained gold seams matching the existing teal/ivory/gold palette. Paint cloth texture INSIDE the existing body islands at their exact pixel positions, dimensions, outlines and orientations. Do not reshape, move or redraw any UV island, face, hair, hand or seam. Preserve existing light/shadow and low-resolution game-painted texture style; all alpha and black gutters stay unchanged. No complete person illustration, new UV layout, new objects, global recoloring, text, border or extra padding. Output the same 2:1 atlas composition intended for exact512x256 sampling.",
+      "generated_output": {
+        "file_name": "210012-imagegen-original.png",
+        "sha256": "efb6a22417bdecbec53493bb9344d25758ab77d05231aee980db4441a74ff69f",
+        "dimensions": [
+          1774,
+          887
+        ]
+      },
+      "normalized_candidate": {
+        "private_evidence": "uv-hero-generation/outputs/210012-formal-uv-candidate512.png",
+        "sha256": "2e54e21093610042870459a1ff77d72b0c81eb1bb08e5bb0d3ada265fd723101"
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/210012.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/769716428b165fe5991169fc993caa71/210012.asset",
+          "texture_file_id": 4
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210012/210012_Atlas.png",
+          "usage": "One RGB palette sample only; original frames retained"
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-hero-generation/prompts.json",
+        "key": "210012"
+      }
+    },
+    {
+      "id": "hero_uv.210014",
+      "purpose": "Body cloth candidate, composited only under accepted per-route masks",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: production undead female hero 512x256 UV diffuse texture atlas. Image 1 is the edit target, with mandatory fixed UV island coordinates. Modify ONLY exposed BODY skin areas to formal conservative ceremonial clothing: a high closed collar, continuous dark steel-blue/turquoise armored under-tunic covering chest and abdomen, long sleeves and closed armored trousers over bare shoulders/upper arms/hips/thighs. Keep the existing dark turquoise/steel/antique-gold palette and match the original painted diffuse shading. Preserve face/eyes/mouth, mint/aqua hair, all hands/fingers, skull pauldrons, blue gems, blades, sword, boots, cloth folds and armor ornaments exactly in their current UV positions. This is flat texel editing, not a person illustration: no changed island outline, size, rotation, position, seams, landmarks, alpha silhouette or black gutter. Do not add a new atlas or rearrange any texture. Preserve all already-covered/armored regions and facial identity. No text, labels, border, new objects or global redesign. Output the same wide2:1 composition intended to return exactly to512x256 with no UV drift.",
+      "generated_output": {
+        "file_name": "210014-imagegen-original.png",
+        "sha256": "5461317f1e8ce8bb7c65577aa5b7fb7dd1bbc35f47ce0ba82ea6afb73cf021a9",
+        "dimensions": [
+          1774,
+          887
+        ]
+      },
+      "normalized_candidate": {
+        "private_evidence": "uv-hero-generation/outputs/210014-formal-uv-candidate512.png",
+        "sha256": "489dd72dfb110923ba72fbc2d1e381184a8bf2f2f1903967d6f71cd5339390fc"
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/210014.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/46ca6e5039f85fd6a741b74014932b1e/210014.asset",
+          "texture_file_id": 4
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210014/210014_Atlas.png",
+          "usage": "One RGB palette sample only; original frames retained"
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-hero-generation/prompts.json",
+        "key": "210014"
+      }
+    },
+    {
+      "id": "hero_uv.210016",
+      "purpose": "Body cloth candidate, composited only under accepted per-route masks",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: production female orc warrior 512x256 UV diffuse texture atlas. Image 1 is the only edit target. Edit only exposed BODY skin texels into formal conservative military clothing: dark brown/bronze closed high-neck under-tunic over the entire chest and midriff, long sleeves and closed trousers covering shoulders, upper arms and thighs, matching the existing brown/black/bronze/red painted armor palette. The woman's face at the upper center must stay unchanged, as must eyes, mouth, war paint, black/brown hair, all hand/finger patches, skull shoulder armor, weapons, boots and decorated metal islands. UV layout is a hard invariant: retain every island's exact coordinates, outlines, dimensions, rotation and seam boundaries. Do not move or repaint face/hair/hands, enlarge islands, fill unused black gutter or add a whole-character drawing. Preserve existing diffuse lighting and low-resolution painted game texture style; keep alpha exactly as input. Only body-clothing coverage changes; no global recolor, new object, text, label, border or extra padding. Output the same2:1 UV atlas composition intended for exact512x256 sampling.",
+      "generated_output": {
+        "file_name": "210016-imagegen-original.png",
+        "sha256": "add3fbc8e9c69d1890f69edb4e4b395e5baacc63b6311f095886f24ad8be2e70",
+        "dimensions": [
+          1774,
+          887
+        ]
+      },
+      "normalized_candidate": {
+        "private_evidence": "uv-hero-generation/outputs/210016-formal-uv-candidate512.png",
+        "sha256": "d92e6157cf539e6b4cb251023a317e7981678511d495f17b5ccda74b5b4f014a"
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/210016.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/7b14a4a1f488594093227693f5734ad6/210016.asset",
+          "texture_file_id": 4
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/pveMaps/2dCharacters/Atlas/210016/210016_Atlas.png",
+          "usage": "One RGB palette sample only; original frames retained"
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-hero-generation/prompts.json",
+        "key": "210016"
+      }
+    },
+    {
+      "id": "hero_uv.210012_arm_band",
+      "purpose": "Narrow Elf upper-arm clothing band; accepted rectangle [13,78,66,18] only",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: a cropped 66x76 UV texture patch for a low-poly fantasy game, not an illustration. Image 1 is the edit target: top strip is a bare upper-arm texture above a brown leather bracer. Change ONLY the exposed skin strip in approximately the top18pixels into ivory/cream woven long-sleeve fabric, with subtle gold piping along the lower seam. Continue smooth lit cream fabric from the top edge all the way to the existing brown bracer. Keep the entire brown leather bracer below it, all gold filigree, exact seam location, shading, lighting, pixel landmarks and66:76 composition unchanged. Do not draw a sleeve object or a person; this remains the same flat UV patch with fixed coordinates and contours. Preserve existing alpha outside the texture island. No text, objects, borders or added padding.",
+      "generated_output": {
+        "file_name": "exec-00f0d24e-139e-42e3-90b5-119f8161c4a3.png",
+        "sha256": "b01d79bcba52612de253483bb77ce6f09b196d5f426d9d4debf68cb768be09c8",
+        "dimensions": [
+          1169,
+          1346
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/210012.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/769716428b165fe5991169fc993caa71/210012.asset",
+          "texture_file_id": 4
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "generation-prompts-root-extra.json",
+        "key": "elfarm"
+      }
+    },
+    {
+      "id": "unit_uv.230013",
+      "purpose": "Body cloth draft, masked over route-specific original pixels",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: legacy game diffuse UV texture atlas, NOT a character illustration. Input image 1 is the exact UV texture to edit. Keep a flat square 256x256 texture with every UV island at its EXACT original pixel location, shape, orientation and scale. Preserve transparent/unused regions, face, hair, eyes, hands, weapons, armor details and all unrelated pixels. Edit ONLY exposed torso, upper-arm and thigh skin islands by painting opaque conservative formal clothing over those same existing surfaces. High neckline, closed chest and waist, fitted long sleeves and opaque leggings where exposed; understated stitched fabric and restrained trim, matching the original hand-painted low-poly fantasy style. No new UV islands, no scene, no figure reconstruction, no model render, no text or watermark. Preserve original alpha and every island boundary exactly. Subject is the pink-skinned female Elven Scout. Paint her exposed shoulder/upper-arm/torso/leg islands into elegant dark forest-green formal cloth coordinated with the existing green leaf tunic and gold lines. Preserve pink face/eye island at lower right, pale hand/finger islands at right, scarf, silver weapon and original green leaf armor. Do not recolor the face or hands.",
+      "generated_output": {
+        "private_evidence": "uv-unit-generation/230013-generated.png",
+        "sha256": "23ca64849022fbbf8aa75835a2f21b25f2fce99100994d34aec5a1160db68ff7",
+        "dimensions": [
+          1254,
+          1254
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/230013.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/9d25cd3cf4465164b786ee0a239ebfee/230013.asset",
+          "texture_file_id": 4
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-unit-generation/prompts.json",
+        "key": "prompts.230013"
+      }
+    },
+    {
+      "id": "unit_uv.230015",
+      "purpose": "Body cloth draft, masked over route-specific original pixels",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: legacy game diffuse UV texture atlas, NOT a character illustration. Input image 1 is the exact UV texture to edit. Keep a flat square 256x256 texture with every UV island at its EXACT original pixel location, shape, orientation and scale. Preserve transparent/unused regions, face, hair, eyes, hands, weapons, armor details and all unrelated pixels. Edit ONLY exposed torso, upper-arm and thigh skin islands by painting opaque conservative formal clothing over those same existing surfaces. High neckline, closed chest and waist, fitted long sleeves and opaque leggings where exposed; understated stitched fabric and restrained trim, matching the original hand-painted low-poly fantasy style. No new UV islands, no scene, no figure reconstruction, no model render, no text or watermark. Preserve original alpha and every island boundary exactly. Subject is the female Elven Archer. Paint only the tan exposed upper-arm, belly/waist and leg skin islands into opaque deep purple formal fabric with subtle burgundy and gold seams, coordinated with her existing crimson/magenta armor. Preserve turquoise hair (top left and bottom center), the face on lower left, hands, all bows/arrows, quiver, existing armor and every separate shape. Do not move any island.",
+      "generated_output": {
+        "private_evidence": "uv-unit-generation/230015-generated.png",
+        "sha256": "2af21bbb79b4bcb7b148b54c2b44cb14657c2a04f4d1c2eec002cd13864ac95a",
+        "dimensions": [
+          1254,
+          1254
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/230015.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/871c73e535e3599e9fd8e0d6a77e4707/230015.asset",
+          "texture_file_id": 4
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-unit-generation/prompts.json",
+        "key": "prompts.230015"
+      }
+    },
+    {
+      "id": "unit_uv.230016",
+      "purpose": "Body cloth draft, masked over route-specific original pixels",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: legacy game diffuse UV texture atlas, NOT a character illustration. Input image 1 is the exact UV texture to edit. Keep a flat square 256x256 texture with every UV island at its EXACT original pixel location, shape, orientation and scale. Preserve transparent/unused regions, face, hair, eyes, hands, weapons, armor details and all unrelated pixels. Edit ONLY exposed torso, upper-arm and thigh skin islands by painting opaque conservative formal clothing over those same existing surfaces. High neckline, closed chest and waist, fitted long sleeves and opaque leggings where exposed; understated stitched fabric and restrained trim, matching the original hand-painted low-poly fantasy style. No new UV islands, no scene, no figure reconstruction, no model render, no text or watermark. Preserve original alpha and every island boundary exactly. Subject is the female Pegasus Rider. Edit ONLY the female rider skin/clothing UV islands in the LEFT HALF. Cover exposed upper-arm, belly/waist and thigh regions with opaque deep-purple formal sleeves and leggings coordinated with existing crimson and gold armor. Preserve turquoise hair, face, hands, bows and arrows. The entire white/purple pegasus/horse, wings, mane and legs occupying the RIGHT HALF must remain completely unchanged. No new shapes or rearrangement.",
+      "generated_output": {
+        "private_evidence": "uv-unit-generation/230016-generated.png",
+        "sha256": "8493518fe4559a25f22c14cd9ec37c07a524208905a2d7d6a1cf09b9e463be81",
+        "dimensions": [
+          1254,
+          1254
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/230016.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/5be28f92eb4d529c8c417a65b5cf6c7c/230016.asset",
+          "texture_file_id": 4
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-unit-generation/prompts.json",
+        "key": "prompts.230016"
+      }
+    },
+    {
+      "id": "unit_uv.230037",
+      "purpose": "Body cloth draft, masked over route-specific original pixels",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: legacy game diffuse UV texture atlas, NOT a character illustration. Input image 1 is the exact UV texture to edit. Keep a flat square 256x256 texture with every UV island at its EXACT original pixel location, shape, orientation and scale. Preserve transparent/unused regions, face, hair, eyes, hands, weapons, armor details and all unrelated pixels. Edit ONLY exposed torso, upper-arm and thigh skin islands by painting opaque conservative formal clothing over those same existing surfaces. High neckline, closed chest and waist, fitted long sleeves and opaque leggings where exposed; understated stitched fabric and restrained trim, matching the original hand-painted low-poly fantasy style. No new UV islands, no scene, no figure reconstruction, no model render, no text or watermark. Preserve original alpha and every island boundary exactly. Subject is the female Harpy creature. Cover the grey exposed chest/belly/upper-arm/thigh body-surface islands with opaque, dignified dark emerald-green formal bodice, long sleeves and fitted leggings, understated gold seams. Preserve the original face/head, beak, feathered wings and brown/orange/purple feather islands, hands/claws/talons, gold collar and ornaments. Work only inside existing bare body-surface islands; never turn feathers or the face into cloth.",
+      "generated_output": {
+        "private_evidence": "uv-unit-generation/230037-generated.png",
+        "sha256": "1c72cd0d01974a6adee12c1cd7fec9251321a99993b10f71766179271c7c51ff",
+        "dimensions": [
+          1254,
+          1254
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/230037.tga"
+        },
+        {
+          "asset": "Assets/MigrationRecoveredComponents/2bd05329748a53bfa998c5539d023ae6/230037.asset",
+          "texture_file_id": 4
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-unit-generation/prompts.json",
+        "key": "prompts.230037"
+      }
+    },
+    {
+      "id": "unit_uv.230049",
+      "purpose": "Body cloth draft, masked over route-specific original pixels",
+      "exact_prompt": "Use case: precise-object-edit. Asset type: legacy game diffuse UV texture atlas, NOT a character illustration. Input image 1 is the exact UV texture to edit. Keep a flat square 256x256 texture with every UV island at its EXACT original pixel location, shape, orientation and scale. Preserve transparent/unused regions, face, hair, eyes, hands, weapons, armor details and all unrelated pixels. Edit ONLY exposed torso, upper-arm and thigh skin islands by painting opaque conservative formal clothing over those same existing surfaces. High neckline, closed chest and waist, fitted long sleeves and opaque leggings where exposed; understated stitched fabric and restrained trim, matching the original hand-painted low-poly fantasy style. No new UV islands, no scene, no figure reconstruction, no model render, no text or watermark. Preserve original alpha and every island boundary exactly. Subject is a retained red-haired female elf variant. Preserve the original red hair across the top, face at upper right, hand near top, pink-and-green armor panels, sleeves, boot/weapon/jewelry islands and all shapes. Paint ONLY tan exposed torso/belly and thigh skin islands into opaque deep-purple formal cloth with restrained seams, closing the waist and thighs beneath existing pink-and-green armor. No skin visible at abdomen or thighs. This is an existing UV map, never rearrange it.",
+      "generated_output": {
+        "private_evidence": "uv-unit-generation/230049-generated.png",
+        "sha256": "31750d71ffa420b0f1795a11863683f99cd227a3a3f64cd406f7e3a8fd8fc3d3",
+        "dimensions": [
+          1254,
+          1254
+        ]
+      },
+      "final_project_targets": [
+        {
+          "asset": "Assets/Textures/Act_tex/230049.tga",
+          "runtime_scope": "retained ordinary source; no registered canonical Role route"
+        }
+      ],
+      "prompt_record": {
+        "private_evidence": "uv-unit-generation/prompts.json",
+        "key": "prompts.230049"
+      }
+    }
+  ],
+  "mechanical_reuse": [
+    {
+      "id": "harpy_arm_cloth_swatch",
+      "generation_id": "unit_uv.230037",
+      "new_generation_call": false,
+      "description": "Existing generated green cloth crop18,139,22,41 scaled26x41 and placed172,0, then original-alpha-intersected arm mask.",
+      "evidence": {
+        "private_evidence": "unit-body-masks-v3/mechanical-arm-patch-provenance.json",
+        "sha256": "1affbee9704667ac23ef9d1fb76789db918eaff8fb2d6b64d617394b300efdcd"
+      }
+    },
+    {
+      "id": "pve_cloth_palette",
+      "generation_ids": [
+        "hero_uv.210012",
+        "hero_uv.210014",
+        "hero_uv.210016"
+      ],
+      "new_generation_call": false,
+      "description": "One approved cloth RGB sample per hero modulated by original pixel luminance under retained-frame rider masks; original gait and all 120 sprite frames retained.",
+      "evidence": {
+        "private_evidence": "pve-rider-masks/final-freeze.json",
+        "sha256": "5dec72dc174a3fc4d17ff2bf7a7d2f3675303b6aff9fbcc4a9af7fd0aeddfe68"
+      }
+    }
+  ],
+  "excluded_generations": [
+    {
+      "source_record": "generation-prompts.json",
+      "key": "unit229008",
+      "reason": "Canonical model is male; unused draft; original Army229008 region retained."
+    },
+    {
+      "source_record": "uv-hero-generation/prompts.json",
+      "key": "210010",
+      "reason": "Actual mounted knight already covered; generated UV draft unused."
+    },
+    {
+      "source_record": "generation-prompts-root-extra.json",
+      "key": "unit230049",
+      "reason": "Unused root alternate; final retained TGA derives from the unit agent UV prompt recorded above."
+    },
+    {
+      "source_record": "uv-unit-generation/prompts.json",
+      "key": "prompts.229008",
+      "reason": "Planned only; no accepted generated output and no production use."
+    }
+  ],
+  "limits": [
+    "Exact prompts record generation intent; protected-pixel and UV-layout preservation is established by subsequent masked composites, not asserted for raw generative drafts.",
+    "UI illustration silhouettes/fine facial and ornamental pixels can differ from old artwork.",
+    "This prompt record makes no final target-player or live-render acceptance claim."
+  ]
+}

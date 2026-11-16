@@ -1,0 +1,494 @@
+{
+  "passed": true,
+  "scope": "Actual source assets imported and rendered by Unity2017 Editor in a private software graphics session; 11 models/44 orthographic views, no material overrides. This is not a target player or live gameplay result.",
+  "unity": "2017.4.40f1",
+  "graphics": "OpenGLCore",
+  "input_sha256": "7399364345d73818e60d600bbb3c30ae25fcc1c8b2919cfcb189b3fee858472a",
+  "editor_exit_code": 0,
+  "editor_error_count": 0,
+  "models": [
+    {
+      "id": "210010-role",
+      "asset": "Assets/MigrationRecoveredComponents/e9f3692496005c0b942185fb1b303748/210010.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "210010|SnailMobile/Transparent-Cutout-Unlit|210010",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "210010",
+          "width": 512,
+          "height": 256,
+          "format": "DXT5",
+          "mips": 10
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "00bd854189dc003e029b7bbe8255f04f95cc33f2ab1ec236827fdd916429297a",
+      "renders": [
+        {
+          "file": "210010-role-view-0.png",
+          "sha256": "5474525e82d79bb9cf5b21e9bf0639451b748b25a46de575aaf73be9555b7ba1"
+        },
+        {
+          "file": "210010-role-view-90.png",
+          "sha256": "ff6a01524d7ed404163f168f8e05760701d224f6871edb151e1995df354d3e35"
+        },
+        {
+          "file": "210010-role-view-180.png",
+          "sha256": "f6fc90ef9fa0ee0a9db8845d2e0fffae56c910cbc8f63fa096a37dd382bd6f08"
+        },
+        {
+          "file": "210010-role-view-270.png",
+          "sha256": "87d94920134b235873171092f474b55418b02bf89422aa0d8f1781585f5cf7db"
+        }
+      ]
+    },
+    {
+      "id": "210012-role",
+      "asset": "Assets/MigrationRecoveredComponents/769716428b165fe5991169fc993caa71/210012.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "210012|SnailMobile/Transparent-Cutout-Unlit|210012",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "210012",
+          "width": 512,
+          "height": 256,
+          "format": "RGBA32",
+          "mips": 10
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "4be3a797ac9d50a77021f73fa3f309b516d182d446fcaf714b5f1f5c4440d082",
+      "renders": [
+        {
+          "file": "210012-role-view-0.png",
+          "sha256": "632fdbfcb181b792a3424ad58784a1805e1ca5955cc8d8df77793b0a418c9120"
+        },
+        {
+          "file": "210012-role-view-90.png",
+          "sha256": "a2bf2ace9826d2f1c774f369169b3eb4a1d2adc0b12d0ffd237d80753e801d94"
+        },
+        {
+          "file": "210012-role-view-180.png",
+          "sha256": "ffb6415200bb4a4870a9adab5e59b3ce4e0210f70dbb4efc19a3041f270b2de3"
+        },
+        {
+          "file": "210012-role-view-270.png",
+          "sha256": "32b48a3e96a38dcc6044d89a65b4b12d86f94f6881e05e5f7e03818141468ebd"
+        }
+      ]
+    },
+    {
+      "id": "210014-role",
+      "asset": "Assets/MigrationRecoveredComponents/46ca6e5039f85fd6a741b74014932b1e/210014.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "210014|SnailMobile/Transparent-Cutout-Unlit|210014",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "210014",
+          "width": 512,
+          "height": 256,
+          "format": "RGBA32",
+          "mips": 10
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "8fe41fbc3617cb72ddaa7a3cb85629aa3cbe5df90d6e231cc4848e2caea3596a",
+      "renders": [
+        {
+          "file": "210014-role-view-0.png",
+          "sha256": "a96251efb22d84a7f80b1d04f28957bee7af4f8b4f585dcf315162ce2c41759c"
+        },
+        {
+          "file": "210014-role-view-90.png",
+          "sha256": "9be401165fc15c629cbdb7c345c6c6d4bcad453044084c6522be31e71972f444"
+        },
+        {
+          "file": "210014-role-view-180.png",
+          "sha256": "7a0beeac98cdc31cf64c1f678b0316ebd7b4cf25868fb812ea465fd3e36a0c45"
+        },
+        {
+          "file": "210014-role-view-270.png",
+          "sha256": "9b557546353abe20dad1982deb6f2a47ee9c3e69d3ef2cf4e3f021f842249499"
+        }
+      ]
+    },
+    {
+      "id": "210016-role",
+      "asset": "Assets/MigrationRecoveredComponents/7b14a4a1f488594093227693f5734ad6/210016.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "210016|SnailMobile/Transparent-Cutout-Unlit|210016",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "210016",
+          "width": 512,
+          "height": 256,
+          "format": "RGBA32",
+          "mips": 10
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "57c7f3bd6ce05e495fbe0baeb79ea443337811d2e7b9db64670928c14669a48e",
+      "renders": [
+        {
+          "file": "210016-role-view-0.png",
+          "sha256": "358b81ef4b7e288828b0fbb2a36222adec4260edc324e92c2514d0fbcc5ec2ee"
+        },
+        {
+          "file": "210016-role-view-90.png",
+          "sha256": "59248dfd94d5ba101c43d77a1b3f1c529fb7e69e28d3c39eddc798ee5b726332"
+        },
+        {
+          "file": "210016-role-view-180.png",
+          "sha256": "0e81119949ea06e82290c01c83e5263381f711e10e33eb945a62a40561ee9e23"
+        },
+        {
+          "file": "210016-role-view-270.png",
+          "sha256": "50693e9bba2c9fbefe39dd38b14a2a02dd82afbe8182d8db7bc5ddb61639e8d7"
+        }
+      ]
+    },
+    {
+      "id": "230013-role",
+      "asset": "Assets/MigrationRecoveredComponents/9d25cd3cf4465164b786ee0a239ebfee/230013.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "230013|SnailMobile/Transparent-Cutout-Unlit|230013",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "230013",
+          "width": 256,
+          "height": 256,
+          "format": "RGBA32",
+          "mips": 9
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "6159b2f293c25f0208b2ed0dc7df0da8429784ce906cf0d215638fcccfc9ea79",
+      "renders": [
+        {
+          "file": "230013-role-view-0.png",
+          "sha256": "a6837bce41d073058faf7007f8cd257b54d16af6b728a00d325f9e0c85c636ef"
+        },
+        {
+          "file": "230013-role-view-90.png",
+          "sha256": "64a129fd5a1b1eecab6ede3a5b30d4b8d4d78a8a563b6f6001dcae72b40be531"
+        },
+        {
+          "file": "230013-role-view-180.png",
+          "sha256": "5f7ae81a54518854a67f57e4f1df5b85ff5b39a4f1e6a65f869c707e145c8941"
+        },
+        {
+          "file": "230013-role-view-270.png",
+          "sha256": "70128a5110e1f515946218321c9faf5dd3ae013efe7bc539bf8594c2187faaec"
+        }
+      ]
+    },
+    {
+      "id": "230015-role",
+      "asset": "Assets/MigrationRecoveredComponents/871c73e535e3599e9fd8e0d6a77e4707/230015.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "230015|SnailMobile/Transparent-Cutout-Unlit|230015",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "230015",
+          "width": 256,
+          "height": 256,
+          "format": "RGBA32",
+          "mips": 9
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "6b2f0e0b21802fa92f8bd82c7e4930fd6cf5dae5687509431a62253e24cbed32",
+      "renders": [
+        {
+          "file": "230015-role-view-0.png",
+          "sha256": "00c8c0b4d1ab5a0feaaf5954e21fa2a663791e794bd029db70167dfe147854f8"
+        },
+        {
+          "file": "230015-role-view-90.png",
+          "sha256": "5ffcf99f801aa959b649a2cc7eb98317ea144af5aefb197a2aaeda503de0c33b"
+        },
+        {
+          "file": "230015-role-view-180.png",
+          "sha256": "500702be6664adf11846506ee6efeb331df9bd37695319f3b05f3b10fcfda535"
+        },
+        {
+          "file": "230015-role-view-270.png",
+          "sha256": "45c0c779126df50b4d8b407fc568ce61b53abe65440a1c655c50fd00bd7a6bcb"
+        }
+      ]
+    },
+    {
+      "id": "230016-role",
+      "asset": "Assets/MigrationRecoveredComponents/5be28f92eb4d529c8c417a65b5cf6c7c/230016.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "230016|SnailMobile/Transparent-Cutout-Unlit|230016",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "230016",
+          "width": 256,
+          "height": 256,
+          "format": "RGBA32",
+          "mips": 9
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "0a44d96a9dcc8092feced4ed700dee1673c38c013bf513453a8df92833e37cbd",
+      "renders": [
+        {
+          "file": "230016-role-view-0.png",
+          "sha256": "3f80cf6f486edab2389381f89bbe85fbde1471e42b73c4825edf44cd52abbd96"
+        },
+        {
+          "file": "230016-role-view-90.png",
+          "sha256": "c87c8b1a372d4894596adf6283f1f92a6de9a3490910519db93d99e9bcd5a941"
+        },
+        {
+          "file": "230016-role-view-180.png",
+          "sha256": "1ce5474683255ceee257cb128ae1ae07effeaeb897ccac40c15bee0017d48179"
+        },
+        {
+          "file": "230016-role-view-270.png",
+          "sha256": "19999d48dd8fe0f749969aeaf9896755b58fe71e128295c5e1b121f952b201a6"
+        }
+      ]
+    },
+    {
+      "id": "230037-role",
+      "asset": "Assets/MigrationRecoveredComponents/2bd05329748a53bfa998c5539d023ae6/230037.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "230037|SnailMobile/Transparent-Cutout-Unlit|230037",
+        "Shadow|Legacy Shaders/Transparent/Diffuse|shadow"
+      ],
+      "textures": [
+        {
+          "name": "230037",
+          "width": 256,
+          "height": 256,
+          "format": "RGBA32",
+          "mips": 9
+        },
+        {
+          "name": "shadow",
+          "width": 64,
+          "height": 64,
+          "format": "DXT5",
+          "mips": 7
+        }
+      ],
+      "source_asset_sha256": "42989046faef63ac43fd705dd30e5be8f629b7a3dcb9788f27159f48a4953549",
+      "renders": [
+        {
+          "file": "230037-role-view-0.png",
+          "sha256": "8872d8cfbbc378c902ac86c7deb2e3cc4692e7cff4c019ba0bf1b0c75331b7ca"
+        },
+        {
+          "file": "230037-role-view-90.png",
+          "sha256": "0817194b70b9e14a9afe6371f58cb2b490e2be0490256aa0e2cde784fd94bd02"
+        },
+        {
+          "file": "230037-role-view-180.png",
+          "sha256": "847b5081b564f2e0760b0a92fb7cfd8ff84545abae6922bc2fef72d5bde50be9"
+        },
+        {
+          "file": "230037-role-view-270.png",
+          "sha256": "404283c98181c933e87ead0a77199fa43a2e7b42e1dc61bd43220ebc14c6f3b4"
+        }
+      ]
+    },
+    {
+      "id": "229004-role",
+      "asset": "Assets/MigrationRecoveredComponents/4eb5e603a0695636a12c2c4d796515e2/229004.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "229004|SnailMobile/Transparent-Cutout-Unlit|229004"
+      ],
+      "textures": [
+        {
+          "name": "229004",
+          "width": 256,
+          "height": 256,
+          "format": "DXT5",
+          "mips": 9
+        }
+      ],
+      "source_asset_sha256": "2d6e0a1b80e8178f7f7b942eae1ab2d0d99b82cdf1c729f23ba6a779213dce7e",
+      "renders": [
+        {
+          "file": "229004-role-view-0.png",
+          "sha256": "8ba8c6a404a62ed0dba884b042cf7ef94a6d30f028fd2d403c4fd2fd836f911d"
+        },
+        {
+          "file": "229004-role-view-90.png",
+          "sha256": "495571960b177891cf7b82c8930c1783ace9c6090f2d23e808d1b31d1a21f3c6"
+        },
+        {
+          "file": "229004-role-view-180.png",
+          "sha256": "ade25e62c188788ef665c6a9dd23cf4d300641ca00ada4476143e1e719179e81"
+        },
+        {
+          "file": "229004-role-view-270.png",
+          "sha256": "5c7a2d71a9212e9a2c97147b5153731c4a44d1e155026e96dfa76f09c00bd3a7"
+        }
+      ]
+    },
+    {
+      "id": "229008-role",
+      "asset": "Assets/MigrationRecoveredComponents/dce950221dbd5b94a235ee65c996132e/229008.asset",
+      "pose": "stand",
+      "temporary_material_override": false,
+      "materials": [
+        "229008|SnailMobile/Transparent-Cutout-Unlit|229008"
+      ],
+      "textures": [
+        {
+          "name": "229008",
+          "width": 256,
+          "height": 256,
+          "format": "DXT5",
+          "mips": 9
+        }
+      ],
+      "source_asset_sha256": "c465f2f9c8107312270cbde5fa8c05814bca560effeea4bc47d892ee2ef68abb",
+      "renders": [
+        {
+          "file": "229008-role-view-0.png",
+          "sha256": "f36890f8d3b82d6ef100d0db1f65614b031da5f58ac589f691fc89faf98fd36b"
+        },
+        {
+          "file": "229008-role-view-90.png",
+          "sha256": "78efe15acf3f5e39f0e88d6c3f5ae1f1a8b2a2e995092733c07abe796c3eea41"
+        },
+        {
+          "file": "229008-role-view-180.png",
+          "sha256": "c9adb45651c8097fea85e811233fc030daa65ab6d0a9d76e15934da45e3d808a"
+        },
+        {
+          "file": "229008-role-view-270.png",
+          "sha256": "a925f0b5ea972b2da8617e632d9a2e253ad51f0d82007246f0fcddca321a9fd2"
+        }
+      ]
+    },
+    {
+      "id": "230049-ordinary",
+      "asset": "Assets/Object/Act/NPC/230049.FBX",
+      "pose": "",
+      "temporary_material_override": false,
+      "materials": [
+        "230049|SnailMobile/Transparent-Cutout-Unlit|230049"
+      ],
+      "textures": [
+        {
+          "name": "230049",
+          "width": 256,
+          "height": 256,
+          "format": "DXT5",
+          "mips": 9
+        }
+      ],
+      "source_asset_sha256": "dd119a983e5702f00df4e6144117c030af0118d35dff72c4ff0f8b00215a8431",
+      "renders": [
+        {
+          "file": "230049-ordinary-view-0.png",
+          "sha256": "e4ed4d0f969c1595f3ba3790613afde19f41f03f0ff6c5836b86175c242bcba0"
+        },
+        {
+          "file": "230049-ordinary-view-90.png",
+          "sha256": "90b810beb68c1cdf5415c156470ca6314164016c69bfc950c016a6712d6f3156"
+        },
+        {
+          "file": "230049-ordinary-view-180.png",
+          "sha256": "724c416ca6b2403f54535453caba41cd9f2e704d3500259776b0a03485cfa6ac"
+        },
+        {
+          "file": "230049-ordinary-view-270.png",
+          "sha256": "06bcd8954482278cd4da52379ca4a5bb47b493effd8f0590241e5771e9386254"
+        }
+      ]
+    }
+  ],
+  "updated_native_bodies": 7,
+  "native_body_format": "RGBA32",
+  "preserved_hero_mips": 10,
+  "preserved_unit_mips": 9,
+  "shadows": "Original DXT5/7mips",
+  "retained_model_230049": "Unregistered ordinary source; final body/cape cloth mask with original face/hair/hands/staff retained.",
+  "visual_limits": [
+    "Harpy formal boat neckline intentionally retains small collarbone/neck triangles.",
+    "Scout shared hand/leg UVs intentionally use matching formal gloves and boots.",
+    "No native or Android target-player rendering is implied by this Editor check."
+  ],
+  "private_evidence_directory": "/home/dev/codes/coh/migration-runtime/formal-costumes-20261116/final-actual-models-v1"
+}

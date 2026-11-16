@@ -1,0 +1,334 @@
+{
+  "passed": true,
+  "scope": "Static female creation, dialogue, tutorial guide, unit icon, hero portrait and recruitment source artwork. Source atlas/player bundle import and rendered/live checks are separate.",
+  "base_commit": "8a3b39822789c70ca1015b45a052490ea66aaada",
+  "image_files": 13,
+  "updated_illustrations_or_sprite_regions": 24,
+  "rows": [
+    {
+      "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.png",
+      "source_before_sha256": "b5418e979f5cf1a60dbf9abb47b49753bada471566947be7ff87cad31f645595",
+      "source_after_sha256": "cb4bdd20c2f7a4ac2d74fd1f0b1731d3555c146446e08bf799e51151cba2043a",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "meta_sha256": "e6903e20f4e4bc81252f68daca77d0ea7eb47c7abed67111c7468c0003a93576",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 107720,
+      "changed_regions_xywh": [
+        [
+          0,
+          107,
+          387,
+          405
+        ]
+      ],
+      "outside_regions_rgba_identical": true,
+      "outside_regions_rgba_sha256": "d6d541fb95f467710f92be482ba8d345d12d476cda46418b8cea0e5c0e195fd8",
+      "outside_regions_pixels": 367553,
+      "unchanged_atlas_bindings": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.prefab",
+          "sha256": "3db54702a3cf76f1df2e5dbba8e78ea80800d4adbabc3a74991674cf7df4f7e0"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/Guide/GuideAtlas.mat",
+          "sha256": "5ae03742c736aa7ccef44a05aad0a6e425c2103ebe58085b254d77e7a551f54f"
+        }
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/army/Army.png",
+      "source_before_sha256": "9c103ea45f17b0652add12d66d03e0cecc0eb4d57cd3326ca459c6bb3cc8fd73",
+      "source_after_sha256": "71d73b48a06bc7128cde3451a403f85bc431e19f46d040823382b290b5805baa",
+      "dimensions": [
+        1024,
+        2048
+      ],
+      "meta_sha256": "dad616b7116197eaae50b31cba9c00f0ac36ac1261cdd27df52a9c55070e5804",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 66670,
+      "changed_regions_xywh": [
+        [
+          0,
+          187,
+          67,
+          100
+        ],
+        [
+          944,
+          960,
+          79,
+          102
+        ],
+        [
+          578,
+          1729,
+          172,
+          126
+        ],
+        [
+          0,
+          1539,
+          156,
+          173
+        ],
+        [
+          131,
+          1232,
+          122,
+          128
+        ]
+      ],
+      "outside_regions_rgba_identical": true,
+      "outside_regions_rgba_sha256": "4f6a0e31ed45bb953fe027567be55b0e05cf007286c349f844305bf0c7c5e2d4",
+      "outside_regions_pixels": 2018118,
+      "unchanged_atlas_bindings": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/army/Army.prefab",
+          "sha256": "71e1142c77dda957d60ac51f32803861ba0c387a9a529ad29b44b52265b7b683"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/army/Army.mat",
+          "sha256": "4990dc8702c7ab19050568bec6a990673568b53dc469479cbe50e69670cbec7f"
+        }
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/hero/hero.png",
+      "source_before_sha256": "f0ca0b51738ecea52ff2649871139a54cc5aae332094e7275b808760e554693c",
+      "source_after_sha256": "07261b7294aa281433a8f4fb0b524d649ca094adc9c8c1e6c444a89052f394fe",
+      "dimensions": [
+        512,
+        512
+      ],
+      "meta_sha256": "797fa0a3dbd48bd29dc247e61d2171c6e431d9614facf84e3077399f19490944",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 65336,
+      "changed_regions_xywh": [
+        [
+          0,
+          384,
+          128,
+          128
+        ],
+        [
+          258,
+          384,
+          128,
+          128
+        ],
+        [
+          0,
+          255,
+          128,
+          128
+        ],
+        [
+          258,
+          255,
+          128,
+          128
+        ]
+      ],
+      "outside_regions_rgba_identical": true,
+      "outside_regions_rgba_sha256": "d76554698c8b97cc68a817096c418bcb103d595d51044b378f0454125f3d4855",
+      "outside_regions_pixels": 196608,
+      "unchanged_atlas_bindings": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/hero/hero.prefab",
+          "sha256": "159f6c748554939275ced400c14b006a2285f77d683ea7e44b6989c534c9526a"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/hero/hero.mat",
+          "sha256": "4e6824da537c535264495a5f6c152720c6cec0bfd1a38b9f00ee9e435f0c9828"
+        }
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Atlas/tavern/tavern.png",
+      "source_before_sha256": "b867efdb04df01f9a48b4503d166c69fdc69a530fd578f680a1286d1881608df",
+      "source_after_sha256": "5e98be7870ff0fb123af9644308f97cb37cf45e1c4efbd34311301f620126109",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "meta_sha256": "6b8f28889840728aec67453344e9ea58d05b68b36e9eb292e72261bea1c90e81",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 438512,
+      "changed_regions_xywh": [
+        [
+          277,
+          694,
+          267,
+          330
+        ],
+        [
+          277,
+          363,
+          267,
+          330
+        ],
+        [
+          545,
+          363,
+          267,
+          330
+        ],
+        [
+          813,
+          32,
+          267,
+          330
+        ],
+        [
+          813,
+          694,
+          267,
+          330
+        ]
+      ],
+      "outside_regions_rgba_identical": true,
+      "outside_regions_rgba_sha256": "dc3fb661da286399cb39676fdbdd6d84d64534856444bb4dd34b89eb6ff36c98",
+      "outside_regions_pixels": 1656602,
+      "unchanged_atlas_bindings": [
+        {
+          "asset": "Assets/Resources/UI/Atlas/tavern/tavern.prefab",
+          "sha256": "bde7f661f87aa0d5c346762859e93611a6f86e2c9ab7da59c0dc03750ecef78e"
+        },
+        {
+          "asset": "Assets/Resources/UI/Atlas/tavern/tavern.mat",
+          "sha256": "a09b25bd197600df7d5253bfb7df7ccb8a5c77d8d38f24af9455e3a24f2162b0"
+        }
+      ]
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_humannv_00.png",
+      "source_before_sha256": "f3d4088c96522a7d1504d072e0e6587ef191af1d5f8cd77b9a3fb48871eb2dde",
+      "source_after_sha256": "803619e28336da8c9b78d94deedafb6637e0bc50e0f2aaac1fa6ed17ea53aa3c",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_sha256": "f1cc1c2b100794bd6e42295bfc4c7bea79ebc40c154b05fad1c84ca37a866ef8",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 67212,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_numennv_00.png",
+      "source_before_sha256": "38ba2ddfee8d559da17b6f9548aff1b47c215413aa39a13e5528bf5dfd95ba6f",
+      "source_after_sha256": "caa6e1622d5a2d93980b60f870b7b5e76d8748c292f5960a7865bdd132f9f930",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_sha256": "9baf2055561ea71179c445fc28db88ab0e50e868720b367ed58eeb3c4e2725c6",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 106861,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_numennv_01.png",
+      "source_before_sha256": "b1bb6d355af2b91cda744c99e7780995e3219ce6db7172e8e8b7c03778d863d4",
+      "source_after_sha256": "a2fdb9d3d782ffce4090fd804fb12bb558ec545b7640e8a82ea8176afc0795ce",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_sha256": "53ce2566707696fa144e0fba2b53a706ff56d6653a898ac19f7f8505402c145c",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 102372,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_orcnv_00.png",
+      "source_before_sha256": "c47f5caaa9e46da13a754f9b194c8f5740461f5ab605f63c9f6f26ba13434e42",
+      "source_after_sha256": "35e63955168504826633d2f4bee6e17c6f883afd78d0fa22bdd2bd91ba8e3352",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_sha256": "43b45c6a09603e525b59dd645c03606f93e13227bbfe2d09edf898a173157f79",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 99296,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/half_undeadnv_00.png",
+      "source_before_sha256": "f99f870e93ab53a7da4001a015e415c831dd1387ccb2d4f12152aedc65ada0c6",
+      "source_after_sha256": "ed4a3c63fcc238d70471101d426873018a066cfa8a81118cbf2dd50da59886fb",
+      "dimensions": [
+        350,
+        320
+      ],
+      "meta_sha256": "1be5a0592c4011d3eee87aeb10435f10b1e1edee78743754b0a58e430cc080d4",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 96611,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_jinglingnv_29.PNG",
+      "source_before_sha256": "63069dae1783daa68f1735d74b65b201c579ac520107acfd214f5879ea2e9258",
+      "source_after_sha256": "ef5bfe440c73005b17b067af787cd934eb858c1a77c0ca5cbc986d664462bbf0",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_sha256": "1aad4f54281569e933620f49545988ffabb71babb7e30c5af26366bdb6955b0d",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 455456,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_renwu_nv_17.png",
+      "source_before_sha256": "9ce9b757f03ada58703e41c2c1f7e1ae3c3d71fe0e4f099fea0df5939e64b441",
+      "source_after_sha256": "cb43aae9568af13789d19d5d0849c45f100704d67ee77b90d33a5d3c16761275",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_sha256": "f875b6a5b54c647831df4708150829882779bd150665c37fe98ef43c417ef9d7",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 450175,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_shourennv_32.PNG",
+      "source_before_sha256": "2128c7cd5773da710a37825a30cf1fc83d1bcc525eb045ac2d23c4426993b344",
+      "source_after_sha256": "fb529d753ddf3250dc56ea32e7208405b06dd8591c4acaf6c2afac045e2a8dfc",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_sha256": "b974cb0ed9440b96d1f73593cd0bdf11ec3b2f7a831a3ec374f15bf5b93ada4f",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 446816,
+      "transparent_background_and_nonempty_foreground": true
+    },
+    {
+      "asset": "Assets/Resources/UI/Texture/hero_wanglingnv_34.PNG",
+      "source_before_sha256": "52bfaf157125c4065d0da4350389a1987f52b11217343f58def71ceebc359171",
+      "source_after_sha256": "68262bceeb677455d34b9c8b9a18a36f7bc8558866472aa2871833ee6de25abe",
+      "dimensions": [
+        804,
+        640
+      ],
+      "meta_sha256": "6f839f1880041d40f6900a6b548cddba851772295786aec08df037dd930bb160",
+      "dimensions_and_meta_preserved": true,
+      "changed_rgba_pixels": 455043,
+      "transparent_background_and_nonempty_foreground": true
+    }
+  ],
+  "excluded_male229008_original_sprite_exact": true,
+  "english_runtime_labels_byte_identical": true,
+  "english_runtime_labels_sha256": "ac6c969f4373715293a2b22535672fe89186e0d73805f8917bc5d212a14dfb78",
+  "reviewed_whole_image_guards_refreshed": 2,
+  "generation_mode": "built-in imagegen; final source images mechanically normalized/cropped/placed with FFmpeg",
+  "limitations": [
+    "Generated illustration silhouettes and fine facial/ornament pixels can differ from the old artwork.",
+    "Tavern source art is retained under Resources; normal gameplay exposure is not proven by its absent dedicated migration bundle.",
+    "This report does not claim model texture, map-animation or target-player acceptance."
+  ]
+}

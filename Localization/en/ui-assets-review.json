@@ -1,5 +1,5 @@
 {
-  "scope": "Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. Original raster files are unchanged.",
+  "scope": "Source atlas and standalone UI textures inventoried by local OCR; false-positive icon shapes excluded after review. This generator does not alter source artwork. Wardrobe source changes are tracked separately with protected text-region checks.",
   "sprite_rows": 289,
   "texture_rows": 17,
   "translated_regions": 361,

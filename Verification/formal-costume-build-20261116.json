@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "status": "PASS_BUILD_CONTENT_AND_LOCAL_PUBLICATION_RUNTIME_REPLAY_SEPARATE",
+  "scope": "Windows64 player builds, controlled native assertions, source-render provenance, exact content/texture identity and reversible local QA publication. This is not overall task or live runtime acceptance.",
+  "target": "StandaloneWindows64",
+  "unity": "2017.4.40f1",
+  "private_evidence_root": "/home/dev/codes/coh/migration-runtime/formal-costumes-20261116",
+  "native_assertions": {
+    "passed": true,
+    "total_assertion_entries": 66,
+    "distribution": [
+      27,
+      27,
+      12
+    ],
+    "failed_assertion_entries": 0,
+    "reports": [
+      {
+        "method": "HeroCity2017EnglishUiRegression.Run",
+        "passed": true,
+        "assertion_entries": 27,
+        "failed_assertion_entries": 0,
+        "scope": "Actual Unity play-mode clone/lifecycle, material queue and retained UV geometry checks; pixel rendering and real game screens are separate acceptance.",
+        "report": {
+          "file": "final-english-ui-native.json",
+          "sha256": "f3eb977bc8d522769d77a5f88f8fe6a41bb7bf1000da368712ee0ec29dfebdde"
+        },
+        "successful_native_process_exit_code": 0,
+        "successful_log": {
+          "file": "final-native-steps-0.log",
+          "sha256": "6c6a930703a674c832d29f05c544e58438d1ea76e0a3756e9f06db8ce585d258"
+        }
+      },
+      {
+        "method": "HeroCity2017GuideProjectionProbe.Run",
+        "passed": true,
+        "assertion_entries": 27,
+        "failed_assertion_entries": 0,
+        "scope": "Isolated actual Guide prefab and Switch iterator; synthetic cameras/target, no input, account, network, DB or game progression. Animation geometry sampled on normal engine frames.",
+        "report": {
+          "file": "final-guide-native.json",
+          "sha256": "9b30441d54ef0f591b11b79b15adc993f991e9ec39cde4c565a9a61587b4afe5"
+        },
+        "successful_native_process_exit_code": 0,
+        "successful_log": {
+          "file": "final-native-steps-1.log",
+          "sha256": "211d15cb1958709c74970cd74466d7a5eff9ed276791ea5185e7b2cea8ff107a"
+        }
+      },
+      {
+        "method": "HeroCity2017MonsterTalkProbe.Run",
+        "passed": true,
+        "assertion_entries": 12,
+        "failed_assertion_entries": 0,
+        "scope": "Isolated native Play-mode regression using the actual Single/monsterTalkPanel prefab, MonsterTalkPanelControl, UILabel, UISprite and UnityTimer. Controlled cache/lifetime changes only; no account, network, input, DB or game progress.",
+        "report": {
+          "file": "final-monster-talk-native.json",
+          "sha256": "4cfa59abd53bb7527ca2e017667a6dd5bd3a04f2c6959a326d3ce6adfd2859f1"
+        },
+        "successful_native_process_exit_code": 0,
+        "successful_log": {
+          "file": "final-native-steps-retry1-0.log",
+          "sha256": "4c1e95148548ef069c1b4abd9b7ae47087be996a318ad259fd9b8519f3c705d1"
+        }
+      }
+    ],
+    "scope_limit": "Controlled native fixture assertion entries, including repeated animation samples; not 66 distinct business scenarios or natural player interactions."
+  },
+  "english_resource_audit": {
+    "passed": true,
+    "translations": 7600,
+    "sprite_rows": 553,
+    "regions": 608,
+    "duplicate_text_keys": 0,
+    "duplicate_sprite_keys": 0,
+    "localized_xml_resources": [
+      {
+        "path": "Config/Games/army",
+        "elements": 54,
+        "attributes": 1804,
+        "localizedResourceSelected": true
+      },
+      {
+        "path": "Config/System/text",
+        "elements": 169,
+        "attributes": 336,
+        "localizedResourceSelected": true
+      },
+      {
+        "path": "Config/UI/UILabelText",
+        "elements": 571,
+        "attributes": 1140,
+        "localizedResourceSelected": true
+      },
+      {
+        "path": "Config/Maps/map_181003",
+        "elements": 12,
+        "attributes": 147,
+        "localizedResourceSelected": true
+      }
+    ],
+    "errors": 0,
+    "report": {
+      "file": "final-english-resource-native-audit.json",
+      "sha256": "05a12f99fccdb5b69fd40c3a0395911a870064a7cbb33b1bf58d508338a26d30"
+    },
+    "scope": "Native UTF-8 Resources import, JSON schemas, English targets, overlay bounds and localized XML selection. Not gameplay, rendered-layout or editorial acceptance."
+  },
+  "actual_source_model_render": {
+    "passed": true,
+    "models": 11,
+    "orthographic_views": 44,
+    "material_overrides": 0,
+    "native_editor_errors": 0,
+    "editor_exit_code": 0,
+    "updated_native_bodies": 7,
+    "native_body_format": "RGBA32",
+    "hero_mip_count": 10,
+    "unit_mip_count": 9,
+    "shadow_textures": "Original DXT5/7mips",
+    "public_report": {
+      "repository_file": "Verification/formal-costume-native-models-20261116.json",
+      "sha256": "40f1253f64a6e4a99b296b6dc067bc7d683330c48babc3afd85ad9a27b1ece64"
+    },
+    "independent_review": {
+      "file": "final-actual-models-v1/independent-review-final.json",
+      "sha256": "cec9ca3d4c4f024940d46df2fe4b91d5b66cfbf34f50eae8edcf055d9b37dccd"
+    },
+    "scope_limit": "Actual source Editor rendering only. Ordinary-only230049 is bind-pose/source coverage, without a registered canonical runtime route."
+  },
+  "texture_sync_tool_tests": {
+    "passed": true,
+    "cases": 6,
+    "exit_code": 0,
+    "report": {
+      "file": "native-sync-tool-tests-final.json",
+      "sha256": "a4bb0e55069d61b90b92612bf4d6d9850251b69e56dd6581ce98ca731ecd0d1c"
+    },
+    "tool_sha256": "7a335bad03e349b2455165a6fd332c1f65c30bad196427f1a0d19ba78817acdd",
+    "test_sha256": "6bb5aa139a67abd82f74cb12773472af77b8164cbb8dd73cdfffdf6eb5f906f2"
+  },
+  "full_bundle_build_history": {
+    "first_attempt": {
+      "file": "final-native-steps.json",
+      "sha256": "06843ff26c51ea022507dcf1555d477e53973168b13a9371f4cb745d4a1cbb51"
+    },
+    "first_attempt_step_exit_codes": [
+      0,
+      0,
+      1
+    ],
+    "resolved_startup_failure": {
+      "requested_method": "HeroCity2017MonsterTalkProbe.Run",
+      "classification": "NOT_EXECUTED_UNITY_PACKAGE_MANAGER_STARTUP_TIMEOUT",
+      "native_assertion_failures_claimed": false,
+      "exit_code": 1,
+      "log": {
+        "file": "final-native-steps-2.log",
+        "sha256": "77c258b41b373f2d75c749daf77dd6d1dc9925be1c71fd45e387022e99d2c526"
+      },
+      "evidence": "The 45-line log ends at Package Manager startup timeout; the requested method appears only in command-line arguments. It records no MonsterTalk probe execution.",
+      "retry_method_exit_code": 0,
+      "successful_retry_report": {
+        "file": "final-monster-talk-native.json",
+        "sha256": "4cfa59abd53bb7527ca2e017667a6dd5bd3a04f2c6959a326d3ce6adfd2859f1"
+      }
+    },
+    "successful_retry": {
+      "file": "final-native-steps-retry1.json",
+      "sha256": "da5e5957b6dd4b3e12b824d941a47a35090b964660cc340dfe68f1924e3f53d7"
+    },
+    "successful_retry_step_exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "successful_retry_elapsed_seconds": 4294.6,
+    "bundles_built_and_verified": 493,
+    "catalog_entries": 434,
+    "single_shared_bundle_set": true,
+    "scope_limit": "The 27 English UI and 27 Guide assertions completed in the first attempt; the 12 MonsterTalk assertions, English resource audit and both full-art players completed in the retry. The earlier startup failure is retained, not described as a failed probe assertion or an error-free first pipeline."
+  },
+  "historical_first_live_sessions": {
+    "record": {
+      "repository_file": "Verification/formal-costume-live-20261116.json",
+      "sha256": "d5efe3dbfc542fd135d60642ec84972028fc33429852e532004375c8ea4d0c83"
+    },
+    "status": "HISTORICAL_FIRST_SESSIONS_D_PASS_E_FAIL",
+    "passed": false,
+    "development_first_session": "PASS",
+    "release_first_session": "FAIL_INITIAL_LOADING_NATIVE_ASYNCUPLOADMANAGER",
+    "native_error_line": 1708,
+    "correlated_severity_marker_line": 1704,
+    "quit_line": 2873,
+    "scope_limit": "The historical Release loading error predates the repair and is not a shutdown-only error. Successful visuals, exit and persistence did not make that session pass."
+  },
+  "async_loader_repair": {
+    "source": "Assets/Scripts/UI/Loading/LoadingControl.cs",
+    "source_sha256": "4630f2abe9a0cb982236f4c000c0c802b2d82d9f2e06b2e8b29fc27033efb8a7",
+    "stage_record": {
+      "file": "async-loader-source-stage.json",
+      "sha256": "191d793df44192c646306c00a22c0f330d2c6dcb243dc2bae732e46b17762feb"
+    },
+    "review": {
+      "file": "async-loader-independent-review.json",
+      "sha256": "cc11929feafbec4055c4c762d9fd9e48a66dcffef7cb357892b78f2b8ec14a6c"
+    },
+    "change": "Await the canonical HeroCityBundleEntry AssetBundleRequest before existing root reads and cache switch. Existing end-of-frame, Unload(false), Dispose and awaited UnloadUnusedAssets ordering remain.",
+    "canonical_reference_contract": "Builder records every declared source root in entry.contentAssets and its canonical main root in entry.mainAsset; request follows that existing graph. It does not enumerate all hidden/unreferenced bundle assets.",
+    "bounded_scope_limit": "All declared roots in the current bundle become eager, including a source root previously skipped by a font/no-op or scene subset. Native archive/GPU timing still requires player replay; static/API ordering is not a live fix proof.",
+    "bundle_source_changes": false,
+    "bundle_rebuild_required": false,
+    "public_art_source_audit_scope": "The 31-file art audit precedes this explicit one-file runtime loader repair; its source-only snapshot is not a claim that the later runtime C# delta was absent."
+  },
+  "final_player_only_rebuild": {
+    "passed": true,
+    "runner": {
+      "file": "async-loader-native-steps.json",
+      "sha256": "a7d3ebfaa9e8c6361e82d654b7d3e268159ef34c3ce99027c59232e1410c49cb"
+    },
+    "methods": [
+      "HeroCity2017Build.BatchDevelopmentPlayerOnly",
+      "HeroCity2017Build.BatchReleasePlayerOnly"
+    ],
+    "exit_codes": [
+      0,
+      0
+    ],
+    "elapsed_seconds": 455.5,
+    "new_managed_assembly_per_flavor": true,
+    "players": [
+      {
+        "flavor": "Development",
+        "passed": true,
+        "published_player": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110/Builds/StandaloneWindows64/Development/HeroCity2.exe",
+        "published_files": 615,
+        "all_published_files_equal_verified_source": true,
+        "identities_sha256": {
+          "HeroCity2.exe": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe",
+          "HeroCity2_Data/Managed/Assembly-CSharp.dll": "7afee3352ae9d665c4cd2b757f89dc3996a872cfe8597078ab089edfb446fc91",
+          "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+          "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+        },
+        "catalog_version": "2017.4.2511.53612",
+        "content_bundles_verified": 493,
+        "catalog_entries_verified": 434,
+        "content_errors": 0,
+        "content_report": {
+          "file": "async-loader-content-development.json",
+          "sha256": "e7a9065467d29029a644e79ec715bec44c12e6983907f6eb0ef586f81c419f8a"
+        },
+        "handoff": {
+          "file": "async-loader-handoff-development.json",
+          "sha256": "dd9eca5a0c0430ad8bdc9ad6476ad00ebc67cdb4a77f7604701c0d5b39728f6f"
+        },
+        "publication_report": {
+          "file": "async-loader-published-development.json",
+          "sha256": "913b609ba4cb9e7c83fc5f93af57ab2852caa793ac9a0d4d15a35e7b75abcef0"
+        },
+        "previous_player_preserved": "/home/dev/codes/coh/migration-runtime/formal-costumes-20261116/before-async-loader-publish-Development",
+        "published_file_manifest_sha256": "c7c4cc583734239104ced071e2ed19baf90673575935850a260cc3a6fe023205",
+        "all501_streaming_files_identical_to_full_art_build": true,
+        "historical_player_identity_sha256": {
+          "HeroCity2.exe": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe",
+          "HeroCity2_Data/Managed/Assembly-CSharp.dll": "6d46016cabaf4d41e6584a74ab004764932e730a26d33e564568e344b617cbae",
+          "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+          "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+        },
+        "historical_full_build_content_report": {
+          "file": "final-content-development.json",
+          "sha256": "e7a9065467d29029a644e79ec715bec44c12e6983907f6eb0ef586f81c419f8a"
+        },
+        "historical_role_texture_report": {
+          "file": "build-art-check/development-role-textures.json",
+          "sha256": "9e551c13a14da0cbaf3760c4f48fa5a8c1d7e1512102d68439f562ba078631c1"
+        },
+        "role_proof_binding": "The seven original level0/full-mip raw-byte checks remain applicable because every one of the 501 current StreamingAssets paths and SHA256 values equals that verified full-art build. No new raw-role check or bundle rebuild is claimed for the player-only loader repair."
+      },
+      {
+        "flavor": "Release",
+        "passed": true,
+        "published_player": "/home/dev/codes/coh/migration-runtime/unity2017-clean-win64-20261110/Builds/StandaloneWindows64/Release/HeroCity2.exe",
+        "published_files": 607,
+        "all_published_files_equal_verified_source": true,
+        "identities_sha256": {
+          "HeroCity2.exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037",
+          "HeroCity2_Data/Managed/Assembly-CSharp.dll": "59b7c1d24659e714f121b49a7fd0f37fc9b5ea6d2c3cbd73bb16d0b5310db2db",
+          "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+          "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+        },
+        "catalog_version": "2017.4.2511.53612",
+        "content_bundles_verified": 493,
+        "catalog_entries_verified": 434,
+        "content_errors": 0,
+        "content_report": {
+          "file": "async-loader-content-release.json",
+          "sha256": "8f81361a7272492b262aab1367f8e013296d112c3d199e9a0179e62dcb4f4fd5"
+        },
+        "handoff": {
+          "file": "async-loader-handoff-release.json",
+          "sha256": "79c7db797af82f3b4225b62693d7b02766aa58382e056989308a53c3bf0a7da1"
+        },
+        "publication_report": {
+          "file": "async-loader-published-release.json",
+          "sha256": "f8957271d933c418cc66f3799069898a1777e0942eb122fc52e1d5d3c8d7ea16"
+        },
+        "previous_player_preserved": "/home/dev/codes/coh/migration-runtime/formal-costumes-20261116/before-async-loader-publish-Release",
+        "published_file_manifest_sha256": "7175a1f346388285e7a4778889d95ad94b1f062b50677c0db4cdf433e947ddf0",
+        "all501_streaming_files_identical_to_full_art_build": true,
+        "historical_player_identity_sha256": {
+          "HeroCity2.exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037",
+          "HeroCity2_Data/Managed/Assembly-CSharp.dll": "a762db55262258b15207bcaeec1e8fa8504799be0a6c191b0e2221ae3458a1be",
+          "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+          "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+        },
+        "historical_full_build_content_report": {
+          "file": "final-content-release.json",
+          "sha256": "8f81361a7272492b262aab1367f8e013296d112c3d199e9a0179e62dcb4f4fd5"
+        },
+        "historical_role_texture_report": {
+          "file": "build-art-check/release-role-textures.json",
+          "sha256": "7e64d524963d762f1488a4e40c4e3049bc37119f44f83297bcddfb5bcb6b908d"
+        },
+        "role_proof_binding": "The seven original level0/full-mip raw-byte checks remain applicable because every one of the 501 current StreamingAssets paths and SHA256 values equals that verified full-art build. No new raw-role check or bundle rebuild is claimed for the player-only loader repair."
+      }
+    ]
+  },
+  "unchanged_content_binding": {
+    "passed": true,
+    "streaming_asset_paths_and_sha256_compared_per_flavor": 501,
+    "all_current_content_equals_first_verified_art_build": true,
+    "shared_streaming_manifest_sha256": "3c34da18586a2d9e2a352845f79e70906f35cfa7fb19dc7d2ae07d6eafb956ab",
+    "catalog_version": "2017.4.2511.53612",
+    "catalog_sha256": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7",
+    "seven_embedded_texture_checks_per_historical_flavor": 7,
+    "checks": "Metadata, level0 and entire raw RGBA32 mip chains equal approved source; all seven Role bundle byte hashes also match between flavors.",
+    "historical_both_flavors_role_report": {
+      "file": "build-art-check/final-both-flavors.json",
+      "sha256": "4d8935516380a1458f760691b5f41d8b9dbded70177378c34309b50bd4075937"
+    },
+    "historical_publication_aggregate": {
+      "file": "final-publication-handoff.json",
+      "sha256": "8d16ef53ec125b1a61b3c8a7f495318769e70552c89aa26167644815418dccab"
+    },
+    "historical_shared_content_report": {
+      "file": "shared-content-comparison.json",
+      "sha256": "75a06c9a5a4fa57b8535b9c26a153116a5ba54698f07173e369edac3216bb37e"
+    },
+    "reuse_scope": "Full 493-bundle build and both 7-texture checks were not rerun for the method-body-only fix. Their exact verified payloads are retained by the fresh 501-file equality binding and fresh 493/434 content checks."
+  },
+  "staged_source_identity": {
+    "passed": true,
+    "report": {
+      "file": "async-loader-source-immutability.json",
+      "sha256": "2774a665a93efff98f742ed82274608b728f7767bb3e93344d1cb0b0216f64d7"
+    },
+    "expected_source_files_per_tree": 13557,
+    "unexpected_differences": 0,
+    "all31_art_files_unchanged": true,
+    "intentional_main_runtime_source_delta": "Assets/Scripts/UI/Loading/LoadingControl.cs",
+    "isolated_import_normalization_files": [
+      "Assets/MigrationRecoveredBundles/6f7ed00887b158758889e342270f15ed/jlchengqiang.asset",
+      "Assets/MigrationRecoveredBundles/81034373964c55e4a0944f8313c1763a/tsceffect.asset"
+    ],
+    "whole_isolated_tree_byte_identical_to_pre_fix_stage": false,
+    "scope_limit": "Exact expected values were checked for every input. Rebuilt StreamingAssets and the two legacy binary\u2192YAML import normalizations are explicit; no blanket output/timestamp ignore is used."
+  },
+  "runtime_v2_acceptance": "PENDING_SEPARATE_ROOT_LIVE_RECORDS",
+  "limits": [
+    "No final asynchronous-loading race resolution or overall live-session success is claimed by this build record.",
+    "Native assertions and Editor model rendering are distinct from normal player UI/scene coverage.",
+    "No Android or Linux-player build acceptance, native Windows GPU/performance measurement, server deployment or Git operation is claimed.",
+    "Historical first-session failure, UPM startup non-execution and source-only runtime limits remain visible in their original frozen records."
+  ]
+}

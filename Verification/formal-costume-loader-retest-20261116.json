@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "status": "PASS_FINAL_LOADER_REPLAY_BOTH_FLAVORS",
+  "passed": true,
+  "recorded_utc": "2026-11-16T16:14:38.069920+00:00",
+  "scope": "Finite normal Windows64 Development/Release replay after the canonical-entry asynchronous load ordering repair. Both complete startup, ordinary existing-role login, empty-road movement and normal quit have clean runtime audits. This is bounded observed replay acceptance, not proof for every native timing schedule.",
+  "historical_first_sessions": {
+    "repository_file": "Verification/formal-costume-live-20261116.json",
+    "sha256": "d5efe3dbfc542fd135d60642ec84972028fc33429852e532004375c8ea4d0c83",
+    "status": "HISTORICAL_FIRST_SESSIONS_D_PASS_E_FAIL",
+    "first_Release_native_error_preserved": true,
+    "first_failure_phase": "Initial resource loading before creation; not shutdown",
+    "fresh_creation_and_four_female_race_visual_coverage_not_repeated": "Retained first-session evidence remains applicable because all31 art files and all501 built StreamingAssets files are unchanged."
+  },
+  "repair": {
+    "source": "Assets/Scripts/UI/Loading/LoadingControl.cs",
+    "sha256": "4630f2abe9a0cb982236f4c000c0c802b2d82d9f2e06b2e8b29fc27033efb8a7",
+    "change": "Await the canonical HeroCityBundleEntry AssetBundleRequest before existing root reads/cache switch. Existing end-of-frame, Unload(false), Dispose and awaited UnloadUnusedAssets ordering remain.",
+    "scope_limit": "Every declared root in the canonical entry becomes eager; hidden/unreferenced assets are not enumerated. No bundle or art source was changed by the loader repair."
+  },
+  "build_record": "Verification/formal-costume-build-20261116.json",
+  "content_binding": {
+    "bundles": 493,
+    "catalog_entries": 434,
+    "unchanged_StreamingAssets_paths_and_hashes_per_flavor": 501,
+    "same_original_seven_native_body_level0_and_full_mip_proofs_apply": true,
+    "original_source_art_files_unchanged": 31,
+    "new_full_bundle_or_native_texture_check_not_claimed": true
+  },
+  "sessions": [
+    {
+      "alias": "D",
+      "flavor": "Development",
+      "passed": true,
+      "existing_female_role": {
+        "race": "Elf",
+        "hero_no": 210094,
+        "model_and_walk": 210012,
+        "role_count": 1,
+        "new_creation_repeated": false
+      },
+      "immutable_player": {
+        "identities_sha256": {
+          "HeroCity2.exe": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe",
+          "HeroCity2_Data/Managed/Assembly-CSharp.dll": "7afee3352ae9d665c4cd2b757f89dc3996a872cfe8597078ab089edfb446fc91",
+          "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+          "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+        },
+        "catalog_version": "2017.4.2511.53612",
+        "matches_verified_new_publication": true,
+        "all501_StreamingAssets_files_equal_original_verified_art": true
+      },
+      "normal_actions": {
+        "ordinary_cached_login": true,
+        "map_help_dismissed_normally": true,
+        "empty_road_directions_inspected": [
+          "southwest",
+          "northeast"
+        ],
+        "formal_garment_and_retained_head_hair_horse_motion_visible": true,
+        "new_pickup_battle_or_paid_action": false
+      },
+      "numeric_state": {
+        "gold": 50060,
+        "wood": 50000,
+        "rock": 50000,
+        "crystal": 50000,
+        "diamonds": 1000,
+        "action": 30,
+        "move_action": 200,
+        "mission_id": 181001,
+        "exploration": "1/5",
+        "only_completed_event": {
+          "event_id": 410002,
+          "flag": 2
+        },
+        "guide_flag": 0,
+        "coordinates_restored": [
+          12,
+          38
+        ],
+        "coordinates_after_normal_movement": [
+          11,
+          39
+        ],
+        "normal_movement_changed_only_coordinate_section": true
+      },
+      "relogin_persistence": {
+        "numeric_sections": 14,
+        "passed": true,
+        "expected_LoginStatus_transition": [
+          0,
+          1
+        ],
+        "clock_exceptions": [],
+        "all_other_selected_fields_exact": true
+      },
+      "normal_quit": {
+        "method": "WM_DELETE_WINDOW on inspected owned player window",
+        "exit_code": 0,
+        "elapsed_seconds": 951,
+        "exact_OnApplicationQuit_count": 1,
+        "forced_stop": false,
+        "owned_launcher_player_display_window_manager_absent": true,
+        "private_display_socket_and_audio_sink_absent": true,
+        "logged_out": true
+      },
+      "whole_startup_through_quit_audit": {
+        "exception_count": 0,
+        "logged_error_count": 0,
+        "native_error_count": 0,
+        "severity_error_count": 0,
+        "runtime_error_count": 0,
+        "after_application_quit_error_count": 0,
+        "severity_capture_enabled": true
+      },
+      "quit_persistence": {
+        "numeric_sections": 14,
+        "expected_LoginStatus_transition": [
+          1,
+          0
+        ],
+        "comparison_without_clock_exceptions_passed": false,
+        "comparison_after_only_named_clock_exception_passed": true,
+        "clock_exceptions": {
+          "action_epoch_s": {
+            "before": [
+              1794843408
+            ],
+            "after": [
+              1794845208
+            ]
+          }
+        },
+        "all_other_selected_fields_exact": true,
+        "clock_reason": {
+          "field": "production_state.action_epoch_s",
+          "before": 1794843408,
+          "after": 1794845208,
+          "change_seconds": 1800,
+          "scheduled_epoch_utc": "2026-11-16T16:06:48+00:00",
+          "observation_window_utc": [
+            "2026-11-16T16:04:58.857979+00:00",
+            "2026-11-16T16:08:55.575687+00:00"
+          ],
+          "action_before_after": [
+            30,
+            30
+          ],
+          "source_behavior": "Retained global ActionProduceTask/updateRoleActionForAll advances ActionTime on every role, even capped or offline. The mapper has no WHERE clause. Only this named clock is excepted; resources, progress, other clocks and saved coordinates are exact."
+        }
+      },
+      "offline_between_first_quit_and_v2_baseline": {
+        "strict_comparison_preserved": true,
+        "named_clock_exceptions": {
+          "action_epoch_s": {
+            "before": [
+              null
+            ],
+            "after": [
+              1794843408
+            ]
+          }
+        },
+        "action_remains_capped_at30": true,
+        "all_other_selected_fields_exact": true
+      },
+      "tooling_interruption": "A Bad Request interrupted an agent turn only; owner re-inspected the existing session/window and final screenshot. No restart or blind repeat of movement/gameplay occurred."
+    },
+    {
+      "alias": "E",
+      "flavor": "Release",
+      "passed": true,
+      "existing_female_role": {
+        "race": "Barbarian",
+        "hero_no": 210096,
+        "model_and_walk": 210016,
+        "role_count": 1,
+        "new_creation_repeated": false
+      },
+      "immutable_player": {
+        "identities_sha256": {
+          "HeroCity2.exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037",
+          "HeroCity2_Data/Managed/Assembly-CSharp.dll": "59b7c1d24659e714f121b49a7fd0f37fc9b5ea6d2c3cbd73bb16d0b5310db2db",
+          "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+          "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+        },
+        "catalog_version": "2017.4.2511.53612",
+        "matches_verified_new_publication": true,
+        "all501_StreamingAssets_files_equal_original_verified_art": true,
+        "all607_snapshot_files_equal_publication_checked_after_quit": true
+      },
+      "normal_actions": {
+        "ordinary_cached_login": true,
+        "map_help_dismissed_normally": true,
+        "empty_road_directions_inspected": [
+          "south",
+          "north"
+        ],
+        "formal_garment_and_retained_head_hair_horse_motion_visible": true,
+        "new_pickup_battle_or_paid_action": false
+      },
+      "numeric_state": {
+        "gold": 50065,
+        "wood": 50000,
+        "rock": 50000,
+        "crystal": 50000,
+        "diamonds": 1000,
+        "action": 30,
+        "move_action": 200,
+        "mission_id": 181001,
+        "exploration": "1/5",
+        "only_completed_event": {
+          "event_id": 410002,
+          "flag": 2
+        },
+        "guide_flag": 0,
+        "coordinates_restored": [
+          9,
+          40
+        ],
+        "coordinates_after_normal_movement": [
+          9,
+          39
+        ],
+        "normal_movement_changed_only_coordinate_section": true
+      },
+      "relogin_persistence": {
+        "numeric_sections": 14,
+        "passed": true,
+        "expected_LoginStatus_transition": [
+          0,
+          1
+        ],
+        "clock_exceptions": [],
+        "all_other_selected_fields_exact": true
+      },
+      "normal_quit": {
+        "method": "WM_DELETE_WINDOW on inspected owned player window",
+        "exit_code": 0,
+        "elapsed_seconds": 578,
+        "exact_OnApplicationQuit_count": 1,
+        "forced_stop": false,
+        "owned_launcher_player_display_window_manager_absent": true,
+        "private_display_socket_and_audio_sink_absent": true,
+        "logged_out": true
+      },
+      "whole_startup_through_quit_audit": {
+        "exception_count": 0,
+        "logged_error_count": 0,
+        "native_error_count": 0,
+        "severity_error_count": 0,
+        "runtime_error_count": 0,
+        "after_application_quit_error_count": 0,
+        "severity_capture_enabled": true
+      },
+      "quit_persistence": {
+        "numeric_sections": 14,
+        "expected_LoginStatus_transition": [
+          1,
+          0
+        ],
+        "comparison_without_clock_exceptions_passed": true,
+        "comparison_after_only_named_clock_exception_passed": true,
+        "clock_exceptions": {},
+        "all_other_selected_fields_exact": true
+      },
+      "offline_between_first_quit_and_v2_baseline": {
+        "strict_comparison_preserved": true,
+        "named_clock_exceptions": {
+          "action_epoch_s": {
+            "before": [
+              null
+            ],
+            "after": [
+              1794843408
+            ]
+          }
+        },
+        "action_remains_capped_at30": true,
+        "all_other_selected_fields_exact": true
+      }
+    }
+  ],
+  "background_clock_policy": {
+    "field": "production_state.action_epoch_s",
+    "offline_v1_to_v2_for_both_aliases": {
+      "before": null,
+      "after": 1794843408,
+      "action_before_after": [
+        30,
+        30
+      ]
+    },
+    "D_quit_observation_interval": {
+      "before": 1794843408,
+      "after": 1794845208,
+      "change_seconds": 1800
+    },
+    "rule": "Retained global ActionTime update includes all roles even capped/offline. Raw strict comparisons and raw numeric epochs remain preserved. Only this exact named clock transition is excepted; no broad timestamp, resource or progress ignore."
+  },
+  "aggregate_backend_operation_audit": {
+    "successful_LoginInit": 2,
+    "successful_CoordinateRecord": 4,
+    "logged_CreateRole_Event_or_paid_mutation_results": 0,
+    "operation_errors_absent": true,
+    "non_success_result_codes": {},
+    "attribution_limit": "Current D/E log boundaries overlap. Account-filtered numeric snapshots and GUI observations establish each role; global result counts are not assigned independently per role."
+  },
+  "constraints": {
+    "ordinary_GUI_only": true,
+    "observer_database_transactions_read_only": true,
+    "direct_DB_resource_progress_or_config_edits": false,
+    "synthetic_packets_or_game_method_dispatch": false,
+    "server_runtime_and_compatibility_profile_unchanged": true,
+    "source_art_or_runtime_code_edited_during_launched_replay": false
+  },
+  "evidence": {
+    "private_root": "migration-runtime/formal-costumes-20261116 (outside Git)",
+    "reports": [
+      {
+        "file": "dev-live-loader-v2/live-observations.json",
+        "sha256": "643d9335b2562b95650613d8eec19f0125f5e590e566969306df8e487a44484d"
+      },
+      {
+        "file": "dev-live-loader-v2/snapshot-identity.json",
+        "sha256": "e55c9235e7395ba96471e3101da97327f1f5fce616125808a6681622764738f9"
+      },
+      {
+        "file": "dev-live-loader-v2/errors-after-normal-quit.json",
+        "sha256": "745b353f8bfd0ecd3451aaac8bf95d58618e709910f7d863423f1feca7792300"
+      },
+      {
+        "file": "dev-live-loader-v2/cleanup-after-normal-quit.json",
+        "sha256": "7c28db112d445bedaa3e9966638c8bebbf880814380f3a7aceead060c78e71aa"
+      },
+      {
+        "file": "dev-live-loader-v2/numeric-before-relogin.json",
+        "sha256": "9b95ebdc227158582e97de73349e898b2d4be4d82559441f9517e7f18fde9bd2"
+      },
+      {
+        "file": "dev-live-loader-v2/numeric-after-relogin.json",
+        "sha256": "ffb5477dbdafd500ab104b7822240c99a3b61d50fc2b5aad5e4532c38da403bd"
+      },
+      {
+        "file": "dev-live-loader-v2/numeric-before-normal-quit.json",
+        "sha256": "fc1753cc202a9a9500255032d2c172ef3274db069e4c4725e94b425d752c7bfe"
+      },
+      {
+        "file": "dev-live-loader-v2/numeric-after-normal-quit.json",
+        "sha256": "83a09a2932097eeb07168c124c823e012c2d6032a774acd5ca9e1815b25ad7e4"
+      },
+      {
+        "file": "dev-live-loader-v2/persistence-before-relogin.json",
+        "sha256": "81b289ffa488349ae3aeacdedcc86b9e2d1c1e0de0bebb3a7e77983cf68715e1"
+      },
+      {
+        "file": "dev-live-loader-v2/persistence-before-relogin-clock-explained.json",
+        "sha256": "3a9e413cdafe0ac53c956bde9886fd7f32b18b14e0ddb06cdbcb1a5e8f294cf9"
+      },
+      {
+        "file": "dev-live-loader-v2/persistence-after-relogin.json",
+        "sha256": "75aac06e9107c0b693489b2b37c378247b076f359c17ce841ea28297542682c0"
+      },
+      {
+        "file": "dev-live-loader-v2/persistence-normal-quit.json",
+        "sha256": "b451ea92f3b789fe7973d066b86f2806776aaa59da944c8a2e5f93fa3190522a"
+      },
+      {
+        "file": "dev-live-loader-v2/observer-after-normal-quit.json",
+        "sha256": "c1d54008b420088c914527b71dfe92db8ca1125d61e5ce8b341b4b13bc41970a"
+      },
+      {
+        "file": "dev-live-loader-v2/persistence-normal-quit-clock-explained.json",
+        "sha256": "0e01de00da8d848cf88434b60c02f2fb7959eda2239a6273df3e83f8a74aeb63"
+      },
+      {
+        "file": "dev-live-loader-v2/quit-clock-transition.json",
+        "sha256": "8b1af840cbfceb28591d716464bbf27f47377cfeda89eb1afea864017361ae12"
+      },
+      {
+        "file": "release-live-loader-v2/live-observations.json",
+        "sha256": "a93bf5dd402bd6d4ee0926eb40416f023ff0a480711aa8137ecb75a7d5b30b6d"
+      },
+      {
+        "file": "release-live-loader-v2/snapshot-identity.json",
+        "sha256": "afa5393f5739a332a296234c6d8035571358e8d0f2541095685d23ddfd16d7b1"
+      },
+      {
+        "file": "release-live-loader-v2/errors-after-normal-quit.json",
+        "sha256": "9741202beb7099c1a04579be643e55a6e9443fd6aec2efadc17ccaa25b9b6948"
+      },
+      {
+        "file": "release-live-loader-v2/normal-quit-cleanup.json",
+        "sha256": "b770be9f498946e3f2a8bb3cf782c305db6e66ed504041a4e645bcdfffdfae1f"
+      },
+      {
+        "file": "release-live-loader-v2/numeric-before-relogin.json",
+        "sha256": "b9900473e9a7a07f560d62fb684dbf004980d059aeaa4d6e4c6981d273ac0de4"
+      },
+      {
+        "file": "release-live-loader-v2/numeric-after-relogin.json",
+        "sha256": "ab7155a7dfbdfd2bdb5e2caed152ab2d2ad9ba3e28742d6a42fcb3dd1b9f9687"
+      },
+      {
+        "file": "release-live-loader-v2/numeric-before-normal-quit.json",
+        "sha256": "8a1ce5a1e86bc9054cd5b98637e00d6df0784ac77c1a04fe32471c422311adab"
+      },
+      {
+        "file": "release-live-loader-v2/numeric-after-normal-quit.json",
+        "sha256": "77f1dfac67f791dffb8200b2fcede6b600527759c12a27783de3c300fcb92d91"
+      },
+      {
+        "file": "release-live-loader-v2/persistence-before-relogin.json",
+        "sha256": "de5bf982c27db5edf517767c00b702885c7cd413b87d7e43a61dd1041038a30f"
+      },
+      {
+        "file": "release-live-loader-v2/persistence-before-relogin-clock-explained.json",
+        "sha256": "adfecfb0eb302dd7aff759ddbd0b3ef44f08f4c80f9da0494bdab64297177802"
+      },
+      {
+        "file": "release-live-loader-v2/persistence-after-relogin.json",
+        "sha256": "ed5aaba6db002e11ff3866df25cd1d2a3c05d040f6c3c13d4349001d417da536"
+      },
+      {
+        "file": "release-live-loader-v2/persistence-normal-quit.json",
+        "sha256": "93c568f6c8d9b2c4fef809ea27d73c08c33aeff709882fd7ba708d86cc80929b"
+      },
+      {
+        "file": "release-live-loader-v2/observer-after-normal-quit.json",
+        "sha256": "0f259b91d474fd1c0833e4a3ec8e401099da7c9920e396fb1f0bce91f7358302"
+      },
+      {
+        "file": "async-loader-handoff-development.json",
+        "sha256": "dd9eca5a0c0430ad8bdc9ad6476ad00ebc67cdb4a77f7604701c0d5b39728f6f"
+      },
+      {
+        "file": "async-loader-handoff-release.json",
+        "sha256": "79c7db797af82f3b4225b62693d7b02766aa58382e056989308a53c3bf0a7da1"
+      },
+      {
+        "file": "async-loader-source-stage.json",
+        "sha256": "191d793df44192c646306c00a22c0f330d2c6dcb243dc2bae732e46b17762feb"
+      },
+      {
+        "file": "async-loader-source-immutability.json",
+        "sha256": "2774a665a93efff98f742ed82274608b728f7767bb3e93344d1cb0b0216f64d7"
+      },
+      {
+        "file": "build-art-check/final-both-flavors.json",
+        "sha256": "4d8935516380a1458f760691b5f41d8b9dbded70177378c34309b50bd4075937"
+      }
+    ],
+    "selected_private_captures": [
+      {
+        "alias": "D",
+        "capture": "D-dev-v2-009-restored-scene.png",
+        "private_original_sha256": "c211bd46f48285ce80e46b355b9a1f046650d8eca49f48606caedb7719afbbac",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-v2-010-restored-map-ready.png",
+        "private_original_sha256": "b374c7158b3b0d62a24e0d8afe77c5b4de31176de15abcab3399acb2a8f23351",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-v2-011-elf-walk-southwest.png",
+        "private_original_sha256": "72975f91c4d22eff7af06f23ee09683d92524c9266e4f8a9c0b17ba64dc3f65c",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-v2-012-elf-walk-northeast.png",
+        "private_original_sha256": "ec1300cab63a0e8cac432cb0b89678a04c533f3afc1d59949fce4d3d681e8ea0",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "D",
+        "capture": "D-dev-v2-013-final-before-normal-quit.png",
+        "private_original_sha256": "2f6712bef0b5a242ab64b54ef22e8f0fe812b96f3aa7278ae5721df148e87f3f",
+        "inspected_via_redacted_review_copy": true
+      },
+      {
+        "alias": "E",
+        "capture": "009-map-restored.png",
+        "private_original_sha256": "fc4da22d1a2486b291334d2171af4aff508d5a9dc9713f3a364fe9be11981b12",
+        "redacted_review_sha256": "d3fa99737cd16f0b2ce9b11402bcdcb59c59526ed418876f75df4d04f201b9e7"
+      },
+      {
+        "alias": "E",
+        "capture": "010-help-dismissed.png",
+        "private_original_sha256": "455b115ab48d250cdc990c24a88208217e91bb3b8b28e101be175234c0c1c9a5",
+        "redacted_review_sha256": "5ab5118a3def84518e8e23057bdf749cdd5a02b988cfc55f7cf637bd60a3c4c2"
+      },
+      {
+        "alias": "E",
+        "capture": "012-orc-position-settled.png",
+        "private_original_sha256": "86bcf4fc497bc6c4444a157cc19aad95ff2d2c346c2c93720000431cc29df8a3",
+        "redacted_review_sha256": "8a63b84cafcc41ff3ef77c9de794467b25aa36e7ae114ad437d4816e9245aac8"
+      },
+      {
+        "alias": "E",
+        "capture": "014-orc-north-settled.png",
+        "private_original_sha256": "38477f68ed19e163c45e719131379252b40d40d657be525d2e32ba60f1faac79",
+        "redacted_review_sha256": "905e9b9b3da75438472baa5b1051df75ee78a719b22d3c82cab07394ec526cba"
+      }
+    ]
+  },
+  "limits": [
+    "D strict nearest-prequit comparison retains one scheduled ActionTime epoch change; the narrow source-bound explanation passes14 sections with every other field exact. E live relogin/quit comparisons need no clock exception.",
+    "Initial-loading E-v1 native failure is preserved permanently in the historical record; the clean replay does not erase it or prove all possible races absent.",
+    "No new city, tavern, recruitment, half-portrait or battle live coverage. Source/native44-view and built-payload checks remain separate.",
+    "First-session art/source and every501 built StreamingAssets file are unchanged; fresh creation was not repeated for the method-body-only loader repair.",
+    "Windows64 under isolated Wine/software rendering; no physical Windows GPU/performance, Android or Linux-player qualification is claimed.",
+    "Raw logs, screenshots, profiles, QA account/role-name/password values remain private; this public JSON contains aliases and sanitized facts only."
+  ]
+}

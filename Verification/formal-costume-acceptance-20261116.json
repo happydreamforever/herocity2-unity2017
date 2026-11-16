@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "status": "PASS_FORMAL_CONSERVATIVE_ART_AND_FINAL_WINDOWS64_LIVE_REPLAYS",
+  "created_utc": "2026-11-16T16:15:55.877041+00:00",
+  "request": "Update identified female image sources to formal conservative costumes and finish integration, live testing, commit and push.",
+  "base_commit": "8a3b39822789c70ca1015b45a052490ea66aaada",
+  "completion_scope": "Source artwork, native model binding/render review, rebuilt Windows64 bundles/players, isolated Wine live checks and clean normal shutdown. Git commit/push identity is recorded by Git rather than self-referenced here.",
+  "artwork": {
+    "counts": {
+      "art_files": 31,
+      "ui_source_files": 13,
+      "pve_walking_atlases": 3,
+      "hero_tgas": 3,
+      "unit_tgas": 4,
+      "retained_unregistered_unit_tga": 1,
+      "native_model_graphs": 7,
+      "accepted_generation_prompts": 21,
+      "retained_pve_frames": 120
+    },
+    "static_ui_illustrations_or_atlas_regions": 24,
+    "all_31_current_art_hashes_match_frozen_provenance": true,
+    "existing_art_meta_files_unchanged": 31,
+    "atlas_binding_files_unchanged": 28,
+    "pve_original_geometry_alpha_gait_and_all_120_frames_preserved": true,
+    "native_nontexture_graph_objects_and_shadow_textures_preserved": true,
+    "already_conservative_female_art_and_male_art_retained": true,
+    "generation_mode": "Built-in image_gen.imagegen; FFmpeg mechanical normalization, rectangle replacement and masked cloth compositing",
+    "exact_accepted_prompts": "Migration/formal-costume-prompts-20261116.json"
+  },
+  "verification": {
+    "texture_sync_tests": 6,
+    "native_assertions": {
+      "EnglishUI": 27,
+      "Guide": 27,
+      "MonsterTalk": 12
+    },
+    "actual_source_model_renders": {
+      "models": 11,
+      "views": 44,
+      "material_overrides": false
+    },
+    "rebuilt_bundles_per_flavor": 493,
+    "catalog_entries_per_flavor": 434,
+    "catalog_version": "2017.4.2511.53612",
+    "approved_native_body_texture_full_mip_payloads_exact_in_both_builds": 7,
+    "all_501_packaged_content_files_unchanged_after_loader_only_rebuild": true,
+    "flavors": [
+      "Development",
+      "Release"
+    ],
+    "fresh_creation_before_loader_fix": "One female Elf and one female Barbarian created successfully through ordinary GUI; all four female creation portraits and updated guide inspected. Those first tests retain their original complete audit results."
+  },
+  "runtime_fix": {
+    "source": "Assets/Scripts/UI/Loading/LoadingControl.cs",
+    "sha256": "4630f2abe9a0cb982236f4c000c0c802b2d82d9f2e06b2e8b29fc27033efb8a7",
+    "trigger": "First Release session logged one correlated native AsyncUploadManager error during initial loading of the existing mission UI atlas, before creation; normal shutdown itself was clean.",
+    "change": "Await LoadAssetAsync<HeroCityBundleEntry> for the canonical entry before retrieving its cached roots. Retain the existing render-frame wait, Unload(false), WWW disposal and awaited unused-asset cleanup.",
+    "scope_note": "Entry references all declared roots, including roots a previous no-op/font case might skip. Lifetime stays per bundle; unused-asset collection remains bounded between resources.",
+    "artwork_and_bundles_changed_by_fix": false,
+    "native_player_rebuild_exit_codes": [
+      0,
+      0
+    ],
+    "historical_failure_record": "Verification/formal-costume-live-20261116.json",
+    "final_replay_record": "Verification/formal-costume-loader-retest-20261116.json"
+  },
+  "final_live_replays": [
+    {
+      "flavor": "Development",
+      "session_alias": "D-loader-v2",
+      "player_files": 615,
+      "player_identities": {
+        "HeroCity2.exe": "a7f354c3335ed644a0d1fc0fe5be5d97f42942287be74985b2f6fd19f17cd6fe",
+        "HeroCity2_Data/Managed/Assembly-CSharp.dll": "7afee3352ae9d665c4cd2b757f89dc3996a872cfe8597078ab089edfb446fc91",
+        "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+        "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+      },
+      "normal_exit_code": 0,
+      "normal_exit_elapsed_seconds": 951,
+      "exact_OnApplicationQuit_count": 1,
+      "whole_startup_through_quit_errors": 0,
+      "severity_capture_enabled": true,
+      "owned_processes_display_socket_and_silent_audio_cleaned": true,
+      "same_role_relogin_and_ordinary_map_movement_passed": true,
+      "fresh_creation_repeated_after_loader_fix": false,
+      "private_observations_sha256": "643d9335b2562b95650613d8eec19f0125f5e590e566969306df8e487a44484d",
+      "whole_log_sha256": "39917461b41e5e614bdd0d46e14630bf2cf73fb8aae11b876494a5d52550583d",
+      "whole_error_audit_sha256": "745b353f8bfd0ecd3451aaac8bf95d58618e709910f7d863423f1feca7792300"
+    },
+    {
+      "flavor": "Release",
+      "session_alias": "E-loader-v2",
+      "player_files": 607,
+      "player_identities": {
+        "HeroCity2.exe": "2a01351e278026a618b5791bb5bfa72fadd931f6a96aaa50036481f3087ec037",
+        "HeroCity2_Data/Managed/Assembly-CSharp.dll": "59b7c1d24659e714f121b49a7fd0f37fc9b5ea6d2c3cbd73bb16d0b5310db2db",
+        "HeroCity2_Data/resources.assets": "5c627f33b14c194ced3868c7ce92fb21eb27b6c889972c0d1363de6627c2dbae",
+        "HeroCity2_Data/StreamingAssets/ResVersion.xml": "c0ee32d6b332d33d36ade398629b2ae2c3bdd20aabd66d33668eb2e143786df7"
+      },
+      "normal_exit_code": 0,
+      "normal_exit_elapsed_seconds": 578,
+      "exact_OnApplicationQuit_count": 1,
+      "whole_startup_through_quit_errors": 0,
+      "severity_capture_enabled": true,
+      "owned_processes_display_socket_and_silent_audio_cleaned": true,
+      "same_role_relogin_and_ordinary_map_movement_passed": true,
+      "fresh_creation_repeated_after_loader_fix": false,
+      "private_observations_sha256": "a93bf5dd402bd6d4ee0926eb40416f023ff0a480711aa8137ecb75a7d5b30b6d",
+      "whole_log_sha256": "a1eedb2e20af0f69ba13aacd19c7e581f1690d14c9b12cfe7f878883b8619d46",
+      "whole_error_audit_sha256": "9741202beb7099c1a04579be643e55a6e9443fd6aec2efadc17ccaa25b9b6948"
+    }
+  ],
+  "persistence": {
+    "sections_compared": 14,
+    "expected_login_status_transitions_preserved": true,
+    "resources_inventory_heroes_and_progress_unchanged_by_replay": true,
+    "ordinary_coordinate_changes_only": true,
+    "new_role_or_resource_pickup_repeated_in_final_replay": false,
+    "explicit_clock_exceptions": [
+      "Between first sessions and replays, the existing global scheduler initialized ActionTime on both capped roles; strict and narrowly explained comparisons are preserved.",
+      "During Development quit observation, the scheduled global ActionTime update advanced1794843408 to1794845208 (+1800 seconds), while Action remained30. The raw strict comparison fails this timestamp field; the source-bound action_epoch_s-only comparison passes all14 sections. Every other field is exact apart from expected LoginStatus1to0.",
+      "Release live relogin and nearest-prequit-to-postquit comparisons need no clock exception."
+    ],
+    "observer_DB_writes": false
+  },
+  "server": {
+    "repository_clean": true,
+    "code_config_or_service_changes_for_this_art_update": false,
+    "existing_backend_left_running": true,
+    "operation_observer_errors_in_final_replays": 0
+  },
+  "retained_history": [
+    "The source/build records are frozen at their respective stage. Their pending/separate-runtime markers are resolved by this aggregate and the final loader replay record.",
+    "The earlier Unity Package Manager startup timeout did not execute its requested NPC method; retained retry executed the remaining native checks and both initial builds successfully.",
+    "The first Release native error and raw scheduled-clock comparison failures remain visible; they are not removed from historical evidence."
+  ],
+  "limits": [
+    "Windows64 players were exercised under isolated Wine/software rendering. No native Windows hardware, Android or Linux-player qualification is claimed.",
+    "Fresh-role city access requires the opening map100percent. No forced progression, city/unit/battle live screens or paid/social actions were added to these art replays; native model views and exact built texture payloads provide the model-art verification.",
+    "Tavern and ordinary230049 artwork are updated retained sources; dedicated normal runtime exposure was not proven.",
+    "Finite successful replays cover the exercised loader path, not every historical asset-loading caller or every possible scheduling interleaving."
+  ],
+  "remaining_requested_implementation_or_testing_blockers": [],
+  "stage_records": [
+    {
+      "file": "Migration/formal-costume-art-20261116.json",
+      "sha256": "8a2e6cf12165259a95917b81b1795a6ba2dccdcd1c945dbde36f29fb3cbce116",
+      "scope_status": "SOURCE_PROVENANCE_COMPLETE_RUNTIME_ACCEPTANCE_SEPARATE",
+      "passed_if_applicable": null
+    },
+    {
+      "file": "Migration/formal-costume-prompts-20261116.json",
+      "sha256": "c3a1ef342e4a2922be67e70f8b8383e06782b88bfc826547ff24ea51db85ed33",
+      "scope_status": "ACCEPTED_PROMPTS_AND_FINAL_PROJECT_PATHS_RECORDED",
+      "passed_if_applicable": null
+    },
+    {
+      "file": "Verification/formal-costume-source-audit-20261116.json",
+      "sha256": "07fb419b36488f4fe617e4800eab7c9edbc7d543e1f113603966ca56ee202086",
+      "scope_status": "PASS_SOURCE_ONLY_31_ART_FILES",
+      "passed_if_applicable": true
+    },
+    {
+      "file": "Verification/formal-costume-ui-20261116.json",
+      "sha256": "7ffbf701e8a75f42caadb6ce6b9c78aa7b850ddf3c7be5eca705f3cb8b6e9c08",
+      "scope_status": "Static female creation, dialogue, tutorial guide, unit icon, hero portrait and recruitment source artwork. Source atlas/player bundle import and rendered/live checks are separate.",
+      "passed_if_applicable": true
+    },
+    {
+      "file": "Verification/formal-costume-native-models-20261116.json",
+      "sha256": "40f1253f64a6e4a99b296b6dc067bc7d683330c48babc3afd85ad9a27b1ece64",
+      "scope_status": "Actual source assets imported and rendered by Unity2017 Editor in a private software graphics session; 11 models/44 orthographic views, no material overrides. This is not a target player or live gameplay result.",
+      "passed_if_applicable": true
+    },
+    {
+      "file": "Verification/formal-costume-build-20261116.json",
+      "sha256": "1f075cca9f60613c5422edf680babf402cce4067b9c6b6c7f6bc6257a9fae18b",
+      "scope_status": "PASS_BUILD_CONTENT_AND_LOCAL_PUBLICATION_RUNTIME_REPLAY_SEPARATE",
+      "passed_if_applicable": true
+    },
+    {
+      "file": "Verification/formal-costume-live-20261116.json",
+      "sha256": "d5efe3dbfc542fd135d60642ec84972028fc33429852e532004375c8ea4d0c83",
+      "scope_status": "HISTORICAL_FIRST_SESSIONS_D_PASS_E_FAIL",
+      "passed_if_applicable": false
+    },
+    {
+      "file": "Verification/formal-costume-loader-retest-20261116.json",
+      "sha256": "5f3f9118b66ccf79677fb936def01393d990fb6a44861949101313a9340f6cce",
+      "scope_status": "PASS_FINAL_LOADER_REPLAY_BOTH_FLAVORS",
+      "passed_if_applicable": true
+    }
+  ],
+  "privacy": "No actual QA account, character name, password, raw network payload or unredacted screenshot is included. Private evidence is retained outside the repository; public reports use aliases and hashes."
+}

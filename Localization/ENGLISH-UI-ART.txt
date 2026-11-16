@@ -2,7 +2,8 @@ English UI artwork localization
 ================================
 
 Chinese captions embedded in atlases and standalone diagrams are localized at
-runtime, preserving exact sprite IDs and keeping the original source raster art.
+runtime, preserving exact sprite IDs and atlas geometry. Character wardrobe
+refreshes are tracked separately from the reviewed lettering regions.
 EnglishSpriteLabels.json contains reviewed normalized text rectangles and English
 captions. Text-only sprites use English typography. Compound artwork is captured
 from the original OnFill quads, with only reviewed text rectangles geometrically
@@ -85,3 +86,13 @@ Standalone UITexture variants of the Unit Star Upgrade, Summon Units and Rewards
 headers have separate texture-name mappings; atlas sprite mappings alone do not
 cover these components. Their reviewed regions are stored in
 Localization/en/ui-standalone-reviewed.json and consumed by the generator.
+
+Formal costume artwork maintenance
+---------------------------------
+The 2026-11-16 wardrobe refresh changes female character clothing in selected
+illustration and portrait rectangles. Existing text rectangles, sprite names,
+packing, padding and importer metadata remain fixed. The guide's caption/arrow
+rectangles are byte-identical, so their reviewed whole-image hashes are refreshed
+without changing the English label definitions. The generated runtime label JSON
+remains byte-identical to the previous revision. Earlier rendered evidence above
+describes its original source revision; it is not evidence of the new costumes.
